@@ -6491,15 +6491,15 @@ Same rules as batches 1 to 6 (reputable, established outlets, court documents an
   - Before: Vice President Vance deleted a post honoring the Armenian Genocide, which was a genocide against Christians, but deleted it because diplomatic pressure from he Turkish government.
   - After: Vice President JD Vance's X account deleted a post honoring the victims of the Armenian genocide. His office said it had been posted in error, amid concerns about offending Turkey.
 
-## Batch 8 (2026-11-28): gap check, then February 9 back to January 26, 2026
+## Batch 8 (2026-11-28): gap check, then February 9 back to January 7, 2026
 
 Same rules as batches 1 to 7 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2026-02-09 back to 2026-01-26; the counts below also include the gap-check entries (129 entries remain in the range after deletions; 114 of them now have sources).
-- Entries that got new sources: 124.
-- Rewritten: 143. Deleted: 6. Corrected, with a note: 106.
-- Site-wide entries with at least one source: 1493 of 3983.
+- Batch range: 2026-02-09 back to 2026-01-07; the counts below also include the gap-check entries (325 entries remain in the range after deletions; 292 of them now have sources).
+- Entries that got new sources: 302.
+- Rewritten: 335. Deleted: 14. Corrected, with a note: 242.
+- Site-wide entries with at least one source: 1671 of 3975.
 
 ### Deleted
 - `2026-07-30-06`: DOJ dismisses charges against the olympian who they charged with the reflecting pool. This undermines all of Trumps claims.
@@ -6513,6 +6513,22 @@ Same rules as batches 1 to 7 (reputable, established outlets, court documents an
 - `2026-02-04-05`: The woman who said that she’d be okay with being thrown in jail because she could at least get rest. It turns out, it’s actually worse than it sounds. The U.S. Attorney was in question was removed. The all comes from the fact that ICE does not respond to court orders.
   - Reason: True
 - `2026-01-28-06`: FBI raided an election HQ in Georgia for a election Trump clearly lost. This is corruption.
+  - Reason: True
+- `2026-01-20-04`: When the Danish parliament heard the news that Trump wanted to invade Greenland because he did not win a Nobel Peace Prize, the whole chamber broke out in laughter.
+  - Reason: True
+- `2026-01-18-11`: A video is going viral of ICE dragging a half naked, elderly U.S. citizen out of his home in the cold.
+  - Reason: True
+- `2026-01-17-06`: ABC News reports that two Army battalions have been placed on standby for possible deployment to Minnesota. This could mean that Trump is planning to invoke the Insurrection Act.
+  - Reason: True
+- `2026-01-16-04`: DHS is upset that ICE is using ICE to disrupt ICE.
+  - Reason: True
+- `2026-01-16-11`: Kristie Noem said in speech that “be prepared to show your papers”. This would include American citizens.
+  - Reason: True
+- `2026-01-10-06`: ICE kidnapped a U.S. citizen named Jonathan Aguilar Garcia at a Target in Minneapolis.
+  - Reason: True
+- `2026-01-09-02`: FBI has apparently shut down the investigation of the Good shooting.
+  - Reason: True
+- `2026-01-08-03`: The federal government is not allowing state officials to from Minnesota access to the evidence from the Good shooting.
   - Reason: True
 
 ### Corrections (the wording changed to match reporting)
@@ -6622,6 +6638,142 @@ Same rules as batches 1 to 7 (reputable, established outlets, court documents an
 - `2026-01-27-14`: Corrected: the agent did not get in.
 - `2026-01-26-01`: Corrected the name.
 - `2026-01-26-02`: Named the candidate.
+- `2026-01-26-03`: Removed charged wording.
+- `2026-01-26-04`: Corrected to match his remarks.
+- `2026-01-26-05`: Corrected: he was not chief of the Border Patrol, and DHS, not Trump, suspended the accounts. DHS denied he was relieved of all duties.
+- `2026-01-25-01`: The judge later dissolved the order after a hearing.
+- `2026-01-25-02`: Removed charged wording.
+- `2026-01-25-03`: Corrected to match the filing.
+- `2026-01-25-04`: Corrected to match the reporting. The two men's deportations were delayed.
+- `2026-01-25-05`: Removed a tabloid attribution; no established outlet's report was verified.
+- `2026-01-25-06`: Removed editorial commentary.
+- `2026-01-24-01`: Removed the legal characterization.
+- `2026-01-24-03`: Corrected to match his post.
+- `2026-01-24-05`: No established outlet's report was verified for a link.
+- `2026-01-24-06`: Source changed: a Star Tribune report was not verified.
+- `2026-01-23-01`: Removed the historical comparison.
+- `2026-01-23-02`: Corrected the name; rewritten as criticism.
+- `2026-01-23-05`: Corrected the storm description.
+- `2026-01-23-06`: Corrected: he had not announced it.
+- `2026-01-23-08`: Removed commentary.
+- `2026-01-23-11`: Corrected to match the reporting.
+- `2026-01-23-12`: Corrected to match the reporting.
+- `2026-01-22-01`: Rewritten neutrally.
+- `2026-01-22-02`: Attributed to school officials.
+- `2026-01-22-07`: Attributed to a source.
+- `2026-01-22-09`: Attributed to the school; the claim was not independently verified.
+- `2026-01-22-11`: Removed name-calling and an unverified claim.
+- `2026-01-22-12`: Corrected to match his remarks.
+- `2026-01-21-01`: Corrected: the DOJ later said defendants whose convictions were final are not entitled to refunds.
+- `2026-01-21-02`: Corrected: Bessent's "NATO is irrelevant" remark was not verified.
+- `2026-01-21-03`: Corrected: the "daddy" remark referred to Rutte. Removed charged wording.
+- `2026-01-21-04`: Corrected to match the reporting.
+- `2026-01-21-05`: Corrected: she denied a mix-up rather than calling it intentional. Removed name-calling.
+- `2026-01-21-06`: The legal claim is attributed to critics.
+- `2026-01-21-09`: Source changed to AP and The Washington Post.
+- `2026-01-21-10`: Corrected: the order concerned her appointment, not her qualifications.
+- `2026-01-20-01`: Removed charged wording.
+- `2026-01-20-02`: No direct link to the Times piece was verified.
+- `2026-01-20-05`: Corrected: this is an editorial board estimate. Removed commentary.
+- `2026-01-20-07`: Corrected: this was a proposed emergency meeting, not a regular G7 summit.
+- `2026-01-20-08`: Related to entry 2026-01-21-09.
+- `2026-01-20-09`: He was later charged with assaulting an officer.
+- `2026-01-20-10`: Corrected: Trump reposted the claim; it was not a Russian post. No established outlet's report was verified for a link.
+- `2026-01-20-11`: Rewritten neutrally; no single report verified.
+- `2026-01-19-01`: Removed commentary.
+- `2026-01-19-02`: Removed charged wording.
+- `2026-01-19-03`: Clarified these are allegations.
+- `2026-01-19-05`: Corrected to match the reporting.
+- `2026-01-19-07`: Corrected his age and the length of detention.
+- `2026-01-19-08`: Removed commentary.
+- `2026-01-19-09`: Corrected: distribution, not possession. Removed commentary.
+- `2026-01-18-02`: Trimmed unverified details.
+- `2026-01-18-03`: Trump signed the order on March 20, 2026. The First Amendment claim is attributed to critics.
+- `2026-01-18-04`: Corrected: the deal had been announced, not completed.
+- `2026-01-18-05`: Removed speculation.
+- `2026-01-18-06`: Trimmed commentary.
+- `2026-01-18-07`: Removed commentary. Merged with the duplicate entry 2026-01-17-06. No deployment followed.
+- `2026-01-18-09`: Rewritten neutrally.
+- `2026-01-17-01`: Corrected to match the announcement; removed editorial language. He dropped the plan on January 21.
+- `2026-01-17-03`: Corrected: her lawyer said she had not been told she was a subject of an investigation.
+- `2026-01-17-04`: Corrected garbled wording.
+- `2026-01-17-05`: She later ordered state agencies to end their 287(g) agreements.
+- `2026-01-17-07`: Removed commentary.
+- `2026-01-17-09`: Removed charged wording. He filed the suit on January 22.
+- `2026-01-17-10`: Removed editorial language.
+- `2026-01-17-11`: Removed charged wording. No established outlet's report was verified for a link.
+- `2026-01-17-12`: Corrected: it was a CBS Evening News interview, not 60 Minutes. Removed name-calling.
+- `2026-01-16-01`: Corrected to match the reporting.
+- `2026-01-16-02`: Removed profanity.
+- `2026-01-16-03`: Context unclear; not verified.
+- `2026-01-16-05`: Corrected the poll's source.
+- `2026-01-16-06`: Corrected the location.
+- `2026-01-16-07`: Merged with the duplicate entry 2026-01-16-11. No established outlet's report was verified for a link.
+- `2026-01-16-10`: Corrected: the DOJ opened the investigation.
+- `2026-01-16-12`: Corrected: the argument was specific to that case. The judge agreed.
+- `2026-01-16-13`: An appeals court later stayed the order.
+- `2026-01-15-01`: Corrected the location and attributed the account.
+- `2026-01-15-02`: Fixed garbled wording. The next day he said there was no reason to use it "right now."
+- `2026-01-15-03`: Corrected: no count of votes for impeachment was reported.
+- `2026-01-15-05`: Corrected the quote. The White House said he was joking.
+- `2026-01-15-06`: Corrected: the poll asked whether the shooting was justified, not whether it was murder.
+- `2026-01-15-07`: Corrected garbled wording.
+- `2026-01-15-08`: Corrected: the medal, not the prize.
+- `2026-01-15-09`: Added her explanation.
+- `2026-01-15-10`: The death was later ruled a homicide.
+- `2026-01-15-11`: Corrected her name and status.
+- `2026-01-15-12`: Rewritten neutrally.
+- `2026-01-14-01`: Clarified the cost estimate.
+- `2026-01-14-02`: Corrected to match the reporting.
+- `2026-01-14-05`: See also 2026-01-15-04.
+- `2026-01-14-06`: Corrected: the funds are from Venezuelan oil sales, not Trump's own money. Removed commentary.
+- `2026-01-14-07`: Corrected to match the reporting.
+- `2026-01-14-09`: Avoid-list sources only; no established outlet's report was verified for a link.
+- `2026-01-13-01`: Corrected garbled wording; removed the legal characterization.
+- `2026-01-13-02`: Corrected the location and details; removed charged wording.
+- `2026-01-13-04`: Attributed to critics; no established outlet's report was verified for a link.
+- `2026-01-13-05`: Corrected the quote.
+- `2026-01-13-06`: Attributed the criticism.
+- `2026-01-13-09`: Corrected the location; removed an emoticon.
+- `2026-01-13-10`: He later kept his job without discipline.
+- `2026-01-13-11`: Corrected to match the reporting; removed charged wording.
+- `2026-01-12-04`: Clarified the context.
+- `2026-01-12-05`: Rewritten neutrally.
+- `2026-01-12-06`: A judge later blocked the Pentagon's action.
+- `2026-01-12-07`: Corrected: the change is by the EPA.
+- `2026-01-12-08`: Corrected to match the reporting.
+- `2026-01-12-09`: Corrected: the Times reported the facts; the perfidy question is raised by legal experts.
+- `2026-01-12-11`: Removed name-calling.
+- `2026-01-11-01`: Fixed garbled wording.
+- `2026-01-11-03`: Clarified the context.
+- `2026-01-11-04`: Added the wording of the post.
+- `2026-01-11-07`: Corrected: the investigation is by the DOJ.
+- `2026-01-11-09`: Corrected the name and context.
+- `2026-01-10-01`: Removed speculation.
+- `2026-01-10-02`: Corrected to match his remarks.
+- `2026-01-10-03`: Corrected the wording.
+- `2026-01-10-04`: Merged with the duplicate entry 2026-01-08-03. The evidence was later shared.
+- `2026-01-10-05`: A judge later blocked the policy.
+- `2026-01-10-07`: Attributed; not confirmed by other established outlets.
+- `2026-01-09-01`: Corrected: the White House, not Trump, shared it. Removed interpretation.
+- `2026-01-09-03`: Corrected: the speaker is not confirmed.
+- `2026-01-09-04`: Removed the historical comparison.
+- `2026-01-09-06`: Corrected garbled wording.
+- `2026-01-09-07`: Corrected: the unemployment rate fell.
+- `2026-01-09-09`: Corrected: the reporting at this point was about senators.
+- `2026-01-09-11`: He testified before the House Judiciary Committee on January 22.
+- `2026-01-09-12`: Fixed garbled wording.
+- `2026-01-09-13`: Corrected the name and the reason.
+- `2026-01-09-16`: Corrected: the freeze applied to Minnesota, not all federal funding. Some funds were later restored.
+- `2026-01-08-01`: Removed charged wording.
+- `2026-01-08-02`: Corrected to match the reporting.
+- `2026-01-08-04`: Corrected: the vote advanced the measure.
+- `2026-01-08-05`: Corrected to match the reporting.
+- `2026-01-08-06`: Removed editorial language.
+- `2026-01-08-10`: Removed commentary.
+- `2026-01-08-11`: Removed commentary.
+- `2026-01-07-04`: Corrected to match his remarks.
+- `2026-01-07-05`: Updated with details.
 
 ### Sources added
 - `2026-11-14-04`: [Politico](https://www.politico.com/news/2026/11/12/trump-cuban-done-before-leaving-office-01163875); [CNBC](https://www.cnbc.com/2026/11/13/trump-cuba-us-military-force-iran.html)
@@ -6748,6 +6900,184 @@ Same rules as batches 1 to 7 (reputable, established outlets, court documents an
 - `2026-01-27-15`: [Reuters](https://www.reuters.com/business/ups-cut-up-30000-operational-jobs-2026-cfo-says-2026-01-27/); [AP](https://apnews.com/article/ups-amazon-workforce-job-cuts-57b40623628ebe741a9bfb16161fff30)
 - `2026-01-26-01`: [CNN](https://www.cnn.com/2026/01/26/politics/gregory-bovino-minnneapolis-exit-ice); [Reuters](https://www.reuters.com/world/us/trump-send-border-czar-homan-minnesota-2026-01-26/)
 - `2026-01-26-02`: [AP](https://apnews.com/article/minnesota-gop-gubernatorial-candidate-pretti-drops-out-25d959e743b676934219e4effabaf3cc); [Reuters](https://www.reuters.com/legal/government/republican-quits-minnesota-governor-race-criticizing-ice-surge-2026-01-26/)
+- `2026-01-26-03`: [CNN](https://www.cnn.com/2026/01/25/politics/trump-officials-shifting-rhetoric-alex-pretti)
+- `2026-01-26-04`: [The Hill](https://thehill.com/policy/national-security/5707062-texas-abbott-immigration-minnesota/); [USA Today](https://www.usatoday.com/story/news/nation/2026/01/27/greg-abbott-ice-criticism-republicans/88375900007/)
+- `2026-01-26-05`: [Reuters](https://www.reuters.com/world/bovino-removed-his-role-us-border-patrol-commander-large-atlantic-reports-2026-01-27/); [The Atlantic](https://www.theatlantic.com/politics/2026/01/greg-bovino-demoted-minneapolis-border-patrol/685770/)
+- `2026-01-25-01`: [MPR News](https://www.mprnews.org/story/2026/01/25/alex-pretti-shooting-judge-grants-restraining-order-on-altering-evidence); [Court order (D. Minn.)](https://storage.courtlistener.com/recap/gov.uscourts.mnd.230788/gov.uscourts.mnd.230788.24.0.pdf)
+- `2026-01-25-02`: [The Guardian](https://www.theguardian.com/sport/2026/jan/25/alex-pretti-shooting-tyrese-haliburton-angel-reese); [National Basketball Players Association](https://www.nbpa.com/news/statement-from-the-national-basketball-players-association-nbpa-and-its-executive-committee-on-the-fatal-shooting-in-minneapolis-by-ice-53cb79e0-fa35-11f0-b388-f51696ff80bd)
+- `2026-01-25-03`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/24/alex-pretti-killing-witness-testimony); [The New York Times](https://www.nytimes.com/interactive/2026/01/25/us/govuscourtsmnd22975810701.html)
+- `2026-01-25-04`: [Reason](https://reason.com/2026/01/23/the-trump-administration-plans-to-deport-iranians-amid-deadly-crackdown-in-iran/); [CNN](https://www.cnn.com/2026/01/26/politics/trump-administration-deports-iranians)
+- `2026-01-25-06`: [NPR](https://www.npr.org/2026/01/26/nx-s1-5688964/minnesota-data-bondi-letter); [Minnesota Secretary of State (letter)](https://www.sos.mn.gov/media/wihf4a05/ag-bondi-gov-walz-letter-012426.pdf)
+- `2026-01-24-01`: [AP](https://apnews.com/article/immigration-enforcement-minnesota-4d1499fc5962ab880f3816259e04bdbf); [AP](https://apnews.com/article/minneapolis-ice-alex-pretti-videos-861a0d8f3ee182f3b5909b3613900e2e)
+- `2026-01-24-02`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/23/gregory-bovino-coat-german-media)
+- `2026-01-24-03`: [Reuters](https://www.reuters.com/world/china/trump-threatens-canada-with-100-tariff-over-possible-deal-with-china-2026-01-24/); [AP](https://apnews.com/article/trump-canada-carney-china-tariffs-5079e910df071b45d2b16949efb8f11a)
+- `2026-01-24-04`: [CNBC](https://www.cnbc.com/2026/01/24/walz-trump-ice-shooting.html); [The Hill](https://thehill.com/homenews/state-watch/5704736-walz-demands-federal-officers-leave-minnesota/)
+- `2026-01-24-06`: [CBS Minnesota](https://www.cbsnews.com/minnesota/news/minneapolis-alex-pretti-shooting-witness-arrested/)
+- `2026-01-24-07`: [AP](https://apnews.com/article/senate-democrats-homeland-security-funding-government-shutdown-f727fa0f3865990f191d4d5770e04752); [Senate Democrats](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-announcing-senate-democrats-will-not-advance-appropriations-bill-if-dhs-funding-is-included)
+- `2026-01-23-01`: [Politico](https://www.politico.com/news/2026/01/23/trump-administration-weighs-naval-blockade-to-halt-cuban-oil-imports-00744708); [Reuters](https://www.reuters.com/business/energy/trump-administration-weighs-naval-blockade-halt-cuban-oil-imports-politico-2026-01-23/)
+- `2026-01-23-03`: [Reuters](https://www.reuters.com/world/us/minnesotans-promise-an-economic-strike-protest-trumps-surge-immigration-agents-2026-01-23/); [The Guardian](https://theguardian.com/us-news/2026/jan/23/minnesota-economic-blackout-ice-protests)
+- `2026-01-23-04`: [AP](https://apnews.com/article/slavery-exhibit-removed-philadelphia-trump-executive-order-dd764277133f47ec1173e8dc16703958); [NPR](https://www.npr.org/2026/01/25/nx-s1-5686524/national-park-service-dismantles-slavery-exhibit-in-philadelphia)
+- `2026-01-23-05`: [AP](https://apnews.com/article/trump-warming-denial-fact-check-winter-storm-49eeee83a8acd35c89bcf33d346b9b38); [CBS News](https://www.cbsnews.com/news/winter-storm-global-warming-trump-climate-science/)
+- `2026-01-23-06`: [Newsweek](https://www.newsweek.com/entertainment/bad-bunny-dress-super-bowl-show-11405225)
+- `2026-01-23-07`: [Reuters](https://www.reuters.com/world/trumps-nato-front-line-comments-deeply-disappointing-uk-minister-says-2026-01-23/); [The Guardian](https://www.theguardian.com/us-news/2026/jan/23/donald-trump-outrage-nato-troops-avoided-afghanistan-frontline)
+- `2026-01-23-08`: [The Boston Globe](https://www.bostonglobe.com/2026/01/28/metro/ice-protestor-domestic-terrorist/); [Reason](https://reason.com/2026/01/23/ice-tells-legal-observer-we-have-a-nice-little-database-and-now-youre-considered-a-domestic-terrorist/)
+- `2026-01-23-09`: [The New York Times](https://www.nytimes.com/2026/01/23/us/politics/poll-ice-immigration.html); [Siena Research Institute](https://sri.siena.edu/2026/01/22/new-york-times-siena-national-poll-special-survey-of-american-voters-after-first-year-of-trumps-second-term/)
+- `2026-01-23-10`: [CNN](https://www.cnn.com/2026/01/24/us/elvis-tipan-echeverria-toddler-ice-arrest-minnesota); [Star Tribune](https://www.startribune.com/agents-detain-and-send-2-year-old-girl-and-her-father-to-texas-despite-court-order-to-release-toddler/601569252)
+- `2026-01-23-11`: [CNN](https://www.cnn.com/2026/01/23/politics/minnesota-immigration-protests-trump-worries)
+- `2026-01-23-12`: [CNN](https://us.cnn.com/2026/01/23/politics/fema-ice-storm-memes)
+- `2026-01-22-01`: [Reuters](https://www.reuters.com/business/davos/france-rejects-trumps-comment-drug-prices-calls-it-fake-news-2026-01-21/)
+- `2026-01-22-02`: [MPR News](https://www.mprnews.org/story/2026/01/21/ice-detains-5year-old-minnesota-boy-lawyer-says-agents-used-him-as-bait); [AP](https://apnews.com/article/ice-minnesota-immigration-enforcement-bait-child-470d9bbaf988454fa01837796e911d5f)
+- `2026-01-22-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/ice-minnesota-protesters-bathroom-breaks-b2905782.html)
+- `2026-01-22-04`: [USA Today](https://www.usatoday.com/story/news/politics/2026/01/22/trump-hand-bruise-photos/88303876007/)
+- `2026-01-22-05`: [CBS News](https://www.cbsnews.com/news/magistrate-judge-rejects-charges-don-lemon-anti-ice-protest-minnesota-church/); [The Guardian](https://www.theguardian.com/us-news/2026/jan/22/don-lemon-minnesota-protest-not-charged)
+- `2026-01-22-06`: [AP](https://apnews.com/article/fact-check-levy-armstrong-crying-minnesota-3de56d267fe704d16fac31d8fc3d71e9); [The Washington Post](https://www.washingtonpost.com/technology/2026/01/22/white-house-doctored-image/)
+- `2026-01-22-07`: [CBS News](https://www.cbsnews.com/news/magistrate-judge-rejects-charges-don-lemon-anti-ice-protest-minnesota-church/)
+- `2026-01-22-08`: [NBC News](https://www.nbcnews.com/politics/white-house/doubting-us-resolve-europe-looks-bolster-nuclear-arsenal-rcna254925); [Politico Europe](https://www.politico.eu/article/us-donald-trump-greenland-gambit-accelerates-europes-nuclear-rethink/)
+- `2026-01-22-10`: [AP](https://apnews.com/article/world-health-organization-trump-b6e0be566c7db9aece0334e987d516f1); [CDC](https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html)
+- `2026-01-22-11`: [Reuters](https://www.reuters.com/world/americas/trump-says-he-is-withdrawing-canadas-invitation-board-peace-2026-01-23/); [CBC News](https://www.cbc.ca/news/politics/trump-board-of-peace-canada-uninvited-carney-letter-9.7057437)
+- `2026-01-22-12`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/22/trump-nato-afghanistan-troops); [CNN](https://www.cnn.com/2026/01/23/world/trump-nato-afghanistan-frontlines-intl)
+- `2026-01-21-01`: [The Washington Post](https://www.washingtonpost.com/politics/2026/01/21/trump-january-6-pardon-refunds/); [Politico](https://www.politico.com/news/2025/04/08/doj-jan-6-congress-00280031)
+- `2026-01-21-02`: [Politico Europe](https://www.politico.eu/article/france-calls-nato-exercise-greenland-macron-bessent-davos/); [Reuters](https://www.reuters.com/world/europe/france-asks-nato-exercise-greenland-is-ready-participate-2026-01-21/)
+- `2026-01-21-03`: [USA Today](https://www.usatoday.com/story/news/politics/2026/01/21/trump-iceland-greenland-speech-davos-switzerland/88283786007/); [National Post](https://nationalpost.com/news/world/donald-trump-davos-speech-highlights)
+- `2026-01-21-04`: [Reuters](https://www.reuters.com/business/european-parliament-suspends-work-eu-us-trade-deal-after-trumps-repeated-2026-01-21/); [BBC](https://www.bbc.com/news/articles/c4gwp2me3gzo)
+- `2026-01-21-05`: [Snopes](https://www.snopes.com/fact-check/trump-greenland-iceland-leavitt/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-greeland-iceland-davos-speech-b2905200.html)
+- `2026-01-21-06`: [AP](https://apnews.com/article/ice-arrests-warrants-minneapolis-trump-00d0ab0338e82341fd91b160758aeb2d); [ABC News](https://abcnews.com/US/ice-memo-allows-agents-enter-homes-judicial-warrant/story?id=129436766)
+- `2026-01-21-07`: [Snopes](https://www.snopes.com/fact-check/trump-sometimes-you-need-a-dictator/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-during-world-economic-forum-reception-with-business-leaders-davos-switzerland)
+- `2026-01-21-08`: [Reuters](https://www.reuters.com/business/davos/determined-seize-greenland-trump-faces-tough-reception-davos-2026-01-21/); [AP](https://apnews.com/article/denmark-greenland-trump-arctic-security-nato-d74c0ffcf1db904a2a9c3b2c5c5b8d03)
+- `2026-01-21-09`: [AP](https://apnews.com/article/ice-immigration-detention-death-texas-f04b5cb76f175255e58b947f0e14bc12); [The Washington Post](https://www.washingtonpost.com/business/2026/01/21/ice-homicide-detainee-death-autopsy/)
+- `2026-01-21-10`: [Reuters](https://www.reuters.com/legal/government/us-judge-orders-trump-ally-halligan-stop-using-us-attorney-title-2026-01-20/); [Court order (E.D. Va.)](https://storage.courtlistener.com/recap/gov.uscourts.vaed.586311/gov.uscourts.vaed.586311.23.0.pdf)
+- `2026-01-20-01`: [AP](https://apnews.com/article/trump-macron-message-greenland-nato-720849b026842c8a276a0aec025a8d7e); [Reuters](https://www.reuters.com/business/davos/us-treasury-secretary-bessent-brushes-off-hysteria-over-greenland-2026-01-20/)
+- `2026-01-20-03`: [The Independent](https://www.independent.co.uk/news/world/europe/trump-davos-protests-american-flags-burned-switzerland-b2904402.html); [Swissinfo](https://www.swissinfo.ch/eng/foreign-affairs/several-thousand-people-and-riots-at-anti-trump-demonstration/90803648)
+- `2026-01-20-05`: [The New York Times](https://www.nytimes.com/interactive/2026/01/20/opinion/editorials/trump-wealth-crypto-graft.html)
+- `2026-01-20-06`: [The Hill](https://thehill.com/homenews/5696106-trump-health-concerns-greenland/)
+- `2026-01-20-08`: [El País](https://english.elpais.com/usa/2026-01-21/the-black-hole-of-camp-east-montana-three-deaths-in-44-days-at-the-largest-migrant-detention-center-in-the-us.html); [NBC News](https://www.nbcnews.com/news/us-news/third-immigrant-detainee-facility-el-paso-died-ice-says-rcna254783)
+- `2026-01-20-09`: [ABC News](https://abcnews.com/US/army-vet-detained-ice-8-hours-allowed-call/story?id=129379081); [KARE 11](https://www.kare11.com/article/news/local/ice-in-minnesota/army-veteran-ice-agents-detained-without-access-attorney/89-2c0a17b4-78da-452d-9b6e-47e2ebb6fd31)
+- `2026-01-19-01`: [Reuters](https://www.reuters.com/world/china/kremlin-says-trump-invited-putin-join-board-peace-2026-01-19/); [The Guardian](https://www.theguardian.com/world/2026/jan/19/kremlin-says-putin-invited-join-trump-gaza-board-of-peace)
+- `2026-01-19-02`: [Reuters](https://www.reuters.com/world/europe/exchange-messages-between-norways-prime-minister-president-trump-2026-01-19/); [AP](https://apnews.com/article/greenland-denmark-us-trump-starmer-9b01eb577363ee6e913722fe3d40d68e)
+- `2026-01-19-03`: [The Washington Post](https://www.washingtonpost.com/politics/2026/01/19/labor-chavez-deremer-trump-misconduct-investigation/); [NBC News](https://www.nbcnews.com/politics/trump-administration/multiple-labor-department-staffers-are-leave-ig-investigation-secretar-rcna254282)
+- `2026-01-19-04`: [Reuters](https://www.reuters.com/world/americas/russia-gleeful-trump-europe-split-over-greenland-also-has-concerns-2026-01-19/); [The Wall Street Journal](https://www.wsj.com/world/russia/russia-cheers-the-growing-nato-rift-over-greenland-51821b55)
+- `2026-01-19-05`: [Los Angeles Times](https://www.latimes.com/politics/story/2026-01-20/trumps-greenland-threats-push-u-s-allies-to-tipping-point)
+- `2026-01-19-06`: [NBC News](https://www.nbcnews.com/politics/justice-department/one-month-epstein-files-deadline-rcna254416); [Axios](https://www.axios.com/2026/01/08/epstein-files-doj-special-master-khanna-massie)
+- `2026-01-19-07`: [AP](https://apnews.com/article/minnesota-immigration-us-citizen-detained-hmong-d009590a491c0c8243ef21ef24db7182); [Reuters](https://www.reuters.com/world/us/ice-broke-into-minnesota-home-dragged-barely-clothed-man-into-snow-2026-01-20/)
+- `2026-01-19-08`: [The Hill](https://thehill.com/homenews/media/5695768-lemon-cnn-church-protest-ice/); [CNN](https://www.cnn.com/2026/01/19/us/st-paul-minnesota-church-protest-investigation)
+- `2026-01-19-09`: [USA Today](https://www.usatoday.com/story/news/politics/2026/01/19/trump-congressman-steve-womack-son-clemency-prison-release/88251297007/); [U.S. Department of Justice](https://www.justice.gov/pardon/media/1424161/dl?inline=)
+- `2026-01-18-01`: [Politico](https://www.politico.com/news/2026/01/16/greenland-trump-republicans-congress-00732945); [The Guardian](https://www.theguardian.com/us-news/2026/jan/17/republicans-trump-greenland)
+- `2026-01-18-02`: [CBS News](https://www.cbsnews.com/news/ices-detainee-population-record-high-of-73000/)
+- `2026-01-18-03`: [AP](https://apnews.com/article/trump-army-navy-game-cfp-05a8a6888b21f1f6bac3feee8f34cef6); [The White House](https://www.whitehouse.gov/presidential-actions/2026/03/preserving-americas-game/)
+- `2026-01-18-04`: [The Wall Street Journal](https://www.wsj.com/business/media/trump-purchased-netflix-warner-bonds-in-days-after-deal-announcement-2a5da67f); [Reuters](https://www.reuters.com/business/media-telecom/netflix-warner-bros-bonds-among-100-million-purchased-by-trump-2026-01-17/)
+- `2026-01-18-05`: [Politico Europe](https://www.politico.eu/article/macron-to-urge-eu-to-use-trade-bazooka-in-response-to-trumps-tariffs/); [AP](https://apnews.com/article/eu-us-tensions-trade-tariffs-greenland-e30b341ce1c6d95a168067dd4348586b)
+- `2026-01-18-06`: [Reuters](https://www.reuters.com/world/trump-wants-nations-pay-1-billion-stay-his-peace-board-report-says-2026-01-17/); [CNN](https://www.cnn.com/2026/01/18/politics/board-of-peace-gaza-trump-payment-membership)
+- `2026-01-18-07`: [AP](https://apnews.com/article/army-deployment-minnesota-immigration-insurrection-act-31a28c23045bfdb31b27f68507a68ca8); [The Washington Post](https://www.washingtonpost.com/national-security/2026/01/18/trump-minnesota-insurrection-act/)
+- `2026-01-18-08`: [The Guardian](https://www.theguardian.com/football/2026/jan/18/embarrassment-fifa-donald-trump-peace-prize)
+- `2026-01-18-09`: [CBS News](https://www.cbsnews.com/news/justice-department-reverse-discrimination-civil-rights-division/)
+- `2026-01-18-10`: [Kiel Institute](https://www.kielinstitut.de/media/news/americas-own-goal-americans-pay-almost-entirely-for-trumps-tariffs/); [The Wall Street Journal](https://www.wsj.com/economy/trade/americans-are-the-ones-paying-for-tariffs-study-finds-e254ed2e)
+- `2026-01-17-01`: [Reuters](https://www.reuters.com/world/europe/trump-vows-tariffs-eight-european-nations-over-greenland-2026-01-17/); [AP](https://apnews.com/article/denmark-greenland-us-trump-4ad99ea3975a8b62d37bd04961feda55)
+- `2026-01-17-02`: [Reuters](https://www.reuters.com/world/europe/protesters-denmark-support-greenland-after-trumps-takeover-threat-2026-01-17/); [AP](https://apnews.com/article/denmark-greenland-us-trump-899d73348f2ee6c0cd2a8a6e6e136a90)
+- `2026-01-17-03`: [NPR](https://www.npr.org/2026/01/13/nx-s1-5676123/minnesota-federal-prosecutors-resign-after-doj-push-to-investigate-renee-goods-widow); [NBC News](https://www.nbcnews.com/politics/justice-department/federal-officials-investigating-renee-goods-partner-rcna254038)
+- `2026-01-17-04`: [Euronews](https://www.euronews.com/2026/01/21/exclusive-eu-lawmakers-freeze-eu-us-trade-deal-after-trump-tariff-threat)
+- `2026-01-17-05`: [VPM](https://www.vpm.org/news/2026-02-04/abigail-spanberger-executive-order-immigration-287g-ice-youngkin-trump/); [Cardinal News](https://cardinalnews.org/2026/02/05/spanberger-ends-agreement-between-state-law-enforcement-agencies-and-ice/)
+- `2026-01-17-07`: [AP](https://apnews.com/article/mercosur-european-union-trade-agreement-south-america-b779460da4b7ecb6aa15d322976fa70d); [Reuters](https://www.reuters.com/world/americas/eu-mercosur-sign-trade-deal-after-25-years-negotiations-2026-01-17/)
+- `2026-01-17-08`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/measles-cases-south-carolina-rise-by-58-847-state-health-department-says-2026-01-30/); [South Carolina Department of Public Health](https://dph.sc.gov/news/friday-measles-update-dph-reports-58-new-measles-cases-upstate-bringing-outbreak-total-847)
+- `2026-01-17-09`: [CNBC](https://www.cnbc.com/2026/01/17/trump-jpmorgan-chase-debanking.html); [The Guardian](https://www.theguardian.com/us-news/2026/jan/17/trump-jp-morgan-chase)
+- `2026-01-17-10`: [The Washington Post](https://www.washingtonpost.com/nation/2026/01/17/wolves-colorado-polis-trump-political-retaliation/); [Colorado Public Radio](https://www.cpr.org/2026/01/21/colorado-wolf-reintroduction-paused/)
+- `2026-01-17-12`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/18/white-house-press-secretary-cbs-trump-interview); [The Washington Post](https://www.washingtonpost.com/business/2026/01/17/trump-cbs-dokoupil-interview/)
+- `2026-01-16-01`: [The Guardian](https://www.theguardian.com/media/2026/jan/15/cbs-news-ice-officer-injuries)
+- `2026-01-16-02`: [AP](https://apnews.com/article/immigration-crackdown-minneapolis-ice-tear-gas-6e176f0bdb831270f81fcdaacc681d85); [CNN](https://www.cnn.com/2026/01/17/us/minneapolis-family-tear-gassed-ice)
+- `2026-01-16-05`: [Axios](https://www.axios.com/2026/01/15/trump-ice-foreign-policy-economy-immigration-polls); [AP](https://apnews.com/article/poll-trump-republicans-immigration-economy-inflation-costs-634472fc2ee3b4477a7be997bbd0c69e)
+- `2026-01-16-06`: [CBS Minnesota](https://www.cbsnews.com/minnesota/news/willmar-ice-federal-agents-restaurant-workers-detained/); [Star Tribune](https://www.startribune.com/ice-agents-eat-at-small-town-mexican-restaurant-then-detain-workers/601565580)
+- `2026-01-16-08`: [USA Today](https://www.usatoday.com/story/entertainment/tv/2026/01/16/jimmy-kimmel-donald-trump-ice-protests-minneapolis/88217727007/)
+- `2026-01-16-09`: [Reuters](https://www.reuters.com/legal/government/virginia-democrats-pave-way-new-map-that-could-net-them-four-house-seats-2026-01-16/); [The Washington Post](https://www.washingtonpost.com/dc-md-va/2026/01/16/virginia-democrats-redistricting-trump/)
+- `2026-01-16-10`: [Reuters](https://www.reuters.com/world/us/doj-probing-minnesota-officials-over-alleged-conspiracy-impede-immigration-2026-01-16/); [CNN](https://www.cnn.com/2026/01/16/politics/doj-investigation-tim-walz-jacob-frey)
+- `2026-01-16-12`: [Court filing (S.D.N.Y.)](https://storage.courtlistener.com/recap/gov.uscourts.nysd.539611/gov.uscourts.nysd.539611.840.0.pdf); [AP](https://apnews.com/article/epstein-congress-neutral-expert-justice-department-files-cd02bb95beb63354481ca6eb8865dc07)
+- `2026-01-16-13`: [Reuters](https://www.reuters.com/world/us/us-judge-orders-curbs-immigration-agents-conduct-toward-minnesota-protesters-2026-01-17/); [CBS News](https://www.cbsnews.com/news/judge-rules-federal-agents-cant-arrest-or-use-pepper-spray-on-peaceful-protesters-in-minneapolis/)
+- `2026-01-16-14`: [AP](https://apnews.com/article/denmark-greenland-us-trump-4ad99ea3975a8b62d37bd04961feda55)
+- `2026-01-16-15`: [AP](https://apnews.com/article/trump-store-philadelphia-closing-maga-merchandise-3c92522f06c6e3dd843c49ed09cccf31)
+- `2026-01-15-01`: [MS NOW](https://www.ms.now/news/border-patrol-tactics-father-teen-phone); [ProPublica](https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens)
+- `2026-01-15-02`: [Reuters](https://www.reuters.com/world/us/trump-threatens-use-insurrection-act-minnesota-2026-01-15/); [Politico](https://www.politico.com/news/2026/01/16/i-dont-think-theres-any-reason-right-now-to-invoke-insurrection-act-00734191)
+- `2026-01-15-03`: [MS NOW](https://www.ms.now/news/rep-don-bacon-would-lean-toward-impeaching-trump-if-u-s-invades-greenland)
+- `2026-01-15-04`: [Reuters](https://www.reuters.com/business/aerospace-defense/european-military-heads-greenland-trumps-ambitions-island-undeterred-by-talks-2026-01-15/); [BBC](https://www.bbc.com/news/articles/cd0ydjvxpejo)
+- `2026-01-15-05`: [Reuters](https://www.reuters.com/world/us/five-takeaways-reuters-interview-president-trump-2026-01-15/)
+- `2026-01-15-06`: [Quinnipiac University Poll](https://poll.qu.edu/Poll-Release?releaseid=3944); [USA Today](https://www.usatoday.com/story/news/politics/2026/01/13/poll-ice-shooting-renee-good/88161817007/)
+- `2026-01-15-07`: [The Guardian](https://www.theguardian.com/world/2026/jan/15/anger-iceland-incoming-us-ambassador-52nd-state-joke); [The Hill](https://thehill.com/homenews/administration/5692007-billy-long-apologizes-iceland-joke/)
+- `2026-01-15-08`: [Reuters](https://www.reuters.com/world/americas/nobel-peace-prize-inseparable-laureate-award-body-says-after-trump-gets-medal-2026-01-16/); [NBC News](https://www.nbcnews.com/politics/white-house/venezuelas-opposition-leader-machado-visits-trump-white-house-nobel-rcna253635)
+- `2026-01-15-09`: [New Hampshire Public Radio](https://www.nhpr.org/nh-news/2026-01-16/nh-house-gop-education-chair-favors-politically-segregated-schools); [Concord Monitor](https://www.concordmonitor.com/2026/01/15/following-leaked-messages-house-republican-education-chair-says-she-favors-politically-segregated-schools/)
+- `2026-01-15-10`: [The Washington Post](https://www.washingtonpost.com/immigration/2026/01/15/ice-detention-death-homicide/)
+- `2026-01-15-11`: [AP](https://apnews.com/article/college-student-thanksgiving-deportation-government-apology-1ebeee3f3ddc4cf04448d31bcd71b09b); [The Guardian](https://www.theguardian.com/us-news/2026/jan/16/trump-administration-mistake-college-student-detained)
+- `2026-01-15-12`: [AP](https://apnews.com/article/stars-stripes-pentagon-trump-hegseth-3bcc613b19a92587b16ce5d9adddffec); [Stars and Stripes](https://www.stripes.com/theaters/us/2026-01-15/pentagon-refocus-stars-and-stripes-content-20415816.html)
+- `2026-01-14-01`: [NBC News](https://www.nbcnews.com/politics/white-house/buying-greenland-cost-much-700-billion-rcna253921)
+- `2026-01-14-02`: [The Washington Post](https://www.washingtonpost.com/national-security/2026/01/14/washington-post-reporter-search/); [AP](https://apnews.com/article/fbi-washington-post-search-warrant-classified-documents-373bd02f4f9ea446dd71c1203da467f3)
+- `2026-01-14-03`: [The Hill](https://thehill.com/homenews/administration/5689049-united-autoworkers-union-donald-trump-ford-plant-exchange/)
+- `2026-01-14-04`: [CNN](https://www.cnn.com/2026/01/14/politics/jeffrey-epstein-survivors-doj-inspector-general)
+- `2026-01-14-05`: [Reuters](https://www.reuters.com/business/aerospace-defense/european-military-heads-greenland-trumps-ambitions-island-undeterred-by-talks-2026-01-15/)
+- `2026-01-14-06`: [CNN](https://www.cnn.com/2026/01/15/business/qatar-venezuela-oil-sale-account); [Semafor](https://www.semafor.com/article/01/14/2026/us-gets-first-500-million-venezuelan-oil-deal-holding-some-proceeds-in-qatar)
+- `2026-01-14-07`: [Newsweek](https://www.newsweek.com/donald-trump-iran-war-protests-state-tv-bullet-11360973)
+- `2026-01-14-08`: [Reuters](https://www.reuters.com/world/us/us-senate-blocks-effort-rein-trumps-venezuela-war-powers-2026-01-14/); [U.S. Senate](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00009.htm)
+- `2026-01-13-01`: [Reuters](https://www.reuters.com/legal/government/doj-civil-rights-lawyers-resign-part-over-sidelining-minnesota-shooting-probe-2026-01-13/); [NPR](https://www.npr.org/2026/01/14/nx-s1-5676293/several-federal-prosecutors-in-minnesota-resign-over-ice-shooting-investigation)
+- `2026-01-13-02`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/13/ice-immigration-target-minnesota); [Scripps News](https://www.scrippsnews.com/politics/immigration/video-of-ice-detaining-target-employees-in-minnesota-sparks-outrage)
+- `2026-01-13-03`: [Reuters](https://www.reuters.com/world/trump-flips-off-antagonizing-worker-ford-plant-michigan-2026-01-14/); [The Washington Post](https://www.washingtonpost.com/politics/2026/01/13/trump-ford-factory-heckler-detroit/)
+- `2026-01-13-05`: [Politico](https://www.politico.com/news/2026/01/13/trump-minnesota-reckoning-retribution-warning-00724534)
+- `2026-01-13-06`: [The New York Times](https://www.nytimes.com/2026/01/13/us/politics/bill-hillary-clinton-testimony-epstein-inquiry-contempt.html); [Reuters](https://www.reuters.com/world/us/house-panel-advances-contempt-measures-against-clintons-epstein-probe-2026-01-21/)
+- `2026-01-13-07`: [NPR](https://www.npr.org/2026/01/10/nx-s1-5673229/ice-protests-minneapolis-portland-renee-good); [The Washington Post](https://www.washingtonpost.com/dc-md-va/2026/01/11/dc-ice-protest-renee-good/)
+- `2026-01-13-08`: [BBC](https://www.bbc.com/news/articles/c4g3kw5ezepo); [Reuters](https://www.reuters.com/world/europe/denmark-greenland-foreign-ministers-meet-vance-rubio-wednesday-amid-trumps-2026-01-13/)
+- `2026-01-13-09`: [CBS Baltimore](https://www.cbsnews.com/baltimore/news/maryland-self-deport-ice-immigration-custody-dhs/); [CNN](https://www.cnn.com/2026/02/06/americas/immigrant-self-deport-wife-ice-detention-son-died-intl-latam)
+- `2026-01-13-10`: [CBS Detroit](https://www.cbsnews.com/detroit/news/ford-worker-keeping-job-after-trump-interaction/); [Reuters](https://www.reuters.com/world/uaw-says-ford-worker-who-heckled-trump-kept-job-not-disciplined-2026-02-09/)
+- `2026-01-13-11`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/ice-federal-immunity-experts-fact-check-b2900553.html); [FOX 9](https://www.fox9.com/news/trump-adviser-stephen-miller-tells-ice-have-federal-immunity-when-dealing-protesters)
+- `2026-01-12-01`: [CNBC](https://www.cnbc.com/2026/01/12/republican-sen-thom-tillis-vows-to-block-trumps-fed-nominees-following-powell-probe.html); [The Hill](https://thehill.com/homenews/senate/5684255-thom-tillis-doj-jerome-powell/)
+- `2026-01-12-02`: [The New York Times](https://www.nytimes.com/2026/01/11/us/trump-voting-machines-2020-election.html); [The Guardian](https://www.theguardian.com/us-news/2026/jan/12/trump-voting-machines-election-2020)
+- `2026-01-12-03`: [The New York Times](https://www.nytimes.com/2026/01/11/us/politics/trump-interview-white-people-discrimination.html); [Reuters](https://www.reuters.com/world/us/naacp-says-trump-being-deceptive-about-history-after-reverse-discrimination-2026-01-13/)
+- `2026-01-12-04`: [The Hill](https://thehill.com/homenews/senate/5684582-murkowski-federal-reserve-probe-investigation/); [Sen. Lisa Murkowski](https://www.murkowski.senate.gov/press/release/murkowski-releases-statement-on-investigation-into-fed-chair)
+- `2026-01-12-05`: [U.S. Department of Homeland Security](https://www.dhs.gov/news/2026/01/12/department-homeland-security-launches-new-office-advance-drone-and-counter-drone); [The Washington Post](https://www.washingtonpost.com/technology/interactive/2026/ice-surveillance-immigrants-protesters/)
+- `2026-01-12-06`: [AP](https://apnews.com/article/pentagon-kelly-hegseth-illegal-orders-lawsuit-9c6fe0ed8241f93211a0638a27bfe7d8); [NBC News](https://www.nbcnews.com/politics/politics-news/sen-mark-kelly-sues-defense-secretary-pete-hegseth-efforts-reduce-mili-rcna253658)
+- `2026-01-12-07`: [The New York Times](https://www.nytimes.com/2026/01/12/climate/trump-epa-air-pollution.html); [AP](https://apnews.com/article/epa-air-pollution-health-benefits-trump-771218fb0059f4c1b07981755d3453a1)
+- `2026-01-12-08`: [Politico](https://www.politico.com/news/2026/01/12/freaked-out-about-the-bond-market-white-house-reels-from-powell-probe-00722861); [Axios](https://www.axios.com/2026/01/12/bessent-trump-investigation-powell-federal-reserve)
+- `2026-01-12-09`: [The Guardian](https://www.theguardian.com/law/2026/jan/13/us-aircraft-attack-suspected-drug-boat-report-civilian-plane); [The Hill](https://thehill.com/policy/defense/5686744-what-is-perfidy-report-accuses-us-of-using-disguised-plane-in-boat-attack/)
+- `2026-01-12-10`: [AP](https://apnews.com/article/aap-hhs-funding-lawsuit-injunction-pediatrics-health-4f3dac1494edfa516da045d53d3a1f0a); [Court order (D.D.C.)](https://storage.courtlistener.com/recap/gov.uscourts.dcd.288029/gov.uscourts.dcd.288029.22.0.pdf)
+- `2026-01-12-11`: [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/7012); [The Hill](https://thehill.com/homenews/house/5685118-fine-introduces-greenland-bill/)
+- `2026-01-11-01`: [404 Media](https://www.404media.co/inside-ices-tool-to-monitor-phones-in-entire-neighborhoods/); [WIRED](https://www.wired.com/story/security-news-this-week-ice-can-now-spy-on-every-phone-in-your-neighborhood/)
+- `2026-01-11-02`: [AP](https://apnews.com/article/trump-smithsonian-impeachment-national-portrait-gallery-photo-47a192aa3fdb9c434e405812a36b455a); [The Washington Post](https://www.washingtonpost.com/entertainment/art/2026/01/10/national-portrait-gallery-trump-photo/)
+- `2026-01-11-03`: [Reuters](https://www.reuters.com/world/americas/nobel-institute-says-peace-prize-cannot-be-transferred-after-machado-suggestion-2026-01-10/)
+- `2026-01-11-04`: [Reuters](https://www.reuters.com/world/americas/trump-suggests-cuba-should-strike-deal-with-us-2026-01-11/); [BBC](https://www.bbc.com/news/articles/cx2kv2gn62vo)
+- `2026-01-11-05`: [Reuters](https://www.reuters.com/world/uk-germany-discuss-nato-forces-greenland-calm-us-threat-bloomberg-news-reports-2026-01-11/); [AP](https://apnews.com/article/british-military-nato-greenland-us-threat-russia-china-e4e76cae7577151135080911cddc9627)
+- `2026-01-11-06`: [NPR](https://www.npr.org/2026/01/12/nx-s1-5673947/dhs-sending-more-agents-to-minnesota-as-protests-over-renee-goods-death-continue); [CBS Minnesota](https://www.cbsnews.com/minnesota/news/hundreds-more-federal-immigration-agents-minneapolis-dhs/)
+- `2026-01-11-07`: [NBC News](https://www.nbcnews.com/politics/trump-administration/fed-jerome-powell-doj-investigation-rcna253517); [Reuters](https://www.reuters.com/business/finance/feds-powell-says-administration-has-threatened-criminal-indictment-over-his-2026-01-12/)
+- `2026-01-11-08`: [Euronews](https://www.euronews.com/2026/01/12/trump-calls-himself-venezuelas-acting-president-in-truth-social-post); [Newsweek](https://www.newsweek.com/donald-trump-post-shows-him-as-acting-president-of-venezuela-11345153)
+- `2026-01-11-09`: [AP](https://apnews.com/article/nikki-glazer-golden-globes-monologue-909f4723a2469bb8bef34998c95e840f); [Variety](https://variety.com/2026/tv/news/nikki-glaser-golden-globes-monologue-jokes-epstein-cbs-news-1236624543/)
+- `2026-01-10-01`: [The Washington Post](https://www.washingtonpost.com/technology/interactive/2025/ice-social-media-blitz/); [CNN](https://www.cnn.com/2026/01/21/us/ice-cbp-cellphones-minnesota-mobile-fortify-invs)
+- `2026-01-10-02`: [Politico Europe](https://www.politico.eu/article/donald-trump-interview-us-greenland-grab-nato-preservation-choice/); [The New York Times](https://www.nytimes.com/2026/01/08/us/politics/trump-interview-power-morality.html)
+- `2026-01-10-03`: [Reuters](https://www.reuters.com/business/energy/trump-signs-order-protect-venezuelan-oil-revenue-held-us-accounts-2026-01-10/); [The White House](https://www.whitehouse.gov/presidential-actions/2026/01/safeguarding-venezuelan-oil-revenue-for-the-good-of-the-american-and-venezuelan-people/)
+- `2026-01-10-04`: [Minnesota Department of Public Safety](https://dps.mn.gov/news/bca/bca-statement-regarding-investigation-ice-fatal-shooting-minneapolis); [ABC News](https://abcnews.com/US/minnesota-officials-sue-trump-administration-access-evidence-ice/story?id=131371780)
+- `2026-01-10-05`: [NPR](https://www.npr.org/2026/01/11/nx-s1-5673949/dhs-restricts-congressional-visits-to-ice-facilities-in-minneapolis-with-new-policy); [U.S. Department of Homeland Security](https://www.dhs.gov/sites/default/files/2026-01/26_0108_sec_congressional-access-alien-detention-facilities-access-policy-and-use-appropriations-for-enforcement.pdf)
+- `2026-01-09-01`: [AP](https://apnews.com/article/minnesota-immigration-enforcement-crackdown-woman-shot-1aeabfaf747eff0162c15216bf41c9e7); [CNN](https://www.cnn.com/2026/01/09/us/ice-agent-cellphone-video-minneapolis)
+- `2026-01-09-03`: [MS NOW](https://www.ms.now/news/new-video-ice-officer-shooting-renee-good-minneapolis); [NBC Chicago](https://www.nbcchicago.com/news/local/cell-phone-video-apparently-taken-by-ice-agent-who-shot-renee-good-shows-deadly-encounter/3873906/)
+- `2026-01-09-04`: [USA Today](https://www.usatoday.com/story/news/nation/2026/01/08/jd-vance-promises-aggressive-immigration-enforcement/88086884007/)
+- `2026-01-09-05`: [Reuters](https://www.reuters.com/world/us/trump-appears-have-posted-some-jobs-data-early-2026-01-09/); [AP](https://apnews.com/article/trump-jobs-report-release-bls-early-data-bce162921c7b5ab2929931136962eea8)
+- `2026-01-09-06`: [Axios](https://www.axios.com/2026/01/09/trump-mtg-restaurant-protest-secret-service); [CBS News Atlanta](https://www.cbsnews.com/atlanta/news/marjorie-taylor-greene-response-report-white-house-secret-service-trump-dinner-protest/)
+- `2026-01-09-07`: [U.S. Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/empsit_01092026.htm); [CNBC](https://www.cnbc.com/2026/01/09/jobs-report-december-2025.html)
+- `2026-01-09-08`: [Reuters](https://www.reuters.com/world/americas/mexicos-sheinbaum-urges-closer-us-coordination-after-trump-threatens-land-2026-01-09/); [CNBC](https://www.cnbc.com/2026/01/09/trump-us-military-cartels-mexico-land.html)
+- `2026-01-09-09`: [The Hill](https://thehill.com/homenews/senate/5680549-noem-ice-shooting-response-skepticism/)
+- `2026-01-09-10`: [Politico Europe](https://www.politico.eu/article/france-delay-g7-white-house-donald-trump-birthday/); [The Guardian](https://theguardian.com/sport/2026/jan/09/france-delays-g7-summit-white-house-ufc-trump-birthday)
+- `2026-01-09-11`: [NPR](https://www.npr.org/2026/01/22/nx-s1-5683973/jack-smith-house-trump-investigations)
+- `2026-01-09-12`: [Hennepin County Attorney's Office](https://www.hennepinattorney.org/news/news/2026/January/community-questions); [CBS News](https://www.cbsnews.com/news/ice-agent-renee-good-shooting-immunity/)
+- `2026-01-09-13`: [Fox News](https://www.foxnews.com/politics/gop-senator-blocks-trump-dhs-nominees-until-noem-testifies-before-senate)
+- `2026-01-09-14`: [WHYY](https://whyy.org/articles/philadelphia-ice-agents-rochelle-bilal-larry-krasner/); [The Guardian](https://www.theguardian.com/us-news/2026/jan/17/philadelphia-sheriff-viral-remarks-ice)
+- `2026-01-09-15`: [The White House](https://www.whitehouse.gov/videos/president-trump-participates-in-a-meeting-with-oil-and-gas-executives/)
+- `2026-01-09-16`: [CBS Minnesota](https://www.cbsnews.com/minnesota/news/award-payments-usda-suspended-minnesota-secretary-brooke-rollins/); [AP](https://apnews.com/article/federal-money-minnesota-snap-medicaid-child-care-38de05fb90bddbe953adad4e0c87c218)
+- `2026-01-08-01`: [AP](https://apnews.com/article/minnesota-immigration-enforcement-crackdown-woman-shot-5158ce0838305b491c95db97b970cd03); [MinnPost](https://www.minnpost.com/metro/2026/01/minneapolis-vigil-draws-thousands-as-city-reels-following-ice-shooting/)
+- `2026-01-08-02`: [CNN](https://www.cnn.com/2026/01/08/politics/minneapolis-shooting-noem-dhs-reaction)
+- `2026-01-08-04`: [AP](https://apnews.com/article/senate-war-powers-venezuela-trump-maduro-greenland-e1c5c8390eb2331779504b710fe85025); [Reuters](https://www.reuters.com/world/americas/us-senate-vote-reining-trump-venezuela-2026-01-08/)
+- `2026-01-08-05`: [Reuters](https://www.reuters.com/world/europe/trump-administration-mulls-payments-sway-greenlanders-join-us-2026-01-08/)
+- `2026-01-08-06`: [AP](https://apnews.com/article/trump-vetoes-override-a3d16b0b01cdc059dd3657207e068b7e); [CBS News](https://www.cbsnews.com/news/house-vote-override-trump-vetoes/)
+- `2026-01-08-07`: [The New York Times](https://www.nytimes.com/2026/01/08/us/politics/trump-interview-power-morality.html)
+- `2026-01-08-08`: [Axios](https://www.axios.com/2026/01/08/house-pass-aca-obamacare-subsidies-extension); [The Hill](https://thehill.com/homenews/house/5680354-17-republican-votes-obamacare-subsidies/)
+- `2026-01-08-09`: [AP](https://apnews.com/article/immigration-shooting-oregon-5eeffe06106f711b8a17f6072ad9b53d); [Reuters](https://www.reuters.com/world/us/us-federal-agents-shot-two-people-portland-abc-affiliate-reports-2026-01-08/)
+- `2026-01-08-10`: [City of Portland](https://www.portland.gov/mayor/keith-wilson/news/2026/1/8/portland-mayor-issues-statement-following-hazelwood-neighborhood); [KATU](https://katu.com/news/local/mayor-calls-ice-halt-operations-in-portland-after-2-shot-by-federal-agent-border-patrol-keith-wilson-immigration-customs-enforcement)
+- `2026-01-08-11`: [The Atlantic](https://www.theatlantic.com/politics/2026/01/ice-new-hires-training-minneapolis-shooting/685745/); [The Atlantic](https://www.theatlantic.com/politics/archive/2025/08/ice-recruitment-immigration-enforcement-billions/684000/)
+- `2026-01-08-12`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-says-plans-meet-venezuelan-maria-corina-machado-nobel-prize-rcna253153); [The Washington Post](https://www.washingtonpost.com/politics/2026/01/09/trump-machado-meet-peace-prize/)
+- `2026-01-07-01`: [Reuters](https://www.reuters.com/business/energy/us-venezuela-oil-deal-angers-china-pushes-prices-down-2026-01-07/); [ABC News](https://abcnews.com/International/us-seizes-russian-flagged-oil-tanker-north-atlantic/story?id=128976500)
+- `2026-01-07-02`: [ABC News](https://abcnews.com/International/us-seizes-russian-flagged-oil-tanker-north-atlantic/story?id=128976500)
+- `2026-01-07-03`: [AP](https://apnews.com/article/russia-us-tanker-seizure-trump-putin-ukraine-898c8340203bd68588f472c1e430c2a0); [Reuters](https://www.reuters.com/world/americas/russia-says-us-seizure-oil-tanker-is-illegal-lawmaker-calls-it-piracy-2026-01-07/)
+- `2026-01-07-04`: [Reuters](https://www.reuters.com/business/energy/us-wants-venezuelan-oil-flowing-again-with-revenues-us-accounts-wright-says-2026-01-07/); [Politico](https://www.politico.com/news/2026/01/07/wright-venezuelan-oil-sales-00713654)
+- `2026-01-07-05`: [AP](https://apnews.com/article/minnesota-immigration-enforcement-shooting-crackdown-surge-173e00fa7388054e98c3b5b9417c1e5a); [AP](https://apnews.com/article/ice-shooting-minneapolis-minnesota-9aa822670b705c89906f2c699f1d16c5)
 
 ### Rewrites (before / after)
 - `2026-11-27-01`
@@ -7179,3 +7509,579 @@ Same rules as batches 1 to 7 (reputable, established outlets, court documents an
 - `2026-01-26-02`
   - Before: One of the leading Republican candidates who is running for governor is now dropping how because he can’t be a part of a party who is doing what they do.
   - After: Chris Madel, a Republican candidate for Minnesota governor, dropped out, criticizing the party's immigration crackdown in the state.
+- `2026-01-26-03`
+  - Before: Trump Admin narrative has fallen a part. They have back tracked almost every thing that they said on the day of the murder.
+  - After: The administration has walked back many of its initial claims about the shooting of Alex Pretti, which were contradicted by video.
+- `2026-01-26-04`
+  - Before: Greg Abbott says that it’s time for ICE to “recalibrate its mission”.
+  - After: Texas Gov. Greg Abbott said the White House should "recalibrate" its immigration operations in Minnesota.
+- `2026-01-26-05`
+  - Before: Greg Bovino has been demoted as Chief of the Border Patrol, Trump later suspended his social media access.
+  - After: Greg Bovino was removed from his role as Border Patrol "commander at large," and DHS suspended his access to his social media accounts.
+- `2026-01-25-01`
+  - Before: A federal judge has issued an order to preserve the evidence from the Alex Pretti murder
+  - After: A federal judge ordered federal officials not to destroy or alter evidence from the shooting of Alex Pretti.
+- `2026-01-25-02`
+  - Before: NBA players are now speaking out against the ICE murders
+  - After: NBA players and the players' union spoke out after the fatal shootings by federal immigration agents in Minneapolis.
+- `2026-01-25-03`
+  - Before: A sworn affidavit was filed in court who witnessed the event. She said she’s terrified to go home because she’s afraid of being arrested. She affirmed everything we saw on video.
+  - After: A witness to the Alex Pretti shooting said in a sworn court filing that she saw no gun in his hands, and that she was afraid to go home because she heard agents were looking for her.
+- `2026-01-25-04`
+  - Before: Reason Magazine is reporting that the Trump Administration is deporting gay people back to Iran where they face almost certain execution.
+  - After: Reason reports that the administration is deporting Iranians amid a deadly crackdown in Iran. Lawyers for two gay men facing deportation say they could be executed.
+- `2026-01-25-05`
+  - Before: According to the U.K. Daily Mail, Border Patrol Chief Greg Bovino’s defense of the Border Patrol agents contradicts everything we see on video.
+  - After: Border Patrol commander Greg Bovino's account of the shooting has been disputed by video of the incident.
+- `2026-01-25-06`
+  - Before: Attorney General Pam Bondi sent a letter to Governor Tim Walz stating that if he wants ICE to leave Minneapolis, they are going to need to hand over voter data. It was never about immigration.
+  - After: Attorney General Pam Bondi sent Gov. Tim Walz a letter demanding records, including access to voter rolls, as conditions tied to ending the federal immigration surge. Minnesota refused.
+- `2026-01-24-01`
+  - Before: Another ICE involved murder took place in Minneapolis
+  - After: Federal immigration officers shot and killed Alex Pretti, a 37-year-old ICU nurse, in Minneapolis.
+- `2026-01-24-02`
+  - Before: German media is now comparing Greg Bovino’s look to a Nazi look
+  - After: German media compared Greg Bovino's coat and appearance to a "Nazi look." Bovino said the coat was Border Patrol-issued.
+- `2026-01-24-03`
+  - Before: Trump called Mark Carney “governor” again because Canada is making trade deals with China and not the U.S.
+  - After: Trump called Mark Carney "Governor Carney" and threatened a 100% tariff on Canadian goods if Canada makes a trade deal with China.
+- `2026-01-24-04`
+  - Before: After the ICE murder, Governor Tim Walz is asking for ICE agents to leave Minnesota
+  - After: After the shooting, Gov. Tim Walz asked Trump to remove federal immigration agents from Minnesota.
+- `2026-01-24-05`
+  - Before: ICE tried to get the local PD to leave, but the Minneapolis police refused to leave
+  - After: Federal agents reportedly told Minneapolis police to leave the shooting scene, but the police chief kept officers there to preserve it.
+- `2026-01-24-06`
+  - Before: According to the Star-Tribune, ICE detained people who were witness to the scene
+  - After: Federal agents detained people who witnessed the shooting, holding some for hours.
+- `2026-01-24-07`
+  - Before: There could be another possible government shut down due to the shooting, Senators will not support it.
+  - After: After the shooting, Senate Democrats said they would not advance the funding package if it included DHS money, raising the chance of a partial shutdown.
+- `2026-01-23-01`
+  - Before: Trump weighs a naval blockade of Cuba like its 1962.
+  - After: The administration is weighing a naval blockade to stop oil shipments to Cuba.
+- `2026-01-23-02`
+  - Before: CPB Chief Dan Bovino is embracing a militant policing style that has never worked.
+  - After: Critics say Border Patrol commander Greg Bovino favors an aggressive, militarized style of enforcement.
+- `2026-01-23-03`
+  - Before: There is a massive economic strike against ICE in Minnesota.
+  - After: Thousands in Minnesota joined an economic strike and march against the federal immigration surge.
+- `2026-01-23-04`
+  - Before: The Trump Administration ordered a removal of a slavery exhibit in Philadelphia.
+  - After: The National Park Service removed an exhibit on slavery at the President's House site in Philadelphia after a review ordered by Trump. The city sued.
+- `2026-01-23-05`
+  - Before: Ahead of the ICE storms in many parts of America, Donald Trump tweeted out “what ever happened to global warming.”
+  - After: Ahead of major winter storms, Trump posted asking what happened to global warming. Scientists say a cold snap does not disprove warming.
+- `2026-01-23-06`
+  - Before: Bad Bunny announced that he was going to wear a dress during part of the show, and the right is losing their mind.
+  - After: Unconfirmed reports that Bad Bunny would wear a dress during his Super Bowl halftime show drew criticism from conservatives.
+- `2026-01-23-07`
+  - Before: Kier Starmer and many Brits were extremely upset and offended by Trump’s comments about NATO not helping in Afghanistan.
+  - After: UK Prime Minister Keir Starmer called Trump's claim that NATO allies stayed back from the front lines in Afghanistan "insulting and frankly appalling."
+- `2026-01-23-08`
+  - Before: While videotaping an ICE officer, an ICE officer said the following “we have a nice little database, now you’re considered a domestic terrorist.” Whether real, or not, it’s chilling.
+  - After: Video shows an ICE officer in Maine telling an observer who was filming him, "we have a nice little database, and now you're considered a domestic terrorist."
+- `2026-01-23-09`
+  - Before: New polling show a majority of Americans do not approve of ICE.
+  - After: A New York Times/Siena poll found 63% of voters disapprove of how ICE is doing its job.
+- `2026-01-23-10`
+  - Before: ICE detains a two year old girl in Minneapolis. Despite a court order, she was sent to a detention facility in Texas.
+  - After: Immigration agents detained a 2-year-old girl and her father in Minneapolis and flew them to Texas, despite a court order to release her. She was returned to Minnesota the next day.
+- `2026-01-23-11`
+  - Before: According to CNN, Trump is furious that he’s losing control in Minneapolis.
+  - After: According to CNN, Trump is privately frustrated that he risks losing control of his immigration message amid the turmoil in Minneapolis.
+- `2026-01-23-12`
+  - Before: Department of Homeland Security told FEMA to stop using the word “ICE” to describe the “ICE” storms.
+  - After: DHS officials advised FEMA to avoid phrases like "watch out for ice" in winter storm warnings, for fear of memes.
+- `2026-01-22-01`
+  - Before: Donald Trump gave a speech in Davos where he talks about a completely fake, imagined conversation with Emmanuel Macron and other leaders that he convinced France to double their drug prices
+  - After: In his Davos speech, Trump claimed he had pressured French President Emmanuel Macron into raising French drug prices. France called the claim "fake news."
+- `2026-01-22-02`
+  - Before: ICE used a 5 year old as bait so that the child can coerce a father of a child to come out of their house.
+  - After: School officials say ICE agents detained 5-year-old Liam Conejo Ramos and had him knock on his family's door, using him as "bait" to draw out others. DHS disputes this account.
+- `2026-01-22-03`
+  - Before: Department of Homeland Security posted on their social media complaining that people are not letting ICE or other agents use the bathroom or take a break.
+  - After: DHS complained on social media that protesters in Minnesota were stopping agents from using restrooms or taking breaks.
+- `2026-01-22-04`
+  - Before: Trump’s hands are bruised again per photographers at Davos.
+  - After: Photos from Davos show bruising on Trump's hand.
+- `2026-01-22-05`
+  - Before: A Masgistrate judges refused to sign a criminal complaint to bring criminal charges against Don Lemon.
+  - After: A magistrate judge refused to sign a criminal complaint charging Don Lemon over the St. Paul church protest.
+- `2026-01-22-06`
+  - Before: Whitehouse has been caught doctoring a photo of a person that they arrested during a protest. It shows her crying, but the real photo is actually her not crying.
+  - After: The White House posted a digitally altered photo of an arrested protester, Nekima Levy Armstrong, edited to make her appear to be crying.
+- `2026-01-22-07`
+  - Before: Pam Bondi is “enraged” that Don Lemon was not charged.
+  - After: Attorney General Pam Bondi was reportedly "enraged" that the judge refused to approve charges against Don Lemon.
+- `2026-01-22-08`
+  - Before: Europe is discussing building up its own nuclear arsenal in the event of a nuclear conflict.
+  - After: Doubting U.S. commitments, European leaders are discussing building up their own nuclear deterrent.
+- `2026-01-22-09`
+  - Before: ICE is reporting that ICE is trying to trick needy families who may need food support. The Sullivan School sent out a warning that ICE is doing this.
+  - After: A Minneapolis school warned families not to respond to flyers offering food support, saying they may be connected to ICE.
+- `2026-01-22-10`
+  - Before: Today, the United States officially withdraws from the World Health Organization.
+  - After: The United States formally withdrew from the World Health Organization.
+- `2026-01-22-11`
+  - Before: Trump tweeted out his rescission to the Board of Peace to Canada, even though Mark Carney already rescinded the invitation. Donny is mad that Carney upstaged him.
+  - After: Trump posted that he was withdrawing Canada's invitation to join his "Board of Peace," after Prime Minister Mark Carney's Davos speech.
+- `2026-01-22-12`
+  - Before: Trump states on Fox News that NATO troops didn’t help much in Afghanistan.
+  - After: In a Fox Business interview, Trump said NATO allies' troops in Afghanistan "stayed a little back, a little off the front lines."
+- `2026-01-21-01`
+  - Before: January 6th defendants were will be given a refund for restitution payments they made.
+  - After: Some January 6 defendants are seeking, and in some cases getting, refunds of restitution payments after their pardons.
+- `2026-01-21-02`
+  - Before: Treasury Secretary Scott Bessent said that NATO is irrelevant; while at the same time, France is calling for a NATO backed mission to Greenland, and he’s ready to contribute French troops.
+  - After: France called for a NATO exercise in Greenland and offered to take part. Treasury Secretary Scott Bessent dismissed the idea.
+- `2026-01-21-03`
+  - Before: During his speech at Davos, Trump gave an unhinged speech about how his mom thought he would be a good baseball player. He mixes up Greenland with Iceland, and that Greenland calls him “daddy”.
+  - After: In his Davos speech, Trump repeatedly said "Iceland" when discussing Greenland, and mentioned NATO chief Mark Rutte having called him "daddy."
+- `2026-01-21-04`
+  - Before: During the Davos trade deal, the European Union halted a trade deal that Trump wanted.
+  - After: The European Parliament suspended work on approving the EU-U.S. trade deal after Trump's tariff threats over Greenland.
+- `2026-01-21-05`
+  - Before: KKKaroline Leavitt is now claiming that Trump purposely mixed up Iceland and Greenland.
+  - After: Press Secretary Karoline Leavitt denied that Trump confused Iceland and Greenland, though video shows he said "Iceland" several times.
+- `2026-01-21-06`
+  - Before: A leaked memo to the AP memo from ICE stated that ICE agents no longer need a judicial warrant to enter into someones home, just an administrative warrant. This is an obvious 4th Amendment violation.
+  - After: An ICE memo obtained by the AP tells officers they can forcibly enter homes with an administrative warrant rather than a judicial one. Critics say this violates the Fourth Amendment.
+- `2026-01-21-07`
+  - Before: One part of Trump’s speech he said “sometimes you need a dictator”.
+  - After: At a Davos reception, Trump said, "sometimes you need a dictator."
+- `2026-01-21-08`
+  - Before: Trump claims that we have a “framework of a deal” with respect to Greenland, but he did not go into detail of what the deal is.
+  - After: Trump said a "framework" of a future deal on Greenland had been reached with NATO, without giving details, and dropped planned tariffs on European countries.
+- `2026-01-21-09`
+  - Before: New York Times confirmed at the Cuban national, who was in a Texas detention facility that Geraldo Lunas Campos died in a matter of homicide.
+  - After: An autopsy ruled the death of Geraldo Lunas Campos, a Cuban immigrant held at an ICE facility in Texas, a homicide.
+- `2026-01-21-10`
+  - Before: A Trump appointed Judge states that “acting” U.S. Attorney Lindsay Halligan needs to stop in her acting role due to being radically unqualified.
+  - After: A federal judge ordered Lindsey Halligan to stop calling herself U.S. attorney unless she is lawfully appointed. She later left the Justice Department.
+- `2026-01-20-01`
+  - Before: In a bizarre late night tweet storm, Trump posted a bunch of memes about taking over Greenland, long with J.D. Vance and Marco Rubio. He posted screenshots of text messages from people like French President Emmanuel Macron, and the Secretary General of NATO.
+  - After: In late-night posts, Trump shared memes about taking over Greenland and screenshots of private messages from French President Emmanuel Macron and NATO Secretary General Mark Rutte.
+- `2026-01-20-02`
+  - Before: In a New York Times op-ed, the op-ed section recounted Trump’s first year in office was marred by several falsehoods and lies. The Times most notably states that Trump especially lied mostly about immigration, the economy, trade & tariffs, foreign policy & drugs, and executive powers.
+  - After: A New York Times review of Trump's first year back in office found many false or misleading claims, especially on immigration, the economy, trade and tariffs, foreign policy and drug prices.
+- `2026-01-20-03`
+  - Before: Protesters in Switzerland are now burning American flags
+  - After: Protesters in Zurich burned a U.S. flag during a march against Trump's visit to Davos.
+- `2026-01-20-05`
+  - Before: According to the NY Times, Trump has pocketed over $1.4 billion within the last year of being president. In 2024, after getting hit with millions in fines, he was barely able to pay his bond, but since being elected president, he’s profited handsomely.
+  - After: A New York Times editorial estimates that Trump has made at least $1.4 billion from the presidency in his first year back in office.
+- `2026-01-20-06`
+  - Before: Dr. Jonathan Reiner, who was Cheney’s cardiologist, is calling for a Congressional inquiry on Trump’s mental acuity.
+  - After: Dr. Jonathan Reiner, Dick Cheney's former cardiologist, called for a congressional inquiry into Trump's fitness for office.
+- `2026-01-20-07`
+  - Before: Trump announces he will not attend the G7 event in Paris, which is something almost every president attends.
+  - After: Trump said he would not attend an emergency G7 meeting in Paris proposed by French President Emmanuel Macron.
+- `2026-01-20-08`
+  - Before: Three ICE deaths has occurred in the past 44 days in a Texas ICE facility. This includes Geraldo Lunas Campos whose death was ruled a homicide.
+  - After: Three detainees died in 44 days at Camp East Montana, an ICE facility in El Paso, including Geraldo Lunas Campos, whose death was ruled a homicide.
+- `2026-01-20-09`
+  - Before: ICE detained a U.S. combat veter without an access with phone for an attorney.
+  - After: A U.S. Army combat veteran said ICE detained him for about eight hours without letting him call an attorney.
+- `2026-01-20-10`
+  - Before: Russia posts on Truth Social that the real enemy to the U.S. is not China or Russia, but rather our European allies and NATO
+  - After: Trump reposted a Truth Social post saying the real threat to the U.S. is not China or Russia but the UN and NATO.
+- `2026-01-20-11`
+  - Before: More and more people are reporting that ICE asking asking people for their papers.
+  - After: More people report being asked by immigration agents to show proof of citizenship.
+- `2026-01-19-01`
+  - Before: Kremlin is reporting that Trump invited Putin to join the ‘Board of Peace’ that he wants to create. Yes, that Putin.
+  - After: The Kremlin said Trump invited Vladimir Putin to join his proposed "Board of Peace."
+- `2026-01-19-02`
+  - Before: President Donald Trump sent a snarky written message to Norway's Prime Minister Jonas Gahr Støre (and it was shared widely), basically saying: Because Norway (via its independent Nobel Committee) didn't award him the Nobel Peace Prize for supposedly "stopping 8 Wars PLUS," he no longer feels obligated to "think purely of Peace.”
+  - After: In a message to Norwegian Prime Minister Jonas Gahr Støre, Trump said that because he was not awarded the Nobel Peace Prize, he no longer felt obliged to think purely of peace, and that the U.S. needed "Complete and Total Control of Greenland."
+- `2026-01-19-03`
+  - Before: The Trump Administration is standing behind Trump’s Labor Secretary Lori Chavez-DeRamer as she undergoes an investigation by the Inspector General. Chavez is being investigation drinking on the job, having an inappropriate affair with a subordinate, and travel fraud.
+  - After: The administration is standing by Labor Secretary Lori Chavez-DeRemer while the inspector general investigates allegations that she drank on the job, had an inappropriate relationship with a subordinate and misused travel.
+- `2026-01-19-04`
+  - Before: Putin and the Kremlin seemingly are celebrating the possibility of NATO’s possible collapse.
+  - After: Russian officials welcomed the rift between the U.S. and Europe over Greenland as a sign of NATO's weakening.
+- `2026-01-19-05`
+  - Before: The top Catholic cardinal in the United States said that other clergy are beginning to question whether or not the USA is still a force for good in the world.
+  - After: Leading U.S. Catholic cardinals warned that the United States is no longer reliably seen as a force for good in the world.
+- `2026-01-19-06`
+  - Before: Many outlets report that the Department of Justice are in violation of the Epstein Transparency Act.
+  - After: Lawmakers and outlets say the Justice Department has not complied with the Epstein Files Transparency Act, having missed its deadline for releasing the files.
+- `2026-01-19-07`
+  - Before: ICE arrested a Laotian senior citizen, who is a United States citizen, with no criminal record, out in the snow half naked. They eventually did release him after several humiliating hours.
+  - After: ICE agents forced their way into the St. Paul home of ChongLy Thao, a Laotian-born U.S. citizen with no criminal record, and took him outside into the snow barely clothed before releasing him.
+- `2026-01-19-08`
+  - Before: Justice Department is now investigating journalist Don Lemon “putting him on notice.” Another attack on the First Amendment.
+  - After: Assistant Attorney General Harmeet Dhillon said the Justice Department was investigating the St. Paul church protest and put journalist Don Lemon "on notice." Press freedom advocates criticized the move.
+- `2026-01-19-09`
+  - Before: Despite Donald Trump’s escalating war on drugs, Trump has ordered the release of the son of Arksansas Representative Steve Womack, who is serving time for meth possession.
+  - After: Trump commuted the prison sentence of the son of Arkansas Rep. Steve Womack, who was serving time for distributing methamphetamine.
+- `2026-01-18-01`
+  - Before: Politico is reporting that a growing number of Republicans, including Senators Lisa Murkowski, John Thune, Don Bacon, and Mitch McConnell, are warning the Trump Administration against any actions regarding Greenland.
+  - After: Politico reports that a growing number of Republicans, including Sens. Lisa Murkowski, John Thune and Mitch McConnell and Rep. Don Bacon, are warning the administration against taking action on Greenland.
+- `2026-01-18-02`
+  - Before: CBS News is now reporting that ICE has a record of 73,000 people in detention, awaiting deportation. The Trump Administration states it can hold up to 100,000. Internal DHS data states that less than half (47%) have criminal records. That number indicates the types of crimes they have committed.
+  - After: CBS News reports that ICE is holding a record of about 73,000 people in detention. Internal data show about 47% have criminal charges or convictions.
+- `2026-01-18-03`
+  - Before: The Trump Administration is planning an Executive Order that would allow them to block OTHER college football games to ensure they air the Army-Navy football game. This violates the First Amendment.
+  - After: The administration planned an executive order to keep other college football games from airing during the Army-Navy game. Critics questioned its legality.
+- `2026-01-18-04`
+  - Before: WSJ is reporting that Trump bought over $2 million in of Netflix/Warner Brothers bonds days after the Netflix/WB merger went through.
+  - After: The Wall Street Journal reports that Trump bought up to $2 million in Netflix and Warner Bros. Discovery bonds days after the companies announced their deal.
+- `2026-01-18-05`
+  - Before: French President Emmanuel Macron states that if Trump decides to tariff the E.U. over Greenland, then the E.U. will issue the “trade bazooka” which would allow the E.U. to tariff not only goods, but services, which would severely hurt businesses in the United States.
+  - After: French President Emmanuel Macron said France would ask the EU to use its anti-coercion instrument, known as the "trade bazooka," if Trump imposes tariffs over Greenland. The tool can target services and investment as well as goods.
+- `2026-01-18-06`
+  - Before: Bloomberg is reporting that Trump wants other countries to pay $1 billion to sit on something called the “Board of Peace” which is his plan for Postwar Gaza. Trump and his administration are not clear on what they would do with that $1b, except they say that all money raised will go towards rebuilding Gaza.
+  - After: Bloomberg reports that a draft charter for Trump's "Board of Peace" for postwar Gaza would require countries to pay $1 billion for a permanent seat. The White House said there is no minimum fee to join.
+- `2026-01-18-07`
+  - Before: Reports are coming out that Trump is preparing to deploy the Army’s 11th Airborne Division stationed at Joint Base Elmendorf-Richardson in Alaska to Minnesota. This would be about 1,500 troops. A big difference between the protests in Minnesota, and the last time the Insurrection Act was invoked in 1992 was that California asked for the invocation.
+  - After: About 1,500 soldiers from the Army's 11th Airborne Division in Alaska were put on standby for a possible deployment to Minnesota.
+- `2026-01-18-08`
+  - Before: According to the U.K. Guardian, many at FIFA are now embarrassed for giving Trump the “FIFA Peace Prize”.
+  - After: The Guardian reports growing embarrassment among FIFA staff over the "FIFA Peace Prize" awarded to Trump.
+- `2026-01-18-09`
+  - Before: Trump’s Civil Rights division is now focusing on protecting white people from discrimination.
+  - After: The Justice Department's Civil Rights Division has shifted its focus toward cases of alleged discrimination against white people.
+- `2026-01-18-10`
+  - Before: The Kiel Institute of the worlds economy did a study, and its shown that American citizens have absorbed almost all of the tariffs.
+  - After: A Kiel Institute study found that U.S. importers and consumers have paid about 96% of the cost of Trump's tariffs.
+- `2026-01-17-01`
+  - Before: Trump tweeted out that he will punish Denmark with more tariffs if they do not give him Greenland, effectively attempting to bully an ally.
+  - After: Trump announced a 10% tariff on goods from Denmark and seven other European countries unless the U.S. reaches a deal to acquire Greenland.
+- `2026-01-17-02`
+  - Before: Massive protests have broken out in both Denmark and Greenland against Trump’s threat to take Greenland.
+  - After: Thousands protested in Denmark and Greenland against Trump's threats to take over Greenland.
+- `2026-01-17-03`
+  - Before: The Trump Administration has launched a criminal investigation into Renee Nicole Good’s widow
+  - After: The Justice Department pushed prosecutors to investigate Renee Good's widow, and several federal prosecutors in Minnesota resigned.
+- `2026-01-17-04`
+  - Before: According to EU lawmakers, a trade deal that was set to move forward will be halted if those countries don’t give them Greenland.
+  - After: EU lawmakers warned they would halt approval of the EU-U.S. trade deal over Trump's Greenland tariff threats.
+- `2026-01-17-05`
+  - Before: The newly inaugurated Virginia Governor ended Virginia’s ICE cooperation which was signed by former Governor Glenn Youngkin.
+  - After: Virginia's newly inaugurated governor, Abigail Spanberger, rescinded former Gov. Glenn Youngkin's order on state cooperation with ICE.
+- `2026-01-17-07`
+  - Before: The Associated Press is reporting that the European Union and blocs in South America have created a free trade zone, further alienating the United States.
+  - After: The European Union and the South American Mercosur bloc signed a free trade agreement.
+- `2026-01-17-08`
+  - Before: The measles outbreak is again breaking records again in South Carolina.
+  - After: South Carolina's measles outbreak continues to set records.
+- `2026-01-17-09`
+  - Before: Trump goes on a crazy Truth Social tirade, threatening to sue Chase over an unverified claim that after Jan 6th, they “debanked him,” and the repeats the false claim that the 2020 election was rigged.
+  - After: In a Truth Social post, Trump threatened to sue JPMorgan Chase over his claim that it "debanked" him after January 6, and repeated his false claim that the 2020 election was rigged.
+- `2026-01-17-10`
+  - Before: In Trump’s further war against states such as Colorado, Colorado's voter-approved gray wolf reintroduction program, which started in 2023, with releases from Oregon and continued with more wolves, has been blocked by Trump Administration.
+  - After: Colorado's voter-approved gray wolf reintroduction has been stalled after the administration blocked wolf imports and threatened the state's permit.
+- `2026-01-17-11`
+  - Before: In a bizarre Truth Social tweet, Trump calls for the arrest of “whoever worked the autopen while Biden was president.” He then went on to repeat the consistently debunked claim that the 2020 election was “rigged”.
+  - After: In a Truth Social post, Trump said whoever operated the autopen during the Biden presidency should be arrested, and repeated his false claim that the 2020 election was rigged.
+- `2026-01-17-12`
+  - Before: White House Press Secretary KKKaroline Leavitt said Trump Admin will “sue their asses” if edit his 60 Minutes interview.
+  - After: Press Secretary Karoline Leavitt told CBS, "we'll sue your ass off" if it edited Trump's CBS Evening News interview.
+- `2026-01-16-01`
+  - Before: The U.K. Guardian is reporting that there is significant internal strife over Jonathan Ross’ “internal bleeding”. Apparently, this has not been corroborated.
+  - After: The Guardian reports internal concern at CBS News over its report that ICE officer Jonathan Ross suffered "internal bleeding"; the claim has not been independently corroborated.
+- `2026-01-16-02`
+  - Before: ICE tear-gassed a vehicle that included a 6-month-old baby, WTF?
+  - After: Tear gas from a clash between federal agents and protesters filled a family's SUV in Minneapolis; their 6-month-old baby stopped breathing and was revived.
+- `2026-01-16-03`
+  - Before: Canada is making an ultimatum, warning him to back off.
+  - After: Canada warned the administration to back off.
+- `2026-01-16-05`
+  - Before: According to Axios poll: Trump’s polls are tanking on immigration. Only 38% approve of what Trump is doing.
+  - After: An AP-NORC poll reported by Axios found that 38% of adults approve of Trump's handling of immigration.
+- `2026-01-16-06`
+  - Before: ICE agents arrested multiple workers hours after eating lunch at a restaurant in Minneapolis, and then arrested the workers.
+  - After: ICE agents ate lunch at a Mexican restaurant in Willmar, Minnesota, and hours later detained its owners and a worker.
+- `2026-01-16-07`
+  - Before: DHS Secretary Kristi Noem is telling people to be prepared to ask people to “be prepared” to provide proof of citizenship.
+  - After: DHS Secretary Kristi Noem told people to be prepared to show proof of citizenship, which would include U.S. citizens.
+- `2026-01-16-08`
+  - Before: Kimmel is offering Donald Trump one of his awards if he gets ICE out of Minnesota.
+  - After: Jimmy Kimmel offered to give Trump his awards if he pulls ICE out of Minnesota.
+- `2026-01-16-09`
+  - Before: Now, Virginia wants to redistrict in response to states like Texas.
+  - After: Virginia Democrats advanced a constitutional amendment to allow mid-decade redistricting in response to states like Texas.
+- `2026-01-16-10`
+  - Before: Trump opens an investigation into Tim Walz and Jacob Frey for allegedly obstructing law enforcement activity.
+  - After: The Justice Department opened an investigation into Gov. Tim Walz and Minneapolis Mayor Jacob Frey over alleged obstruction of immigration enforcement.
+- `2026-01-16-12`
+  - Before: The DOJ filed in court a letter saying that no court has the authority to adjudicate the Epstein Files Transparency Act.
+  - After: In a letter to the court, the DOJ argued that the judge has no authority to enforce the Epstein Files Transparency Act through the Maxwell criminal case.
+- `2026-01-16-13`
+  - Before: Judge Kate Menendez has ruled that ICE needs to control its crowd control tactics in ruling.
+  - After: Judge Kate Menendez barred federal agents from using pepper spray and other crowd-control tactics on peaceful protesters and observers in Minnesota.
+- `2026-01-16-14`
+  - Before: Trump wants to punish countries with tariffs if they don’t back the U.S. taking over Greenland.
+  - After: Trump threatened tariffs on countries that do not back a U.S. takeover of Greenland.
+- `2026-01-16-15`
+  - Before: A once-popular Trump merch store in Philly is set to close due to falling sales.
+  - After: A once-popular Trump merchandise store outside Philadelphia is closing as sales fall.
+- `2026-01-15-01`
+  - Before: It has been reported that ice officers detain a young 16-year-old and choked him out, and they took his phone, and then sold that phone at a phone vending machine.
+  - After: A 16-year-old U.S. citizen in Houston says an agent choked him during a detention; his phone was taken and later turned up at a cash-for-phones kiosk.
+- `2026-01-15-02`
+  - Before: Donald Trump is considering invoking the Insurrection Act for Minnesota. The main issue is that he cause of the reason we need to invoke the Insurrection Act.
+  - After: Trump threatened to invoke the Insurrection Act in Minnesota in response to protests against immigration enforcement.
+- `2026-01-15-03`
+  - Before: Apparently there is enough votes to impeach the President if he were to annex Greenland.
+  - After: Rep. Don Bacon said he would lean toward impeaching Trump if the U.S. invaded Greenland, and that other Republicans opposed an invasion.
+- `2026-01-15-04`
+  - Before: European NATO ally troops have arrived in Greenland including France, Germany, Norway, Sweden as the White House makes threats over taking over Greenland.
+  - After: Small military contingents from France, Germany, Norway and Sweden arrived in Greenland as the White House pressed its claim to the island.
+- `2026-01-15-05`
+  - Before: Trump tells Reuters that we should not have a mid-term elections.
+  - After: In a Reuters interview, Trump said that given his accomplishments, "we shouldn't even have an election."
+- `2026-01-15-06`
+  - Before: Latest polls are show an overwhelming of Americans do not support ICE. Most Americans also believe that the shooting of Renee Good was murder.
+  - After: A Quinnipiac poll found 57% of voters disapprove of how ICE enforces immigration law, and 53% say the shooting of Renee Good was not justified.
+- `2026-01-15-07`
+  - Before: Trump’s Ambassador to Iceland was offended when he joked that Iceland would be the 52nd state.
+  - After: Billy Long, Trump's nominee for ambassador to Iceland, drew anger in Iceland after joking that it would become the 52nd state. He later apologized.
+- `2026-01-15-08`
+  - Before: Maria Machado confirms that she has given her Nobel Peace Prize to Trump. The Nobel committee made this clear.
+  - After: María Corina Machado gave Trump her Nobel Peace Prize medal. The Nobel body said the prize itself cannot be transferred.
+- `2026-01-15-09`
+  - Before: A Chairwoman of the New Hampshire House was caught in a Signal chat advocating for segregated schools.
+  - After: A New Hampshire House committee chair wrote in a leaked Signal chat that "segregated schools" could improve test scores. She said she meant separating schools by political party.
+- `2026-01-15-10`
+  - Before: A WaPo report states that Geraldo Lunas Campos, a detainee who other detainees say he was choked to death. The Coroner from El Paso County told his next of kin that they are likely to classify this as a homicide.
+  - After: The Washington Post reports that detainees say Geraldo Lunas Campos was choked by guards, and that the El Paso County medical examiner's office told his family his death would likely be ruled a homicide.
+- `2026-01-15-11`
+  - Before: The Trump Administration is admitting error in the deportation of an American citizen, Annie Lopez Blosa.
+  - After: The administration admitted in court that deporting college student Any Lucia Lopez Belloza violated a court order, calling it a mistake.
+- `2026-01-15-12`
+  - Before: Hegseth is turning ‘Stars and Stripes’ Magazine into MAGA propaganda.
+  - After: The Pentagon said it will "refocus" Stars and Stripes and remove "woke distractions," raising concerns about the paper's editorial independence.
+- `2026-01-14-01`
+  - Before: Trump is demanding that Greenland become a part of the U.S., despite them saying no, and despite it costing $700b.
+  - After: Trump continues to demand that Greenland become part of the U.S., despite Greenland's refusal. NBC reports a purchase could cost as much as $700 billion.
+- `2026-01-14-02`
+  - Before: FBI raided a journalist of the WaPo due to them looking for illegal documents of government materials.
+  - After: The FBI searched the home of Washington Post reporter Hannah Natanson in a probe of a contractor accused of leaking classified material. She is not accused of wrongdoing.
+- `2026-01-14-03`
+  - Before: The United Auto Workers union issue a statement of support of the auto worker who called Trump a “pedophile protector.”
+  - After: The United Auto Workers backed the Ford worker who called Trump a "pedophile protector."
+- `2026-01-14-04`
+  - Before: Epstein survivors are asking the Justice Department I.G. to the investigate why the Epstein files haven’t been released fully, and why victims were not redacted.
+  - After: Epstein survivors asked the Justice Department's inspector general to review its handling of the Epstein files, including redactions that left victims' information visible.
+- `2026-01-14-05`
+  - Before: Germany, Norway, and Sweden are sending troops to Greenland.
+  - After: Germany, Norway and Sweden are sending military personnel to Greenland.
+- `2026-01-14-06`
+  - Before: Trump is storing lots of money in an offshore account in Qatar. How is this legal?
+  - After: The administration is holding proceeds from Venezuelan oil sales in a bank account in Qatar.
+- `2026-01-14-07`
+  - Before: Iran issues an assassination threat to Trump.
+  - After: Iranian state TV aired an image of Trump with the message "This time, the bullet won't miss."
+- `2026-01-14-08`
+  - Before: The Senate blocked a measure to reign in Trump’s wartime powers
+  - After: The Senate narrowly blocked a measure to limit Trump's war powers in Venezuela, with Vice President JD Vance breaking a tie.
+- `2026-01-14-09`
+  - Before: Trump appeared to fall asleep while signing a bill allowing Whole Milk back in schools.
+  - After: Trump appeared to close his eyes for several seconds while signing a bill allowing whole milk in schools.
+- `2026-01-13-01`
+  - Before: More U.S. Attorneys are resigning en masse because the Civil Rights division of the U.S. Attorney will not investigate Renee Good murder.
+  - After: More federal prosecutors are resigning, in part over the Justice Department's decision not to pursue a civil rights investigation into the shooting of Renee Good.
+- `2026-01-13-02`
+  - Before: More information is coming out about the government-sanctioned kidnapping of Jonathan Aguilar Garcia, who was kidnapped at a parking lot in Ridgefield, Minnesota. His only crime was saying “fuck you” to an ICE agent, which is constitutionally protected.
+  - After: Federal agents tackled and detained Jonathan Aguilar Garcia, a U.S. citizen working at a Target in Richfield, Minnesota, after he declined to answer whether he was a citizen. He was released about two hours later.
+- `2026-01-13-03`
+  - Before: Trump flips off a Ford worker who called him a “pedophile protector”.
+  - After: Trump made an obscene gesture at a Ford worker who called him a "pedophile protector."
+- `2026-01-13-04`
+  - Before: Department of Labor under fire for using Nazi slogans.
+  - After: The Department of Labor drew criticism for a post that critics said echoed a Nazi-era slogan. The post was later deleted.
+- `2026-01-13-05`
+  - Before: Trump says, “the day of reckoning is coming from Minnesota,” without saying what that really means.
+  - After: Trump posted that "the day of reckoning and retribution is coming" for Minnesota.
+- `2026-01-13-06`
+  - Before: James Comer is trying to hold Clinton in contempt for not showing up at a deposition, even though that standard is not being done equally.
+  - After: Rep. James Comer moved to hold Bill and Hillary Clinton in contempt after they skipped depositions in the Epstein inquiry. Critics say the standard has not been applied equally.
+- `2026-01-13-07`
+  - Before: Massive protests are erupting all over the country, most notably in Washington, D.C.
+  - After: Protests over the shooting of Renee Good have spread across the country, including in Washington, D.C.
+- `2026-01-13-08`
+  - Before: Greenland’s Premier comes out and says that they stand with Denmark, not the United States.
+  - After: Greenland's prime minister said that if Greenland must choose, it would choose Denmark over the United States.
+- `2026-01-13-09`
+  - Before: A mother from Baltimore, who is a mother of 4, was arrested by ICE, and thus did not get a chance to see her dying son alive one more time:( He died from cancer.
+  - After: A Maryland mother of four was in ICE custody when her 15-year-old son died of cancer, and could not be with him.
+- `2026-01-13-10`
+  - Before: The Ford autoworker flipped off by Trump has been suspended from his job.
+  - After: The Ford worker Trump gestured at was suspended with pay pending an investigation.
+- `2026-01-13-11`
+  - Before: The Department of Homeland Security tweets out a message to all of its employees effectively lying to them stating that are completely immune from acts against the American people in doing their jobs.
+  - After: DHS shared a message from Stephen Miller telling ICE officers they have "federal immunity" while doing their jobs. Legal experts say that overstates the law.
+- `2026-01-12-01`
+  - Before: Senator Thom Tillis said he will block any nomination for Fed Chair being that Tillis is a swing vote.
+  - After: Sen. Thom Tillis, whose vote is key on the Banking Committee, said he will oppose any Fed nominee until the DOJ investigation of Jerome Powell is resolved.
+- `2026-01-12-02`
+  - Before: Trump said one of his biggest regrets is not having the National Guard to seize the 2020 voting machines.
+  - After: In a New York Times interview, Trump said he "should have" ordered the National Guard to seize voting machines after the 2020 election.
+- `2026-01-12-03`
+  - Before: Trump said that civil rights led to bad people being “very badly treated”.
+  - After: Trump said civil rights protections led to white people being "very badly treated."
+- `2026-01-12-04`
+  - Before: Senator Lisa Murkowski now says that she also thinks that DOJ should be investigated.
+  - After: Sen. Lisa Murkowski said Congress should investigate the Justice Department over its probe of Fed Chair Jerome Powell.
+- `2026-01-12-05`
+  - Before: According to Noem, ICE is expanding with drones, which obviously could be misused.
+  - After: DHS Secretary Kristi Noem announced a new office to expand the department's use of drones. Critics worry about surveillance.
+- `2026-01-12-06`
+  - Before: Senator Mark Kelly sues Pete Hegseth
+  - After: Sen. Mark Kelly sued Defense Secretary Pete Hegseth over efforts to censure him and reduce his military retirement rank.
+- `2026-01-12-07`
+  - Before: Trump says he will no longer consider lives saved when setting pollution limits.
+  - After: The EPA will stop assigning a dollar value to lives saved and other health benefits when setting some air pollution limits.
+- `2026-01-12-08`
+  - Before: White House insiders agree that Trump’s beef with Powell will hurt Trump more than Powell.
+  - After: Politico reports that White House aides fear the DOJ probe of Fed Chair Jerome Powell could backfire on Trump.
+- `2026-01-12-09`
+  - Before: New York Times claims that the United States committed another law of war by committing an act of perfidy.
+  - After: The New York Times reports that the U.S. attacked an alleged drug boat with an aircraft painted to look like a civilian plane. Some legal experts say this could be perfidy, a law-of-war violation.
+- `2026-01-12-10`
+  - Before: Federal Judge blocks Trump Administration from cuts against the American Academy of Pediatrics.
+  - After: A federal judge ordered HHS to restore grant funding it had cut from the American Academy of Pediatrics.
+- `2026-01-12-11`
+  - Before: Randy Fine, douchebag extraordinaire, wrote a bill to make Greenland the 51st state.
+  - After: Rep. Randy Fine introduced a bill to annex Greenland and make it a U.S. state.
+- `2026-01-11-01`
+  - Before: 404 Media is reporting ICE is purchasing surveillance technology that is purchasing technology that can track phones of an entire city block.
+  - After: 404 Media reports that ICE bought a surveillance tool that can track phones across entire neighborhoods using commercial location data.
+- `2026-01-11-02`
+  - Before: After pressure from the White House, the Smithsonian has removed statements that Trump was impeached twice.
+  - After: After White House pressure, the Smithsonian's National Portrait Gallery removed a label noting that Trump was impeached twice.
+- `2026-01-11-03`
+  - Before: The Nobel Peace Prize has rejected the idea of sharing the Nobel Peace Prize with Donald Trump.
+  - After: The Nobel Institute said a Nobel Peace Prize cannot be shared or transferred, after María Corina Machado suggested sharing hers with Trump.
+- `2026-01-11-04`
+  - Before: Trump makes a veiled threat to Cuba.
+  - After: Trump posted that Cuba would get no more Venezuelan oil or money and urged it to "make a deal, before it is too late."
+- `2026-01-11-05`
+  - Before: NATO countries including the U.K. and Germany are discussing possibly putting boots on the ground in Greenland.
+  - After: The U.K. and Germany are discussing a possible NATO mission in Greenland.
+- `2026-01-11-06`
+  - Before: ICE is doubling down on its surging in Minneapolis
+  - After: DHS is sending hundreds more federal agents to Minneapolis.
+- `2026-01-11-07`
+  - Before: Trump is opening an investigation into Jerome Powell into whether or not Powell lied to Congress about the scope of The Fed renovations.
+  - After: The Justice Department opened a criminal investigation into whether Fed Chair Jerome Powell misled Congress about the Fed's building renovations.
+- `2026-01-11-08`
+  - Before: Trump is posting on social media that he is the acting president of Venezuela.
+  - After: Trump posted an image describing himself as the "Acting President of Venezuela."
+- `2026-01-11-09`
+  - Before: Nikki Glazer has just called out CBS News on CBS.
+  - After: Hosting the Golden Globes on CBS, Nikki Glaser joked about CBS News.
+- `2026-01-10-01`
+  - Before: A new Washington Post story is saying that the Trump Administration and ICE is urging ICE agents to capture arrests on their phone, for the reasons of going viral. It makes sense why Jonathan Ross was on his phone.
+  - After: The Washington Post reports that DHS has encouraged agents to record arrests for social media content.
+- `2026-01-10-02`
+  - Before: Donald Trump has said that he’s considering leaving NATO in order to capture Greenland.
+  - After: Asked whether acquiring Greenland or preserving NATO mattered more, Trump said "it may be a choice."
+- `2026-01-10-03`
+  - Before: Trump declared a national emergency in order to seize oil revenue from creditors.
+  - After: Trump declared a national emergency to shield Venezuelan oil revenue held in U.S. accounts from creditors.
+- `2026-01-10-04`
+  - Before: Federal investigators are blocking Minnesota investigators from viewing Renee Good’s vehicle, as well as the gun used by Jonathan Ross.
+  - After: Federal investigators stopped sharing evidence with Minnesota investigators, including access to Renee Good's vehicle and Jonathan Ross's gun.
+- `2026-01-10-05`
+  - Before: Secretary of Homeland Security Kristi Noem signed a notice that bars Congress from conducting oversight at ICE facilities, unless they gave a week in advance. She did this quietly, and without notice.
+  - After: DHS Secretary Kristi Noem signed a memo requiring members of Congress to give seven days' notice before visiting ICE detention facilities.
+- `2026-01-10-07`
+  - Before: According to the Daily Mail, Trump is asking JSOC to draw up plans to invade Greenland, and JSOC is resisting.
+  - After: The Daily Mail reported that Trump asked the Joint Special Operations Command to draw up plans for an invasion of Greenland and that military leaders resisted.
+- `2026-01-09-01`
+  - Before: Another video has been released from the Minneapolis shooting, this time from the officer's perspective, showing Ms. Good turning right, away from the ICE agent, when you see the shooting. Trump retweeted it for some reason.
+  - After: A new video, taken by the ICE officer, shows the final moments before Renee Good was shot. The White House shared it.
+- `2026-01-09-03`
+  - Before: The agent called the shooter a “fucking bitch” after shooting her
+  - After: In the officer's video, someone can be heard using a crude slur right after the shots. The speaker has not been identified.
+- `2026-01-09-04`
+  - Before: Vice President J.D. Vance mentioned something about ICE going door-to-door, harkening back to 1930s Germany.
+  - After: Vice President JD Vance said ICE would go "door-to-door" to check immigration status.
+- `2026-01-09-05`
+  - Before: Trump publishes unpublished jobs data on Truth Social
+  - After: Trump posted some jobs data on Truth Social hours before its official release.
+- `2026-01-09-06`
+  - Before: Trump orders a Secret Service into MTG
+  - After: The White House contacted the Secret Service about Rep. Marjorie Taylor Greene, suspecting she tipped off protesters about Trump's dinner plans. Greene denied it.
+- `2026-01-09-07`
+  - Before: Jobs report shows a poor jobs report, as well as unemployment rate increasing
+  - After: The December jobs report showed weak hiring, with 50,000 jobs added. The unemployment rate fell to 4.4%.
+- `2026-01-09-08`
+  - Before: Trump implies that Mexico could be a possible target for land attacks with regards to cartels in Mexico.
+  - After: Trump said the U.S. would "start now hitting land" against cartels, suggesting strikes in Mexico.
+- `2026-01-09-09`
+  - Before: House Republicans are beginning to sour on Kristi Noem
+  - After: Republican senators questioned Kristi Noem's handling of the Minneapolis ICE shooting.
+- `2026-01-09-10`
+  - Before: France moves the G7 summit in order not to conflict with Donald Trump’s UFC fight on the Whitehouse lawn.
+  - After: France moved the G7 summit by a day to avoid a clash with the UFC event planned at the White House.
+- `2026-01-09-11`
+  - Before: Jack Smith will testify publicly on Capitol Hill.
+  - After: Former special counsel Jack Smith will testify publicly before Congress.
+- `2026-01-09-12`
+  - Before: A Hennepin County, Minnesota, attorney states that Jonathan Ross, the ICE agent who killed Renee Good, says that Ross does not have absolute immunity.
+  - After: Hennepin County Attorney Mary Moriarty said Jonathan Ross, the ICE officer who shot Renee Good, does not have absolute immunity from state prosecution.
+- `2026-01-09-13`
+  - Before: Republican Thom Thillis says he’s putting a blanket hold on all DHS nominations.
+  - After: Republican Sen. Thom Tillis put a hold on DHS nominees until Kristi Noem testifies before the Senate Judiciary Committee.
+- `2026-01-09-14`
+  - Before: Philadelphia Sheriff says she will arrest any ICE agents who break the law.
+  - After: Philadelphia Sheriff Rochelle Bilal said ICE agents who commit crimes in the city will be arrested.
+- `2026-01-09-15`
+  - Before: Donald Trump read a private note from Marco Rubio out loud
+  - After: During a meeting with oil executives, Trump read aloud a private note from Secretary of State Marco Rubio.
+- `2026-01-09-16`
+  - Before: The USDA has announced it is freezing all federal funding effective immediately
+  - After: The USDA said it is suspending payments on its awards to Minnesota, citing alleged fraud.
+- `2026-01-08-01`
+  - Before: Mass protests erupt all over the place in Minneapolis, given the horrific shooting.
+  - After: Thousands protested in Minneapolis after the fatal shooting.
+- `2026-01-08-02`
+  - Before: Multiple DHS employees are expressing shock and outrage at Trump and Noem’s response.
+  - After: DHS officials privately expressed shock at the department's immediate response to the Minneapolis shooting.
+- `2026-01-08-04`
+  - Before: A war powers resolution has passed the Senate 52-47, which infuriated Trump.
+  - After: The Senate voted 52-47 to advance a war powers resolution on Venezuela; Trump said the five Republicans who backed it "should never be elected to office again."
+- `2026-01-08-05`
+  - Before: Trump is considering sending anywhere from $10,000-$100,000 per Greenland resident to buy them.
+  - After: Reuters reports that U.S. officials have discussed offering Greenland residents $10,000 to $100,000 each to persuade them to join the U.S.
+- `2026-01-08-06`
+  - Before: The override attempt for the Colorado and Florida billed failed proving retribution against Colorado and Florida, and the GOP’s fealty and cowardice towards Trump.
+  - After: The House failed to override Trump's vetoes of two bills, on a Colorado water project and Florida tribal land, which had passed unanimously.
+- `2026-01-08-07`
+  - Before: Trump says the only limit on his power is his own morality, and he will decide whether or not he has to comply with international law.
+  - After: Trump told The New York Times that the only limit on his power is "my own morality" and that he decides whether international law applies to him.
+- `2026-01-08-08`
+  - Before: Many House Republicans broke with Trump to pass an ACA Healthcare subsidy.
+  - After: Seventeen House Republicans broke with party leaders to pass a three-year extension of ACA subsidies.
+- `2026-01-08-09`
+  - Before: Two people have shot by CPB Agents in Portland this afternoon.
+  - After: Border Patrol agents shot two people in Portland.
+- `2026-01-08-10`
+  - Before: As of now, Portland mayor asks ICE to leave. That makes Minneapolis, and Portland asking people to leave.
+  - After: Portland Mayor Keith Wilson called on ICE to halt operations in the city.
+- `2026-01-08-11`
+  - Before: According to the Atlandtic, ICE cut down the number of days that ICE has to train for only 47 days in training. Go figure.
+  - After: According to The Atlantic, ICE cut training for new officers to 47 days.
+- `2026-01-08-12`
+  - Before: Trump will meet with Machado next week, and he says that he heard she will give him her Nobel Peace Prize.
+  - After: Trump said he will meet María Corina Machado next week and has heard she wants to give him her Nobel Peace Prize.
+- `2026-01-07-01`
+  - Before: The United States government has seized control of the oil tanker that it was chasing yesterday. There is no oil on the boat.
+  - After: The U.S. seized the empty Russian-flagged tanker it had been pursuing in the North Atlantic.
+- `2026-01-07-02`
+  - Before: It has been announced that the U.S. has seized a second oil tanker.
+  - After: The U.S. also seized a second tanker, in the Caribbean.
+- `2026-01-07-03`
+  - Before: Russia blasts the U.S. for seizing the tanker, which was flying under the Russian flag.
+  - After: Russia condemned the U.S. seizure of the Russian-flagged tanker.
+- `2026-01-07-04`
+  - Before: Energy Secretary Chris Wright has said that the U.S. will seize all of this oil, and that money will then be given to the Venezuelan people.
+  - After: Energy Secretary Chris Wright said the U.S. will control sales of Venezuelan oil indefinitely, with proceeds held in U.S.-controlled accounts for the benefit of Venezuelans.
+- `2026-01-07-05`
+  - Before: A U.S. citizen has been shot by ICE agents in Minneapolis.
+  - After: An ICE officer shot and killed Renee Good, a U.S. citizen, in Minneapolis.
