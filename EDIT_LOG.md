@@ -6490,3 +6490,692 @@ Same rules as batches 1 to 6 (reputable, established outlets, court documents an
 - `2026-02-10-11`
   - Before: Vice President Vance deleted a post honoring the Armenian Genocide, which was a genocide against Christians, but deleted it because diplomatic pressure from he Turkish government.
   - After: Vice President JD Vance's X account deleted a post honoring the victims of the Armenian genocide. His office said it had been posted in error, amid concerns about offending Turkey.
+
+## Batch 8 (2026-11-28): gap check, then February 9 back to January 26, 2026
+
+Same rules as batches 1 to 7 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2026-02-09 back to 2026-01-26; the counts below also include the gap-check entries (129 entries remain in the range after deletions; 114 of them now have sources).
+- Entries that got new sources: 124.
+- Rewritten: 143. Deleted: 6. Corrected, with a note: 106.
+- Site-wide entries with at least one source: 1493 of 3983.
+
+### Deleted
+- `2026-07-30-06`: DOJ dismisses charges against the olympian who they charged with the reflecting pool. This undermines all of Trumps claims.
+  - Reason: True
+- `2026-06-25-01`: Trump Admin ended Temporary Protective Status for Haitian-Americans.
+  - Reason: True
+- `2026-02-08-01`: Bad Bunny handed his grammy to Liam Ramos, the boy who was detained by ICE,
+  - Reason: True
+- `2026-02-08-03`: Maxwell will plead the Fifth and answer any questions during tomorrows House deposition
+  - Reason: True
+- `2026-02-04-05`: The woman who said that she’d be okay with being thrown in jail because she could at least get rest. It turns out, it’s actually worse than it sounds. The U.S. Attorney was in question was removed. The all comes from the fact that ICE does not respond to court orders.
+  - Reason: True
+- `2026-01-28-06`: FBI raided an election HQ in Georgia for a election Trump clearly lost. This is corruption.
+  - Reason: True
+
+### Corrections (the wording changed to match reporting)
+- `2026-11-27-01`: Reviewed in gap check; wording tightened.
+- `2026-11-26-04`: Reviewed in gap check; no change needed.
+- `2026-11-26-05`: Reviewed in gap check; no change needed.
+- `2026-11-25-04`: Reviewed in gap check; removed an unsourced cost projection.
+- `2026-11-14-04`: Corrected the quote.
+- `2026-11-11-03`: Reviewed in gap check. Addison and Vance's office deny that a meeting took place.
+- `2026-11-08-01`: Corrected: the original entry did not name its subject; this matches USA Today's report. ICE said he was placed with the Office of Refugee Resettlement because his uncle could not establish guardianship. He returned home on Nov. 16.
+- `2026-10-29-01`: Corrected: the image was posted by the Trump War Room account, not by Obama.
+- `2026-10-29-05`: Corrected to match his remarks.
+- `2026-10-27-05`: Removed editorial language. The first remark is in 2026-10-12-03.
+- `2026-09-16-04`: Reviewed in gap check. The context of the remark was not verified.
+- `2026-07-27-01`: Corrected to match the reporting.
+- `2026-05-07-04`: Added a direct FT link; the original entry cited an unofficial archive copy.
+- `2026-04-13-02`: Reviewed in gap check; wording tightened.
+- `2026-03-23-03`: Added context from reporting.
+- `2026-02-09-02`: Corrected: Raskin said the email appears to contradict the claim; removed overstated conclusions.
+- `2026-02-09-03`: Corrected: the TPUSA comparison was not verified.
+- `2026-02-09-04`: Merged with the duplicate entry 2026-02-08-03.
+- `2026-02-09-05`: Corrected: the offer was conditioned on clemency.
+- `2026-02-09-07`: Corrected: the men were not shown to be co-conspirators; the DOJ said some had no ties to Epstein.
+- `2026-02-09-08`: Corrected: the email was Epstein's, and its contents are unclear. Bin Sulayem later resigned from DP World.
+- `2026-02-09-09`: Corrected: the DOJ said it was "hiding nothing."
+- `2026-02-08-02`: Corrected: viewership was slightly below the 2025 record.
+- `2026-02-08-05`: Removed editorial language.
+- `2026-02-08-07`: Removed editorial speculation.
+- `2026-02-08-08`: Corrected: NBC denied editing the audio; removed the claim of censorship.
+- `2026-02-07-01`: Attributed the claim; no established outlet's report was verified.
+- `2026-02-07-03`: Corrected to match the reporting. Gabbard's office says she acted lawfully.
+- `2026-02-07-05`: Corrected: replaced "murder" with "killing."
+- `2026-02-07-06`: Corrected to match the reporting. A direct link to the Herald report was not verified.
+- `2026-02-06-01`: Corrected: the killer was a Klansman. The park superintendent said the original brochures were never removed.
+- `2026-02-06-02`: Removed editorial language.
+- `2026-02-06-03`: Corrected the context.
+- `2026-02-06-06`: Corrected: reporting does not say his wife was booed.
+- `2026-02-06-08`: Corrected: Trump said he watched only the beginning, not that he saw it and thought it was fine.
+- `2026-02-06-09`: No established outlet's report was verified.
+- `2026-02-06-10`: The Pentagon said there was no department-wide directive.
+- `2026-02-05-01`: Removed editorial language.
+- `2026-02-05-04`: The records do not show whether the meeting took place. No established outlet's report was verified for a link.
+- `2026-02-05-05`: Removed editorial language.
+- `2026-02-04-01`: Removed name-calling.
+- `2026-02-04-02`: The White House said there were no formal plans to deploy ICE at polling sites.
+- `2026-02-04-03`: Attributed to reports; no established outlet's report was verified.
+- `2026-02-04-04`: Corrected to match the hearing.
+- `2026-02-04-06`: Corrected to match the reporting.
+- `2026-02-04-07`: No established outlet's report of the exact quote was verified.
+- `2026-02-04-08`: Corrected the name.
+- `2026-02-03-03`: Removed editorial commentary.
+- `2026-02-03-04`: Removed editorial language.
+- `2026-02-03-05`: Merged with the duplicate entry 2026-02-04-05.
+- `2026-02-03-06`: Corrected: the pledge depends on winning the House.
+- `2026-02-03-07`: Later reporting said about 200 troops would train Nigerian forces, not fight.
+- `2026-02-03-08`: Corrected: there is no indication she communicated with Epstein.
+- `2026-02-02-01`: Removed name-calling and unverified claims.
+- `2026-02-02-03`: Corrected to match the reporting. The DOJ later removed or redacted most of the photos.
+- `2026-02-02-04`: Removed editorial language.
+- `2026-02-02-05`: Attributed the claim; no established outlet's report was verified.
+- `2026-02-02-07`: Removed editorial language.
+- `2026-02-01-01`: Removed editorial language.
+- `2026-02-01-02`: Corrected the spelling of the name.
+- `2026-02-01-03`: Corrected to match the emails.
+- `2026-02-01-04`: Removed editorial language.
+- `2026-02-01-05`: Removed editorial language.
+- `2026-02-01-08`: Corrected: two confirmed cases.
+- `2026-02-01-09`: Removed editorial language; the legal claim is attributed to critics.
+- `2026-01-31-01`: Removed editorial commentary. Federal judges later blocked construction.
+- `2026-01-31-04`: Who was meant and when the remark was made were not verified. Oversight Democrats later filed a civil contempt resolution against Pam Bondi.
+- `2026-01-31-05`: Tillis later backed Warsh after the DOJ ended the Powell probe.
+- `2026-01-31-07`: DHS later opened an investigation.
+- `2026-01-31-10`: Attributed as an allegation. The claims were never tested in court.
+- `2026-01-31-11`: Removed charged wording.
+- `2026-01-31-14`: No established outlet's report of the exact quote was verified.
+- `2026-01-30-01`: Removed the legal conclusion stated as fact.
+- `2026-01-30-02`: Corrected the description of the earlier court rulings.
+- `2026-01-30-03`: Clarified that the allegations are unverified tips.
+- `2026-01-30-04`: Corrected: whether this broke the law has not been decided; a Privacy Act lawsuit is proceeding.
+- `2026-01-30-05`: Corrected to match the emails.
+- `2026-01-30-07`: Fixed garbled wording.
+- `2026-01-30-08`: Corrected the quote.
+- `2026-01-29-01`: Corrected the quote.
+- `2026-01-29-02`: Removed speculation about motive.
+- `2026-01-29-03`: Removed speculation. Merged with the duplicate entry 2026-01-28-06.
+- `2026-01-29-04`: Corrected the name; removed characterization.
+- `2026-01-29-05`: Added that the flags were restored.
+- `2026-01-29-06`: Corrected to match the reporting; removed speculation.
+- `2026-01-29-07`: Attributed to the son.
+- `2026-01-29-09`: Corrected the quote.
+- `2026-01-28-01`: Corrected the number from 15,000.
+- `2026-01-28-03`: Corrected: the inaccuracy finding is from reporting, not courts.
+- `2026-01-28-04`: Clarified who pulled it.
+- `2026-01-28-05`: Removed charged wording.
+- `2026-01-28-07`: Fico and the White House denied the report.
+- `2026-01-28-09`: Rewritten as a warning; no specific plan was verified.
+- `2026-01-28-11`: Removed charged wording.
+- `2026-01-27-01`: Corrected: the document is a DHS/CBP report, not a White House memo.
+- `2026-01-27-02`: Rewritten for clarity.
+- `2026-01-27-03`: The hearing was later canceled after the detainee was released.
+- `2026-01-27-04`: Corrected: advisory role only.
+- `2026-01-27-06`: Corrected: reporting described operational use, not new housing for migrants.
+- `2026-01-27-08`: Updated with details.
+- `2026-01-27-09`: Corrected to match the reporting.
+- `2026-01-27-10`: Removed charged wording.
+- `2026-01-27-11`: Rewritten neutrally.
+- `2026-01-27-14`: Corrected: the agent did not get in.
+- `2026-01-26-01`: Corrected the name.
+- `2026-01-26-02`: Named the candidate.
+
+### Sources added
+- `2026-11-14-04`: [Politico](https://www.politico.com/news/2026/11/12/trump-cuban-done-before-leaving-office-01163875); [CNBC](https://www.cnbc.com/2026/11/13/trump-cuba-us-military-force-iran.html)
+- `2026-11-08-01`: [USA Today](https://www.usatoday.com/story/news/state/california/2026/11/09/san-diego-unified-haitian-child-ice-dhs-custody/92696559007/); [USA Today](https://www.usatoday.com/story/news/nation/2026/11/16/haitian-boy-third-grader-ice-check-in-returns-home/92816147007/)
+- `2026-10-29-01`: [New York Magazine](https://nymag.com/intelligencer/article/the-cheesecake-factory-war-continues-roundup-takes-absurd-update.html)
+- `2026-10-29-05`: [NPR](https://www.npr.org/share/audio/media/nx-s1-6022458:nx-s1-9984869)
+- `2026-10-27-05`: [USA Today](https://www.usatoday.com/story/news/politics/elections/2026/10/22/trump-jon-husted-male-bodies-midterm-election/92377557007/); [The Guardian](https://www.theguardian.com/us-news/2026/oct/23/trump-midterm-rallies-male-bodies)
+- `2026-07-27-01`: [MS NOW](https://www.ms.now/news/trump-republicans-midterm-strategy-politics-2026)
+- `2026-06-24-09`: [CNN](https://www.cnn.com/2026/06/28/politics/trump-no-one-leaves-his-speeches)
+- `2026-05-07-03`: [Reuters](https://www.reuters.com/world/middle-east/us-carries-out-retaliatory-strikes-against-iran-us-military-says-2026-05-07/); [Axios](https://www.axios.com/2026/05/07/us-iran-hormuz-strait-fire-exchange)
+- `2026-05-07-04`: [Financial Times (FT Chinese, English edition)](http://app001.ftchinese.com/interactive/265200/en)
+- `2026-03-23-03`: [amNewYork](https://www.amny.com/news/ice-agents-jfk-airport-03232026/); [New York Post](https://nypost.com/video/watch-unmasked-ice-agents-get-hounded-at-airports-after-being-deployed-to-clear-tsa-crisis/)
+- `2026-02-09-01`: [CNN](https://www.cnn.com/2026/02/10/politics/bridge-us-canada-trump-fact-check); [Reuters](https://www.reuters.com/world/china/trump-threatens-bar-new-us-canada-bridge-opening-demands-talks-with-ottawa-2026-02-10/)
+- `2026-02-09-02`: [The Hill](https://thehill.com/homenews/house/5730137-raskin-unredacted-epstein-files/); [ABC News](https://abcnews.com/US/epstein-files-questions-swirl-redacted-2009-email-subject/story?id=130036353)
+- `2026-02-09-03`: [Snopes](https://www.snopes.com/news/2026/02/09/trump-watching-bad-bunny/)
+- `2026-02-09-04`: [Reuters](https://www.reuters.com/world/us/ghislaine-maxwell-refuses-answer-questions-congressional-deposition-lawmakers-2026-02-09/); [The New York Times](https://www.nytimes.com/2026/02/09/us/politics/ghislaine-maxwell-house-jeffrey-epstein-trump.html)
+- `2026-02-09-05`: [NBC News](https://www.nbcnews.com/politics/justice-department/ghislaine-maxwell-pleads-fifth-says-speak-fully-honestly-trump-grants-rcna258227); [CBS News](https://www.cbsnews.com/news/ghislaine-maxwell-house-oversight-committee-deposition-fifth-amendment/)
+- `2026-02-09-06`: [Politico](https://www.politico.com/news/2026/02/08/melania-viewership-falls-off-during-super-bowl-weekend-00770799); [USA Today](https://www.usatoday.com/story/entertainment/movies/2026/02/08/melania-movie-box-office-second-weekend/88578819007/)
+- `2026-02-09-07`: [Time](https://time.com/7373333/epstein-files-redactions-massie-khanna-trump/); [The Guardian](https://www.theguardian.com/us-news/2026/feb/10/six-men-epstein-files-unredacted)
+- `2026-02-09-08`: [CNN](https://www.cnn.com/2026/02/10/politics/epstein-files-unredacted-names); [BBC](https://www.bbc.com/news/articles/ce82xgd2g3yo)
+- `2026-02-09-09`: [The Hill](https://thehill.com/homenews/administration/5731080-doj-unredacts-epstein-files/); [BBC](https://www.bbc.com/news/articles/cn5gzepnw4lo)
+- `2026-02-08-02`: [Reuters](https://www.reuters.com/world/us/bad-bunnys-super-bowl-halftime-show-pulls-128m-viewers-slightly-down-2025-peak-2026-02-13/); [AP](https://apnews.com/article/bad-bunny-kid-rock-super-bowl-halftime-698c46096a387cfec34e4cc2fba29d82)
+- `2026-02-08-04`: [CNN](https://www.cnn.com/2026/02/08/politics/hunter-hess-trump-olympics-skier); [AP](https://apnews.com/article/olympics-hunter-hess-trump-b2fb244d2169ca742859a5120eb95831)
+- `2026-02-08-05`: [The Guardian](https://www.theguardian.com/us-news/2026/feb/08/epstein-files-new-mexico-ranch); [NBC News](https://www.nbcnews.com/news/us-news/epstein-lured-girls-zorro-ranch-new-mexico-investigation-jeffrey-rcna261370)
+- `2026-02-08-06`: [People](https://people.com/jeffrey-epstein-claimed-donald-trump-s-friends-were-concerned-about-dementia-11902293)
+- `2026-02-08-07`: [Reuters](https://www.reuters.com/world/us/trump-says-bad-bunnys-super-bowl-halftime-show-was-absolutely-terrible-2026-02-09/)
+- `2026-02-08-08`: [The Guardian](https://www.theguardian.com/sport/2026/feb/07/jd-vance-boos-winter-olympics)
+- `2026-02-07-02`: [Axios](https://www.axios.com/2026/02/06/olympics-2026-winter-games-trump-ice-protest); [CBS News](https://www.cbsnews.com/news/as-winter-olympics-begin-in-italy-some-team-usa-athletes-speak-out-about-politics-at-home/)
+- `2026-02-07-03`: [The Guardian](https://www.theguardian.com/us-news/2026/feb/07/nsa-foreign-intelligence-trump-whistleblower); [The Wall Street Journal](https://www.wsj.com/politics/national-security/gabbard-whistleblower-complaint-based-on-intercepted-conversation-about-jared-kushner-620659e0)
+- `2026-02-07-04`: [Axios](https://www.axios.com/2026/02/06/gop-senate-midterms-2026); [The Hill](https://thehill.com/homenews/senate/5723418-republicans-fear-trump-backlash-could-cost-them-senate-control/)
+- `2026-02-07-05`: [The New York Times](https://www.nytimes.com/2026/02/07/us/renee-good-investigation-minnesota-trump.html)
+- `2026-02-06-01`: [Mississippi Today](https://mississippitoday.org/2026/02/05/medgar-evers-killer-trump-says-stop-calling-him-racist/); [Mississippi Free Press](https://www.mississippifreepress.org/evers-national-monument-never-removed-brochures-not-one-second-superintendent-says-disputing-reports/)
+- `2026-02-06-02`: [AP](https://apnews.com/article/trump-obama-racist-video-a48a6b8884a88f9ec30cd4913e352b51); [Reuters](https://www.reuters.com/world/us/trump-shares-racist-video-depicting-obamas-apes-2026-02-06/)
+- `2026-02-06-03`: [People](https://people.com/michelle-obama-documentary-surge-during-melania-opening-weekend-11900279); [USA Today](https://www.usatoday.com/story/entertainment/movies/2026/02/05/melania-movie-michelle-obama-becoming-documentary-netflix/88528030007/)
+- `2026-02-06-04`: [NBC News](https://www.nbcnews.com/politics/white-house/trump-shares-racist-video-depicting-obamas-monkeys-rcna257756)
+- `2026-02-06-05`: [Variety](https://variety.com/2026/digital/news/white-house-trump-obama-ape-video-deleted-1236654542/); [The Guardian](https://www.theguardian.com/us-news/2026/feb/07/white-house-blame-trump-racist-video)
+- `2026-02-06-06`: [The Guardian](https://theguardian.com/us-news/2026/feb/06/nbc-appears-to-cut-crowds-booing-of-jd-vance-from-winter-olympics-broadcast)
+- `2026-02-06-07`: [The Guardian](https://www.theguardian.com/us-news/2026/feb/07/clintons-call-for-their-epstein-testimony-to-be-held-publicly); [The Hill](https://thehill.com/homenews/house/5727126-clinton-call-for-public-hearing/)
+- `2026-02-06-08`: [The Washington Post](https://www.washingtonpost.com/politics/2026/02/06/donald-trump-obamas-ape-video/); [The American Presidency Project (transcript)](https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-aboard-air-force-one-en-route-west-palm-beach-florida)
+- `2026-02-06-10`: [Business Insider](https://www.businessinsider.com/us-military-members-pressured-to-see-melania-documentary-mrff-2026-2)
+- `2026-02-05-01`: [The Guardian](https://www.theguardian.com/us-news/2026/feb/05/trump-tulsi-gabbard-fbi-raid); [AP](https://apnews.com/article/fbi-georgia-gabbard-elections-2a04ffe6aa317ed5be98c1cd60388992)
+- `2026-02-05-02`: [Reuters](https://www.reuters.com/world/treasurys-bessent-defers-doj-trumps-lawsuit-against-irs-2026-02-05/); [Sen. Ruben Gallego](https://www.gallego.senate.gov/news/press-releases/gallego-presses-administration-treasury-secretary-admits-taxpayers-would-pay-if-trump-wins-lawsuits/)
+- `2026-02-05-03`: [NPR](https://www.npr.org/2026/02/06/nx-s1-5704171/trump-fire-federal-employees-schedule-f); [Federal Register](https://www.federalregister.gov/documents/2026/02/06/2026-02375/improving-performance-accountability-and-responsiveness-in-the-civil-service)
+- `2026-02-05-05`: [Punchbowl News](https://punchbowl.news/article/white-house/trump-dulles-penn-station/); [CNN](https://www.cnn.com/2026/02/05/politics/schumer-trump-ny-funding-rename)
+- `2026-02-05-06`: [CNN](https://www.cnn.com/2026/01/25/politics/trump-says-secret-discombobulator-weapon-was-used-to-capture-maduro); [AP](https://apnews.com/article/trump-venezuela-weapon-maduro-drug-strikes-c052fd24a350a04a458f501b4b536e62)
+- `2026-02-04-01`: [AP](https://apnews.com/article/ed-martin-trump-justice-department-weaponization-1bc435d13da5c43e0325636949a2f426); [CNN](https://www.cnn.com/2026/02/04/politics/ed-martin-review-improperly-handled-grand-jury)
+- `2026-02-04-02`: [Politico](https://www.politico.com/news/2026/02/04/steve-bannon-ice-military-polling-sites-00765331); [Reuters](https://www.reuters.com/world/us/trump-has-no-formal-plans-deploy-ice-polling-sites-white-house-says-2026-02-05/)
+- `2026-02-04-04`: [Fortune](https://www.fortune.com/2026/02/04/scott-bessent-trump-tariffs-inflation-maxine-waters-hearing/); [U.S. News & World Report (Reuters)](https://money.usnews.com/investing/news/articles/2026-02-04/treasurys-bessent-says-he-was-wrong-when-he-said-tariffs-could-be-inflationary)
+- `2026-02-04-06`: [Reuters](https://www.reuters.com/world/americas/us-spy-chiefs-office-investigated-voting-machines-puerto-rico-2026-02-04/); [CNN](https://www.cnn.com/2026/02/04/politics/gabbard-office-obtained-voting-machines-puerto-rico)
+- `2026-02-04-08`: [AP](https://apnews.com/article/immigration-enforcement-drawdown-minnesota-homan-963adf341325d7f6eb5673e1c00d3c2a); [Reuters](https://www.reuters.com/world/us/trump-draw-down-700-immigration-agents-minnesota-2026-02-04/)
+- `2026-02-03-01`: [Reuters](https://www.reuters.com/world/europe/paris-prosecutors-cybercrime-unit-searches-french-office-musks-x-2026-02-03/); [AP](https://apnews.com/article/france-x-investigation-seach-elon-musk-1116be84d84201011219086ecfd4e0bc)
+- `2026-02-03-02`: [The Hill](https://thehill.com/homenews/house/5722145-ted-lieu-blasts-deputy-ag/)
+- `2026-02-03-03`: [CNN](https://www.cnn.com/2026/01/31/politics/trump-elections-midterms-democrats-secretaries-of-state); [AP](https://apnews.com/article/democrats-elections-crisis-planning-trump-ice-midterms-ec3cf81ce9395a5be325bcb2433ceb31)
+- `2026-02-03-04`: [Politico](https://www.politico.com/news/2026/02/06/gabbard-trump-election-midterms-voting-integrity-00769768)
+- `2026-02-03-05`: [Reuters](https://www.reuters.com/legal/government/us-justice-department-removes-lawyer-who-told-judge-immigration-case-this-job-2026-02-04/); [MPR News](https://www.mprnews.org/story/2026/02/03/ice-attorney-to-judge-this-job-sucks)
+- `2026-02-03-06`: [NBC News](https://www.nbcnews.com/politics/congress/republicans-push-clintons-testify-epstein-democrats-warn-haul-trump-rcna257275)
+- `2026-02-03-07`: [Reuters](https://www.reuters.com/world/africa/us-military-says-some-forces-have-been-dispatched-nigeria-2026-02-03/); [Reuters](https://www.reuters.com/world/africa/us-send-200-troops-nigeria-train-african-nations-military-2026-02-10/)
+- `2026-02-03-08`: [Bloomberg Law](https://news.bloomberglaw.com/us-law-week/trump-judicial-appointee-appears-in-epstein-files-advising-uncle)
+- `2026-02-02-02`: [The Guardian](https://www.theguardian.com/us-news/2026/feb/02/trevor-noah-trump-grammys); [AP](https://apnews.com/article/2026-grammys-ice-protest-c792af6ccb8a4eda06d4dd5353fb51c1)
+- `2026-02-02-03`: [The New York Times](https://www.nytimes.com/2026/02/01/us/nude-photos-epstein-files.html); [AP](https://apnews.com/article/justice-department-epstein-files-trump-036f169b672bcbe0a9b5516e109b6af0)
+- `2026-02-02-04`: [The Wall Street Journal](https://www.wsj.com/politics/national-security/classified-whistleblower-complaint-about-tulsi-gabbard-stalls-within-her-agency-027f5331)
+- `2026-02-02-06`: [New York Post](https://nypost.com/2026/02/01/us-news/trump-threatens-to-sue-michael-wolff-epstein-estate-as-he-insists-fresh-document-dump-absolves-him/)
+- `2026-02-02-07`: [NPR](https://www.npr.org/2026/02/03/nx-s1-5698095/trump-says-he-wants-republicans-to-nationalize-elections); [Reuters](https://www.reuters.com/world/us/trump-says-republicans-should-nationalize-voting-least-15-places-2026-02-02/)
+- `2026-02-01-01`: [The Hill](https://thehill.com/homenews/administration/5717492-trump-epstein-documents-release/); [CNN](https://www.cnn.com/2026/01/31/politics/new-documents-trump-epstein)
+- `2026-02-01-02`: [AP](https://apnews.com/article/texas-state-senate-democrat-taylor-rehmet-c8cb6685c49696b8a607a8f93111ae2e); [The Texas Tribune](https://www.texastribune.org/2026/01/30/texas-senate-district-9-runoff-rehmet-wambsganss-special-election/)
+- `2026-02-01-03`: [The Guardian](https://theguardian.com/technology/2026/jan/30/elon-musk-epstein-files-island-visits); [Time](https://time.com/7362868/elon-musk-epstein-emails/)
+- `2026-02-01-04`: [The Wall Street Journal](https://www.wsj.com/politics/policy/spy-sheikh-secret-stake-trump-crypto-tahnoon-ea4d97e8); [CNN](https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae)
+- `2026-02-01-05`: [Reuters](https://www.reuters.com/world/us/texas-democrats-win-wake-up-call-republicans-ahead-2026-elections-2026-02-01/); [Fort Worth Star-Telegram](https://www.star-telegram.com/news/politics-government/state-politics/article314538482.html)
+- `2026-02-01-06`: [The Oregonian](https://www.oregonlive.com/portland/2026/02/tear-gas-at-portland-ice-protest-chokes-children-seniors-in-crowd.html); [KGW](https://www.kgw.com/article/news/politics/national-politics/witness-captures-girl-baby-treated-tear-gas-portland-ice-demonstration/283-c617cb1b-3bf9-47c8-bdb2-90b567b1d501)
+- `2026-02-01-07`: [AP](https://apnews.com/article/trump-kennedy-center-closing-renovations-c6dba4a46e71b0d0e48d46501195366c); [Reuters](https://www.reuters.com/world/us/kennedy-center-cease-entertainment-operations-two-years-trump-says-2026-02-01/)
+- `2026-02-01-08`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/measles-cases-prompt-quarantine-other-steps-ice-facility-texas-report-says-2026-02-02/); [The Texas Tribune](https://www.texastribune.org/2026/02/02/measles-dilley-immigrant-detention-facility-liam-ramos-texas/)
+- `2026-02-01-09`: [NPR](https://www.npr.org/2026/01/30/nx-s1-5693904/epstein-files-doj-trump)
+- `2026-01-31-01`: [The Washington Post](https://www.washingtonpost.com/politics/2026/01/31/trump-arch-memorial-circle/); [The Washington Post](https://www.washingtonpost.com/politics/2026/11/20/trump-arch-virginia-judge-brinkema/9d2e1a90-e515-11f1-a99e-b3e3805c6b8b_story.html)
+- `2026-01-31-02`: [NPR](https://www.npr.org/2026/01/31/nx-s1-5694716/partial-government-shutdown); [Reuters](https://www.reuters.com/legal/government/odds-us-government-shutdown-rise-after-funding-deal-stalls-senate-2026-01-30/)
+- `2026-01-31-03`: [Los Angeles Times](https://www.latimes.com/politics/story/2026-01-31/new-message-from-top-democrats-u-s-justice-department-cant-be-trusted); [House Oversight Democrats](https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-demands-investigation-after-arrests-of-independent-journalists-don-lemon-and-georgia-fort)
+- `2026-01-31-05`: [CNBC](https://www.cnbc.com/2026/01/30/fed-warsh-tillis-trump-powell-doj.html); [Reuters](https://www.reuters.com/world/us/trumps-pick-lead-fed-faces-early-hurdle-republican-senator-2026-01-30/)
+- `2026-01-31-06`: [Politico](https://www.politico.com/news/2026/01/27/rnc-bovino-ice-talking-points-memo-00751117)
+- `2026-01-31-07`: [CBS News](https://www.cbsnews.com/news/gregory-bovino-minnesota-language-offensive-to-jews-sources/); [AP](https://apnews.com/article/homeland-security-immigration-enforcement-bovino-investigation-2a88d58b353c98fe893727c19158e601)
+- `2026-01-31-08`: [AP](https://apnews.com/article/immigration-enforcement-minnesota-judge-48052b87af15d2884c47ce00aff8c4a3); [Reuters](https://www.reuters.com/world/us/us-judge-declines-halt-trumps-minnesota-immigration-agent-surge-2026-01-31/)
+- `2026-01-31-09`: [U.S. Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-november-2025); [CNBC](https://www.cnbc.com/2026/01/29/trade-balance-soared-94percent-in-november-and-was-higher-than-a-year-ago-despite-tariff-efforts.html)
+- `2026-01-31-10`: [Court filing (S.D.N.Y.)](https://storage.courtlistener.com/recap/gov.uscourts.nysd.459083.1.2.pdf)
+- `2026-01-31-11`: [AP](https://apnews.com/article/immigration-minnesota-boy-detained-a1ef2144c03a0136ef123f5a3685ee44); [CNN](https://www.cnn.com/2026/01/31/us/liam-ramos-judge-release-ice-detention)
+- `2026-01-31-12`: [AP](https://apnews.com/article/immigration-enforcement-minneapolis-hospital-ice-beating-assault-eb305587f58dfc8b97d844d0073411c2); [MPR News](https://www.mprnews.org/story/2026/01/31/ice-says-man-shattered-skull-at-minnesota-hospital-sparking-tensions-over-treatment)
+- `2026-01-31-13`: [NPR](https://www.npr.org/2026/02/01/nx-s1-5695217/minnesota-woman-says-local-police-freed-her-from-immigration-agents-custody); [MPR News](https://www.mprnews.org/story/2026/01/30/st-peter-police-chief-intervenes-prevents-federal-agents-from-arresting-resident)
+- `2026-01-30-01`: [AP](https://apnews.com/article/don-lemon-arrest-minnesota-church-service-d3091fe3d1e37100a7c46573667eb85c); [Los Angeles Times](https://www.latimes.com/california/story/2026-01-30/don-lemon-arrest-los-angeles)
+- `2026-01-30-02`: [MS NOW](https://www.ms.now/news/don-lemon-arrested-over-minnesota-church-protest-attorney-says)
+- `2026-01-30-03`: [CNN](https://www.cnn.com/2026/01/31/politics/new-documents-trump-epstein)
+- `2026-01-30-04`: [ABC News](https://abcnews.com/US/latest-release-epstein-files-includes-survivors-names-despite/story?id=129713987); [AP](https://apnews.com/article/justice-department-epstein-files-trump-036f169b672bcbe0a9b5516e109b6af0); [Courthouse News Service](https://www.courthousenews.com/epstein-victims-privacy-claim-over-file-release-survives-governments-bid-to-dismiss/)
+- `2026-01-30-05`: [Reuters](https://www.reuters.com/world/us/trumps-justice-department-releases-new-cache-jeffrey-epstein-files-2026-01-30/); [The New York Times](https://www.nytimes.com/2026/01/30/us/howard-lutnick-epstein-island.html)
+- `2026-01-30-06`: [Los Angeles Times](https://www.latimes.com/politics/story/2025-12-23/claims-about-trump-in-epstein-files-untrue-justice-dept-says)
+- `2026-01-30-07`: [The Verge](https://www.theverge.com/tech/871224/it-turns-out-elon-musk-didnt-exactly-refuse-the-invite-to-jeffrey-epsteins-island); [The Guardian](https://theguardian.com/technology/2026/jan/30/elon-musk-epstein-files-island-visits)
+- `2026-01-30-08`: [U.S. Department of War](https://www.war.gov/News/News-Stories/Article/Article/4393256/hegseth-touts-deterrent-effect-of-venezuela-raid-during-first-2026-cabinet-meet/)
+- `2026-01-29-01`: [The Hill](https://thehill.com/homenews/state-watch/5714730-donald-trump-alex-pretti-video-minnesota-immigration-enforcement/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-january-29-2026)
+- `2026-01-29-02`: [AP](https://apnews.com/article/ice-maine-immigration-arrests-collins-ff774636a6e9825fb957e70a10c9ab01); [Sen. Susan Collins](https://www.collins.senate.gov/newsroom/senator-collins-announces-ice-ceases-enhanced-operations-in-maine)
+- `2026-01-29-03`: [Reuters](https://www.reuters.com/world/us/fbi-executing-search-warrant-election-office-georgia-related-2020-vote-fox-news-2026-01-28/); [The Washington Post](https://www.washingtonpost.com/national-security/2026/01/28/fbi-fulton-2020-election-fraud/)
+- `2026-01-29-04`: [NPR](https://www.npr.org/2026/01/29/nx-s1-5693019/border-czar-plans-to-draw-down-ice-and-cbp-minnesota); [AP](https://apnews.com/article/homan-minneapolis-immigration-enforcement-0d559bf53b630d7cc525fd3219f430ba)
+- `2026-01-29-05`: [CNN](https://www.cnn.com/2026/01/28/europe/us-embassy-copenhagen-removes-flags-danish-soldiers-intl); [The Washington Post](https://www.washingtonpost.com/world/2026/01/28/us-embassy-danish-flags-afghanistan-war/)
+- `2026-01-29-06`: [NBC News](https://www.nbcnews.com/politics/trump-administration/canadian-separatists-alberta-meetings-trump-officials-rcna258230); [Axios](https://www.axios.com/2026/01/29/canada-separatists-alberta-trump-what-to-know)
+- `2026-01-29-07`: [La Opinión](https://laopinion.com/2026/01/29/ice-detiene-en-minnepolis-a-trabajador-de-mcdonalds-su-hijo-denuncia-que-agentes-se-burlaron-por-su-medicamento-para-el-corazon/)
+- `2026-01-29-08`: [CNN](https://www.cnn.com/2026/01/29/business/trump-sues-irs-for-usd10-billion); [Court filing](https://www.courthousenews.com/wp-content/uploads/2026/01/trump-v-irs.pdf)
+- `2026-01-29-09`: [CNN](https://www.cnn.com/2026/01/29/politics/fbi-fulton-county-gabbard-election-trump-analysis)
+- `2026-01-28-01`: [Reuters](https://www.reuters.com/legal/litigation/amazon-cuts-16000-jobs-globally-broader-restructuring-2026-01-28/); [Amazon](https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026)
+- `2026-01-28-02`: [USA Today](https://www.usatoday.com/story/news/politics/2026/01/28/trump-congresswoman-ilhan-omar-syringe-attack-minnesota/88393253007/); [AP](https://apnews.com/article/ihan-omar-vinegar-attack-minneapolis-385a30eaf6acc40d6ba5c6c45c09304d)
+- `2026-01-28-03`: [WIRED](https://www.wired.com/story/cbp-ice-dhs-mobile-fortify-face-recognition-verify-identity/); [NBC News](https://www.nbcnews.com/tech/security/ice-agent-facial-recognition-video-protest-movile-fortify-photo-rcna257331)
+- `2026-01-28-04`: [The New York Times](https://www.nytimes.com/2026/01/28/world/africa/melania-trump-documentary-south-africa-cancel.html); [BBC](https://www.bbc.com/news/articles/c89q287qxelo)
+- `2026-01-28-05`: [Politico](https://www.politico.com/news/2026/01/28/trump-officials-trade-blame-as-political-pressure-mounts-over-minneapolis-00754139); [CNN](https://www.cnn.com/2026/01/25/politics/trump-officials-shifting-rhetoric-alex-pretti)
+- `2026-01-28-07`: [Politico Europe](https://www.politico.eu/article/donald-trump-florida-robert-fico-eu-summit-nato/); [France 24](https://www.france24.com/en/live-news/20260128-white-house-slovakia-deny-report-on-trump-s-mental-state)
+- `2026-01-28-08`: [The Hill](https://thehill.com/homenews/senate/5708507-rand-paul-minneapolis-shooting-agents-leave/); [Lexington Herald-Leader](https://www.kentucky.com/news/politics-government/article314470213.html)
+- `2026-01-28-10`: [CNN](https://www.cnn.com/2026/01/28/politics/trump-threats-iran-nuclear-program-military-strike); [Reuters](https://www.reuters.com/world/middle-east/trump-weighs-iran-strikes-inspire-renewed-protests-sources-say-2026-01-29/)
+- `2026-01-28-11`: [CNN](https://www.cnn.com/2026/01/28/us/liam-ramos-joaquin-castro-visit); [MPR News](https://www.mprnews.org/story/2026/01/28/ice-detaining-moving-minnesota-children-to-texas-faster-than-courts-can-respond)
+- `2026-01-27-01`: [The New York Times](https://www.nytimes.com/2026/01/27/us/politics/pretti-shooting-minneapolis-dhs-report.html); [Reuters](https://www.reuters.com/legal/government/us-review-alex-pretti-killing-does-not-mention-him-brandishing-firearm-2026-01-28/)
+- `2026-01-27-02`: [CNN](https://www.cnn.com/2026/01/29/us/maher-tarabishi-ice-detained-wael); [Fort Worth Star-Telegram](https://www.star-telegram.com/news/local/article314439549.html)
+- `2026-01-27-03`: [CNN](https://www.cnn.com/2026/01/27/politics/todd-lyons-ice-court-minnesota-judge); [MPR News](https://www.mprnews.org/story/2026/01/27/judge-orders-ice-director-to-appear-federal-court-minneapolis)
+- `2026-01-27-04`: [NBC News](https://www.nbcnews.com/sports/olympics/italy-winter-olympics-security-plan-ice-advisory-role-rcna256450); [Reuters](https://www.reuters.com/sports/us-ice-agents-support-security-winter-olympics-italy-source-confirms-2026-01-27/)
+- `2026-01-27-05`: [AP](https://apnews.com/article/doomsday-clock-midnight-nuclear-climate-humanity-da3566c5d3b972952b6cf03b13fb7e7f); [Bulletin of the Atomic Scientists](https://thebulletin.org/doomsday-clock/2026-statement/)
+- `2026-01-27-07`: [PBS News](https://www.pbs.org/newshour/politics/watch-you-cant-have-guns-you-cant-walk-in-with-guns-trump-says-of-alex-pretti-killing); [CNN](https://www.cnn.com/2026/01/27/politics/gun-alex-pretti-ice-nra)
+- `2026-01-27-08`: [AP](https://apnews.com/article/arizona-border-patrol-shooting-arivaca-5d097088d4851c86a2dcd3ba58250f2d); [Reuters](https://www.reuters.com/world/us/person-critical-after-border-patrol-shooting-arizona-nbc-news-reports-2026-01-27/)
+- `2026-01-27-09`: [Axios](https://www.axios.com/2026/01/27/trump-stephen-miller-massacre-minnesota-shooting)
+- `2026-01-27-10`: [AP](https://apnews.com/article/immigration-boy-detained-d8c54f4629bbaec08c97ffd870791e93); [CBS News](https://www.cbsnews.com/news/liam-ramos-5-year-old-minnesota-judge-deportation/)
+- `2026-01-27-11`: [The Marshall Project](https://www.themarshallproject.org/2026/01/29/ice-kids-in-detention-numbers); [The Washington Post](https://www.washingtonpost.com/immigration/2026/02/01/trump-immigration-children-families-detention/)
+- `2026-01-27-12`: [NBC News](https://www.nbcnews.com/politics/congress/thom-tillis-lisa-murkowski-call-kristi-noem-resign-dhs-secretary-rcna256233); [Axios](https://www.axios.com/2026/01/28/republicans-kristi-noem-resignation)
+- `2026-01-27-13`: [NPR](https://www.npr.org/2026/01/27/g-s1-107625/ilhan-omar-sprayed-town-hall)
+- `2026-01-27-14`: [Reuters](https://www.reuters.com/world/americas/ecuador-says-ice-agent-tried-enter-consulate-minneapolis-2026-01-28/); [The Guardian](https://www.theguardian.com/us-news/2026/jan/28/ice-ecuador-consulate-minneapolis)
+- `2026-01-27-15`: [Reuters](https://www.reuters.com/business/ups-cut-up-30000-operational-jobs-2026-cfo-says-2026-01-27/); [AP](https://apnews.com/article/ups-amazon-workforce-job-cuts-57b40623628ebe741a9bfb16161fff30)
+- `2026-01-26-01`: [CNN](https://www.cnn.com/2026/01/26/politics/gregory-bovino-minnneapolis-exit-ice); [Reuters](https://www.reuters.com/world/us/trump-send-border-czar-homan-minnesota-2026-01-26/)
+- `2026-01-26-02`: [AP](https://apnews.com/article/minnesota-gop-gubernatorial-candidate-pretti-drops-out-25d959e743b676934219e4effabaf3cc); [Reuters](https://www.reuters.com/legal/government/republican-quits-minnesota-governor-race-criticizing-ice-surge-2026-01-26/)
+
+### Rewrites (before / after)
+- `2026-11-27-01`
+  - Before: The National Capital Planning Commission, which President Trump will lose control of after Democrats take Congress in January, is convening a late meeting that could give final approval to some of his D.C. projects.
+  - After: The National Capital Planning Commission, which Trump will no longer control once Democrats take Congress in January, is holding a late meeting that could give final approval to some of his D.C. projects.
+- `2026-11-26-04`
+  - Before: After the Bureau of Economic Analysis revised third-quarter GDP growth up to a 4.3% annualized pace, President Trump alleged without evidence that pre-election figures were deliberately understated and called for an investigation.
+  - After: After the Bureau of Economic Analysis revised third-quarter GDP growth up to a 4.3% annualized pace, Trump alleged without evidence that pre-election figures were deliberately understated and called for an investigation.
+- `2026-11-26-05`
+  - Before: A federal judge blocked an early FCC review of ABC’s local broadcast licenses, concluding the effort likely violated the network’s First Amendment rights.
+  - After: A federal judge blocked an early FCC review of ABC's local broadcast licenses, concluding the effort likely violated the network's First Amendment rights.
+- `2026-11-25-04`
+  - Before: The administration is facing the first of what could be hundreds of lawsuits over immigration officers’ conduct during ICE operations, starting with a Federal Tort Claims Act case on behalf of U.S. citizen Dayanne Figueroa. This could cost taxpayers millions.
+  - After: The administration faces the first of what could be hundreds of lawsuits over immigration officers' conduct during ICE operations, starting with a Federal Tort Claims Act case on behalf of U.S. citizen Dayanne Figueroa.
+- `2026-11-14-04`
+  - Before: Trump said he wants to “take care of the Cuba problem” before he leaves office.
+  - After: Trump said "I want to get Cuba done before I leave," and said he would "certainly consider" a short military campaign.
+- `2026-11-11-03`
+  - Before: A Reuters exclusive reports that Vitol trader John Addison, an early financial backer of JD Vance, helped the firm secure lucrative licenses to market Venezuelan oil shortly after the January 2026 U.S. operation that removed Nicolás Maduro. There appeared to be a meeting between them when Air Force Two and Addison’s plane were on the same tarmac in Montana.
+  - After: A Reuters exclusive reports that Vitol trader John Addison, an early financial backer of JD Vance, helped the firm secure lucrative licenses to market Venezuelan oil shortly after the January 2026 U.S. operation that removed Nicolás Maduro. Flight records placed Addison's plane and Air Force Two at the same Montana airport a week before the operation.
+- `2026-11-08-01`
+  - Before: USA Today reports that ICE called him in for an interview, and then arrested him.
+  - After: USA Today reports that an 8-year-old Haitian boy in San Diego was taken into federal custody after his family brought him to a required ICE check-in.
+- `2026-10-29-01`
+  - Before: Obama posted AI slop of Trump putting cheesecake in Obama’s face.
+  - After: The Trump War Room account posted an AI-generated image of Trump shoving cheesecake into Barack Obama's face, continuing the White House's response to Obama's Cheesecake Factory joke.
+- `2026-10-29-05`
+  - Before: Senator Chris Murphy stated that Trump’s pre-war plans are “insane” and would degrade the U.S.
+  - After: Sen. Chris Murphy, after being briefed on plans for renewed strikes on Iran after the midterms, called the plan "insane" and said it would lead to "devastating escalation."
+- `2026-10-27-05`
+  - Before: Donald Trump is still comparing grown mens asses.
+  - After: At several rallies, Trump kept commenting on Sen. Jon Husted's body, including his backside.
+- `2026-09-16-04`
+  - Before: J.D. Vance just said to give Americans “more of a chance”.
+  - After: JD Vance said Americans should be given "more of a chance."
+- `2026-07-27-01`
+  - Before: MSNOW is reporting that Republican leadership should distance themselves from Trump because he’s not too popular.
+  - After: MS NOW reports that Trump's political operation is letting vulnerable Republicans distance themselves from his unpopular positions before the midterms.
+- `2026-06-24-09`
+  - Before: A large group of people were seen leaving early at his Great America State Fair.
+  - After: Footage showed many people leaving early during Trump's speech at the Great American State Fair. Trump said no one left.
+- `2026-05-07-03`
+  - Before: Iran and USA exchange fire, both claim the other side fired first
+  - After: The U.S. and Iran exchanged fire in the Strait of Hormuz, and each side said the other fired first.
+- `2026-05-07-04`
+  - Before: The Financial Times is reporting that the current “rebound” of the stock market is driven mainly by the smallest number of stocks on record.
+  - After: The Financial Times reports that the stock market's rebound is being driven by the smallest number of stocks on record.
+- `2026-04-13-02`
+  - Before: The Trump Administration is holding up NOAA grant funding. Many of these organizations collect data on things like weather data critical for research and making decisions.
+  - After: The Trump administration is holding up NOAA grant funding for organizations that collect data, including weather data used in research and decision-making.
+- `2026-03-23-03`
+  - Before: ICE agents are running from photographers
+  - After: Video showed unmasked ICE agents at JFK Airport moving away from photographers to avoid being photographed.
+- `2026-02-09-01`
+  - Before: Trump unleashes a tweet regarding the “Gordie Howe Bridge” which will connect Ontario, Canada and Michigan. He incorrectly said that we’ve given them a lot, despite the fact this bridge has been fully paid for by the Canadian government.
+  - After: Trump threatened to block the opening of the Gordie Howe International Bridge between Ontario and Michigan, claiming the U.S. had given Canada a lot. Canada paid the full cost of building the bridge.
+- `2026-02-09-02`
+  - Before: Representative Jamie Raskin was able to view unredacted documents of the Epstein files in a SCIF. This proves that Epstein never was banned from Mar-a-Lago, and that the DOJ is redacting files to protect Trump.
+  - After: After viewing unredacted Epstein files, Rep. Jamie Raskin said a redacted 2009 email appears to contradict Trump's claim that he barred Epstein from Mar-a-Lago, and that the DOJ improperly shielded names.
+- `2026-02-09-03`
+  - Before: There is video of the Bad Bunny half time show playing at Mar a Lago rather than the TPUSA half time show.
+  - After: A video appeared to show Bad Bunny's halftime show playing on screens at Trump's Mar-a-Lago Super Bowl party.
+- `2026-02-09-04`
+  - Before: Ghislaine Maxwell went to testify at the House Oversight Committee, she plead the 5th, so it ended quickly.
+  - After: Ghislaine Maxwell invoked the Fifth Amendment and refused to answer questions at her House Oversight Committee deposition.
+- `2026-02-09-05`
+  - Before: Ghislaine Maxwell said that she will testify publicly and testify if Trump lets her out of prison.
+  - After: Maxwell's lawyer said she would testify "fully and honestly" if Trump grants her clemency.
+- `2026-02-09-06`
+  - Before: According to Politico, the “Melania” movie went into flop territory in its second week, down 67%
+  - After: The "Melania" documentary's box office fell 67% in its second weekend.
+- `2026-02-09-07`
+  - Before: Congressman’s Ro Khanna and Thomas Massie both said that there are 6 co-conspirators who were not victims were redacted. Only victims were allowed to be redacted.
+  - After: Reps. Ro Khanna and Thomas Massie said the names of at least six men who were not victims had been redacted in the Epstein files, although only victims' names were supposed to be protected.
+- `2026-02-09-08`
+  - Before: Rep. Thomas Massie said that a redacted person who says he loved a “torture vide” was a Sultan, possibly a Sultan from the UAE.
+  - After: Lawmakers identified Sultan Ahmed bin Sulayem, head of Dubai ports company DP World, as the redacted recipient of a 2009 Epstein email referring to a "torture video."
+- `2026-02-09-09`
+  - Before: The DOJ admits that it was wrong in files, and has unredacted many files under pressure.
+  - After: Under pressure from lawmakers, the DOJ unredacted more names in the Epstein files.
+- `2026-02-08-02`
+  - Before: Bad Bunny’s Super Bowl halftime show broke records, and Kid Rock flopped.
+  - After: Bad Bunny's Super Bowl halftime show drew about 128 million viewers, while Turning Point USA's rival show with Kid Rock drew roughly 6 million online.
+- `2026-02-08-04`
+  - Before: Trump called USA skier Hunter Hess a “real loser”.
+  - After: Trump called U.S. Olympic skier Hunter Hess "a real loser" after Hess said he had mixed emotions about representing the country.
+- `2026-02-08-05`
+  - Before: According to Annie Farmer, an Epstein survivor, abuse occurred at Epstein’s ranch in New Mexico. However, federal prosecutors in 2019 never searched the property. This was Trumps Justice Department.
+  - After: Epstein survivor Annie Farmer has said she was abused at Epstein's New Mexico ranch. Federal prosecutors in 2019, during Trump's first term, did not search the property.
+- `2026-02-08-06`
+  - Before: New emails in the Epstein show that Epstein was discussing with author MIchael Wolff that Trump might have dementia.
+  - After: A 2017 email in the Epstein files shows Epstein telling author Michael Wolff that some people at a dinner with Trump "were concerned about dementia."
+- `2026-02-08-07`
+  - Before: Trump slammed Bad Bunny’s half-time show despite it having rave reviews. My guess is he didn’t watch it.
+  - After: Trump called Bad Bunny's Super Bowl halftime show "absolutely terrible" and "one of the worst, EVER," despite positive reviews.
+- `2026-02-08-08`
+  - Before: The Guardian reports that the rest of the world heard Vice President Vance being booed at the Winter Olympics, except for people in the United States, effectively being censored.
+  - After: The Guardian reports that viewers outside the U.S. heard Vice President JD Vance being booed at the Winter Olympics opening ceremony, but NBC's U.S. broadcast did not air it.
+- `2026-02-07-01`
+  - Before: Aaron Parnas reports that survivors have told them that they are being assured that they will be asking the “tough questions” with regards to Pam Bondi and the Epstein files. But then they were later told by a source in the Republican establishment that they will not be tough on Bondi with regards to the Epstein files.
+  - After: Commentator Aaron Parnas reports that Epstein survivors were told lawmakers would ask Attorney General Pam Bondi "tough questions" about the Epstein files, but a Republican source later told them that would not happen.
+- `2026-02-07-02`
+  - Before: In Italy, at the winter olympics, even olympic athletes are speaking out against Trump.
+  - After: At the Winter Olympics in Italy, several athletes spoke out against Trump administration policies, including ICE enforcement.
+- `2026-02-07-03`
+  - Before: Guardian is reporting that last spring, the National Security Agency detected a phone call with someone close to Trump. They took it to DNI Tulsi Gabbard, and Gabbard did not publish the intelligence report. This is the jist of the existing whistle blowers report.
+  - After: The Guardian reports that a whistleblower complaint against DNI Tulsi Gabbard centers on an NSA intercept of a call between foreign nationals discussing a person close to Trump, and alleges Gabbard restricted the intelligence report.
+- `2026-02-07-04`
+  - Before: Republicans are now worried about losing the Senate.
+  - After: Republicans are increasingly worried about losing their Senate majority in the midterms.
+- `2026-02-07-05`
+  - Before: New York Times has reported that prosecutors began to investigate the murder of Renee Good, including getting a warrant to investigate ballistics and blood spatter, but Kash Patel stopped it because it would contradicted Trumps claims.
+  - After: The New York Times reports that federal prosecutors and FBI agents began a civil rights investigation into the killing of Renee Good, including a warrant to examine her vehicle, but senior officials, including Kash Patel, ordered them to stop, reportedly out of concern it would contradict Trump's account.
+- `2026-02-07-06`
+  - Before: DOJ once again deleted another part of the Epstein file. This was caught by the Miami Herald.
+  - After: The Miami Herald reported that an 86-page DOJ memo on potential Epstein co-conspirators was removed from the department's Epstein files website after reporters asked about it.
+- `2026-02-06-01`
+  - Before: Medger Evers, who was a civil rights pioneer that was killed by a neo-nazi, has a memorial. The memorial states that he was killed by a racist neo-nazi. The Trump Administration is keeping out the detail that he was killed by a racist. This apparently violates the Trump Administration DEI policy.
+  - After: Mississippi Today reports that the Trump administration prepared revised brochures for the Medgar Evers national monument that stop calling his killer, a Klansman, a "racist."
+- `2026-02-06-02`
+  - Before: Trump tweets out a disgusting video on Truth Social that portray former President and First Lady Michelle Obama as primates.
+  - After: Trump posted a video on Truth Social that depicted Barack and Michelle Obama as apes.
+- `2026-02-06-03`
+  - Before: Michelle Obama’s documentary has surged 13,000% over the last few days
+  - After: Viewing of Michelle Obama's Netflix documentary "Becoming" surged about 13,000% during the opening weekend of the "Melania" film.
+- `2026-02-06-04`
+  - Before: Whitehouse (notably Karoline Leavitt) tell people to “stop with the fake outrage and talk about things that matter.”
+  - After: Press Secretary Karoline Leavitt responded to criticism of the video by telling reporters to "stop the fake outrage."
+- `2026-02-06-05`
+  - Before: Trump deletes racist post, blames Whitehouse staffer.
+  - After: The video was deleted from Trump's account, and the White House said a staffer had posted it in error.
+- `2026-02-06-06`
+  - Before: Vice President J.D. Vance and wife were booed that the opening ceremonies of the winter olympics.
+  - After: Vice President JD Vance was booed at the Winter Olympics opening ceremony.
+- `2026-02-06-07`
+  - Before: Clinton is demanding to testify opening with regards to the Epstein files.
+  - After: Bill and Hillary Clinton called for their Epstein testimony before the House Oversight Committee to be held publicly.
+- `2026-02-06-08`
+  - Before: Trump admitted he saw the racist tweet, and didn’t think it was wrong. Calls himself the “least racist president ever.”
+  - After: Trump refused to apologize for the video, said he had not seen the end of it, and called himself "the least racist president."
+- `2026-02-06-09`
+  - Before: Trump’s former Chief of Staff Mick Mulvaney thinks that it likely cost Republicans the mid-terms.
+  - After: Former Trump chief of staff Mick Mulvaney said the video would likely cost Republicans the midterms.
+- `2026-02-06-10`
+  - Before: According to Business Insider U.S. military members on U.S. bases say they were pressured to see “Melania”.
+  - After: Business Insider reports that service members at several bases said they were pressured to attend screenings of "Melania."
+- `2026-02-05-01`
+  - Before: Trump threw Tulsi Gabbard under the bus. He said that he didn’t know why she was at Fulton County during the raid. Gabbard claims that the President asked her to be there.
+  - After: Trump said he did not know why DNI Tulsi Gabbard was at the FBI search of the Fulton County election office, then said Attorney General Pam Bondi wanted her there. Gabbard had said Trump requested her presence.
+- `2026-02-05-02`
+  - Before: Secretary Bessent confirmed that if Trump wins a $10b settlement, the money will come from the taxpayers.
+  - After: Treasury Secretary Scott Bessent indicated that any payout to Trump from his $10 billion lawsuit against the IRS would come from taxpayer funds.
+- `2026-02-05-03`
+  - Before: Trump Administration is moving to make it easy to fire thousands of federal workers. He wants to reclassify certain civil service roles if they “intentionally subvert presidential directives.”
+  - After: The administration finalized a rule making it easier to fire thousands of career federal workers in policy-related roles, including for "intentionally subverting presidential directives."
+- `2026-02-05-04`
+  - Before: New Epstein documents show that a possible interaction between Donald Trump, Jr., and Epstein.
+  - After: New Epstein documents show Epstein sought a 2019 meeting with Donald Trump Jr. through a mutual acquaintance.
+- `2026-02-05-05`
+  - Before: Punchbowl News is reporting that he wants his name on Penn Staton in New York, and Washington/Dulles Aiport. He is quite literally holding that money hostage for a very important infrastructure project.
+  - After: Punchbowl News reports that Trump offered to release frozen funding for the Gateway rail tunnel if Penn Station and Dulles Airport were renamed after him.
+- `2026-02-05-06`
+  - Before: Trump leaked a potential secret weapon called “The Discombobulator” which renders things useless. But there is a possibility that it was a amalgamation of different weapons that did nothing of what he said.
+  - After: Trump claimed the U.S. used a secret weapon he called "the Discombobulator" in the raid to capture Maduro. Experts say no weapon by that name is known, and he may have been describing several existing tools.
+- `2026-02-04-01`
+  - Before: Ed Martin, the pardon attorney, who is a nutcase, and also serves on the “weaponization committee at the Justice Department has been demoted from his position at the weaponization committee, signaling trouble at Justice.
+  - After: Ed Martin was removed as head of the Justice Department's "Weaponization Working Group" but remained pardon attorney.
+- `2026-02-04-02`
+  - Before: Guy that is currently is in the Epstein list, Steve Bannon, is saying that he is going to have ICE surround people at polls.
+  - After: Steve Bannon, who appears in the Epstein files, called for ICE agents to "surround the polls" during the midterms.
+- `2026-02-04-03`
+  - Before: According to the International Business Times, ICE agents are now complaining they aren’t getting their bonuses, insurance, etc.
+  - After: New ICE hires have reportedly complained that promised signing bonuses, pay and insurance have been delayed.
+- `2026-02-04-04`
+  - Before: Treasury Secretary caught lying to Congress about something that he never mentioned about tariffs being inflation, when in fact he did mention that tariffs inflationary.
+  - After: Treasury Secretary Scott Bessent told Congress he was wrong when he wrote in 2024 that tariffs are inflationary.
+- `2026-02-04-06`
+  - Before: Trump and Gabbard are now leading efforts to lead inquiries into Puerto Rican voting machines.
+  - After: Reuters reports that DNI Tulsi Gabbard's office obtained and examined voting machines in Puerto Rico.
+- `2026-02-04-07`
+  - Before: Trump is now claiming that he’s already won the $10 billion from the Treasury Department saying “I guess I’ve already won.”
+  - After: Trump said his $10 billion lawsuit against the IRS was essentially already won.
+- `2026-02-04-08`
+  - Before: Tom Hohman announces they feds will withdraw 700 ICE agents from Minneapolist.
+  - After: Border czar Tom Homan announced that 700 federal immigration officers would leave Minnesota.
+- `2026-02-03-01`
+  - Before: French prosecutors have raided the offices of Twitter in France with regards to an investigation regarding CSAM.
+  - After: Paris prosecutors searched X's French offices in an investigation that includes alleged child sexual abuse images and deepfakes, and summoned Elon Musk.
+- `2026-02-03-02`
+  - Before: Bipartisan anger grows as Todd Blanche says that its “not illegal to party with Jeffrey Epstein.”
+  - After: Deputy Attorney General Todd Blanche drew criticism from both parties for saying "it is not a crime to party with Jeffrey Epstein."
+- `2026-02-03-03`
+  - Before: Dems are preparing for a worse case scenario in case Trump tries interfere with the 2026 election. The fact that we are even worried about this in the United States is concerning.
+  - After: Democratic election officials are preparing for worst-case scenarios in case Trump tries to interfere in the 2026 elections.
+- `2026-02-03-04`
+  - Before: Trump is allowing Tulsi Gabbard, the Director of NATIONAL INTELLIGENCE to run an investigation into election, which is not even the job of the Director of National Intelligence.
+  - After: DNI Tulsi Gabbard has taken a role in election-related investigations, which critics say falls outside the intelligence chief's mission.
+- `2026-02-03-05`
+  - Before: A Justice Department lawyer just requested that she throw him in a jail so that she can get at least 24 hours of sleep. She said that that’s how insane the Department of Justice is.
+  - After: A government attorney handling ICE cases in Minnesota told a judge she wished he would hold her in contempt so she could get 24 hours of sleep, amid DHS's repeated failures to comply with court orders. She was removed from the assignment.
+- `2026-02-03-06`
+  - Before: Democrats say they are going to force Trumps children to testify.
+  - After: Democrats said that if they win the House, they will call Trump and his children to testify about Epstein.
+- `2026-02-03-07`
+  - Before: Reuters is confirming that there are U.S. boots on the ground in Nigeria
+  - After: The U.S. military confirmed it has sent some forces to Nigeria.
+- `2026-02-03-08`
+  - Before: A Trump appointed court appeals judge was just caught in the Epstein.
+  - After: A Trump-appointed federal appeals judge, Rebecca Taibleson, appears in the Epstein files because her uncle forwarded her legal advice to Epstein.
+- `2026-02-02-01`
+  - Before: Convicted felon, and adjudicated rapist Donald John Trump tweeted out that the problem with Democrats is that they’re “soft on crime”. Despite the fact that Trump has pardoned convicted drug kingpins, pedophiles, cop beaters.
+  - After: Trump posted that the biggest problem with Democrats is that they are "soft on crime." Critics pointed to his own pardons, including of people convicted of violent crimes.
+- `2026-02-02-02`
+  - Before: Donald Trump was upset that so many musicians were calling him and ICE out at the Grammy’s.
+  - After: After many artists criticized ICE at the Grammys, Trump called the show "virtually unwatchable" and threatened to sue host Trevor Noah over an Epstein joke.
+- `2026-02-02-03`
+  - Before: DOJ failed to redact nude photographs of girls in the Epstein files, but still redacted Trumps face.
+  - After: The DOJ published dozens of unredacted nude photos, including of identifiable young women, in the Epstein files, while redacting other material such as an image of Trump.
+- `2026-02-02-04`
+  - Before: The Wall Street Journal is reporting that there is a bombshell report against DNI Tulsi Gabbard. It is reported that the complaint is so bad, that it has to be guarded with a lock and key… literally.
+  - After: The Wall Street Journal reports that a highly classified whistleblower complaint about DNI Tulsi Gabbard was kept locked in a safe for months.
+- `2026-02-02-05`
+  - Before: Aaron Parnas has discovered several files that are being deleted from the Epstein website at the DOJ.
+  - After: Commentator Aaron Parnas reported finding several files that had been removed from the DOJ's Epstein files website.
+- `2026-02-02-06`
+  - Before: Trump is threatening to sue author Michael Wolff over being mentioned in the Epstein files.
+  - After: Trump threatened to sue author Michael Wolff, and possibly Epstein's estate, after Wolff appeared in newly released Epstein files.
+- `2026-02-02-07`
+  - Before: In a bombshell statement, Trump told Dan Bongino that the federal government should nationalize elections. The President is now speaking with the FBI about investigations, which the FBI is supposed to be independent.
+  - After: On Dan Bongino's podcast, Trump said Republicans should "take over" and "nationalize" voting in at least 15 places. States, not the federal government, run elections.
+- `2026-02-01-01`
+  - Before: Trump says the release of the Epstein files could exonerate him rather than the obvious of hurting him.
+  - After: Trump said the latest release of Epstein files "absolves" him.
+- `2026-02-01-02`
+  - Before: A Democrat won in a classically red district of Tarrant County in Texas by Taylor Remmet.
+  - After: Democrat Taylor Rehmet won a special election for a Republican-held Texas state Senate seat in Tarrant County.
+- `2026-02-01-03`
+  - Before: Elon Musk is now downplaying the files, however, in 2013, Musk was caught corresponding with Musk to possible visit the island.
+  - After: Elon Musk has downplayed the Epstein files, but released emails show he discussed possible visits to Epstein's island in 2012 and 2013. The emails do not show a visit took place.
+- `2026-02-01-04`
+  - Before: Wall Street Journal is reporting a massive corruption scandal involving the Trump family. When the Trump family opened up a crypto venture, where the royal family purchased 49% of the business. Months later, the United States gave access to UAE to highly sensitive, highly guarded computer chips.
+  - After: The Wall Street Journal reports that associates of UAE royal Sheikh Tahnoon bin Zayed secretly bought a 49% stake in the Trump family's World Liberty Financial. Months later, the U.S. agreed to give the UAE access to advanced AI chips.
+- `2026-02-01-05`
+  - Before: Trump is running away from the fact that his hand picked candidate lost in Texas lost bigly, but the fact that he tweeted about it.
+  - After: Trump distanced himself from the loss of his endorsed candidate in the Texas state Senate race, saying "I'm not on the ballot."
+- `2026-02-01-06`
+  - Before: Video is reported that ICE has tear gassed children in Portland.
+  - After: Federal agents used tear gas on a Portland protest outside an ICE facility where children were present; video shows a young girl being treated.
+- `2026-02-01-07`
+  - Before: Trump says that he will close the Kennedy Center for two years starting on July 4, 2026.
+  - After: Trump said the Kennedy Center will close for about two years for renovations, starting after July 4, 2026.
+- `2026-02-01-08`
+  - Before: There appears to be a measles outbreak at a detention facility in Texas.
+  - After: Two measles cases were confirmed at the Dilley, Texas, family immigration detention center, prompting a quarantine.
+- `2026-02-01-09`
+  - Before: The Department of Justice has redacted Trumps face in the Epstein files despite it being so clear that its Trump. This is a violation of the Epstein Transparency Act because you can’t redact Trump, and Todd Blanche said they didn’t do it either.
+  - After: A photo of Trump in the Epstein files had his face blacked out, although Deputy Attorney General Todd Blanche had said the DOJ was not redacting information about Trump. Critics said this conflicts with the Epstein Files Transparency Act.
+- `2026-01-31-01`
+  - Before: The Washington Post is reporting that Trump's copy of Arc De Triumph that Trump wants to build in D.C. would be a massive 250 feet tall. For context, the White House is 70 feet tall, the Lincoln Memorial is about 100 feet tall. Not only would this look tacky, but it would potentially block the skyline and natural beauty of D.C.
+  - After: The Washington Post reports that the triumphal arch Trump wants to build in Washington would be about 250 feet tall, larger than the Lincoln Memorial.
+- `2026-01-31-02`
+  - Before: A partial government shutdown began at midnight due to Congress’ failure to get a bill in time. The Senate did pass the bill, but the House is not expected to take up the bill until Monday when they return.
+  - After: A partial government shutdown began at midnight. The Senate had passed a funding bill, but the House was not due back until Monday.
+- `2026-01-31-03`
+  - Before: California Congressman Robert Garcia has called out the Justice Department, calling them “corrupt” over their refusal to investigate the murder of Renee Good. He also mentioned the fact that the FBI raided the Fulton County Election Headquarters, and arrested journalists like Don Lemon.
+  - After: Rep. Robert Garcia called the Justice Department corrupt, citing its handling of the Renee Good shooting, the FBI search of the Fulton County election office and the arrest of journalists including Don Lemon.
+- `2026-01-31-04`
+  - Before: Congress Garcia also says that he would like to hold her in contempt.
+  - After: Rep. Robert Garcia also said he would like to hold the official in contempt.
+- `2026-01-31-05`
+  - Before: Republican Senator Thom Thillis has vowed to block Trump’s choice for Fed Chair
+  - After: Republican Sen. Thom Tillis vowed to block Trump's Fed chair nominee, Kevin Warsh, until the DOJ's investigation of Jerome Powell was resolved.
+- `2026-01-31-06`
+  - Before: According to Politico, an RNC sent surrogates a memo pushing Republicans to blame Democrats for "inciting" protesters to confront law enforcement, echo Bovino's now-discredited claims, defend law enforcement, and warn that Dems are threatening to "defund" DHS via funding fights.
+  - After: According to Politico, an RNC memo told surrogates to blame Democrats for "inciting" protesters to confront law enforcement, repeat Greg Bovino's since-discredited claims and warn that Democrats were threatening to "defund" DHS.
+- `2026-01-31-07`
+  - Before: According to sources with knowledge of an internal conversation, former Commander-at-large Greg Bovino made disparaging remarks again Minnesota U.S. Attorney Daniel Rosen. What is being reported that Bovino used the word “chosen people” in a mocking tone, and asked his staff whether or not “orthodox Jewish criminals don’t take weekends off.”
+  - After: Officials allege that Greg Bovino made disparaging remarks about Minnesota U.S. Attorney Daniel Rosen's Jewish faith on a conference call, including a mocking reference to "chosen people."
+- `2026-01-31-08`
+  - Before: A federal judge declines to halt Trumps immigration surge in Minnesota.
+  - After: A federal judge declined to halt the federal immigration enforcement surge in Minnesota while the lawsuit proceeds.
+- `2026-01-31-09`
+  - Before: Despite touting his tariffs, the trade deficit soared 94% in November 2025.
+  - After: The U.S. trade deficit rose 94.6% in November 2025, to $56.8 billion.
+- `2026-01-31-10`
+  - Before: An affidavit that was signed in 2016 by a unnamed Tiffany Doe swears that Trump once told her that she was capable of having her own family killed.
+  - After: A 2016 sworn declaration by a witness identified as "Tiffany Doe," filed in a since-dismissed lawsuit, alleges that Trump said he could have the plaintiff's family killed.
+- `2026-01-31-11`
+  - Before: A federal judge in Texas has ordered the immediate release of Liam Ramos, the 5 year old that was kidnapped by ICE.
+  - After: A federal judge in Texas ordered the release of 5-year-old Liam Conejo Ramos and his father, who were detained by ICE.
+- `2026-01-31-12`
+  - Before: According to the AP, a Mexican immigrant arrived at a hospital in Minneapolis. The ICE agents said he run into a wall trying to runaway. The medical expert nurses seemed to have disagreed saying the bleeding is not from a wall.
+  - After: AP reports that ICE said a Mexican immigrant brought to a Minneapolis hospital ran into a wall, but nurses said that did not explain his skull fractures. He says agents beat him.
+- `2026-01-31-13`
+  - Before: A video has been unearthed of ICE placing a woman in handcuffs because she was filming the police. They had guns drawn.
+  - After: Video shows federal agents with guns drawn handcuffing a Minnesota woman who had been filming them; local police later secured her release.
+- `2026-01-31-14`
+  - Before: Trump admitted he suing the feds to “settle with himself.”
+  - After: Trump acknowledged that, as president, he would effectively be settling his lawsuit against the federal government with himself.
+- `2026-01-30-01`
+  - Before: The U.S. government has arrested journalist Don Lemon; a clear violation of free speech
+  - After: Federal agents arrested journalist Don Lemon on charges related to his coverage of a protest at a St. Paul church. Press freedom advocates criticized the arrest.
+- `2026-01-30-02`
+  - Before: According to MSNOW, career prosecutors in Los Angeles in Minnesota didn’t believe there was enough evidence to bring criminal charges against Don Lemon. There were also 3 other courts who found that there was also not enough evidence.
+  - After: According to MS NOW, career prosecutors in Minnesota and Los Angeles did not believe the evidence supported charges against Don Lemon. A magistrate judge had earlier refused to issue an arrest warrant, and that refusal was upheld.
+- `2026-01-30-03`
+  - Before: In the recently released Epstein files, the DOJ released a list of allegations against Trump.
+  - After: The newly released Epstein files include a compilation of unverified tips and allegations about Trump sent to the FBI.
+- `2026-01-30-04`
+  - Before: The DOJ did break the law with respect to the release of the Epstein files failing to redact the names of victims.
+  - After: The DOJ's latest Epstein files release exposed the names of some victims despite its pledge to redact them, and the department took thousands of documents down.
+- `2026-01-30-05`
+  - Before: Commerce Secretary Howard Lutnik claimed he lived next door to Epstein. But recent emails uncovered that Lutnik was in contact with Epstein as late as 2012.
+  - After: Commerce Secretary Howard Lutnick had said he cut ties with Epstein after 2005, but newly released emails show he planned a 2012 lunch on Epstein's island. Lutnick later confirmed the visit.
+- `2026-01-30-06`
+  - Before: The DOJ is claiming that the many allegations against President Trump are “untrue” and “sensationalized”.
+  - After: The DOJ said allegations against Trump in the Epstein files are "untrue and sensationalist."
+- `2026-01-30-07`
+  - Before: In the recently released files, emails with Elon Musk contradict Musk’s claims that he refused Epstein’s claims that he refused to go to the island.
+  - After: Released emails contradict Elon Musk's claim that he refused Epstein's invitations to his island; they show him discussing possible visits, though not that a visit took place.
+- `2026-01-30-08`
+  - Before: Defense Secretary Pete Hegseth called the raid that captured Maduro the “most sophisticated power raid in world history”.
+  - After: Defense Secretary Pete Hegseth called the raid that captured Maduro "the most sophisticated, powerful raid" in "world history."
+- `2026-01-29-01`
+  - Before: Over night, Trump tweeted that Alex Pretti was once again a “domestic terrorist” due to the tailight video.
+  - After: Trump posted that Alex Pretti was an "agitator and, perhaps, insurrectionist," citing video of an earlier confrontation in which Pretti kicked out a vehicle's taillight.
+- `2026-01-29-02`
+  - Before: ICE has stopped enforcement in Maine, possibly because Susan Collins’ seat in Maine is a must win.
+  - After: Sen. Susan Collins said ICE has ended its enforcement surge in Maine.
+- `2026-01-29-03`
+  - Before: It is being reported that the FBI took all of the voter roles, and ballots from 2020. Tulsi Gabbard was present at the raid, which could set the stage for foreign interference.
+  - After: The FBI searched Fulton County's election hub in Georgia and seized about 700 boxes of 2020 election material, including ballots and voter rolls. DNI Tulsi Gabbard was present.
+- `2026-01-29-04`
+  - Before: Hohman says that he has approved a plan for a draw down of ICE agents in a capitulation of the Trump Administration.
+  - After: Border czar Tom Homan said a plan was being developed to draw down federal agents in Minneapolis, depending on local cooperation.
+- `2026-01-29-05`
+  - Before: U.S. Embassy removed 44 Danish flags honor the 44 Danish soldiers who were killed in Afghanistan.
+  - After: The U.S. Embassy in Copenhagen removed 44 Danish flags placed to honor Danish soldiers killed in Afghanistan, then restored them after an outcry.
+- `2026-01-29-06`
+  - Before: Trump is helping a group of Alberta separatists in Canada who want Alberta to be its own country. This is a classic Russia move.
+  - After: State Department officials have met several times with leaders of a group pushing for Alberta's independence from Canada, according to reports.
+- `2026-01-29-07`
+  - Before: A 58 year old man was arrested by ICE agents in Minneapolis. His son tried to bring him medication for heart failure, and apparently, the ICE agents laughed at him.
+  - After: ICE detained a 58-year-old man near Minneapolis. His son says agents laughed at him when he brought his father's heart medication.
+- `2026-01-29-08`
+  - Before: Trump suing the United States government for $10b for an apparently leak
+  - After: Trump sued the IRS and Treasury Department for $10 billion over the leak of his tax returns.
+- `2026-01-29-09`
+  - Before: Trump admits that Tulsi Gabbard is trying to “hunt down” election fraud from the election of 2020. The reason this is concerning is because it could possibly give Trump an excuse to look for fraud in 2026.
+  - After: Trump said DNI Tulsi Gabbard is "working very hard" on election security and repeated his claim that the 2020 election was rigged. Critics worry this could set up challenges to the 2026 results.
+- `2026-01-28-01`
+  - Before: Amazon to cut 15,000 jobs
+  - After: Amazon is cutting about 16,000 corporate jobs.
+- `2026-01-28-02`
+  - Before: Ilhan Omar was peppersprayed what is now understood to be Apple Cider Vinegar. But when it happened, and we didn’t know what it was, Trump said she probably sprayed herself.
+  - After: After Rep. Ilhan Omar was sprayed with a liquid, later identified as apple cider vinegar, Trump said she "probably had herself sprayed." The man who sprayed her was charged.
+- `2026-01-28-03`
+  - Before: ICE is using an app called MobileFortify to try and I.D. people. The app itself has been deemed inaccurate by courts, it could also be a 4th Amendment violation.
+  - After: ICE uses a facial recognition app called Mobile Fortify to identify people. Reporting shows it returns possible matches rather than verified identities, and lawsuits argue its use violates the Fourth Amendment.
+- `2026-01-28-04`
+  - Before: The documentary ‘Melania’ has been pulled from all theaters in South Africa.
+  - After: The local distributor pulled the documentary "Melania" from South African theaters before its release.
+- `2026-01-28-05`
+  - Before: There is a Mexican standoff when it comes to their murder of Alex Pretti, they are all now throwing each other under the bus. The narrative has fallen apart.
+  - After: Trump officials are blaming one another over the initial accounts of Alex Pretti's shooting, which video contradicted.
+- `2026-01-28-07`
+  - Before: The Slovakian Prime Minister who is an ally of Donald Trump that he is concerned about Donald Trump’s “psychological state”.
+  - After: Politico reported that Slovak Prime Minister Robert Fico, a Trump ally, privately expressed concern about Trump's "psychological state."
+- `2026-01-28-08`
+  - Before: Senator Rand Paul calls for an independent investigation for the Alex Pretti murder
+  - After: Sen. Rand Paul called for an independent investigation into the killing of Alex Pretti.
+- `2026-01-28-09`
+  - Before: There may be a plan to militarize blue cities for the 2026 election.
+  - After: Some critics warn the administration could deploy federal forces in Democratic-led cities around the 2026 elections.
+- `2026-01-28-10`
+  - Before: Trump is weighing a massive strike on Iran
+  - After: Trump is weighing a major new strike on Iran as nuclear talks stall.
+- `2026-01-28-11`
+  - Before: Liam Ramos, the five year old boy who was used as bait against his dad has his health deteriorating.
+  - After: Liam Conejo Ramos, the 5-year-old detained with his father, is reported to be sick and depressed in detention.
+- `2026-01-27-01`
+  - Before: An internal Whitehouse memo contradicts the initial Whitehouse narrative on Alex Pretti’s death. It makes no mention of him being aggressive of law enforcement.
+  - After: A preliminary DHS report on Alex Pretti's death, sent to Congress, does not say he brandished a gun, as officials first claimed.
+- `2026-01-27-02`
+  - Before: A disabled of a man has died after that man (his dad) was detained by ICE, and because of this, the disabled son has died. The death was a painful death. His son had a disease called Pompeii. His father developed extensive knowledge of the disease, so he knew how to take care him.
+  - After: Wael Tarabishi, a disabled man with Pompe disease, died after ICE detained his father, who was his main caregiver. ICE denied requests to release the father.
+- `2026-01-27-03`
+  - Before: A Minnesota judge has demanded acting Director of ICE show up in court to show cause.
+  - After: A federal judge in Minnesota ordered acting ICE Director Todd Lyons to appear in court to show cause why he should not be held in contempt.
+- `2026-01-27-04`
+  - Before: NBC reports that ICE will be present at the Olympics for some reason.
+  - After: NBC reports that ICE's investigative unit will have an advisory security role at the Winter Olympics in Italy.
+- `2026-01-27-05`
+  - Before: The doomsday clock has moved closer to midnight.
+  - After: The Doomsday Clock was moved to 85 seconds to midnight, the closest ever.
+- `2026-01-27-06`
+  - Before: Pete Hegseth has given ICE permission to use a decommissioned military base to house more migrants.
+  - After: Defense Secretary Pete Hegseth reportedly approved a request to let immigration officials use Fort Snelling near Minneapolis.
+- `2026-01-27-07`
+  - Before: Trump said when asked by the media that “you can’t have guns at a protest”.
+  - After: Asked about Alex Pretti's killing, Trump said, "You can't have guns. You can't walk in with guns."
+- `2026-01-27-08`
+  - Before: Another Border Patrol shooting in Arizona, however, the details are not fully known.
+  - After: Border Patrol agents shot and wounded a man near Arivaca, Arizona. Authorities say he fired at a federal helicopter.
+- `2026-01-27-09`
+  - Before: An Axios article says that Stephen Miller was behind the lies that Noem told about Alex Pretti
+  - After: Axios reports that Stephen Miller was behind the misleading claim, repeated by Kristi Noem, that Alex Pretti wanted to "massacre" agents.
+- `2026-01-27-10`
+  - Before: Judge blocks the deportation of Liam Ramos, the 5 year old boy used as bait by ICE.
+  - After: A judge temporarily blocked the deportation of 5-year-old Liam Conejo Ramos and his father.
+- `2026-01-27-11`
+  - Before: ICE is now has toddler jails.
+  - After: ICE is detaining a growing number of children, including toddlers and infants, in family detention.
+- `2026-01-27-12`
+  - Before: Thom Tillis & Lisa Murkowski both Republicans feel that Noem should be removed.
+  - After: Republican Sens. Thom Tillis and Lisa Murkowski said Kristi Noem should leave her post as DHS secretary.
+- `2026-01-27-13`
+  - Before: Congresswoman Ilhan Omar has been sprayed with a substance while at a Townhall.
+  - After: Rep. Ilhan Omar was sprayed with a liquid by a man who rushed the stage at a town hall.
+- `2026-01-27-14`
+  - Before: ICE agents have entered the Ecuadorian Consulate in Minneapolis, violating their sovereignty, after ICE agents forcibly entered their consulate.
+  - After: Ecuador says an ICE agent tried to enter its consulate in Minneapolis and was stopped by staff. Ecuador filed a diplomatic protest.
+- `2026-01-27-15`
+  - Before: UPS to slash another 30,000 jobs
+  - After: UPS plans to cut up to 30,000 more jobs in 2026.
+- `2026-01-26-01`
+  - Before: Greg Bovino is leaving Minneapolis. Trump is sending border czar Tom Hohman to Minnesota.
+  - After: Greg Bovino is leaving Minneapolis, and Trump is sending border czar Tom Homan to Minnesota.
+- `2026-01-26-02`
+  - Before: One of the leading Republican candidates who is running for governor is now dropping how because he can’t be a part of a party who is doing what they do.
+  - After: Chris Madel, a Republican candidate for Minnesota governor, dropped out, criticizing the party's immigration crackdown in the state.
