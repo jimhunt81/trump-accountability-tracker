@@ -14432,22 +14432,30 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
 Same rules as batches 1 to 12 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2025-07-03 back to 2025-05-22 (338 entries remain in the range after deletions; 334 of them now have sources).
-- Entries that got new sources: 334.
-- Rewritten: 338. Deleted: 5. Corrected, with a note: 211.
-- Site-wide entries with at least one source: 3288 of 3939.
+- Batch range: 2025-07-03 back to 2025-05-22 (334 entries remain in the range after deletions; 330 of them now have sources).
+- Entries that got new sources: 330.
+- Rewritten: 334. Deleted: 9. Corrected, with a note: 212.
+- Site-wide entries with at least one source: 3284 of 3935.
 
 ### Deleted
+- `2025-07-01-07`: Trump now selling $250 Trump cologne/perfume
+  - Reason: Duplicate of 2025-06-30-04 (Trump fragrance launch); merged.
+- `2025-06-25-05`: Trump targeting foster kids in Florida to target immigration
+  - Reason: Duplicate of 2025-06-11-05 (Florida foster child reported to ICE); merged.
 - `2025-06-24-10`: Accord to intel community, the uranium was moved before the bombing, and the Iranian nuclear program wasn’t destroyed.
   - Reason: Duplicate of 2025-06-24-07 (same intelligence assessment).
 - `2025-06-11-03`: Foster kids of migrants are being removed from their homes by ICE.
   - Reason: Duplicate of 2025-06-10-01 (same claim about foster children).
 - `2025-05-30-08`: Trump upset that no one told him about the TACO trend.
   - Reason: Duplicate of 2025-05-28-06 (Trump's reaction to the "TACO" label).
+- `2025-05-29-02`: Two federal court finds Trump “liberation day” tariffs to be unlawful
+  - Reason: Duplicate of 2025-05-28-07 (court rulings against the emergency tariffs); merged.
 - `2025-05-29-03`: Qatar Air Force One deal was not finalized
   - Reason: Duplicate of 2025-05-28-10 (Qatar plane deal not finalized).
 - `2025-05-29-04`: Trump gets mad at TACO, which is an acronym for “Trump Always Chickens Out”.
   - Reason: Duplicate of 2025-05-28-06 (Trump's reaction to the "TACO" label).
+- `2025-05-25-01`: ICE prosecutors are changing the ways in which deportations happen, that could expedite the removal process of migrants across the country
+  - Reason: Duplicate of 2025-05-22-07 (ICE courthouse arrests); merged.
 
 ### Corrections (the wording changed to match reporting)
 - `2025-07-03-01`: Rewritten neutrally.
@@ -14468,6 +14476,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-07-01-06`: Corrected the name; added that she declined.
 - `2025-06-30-01`: Corrected the facility name.
 - `2025-06-30-02`: Corrected the details.
+- `2025-06-30-04`: Merged duplicate entry 2025-07-01-07.
 - `2025-06-29-01`: Corrected the figures.
 - `2025-06-29-03`: Rewritten for clarity.
 - `2025-06-28-04`: Removed an unverified detail; added the release.
@@ -14489,7 +14498,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-26-10`: Added the outcome.
 - `2025-06-25-02`: Corrected: the cited figure is from CBS News.
 - `2025-06-25-03`: Rewritten neutrally.
-- `2025-06-25-05`: Corrected the details.
 - `2025-06-25-06`: Corrected the details.
 - `2025-06-25-08`: Corrected: this was a closed briefing, not testimony.
 - `2025-06-25-09`: Corrected: this was a House bill, not a DHS rule.
@@ -14552,6 +14560,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-12-09`: Added DHS's response.
 - `2025-06-11-01`: Corrected: the panel advises the CDC.
 - `2025-06-11-02`: Corrected the details.
+- `2025-06-11-05`: Merged duplicate entry 2025-06-25-05.
 - `2025-06-11-07`: Added the arrest.
 - `2025-06-11-09`: Corrected: the commander walked back the claim of detentions.
 - `2025-06-11-10`: Corrected the details.
@@ -14616,7 +14625,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-30-07`: Removed speculation.
 - `2025-05-30-09`: Corrected the context.
 - `2025-05-29-01`: Corrected the details.
-- `2025-05-29-02`: Added the stays.
 - `2025-05-29-05`: Corrected the wording.
 - `2025-05-29-06`: Removed an unverified claim.
 - `2025-05-29-07`: Corrected: the stay came from the Federal Circuit.
@@ -14627,7 +14635,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-28-03`: Corrected the details.
 - `2025-05-28-04`: Corrected: the charges are in Romania.
 - `2025-05-28-06`: Rewritten neutrally.
-- `2025-05-28-07`: Rewritten neutrally.
+- `2025-05-28-07`: Merged duplicate entry 2025-05-29-02.
 - `2025-05-28-08`: Corrected the scope.
 - `2025-05-28-09`: Rewritten neutrally.
 - `2025-05-28-11`: Rewritten neutrally.
@@ -14658,6 +14666,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-22-03`: Corrected the details.
 - `2025-05-22-05`: Added the later stay.
 - `2025-05-22-06`: Corrected: he looked up the job, not Social Security itself.
+- `2025-05-22-07`: Merged duplicate entry 2025-05-25-01.
 - `2025-05-22-08`: Corrected the details.
 - `2025-05-22-10`: Attributed to reporting.
 - `2025-05-22-11`: Corrected: the Court deadlocked rather than issuing a ruling on the merits.
@@ -14685,12 +14694,11 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-07-01-03`: [House Oversight Committee Democrats](https://oversightdemocrats.house.gov/news/press-releases/ranking-member-garcia-and-committee-democrats-demand-department-homeland); [AP](https://apnews.com/article/congress-ice-notice-policy-noem-1ddd1c5f1b02fe5ea8b98dd219555e74)
 - `2025-07-01-04`: [AP](https://apnews.com/article/congress-tax-cuts-trump-big-bill-bf3f94471b13db3e5d50f0cd1f8fe793); [AP](https://apnews.com/article/trump-tax-bill-murkowski-senate-alaska-9a5b0538bb4eb510d5438a2dacc76627)
 - `2025-07-01-06`: [Reuters](https://www.reuters.com/world/us/trump-floats-daughter-in-law-lara-trump-senate-run-north-carolina-2025-07-01/); [Axios](https://www.axios.com/2025/07/24/lara-trump-declines-north-carolina-senate-seat)
-- `2025-07-01-07`: [Reuters](https://www.reuters.com/world/us/whats-that-smell-trump-unveils-new-fragrances-with-his-name-brand-2025-07-01/); [USA Today](https://www.usatoday.com/story/news/politics/2025/07/01/president-donald-trump-victory-fragrances/84429755007/)
 - `2025-07-01-08`: [NPR](https://www.npr.org/2025/07/01/nx-s1-5451372/usaid-officially-shuts-down-and-merges-remaining-operations-with-state-department); [BBC](https://www.bbc.com/news/articles/c307zq8ppj6o)
 - `2025-06-30-01`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article309702105.html); [ICE](https://www.ice.gov/news/releases/cuban-national-dies-ice-custody)
 - `2025-06-30-02`: [ProPublica](https://www.propublica.org/article/kristi-noem-political-donations-income-dark-money-dhs-ethics); [The Guardian](https://www.theguardian.com/us-news/2025/jul/01/kristi-noem-payment-south-dakota-governor)
 - `2025-06-30-03`: [AP](https://apnews.com/article/denaturalization-memo-justice-department-trump-271516babd88591dc2e2a9fb462c4ce2); [NPR](https://www.npr.org/2025/06/30/nx-s1-5445398/denaturalization-trump-immigration-enforcement)
-- `2025-06-30-04`: [ABC News](https://abcnews.com/US/trumps-latest-business-venture-fragrance-winning/story?id=123376093); [Snopes](https://www.snopes.com/fact-check/trump-fragrance-victory-45-47/)
+- `2025-06-30-04`: [ABC News](https://abcnews.com/US/trumps-latest-business-venture-fragrance-winning/story?id=123376093); [Snopes](https://www.snopes.com/fact-check/trump-fragrance-victory-45-47/); [Reuters](https://www.reuters.com/world/us/whats-that-smell-trump-unveils-new-fragrances-with-his-name-brand-2025-07-01/); [USA Today](https://www.usatoday.com/story/news/politics/2025/07/01/president-donald-trump-victory-fragrances/84429755007/)
 - `2025-06-29-01`: [AP](https://apnews.com/article/cbo-trump-tax-bill-republicans-senate-5f591bea21bd95eec45ba90c93c50687); [The New York Times](https://www.nytimes.com/2025/06/29/us/politics/trump-policy-bill-health-insurance-cuts.html)
 - `2025-06-29-02`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/28/civilians-impersonating-ice-officers); [Houston Public Media](https://www.houstonpublicmedia.org/articles/news/crime/2025/06/26/525009/man-arrested-for-allegedly-posing-as-ice-agent-during-houston-robbery/)
 - `2025-06-29-03`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/06/26/hegseth-caine-iran-nuclear-damage-assessment/); [The Washington Post](https://www.washingtonpost.com/investigations/2025/06/22/iran-strikes-nuclear-site-damage-visuals/)
@@ -14726,7 +14734,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-25-02`: [CBS News](https://www.cbsnews.com/news/ice-record-59000-immigrant-detainees-half-no-criminal-record/)
 - `2025-06-25-03`: [Axios](https://www.axios.com/2025/06/25/iran-bombing-intelligence-trump-congress); [The Hill](https://thehill.com/homenews/administration/5368255-trump-hegseth-iran-leak/)
 - `2025-06-25-04`: [Snopes](https://www.snopes.com/fact-check/medicaid-wheelchair-protesters-arrested/); [Scripps News](https://www.scrippsnews.com/politics/health-care/people-in-wheelchairs-zip-tied-and-escorted-out-of-us-capitol-during-medicaid-cuts-protest)
-- `2025-06-25-05`: [Miami Herald](https://www.miamiherald.com/news/politics-government/state-politics/article308254995.html); [Miami Herald](https://www.miamiherald.com/news/politics-government/article309334350.html)
 - `2025-06-25-06`: [AP](https://apnews.com/article/iran-immigration-arrests-us-trump-deportations-9a4136657bda3a277125738807848368); [DHS](https://www.dhs.gov/news/2025/06/24/ice-arrests-11-iranian-nationals-illegally-us-over-weekend)
 - `2025-06-25-07`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-netanyahus-trial-should-be-canceled-2025-06-25/); [AP](https://apnews.com/article/israel-us-trump-netanyahu-trial-iran-e7cedec1c1a48101f83dc3fff0c2ac28)
 - `2025-06-25-08`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/06/25/iran-intelligence-sharing-gabbard/); [AP](https://apnews.com/article/iran-strikes-israel-congress-trump-nuclear-facilities-8cbb969ff7056addc110d11af0cddf0a)
@@ -14843,7 +14850,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-11-01`: [NPR](https://www.npr.org/sections/shots-health-news/2025/06/09/nx-s1-5428533/rfk-jr-vaccine-advisory-committee-acip); [HHS](https://www.hhs.gov/press-room/hhs-restore-public-trust-vaccines-acip.html)
 - `2025-06-11-02`: [AP](https://apnews.com/article/trump-army-bases-confederate-names-69f63771d0e7ca859d42c485129d1228); [Stars and Stripes](https://www.stripes.com/branches/army/2025-06-10/trump-fort-bragg-base-names-army-parade-18080754.html)
 - `2025-06-11-04`: [NBC Chicago](https://www.nbcchicago.com/news/local/ice-to-activate-special-response-teams-in-5-cities-including-chicago-sources/3765982/); [FOX 5 DC](https://www.fox5dc.com/news/ice-deploy-tactical-units-northern-virginia-4-other-cities)
-- `2025-06-11-05`: [WLRN](https://www.wlrn.org/immigration/2025-06-13/florida-democrats-blast-dcf-turning-honduran-foster-child-to-ice); [Miami Herald](https://www.miamiherald.com/news/politics-government/state-politics/article308254995.html)
+- `2025-06-11-05`: [WLRN](https://www.wlrn.org/immigration/2025-06-13/florida-democrats-blast-dcf-turning-honduran-foster-child-to-ice); [Miami Herald](https://www.miamiherald.com/news/politics-government/state-politics/article308254995.html); [Miami Herald](https://www.miamiherald.com/news/politics-government/article309334350.html)
 - `2025-06-11-06`: [AP](https://apnews.com/article/immigration-protests-texas-national-guard-4f8ffc07788515c0d0e7ae40c7980565); [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-surges-texas-national-guard-dps-ahead-of-planned-anti-ice-protests)
 - `2025-06-11-07`: [The Philadelphia Inquirer](https://www.inquirer.com/crime/arrest-impersonation-police-robbery-zip-tie-victim-mayfair-20250618.html); [Philadelphia District Attorney's Office](https://phillyda.org/news/philadelphia-district-attorney-larry-krasner-gun-violence-task-force-announce-charges-against-defendant-who-posed-as-ice-agent-in-robbery/)
 - `2025-06-11-08`: [The Hill](https://thehill.com/policy/technology/5344158-trump-administration-ai-jfk-files/); [AP](https://apnews.com/article/gabbard-trump-ai-amazon-intelligence-beca4c4e25581e52de5343244e995e78)
@@ -14941,7 +14948,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-30-07`: [The New York Times](https://www.nytimes.com/2025/05/30/us/elon-musk-drugs-children-trump.html); [The Guardian](https://www.theguardian.com/us-news/2025/may/30/elon-musk-trump-drug-use)
 - `2025-05-30-09`: [Forbes](https://www.forbes.com/sites/tylerroush/2025/05/30/trump-says-dont-feel-so-sorry-for-vicious-biden-after-cancer-diagnosis/); [Snopes](https://www.snopes.com/fact-check/trump-dont-feel-sorry-biden-cancer/)
 - `2025-05-29-01`: [Politico](https://www.politico.com/news/magazine/2025/05/30/trump-god-messiah-assassination-attempt-00362322)
-- `2025-05-29-02`: [Morgan Lewis](https://www.morganlewis.com/pubs/2025/06/courts-invalidate-presidents-ieepa-tariffs-but-stays-keep-duties-on-imports-for-now); [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/)
 - `2025-05-29-05`: [Reuters](https://www.reuters.com/world/us/harvard-urge-judge-extend-block-trumps-effort-bar-foreign-students-2025-05-29/); [The Harvard Crimson](https://www.thecrimson.com/article/2025/5/29/harvard-dhs-hearing/)
 - `2025-05-29-06`: [Tallahassee Democrat](https://www.tallahassee.com/story/news/2025/05/29/tallahassee-florida-ice-raid-illegal-immigration/83924632007/); [ICE](https://www.ice.gov/news/releases/ice-arrests-100-illegal-aliens-during-targeted-enforcement-operation-tallahassee)
 - `2025-05-29-07`: [U.S. Court of Appeals for the Federal Circuit](https://www.cafc.uscourts.gov/opinions-orders/25-1812.ORDER.5-29-2025_2522636.pdf); [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/)
@@ -14954,7 +14960,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-28-04`: [The New York Times](https://www.nytimes.com/2025/02/27/world/europe/tate-brothers-romania-us.html); [AP](https://apnews.com/article/andrew-tate-tristan-back-desantis-trump-maga-76aeb91a9654aa99ad0ff354334bb149)
 - `2025-05-28-05`: [Politico](https://www.politico.com/news/2025/05/28/trump-whitmer-kidnapping-pardon-00372633); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-says-will-take-look-possible-pardons-men-convicted-plotting-kidn-rcna209512)
 - `2025-05-28-06`: [The Hill](https://thehill.com/business/5321877-trump-defends-trade-strategy-taco/); [Fox News](https://www.foxnews.com/media/trump-blasts-nasty-question-from-oval-office-reporter-whether-he-always-chickens-out-tariffs)
-- `2025-05-28-07`: [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/)
+- `2025-05-28-07`: [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/); [Morgan Lewis](https://www.morganlewis.com/pubs/2025/06/courts-invalidate-presidents-ieepa-tariffs-but-stays-keep-duties-on-imports-for-now)
 - `2025-05-28-08`: [Reuters](https://www.reuters.com/world/us/rubio-says-us-will-start-revoking-visas-chinese-students-2025-05-28/); [The New York Times](https://www.nytimes.com/2025/05/28/us/politics/china-student-visas-revoke.html)
 - `2025-05-28-09`: [Reuters](https://www.reuters.com/world/us/elon-musk-leaving-trump-administration-white-house-official-confirms-2025-05-29/); [The Washington Post](https://www.washingtonpost.com/politics/2025/05/28/elon-musk-leaves-trump-government-doge/)
 - `2025-05-28-10`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/05/28/trump-qatar-air-force-one/); [CNN](https://www.cnn.com/2025/05/21/politics/pentagon-jet-qatar-trump)
@@ -14973,7 +14979,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-26-02`: [Axios](https://www.axios.com/2025/05/25/trump-tariffs-brands-increase-prices); [Reuters](https://www.reuters.com/business/retail-consumer/walmart-warns-higher-prices-withholds-second-quarter-profit-guidance-2025-05-15/); [Reuters](https://www.reuters.com/business/retail-consumer/barbie-parent-mattel-pulls-annual-forecasts-hike-prices-tariffs-raise-costs-2025-05-05/)
 - `2025-05-26-03`: [The Guardian](https://www.theguardian.com/us-news/2025/may/25/federal-judges-armed-security-doj-trump-attacks); [The New York Times](https://www.nytimes.com/2025/04/25/us/politics/trump-judges-marshals-threats.html)
 - `2025-05-26-04`: [Reuters](https://www.reuters.com/world/us/trump-pardons-former-sheriff-convicted-bribery-2025-05-26/); [CNN](https://www.cnn.com/2025/05/26/politics/trump-pardons-scott-jenkins-virginia-sheriff)
-- `2025-05-25-01`: [Reuters](https://www.reuters.com/world/us/ice-arrests-migrants-courthouses-opens-door-fast-track-deportations-2025-05-23/); [AP](https://apnews.com/article/immigration-courts-arrests-trump-ice-deportations-fa96435d4ec021cc8ff636b23d80d848)
 - `2025-05-25-02`: [CNBC](https://www.cnbc.com/2025/05/23/trump-meme-coin-dinner.html); [Fortune](https://fortune.com/crypto/2025/05/23/trump-memecoin-dinner-nicholas-pinto-bad-food/)
 - `2025-05-25-03`: [Congressional Research Service](https://www.congress.gov/crs-product/LSB11323); [Reuters](https://www.reuters.com/world/us/trumps-sweeping-tax-cut-bill-includes-provision-weaken-court-powers-2025-05-30/)
 - `2025-05-25-04`: [NBC News](https://www.nbcnews.com/politics/congress/ron-johnson-says-enough-opposition-senate-hold-trumps-spending-bill-rcna208973); [CNN](https://www.cnn.com/2025/05/25/politics/video/sotu-gop-senator-threatens-to-stall-spending-bill-over-debt-concerns)
@@ -14991,7 +14996,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-22-04`: [Washingtonian](https://washingtonian.com/2025/05/22/jeanine-pirro-wants-taxpayers-to-fund-her-bottled-water/)
 - `2025-05-22-05`: [Reuters](https://www.reuters.com/world/us/us-judge-blocks-trump-administration-plan-gut-education-department-2025-05-22/); [NPR](https://www.npr.org/2025/05/22/nx-s1-5407521/trump-education-department-layoffs-injunction)
 - `2025-05-22-06`: [ABC News](https://abcnews.com/US/new-head-social-security-hired-wall-street-tells/story?id=122075152); [Federal News Network](https://federalnewsnetwork.com/workforce/2025/05/social-security-commissioner-has-no-intent-to-rif-people-looks-to-ai-to-speed-up-work/)
-- `2025-05-22-07`: [AP](https://apnews.com/article/immigration-courts-arrests-trump-ice-deportations-fa96435d4ec021cc8ff636b23d80d848); [The New York Times](https://www.nytimes.com/2025/05/30/us/politics/ice-courthouse-arrests.html)
+- `2025-05-22-07`: [AP](https://apnews.com/article/immigration-courts-arrests-trump-ice-deportations-fa96435d4ec021cc8ff636b23d80d848); [The New York Times](https://www.nytimes.com/2025/05/30/us/politics/ice-courthouse-arrests.html); [Reuters](https://www.reuters.com/world/us/ice-arrests-migrants-courthouses-opens-door-fast-track-deportations-2025-05-23/)
 - `2025-05-22-08`: [Reuters](https://www.reuters.com/world/us/trump-official-says-us-seeking-deport-eight-serious-criminals-declines-confirm-2025-05-21/); [NBC News](https://www.nbcnews.com/politics/immigration/trump-deportations-south-sudan-rcna208318)
 - `2025-05-22-09`: [The Washington Post](https://www.washingtonpost.com/politics/2025/05/22/trump-meme-coin-dinner/); [Axios](https://www.axios.com/2025/05/22/trump-meme-coin-dinner)
 - `2025-05-22-10`: [New York Post](https://nypost.com/2025/05/22/media/disneys-bob-iger-abc-news-told-the-view-hosts-to-tone-down-trump-criticism/); [The Telegraph](https://www.telegraph.co.uk/us/news/2025/05/23/disney-tells-the-view-hosts-to-tone-down-trump-attacks/)
@@ -15068,9 +15073,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-07-01-06`
   - Before: Trump floats Laura Trump to replace Thom Thillis for North Carolina senate
   - After: Trump suggested his daughter-in-law Lara Trump could run for the North Carolina Senate seat being vacated by Thom Tillis. She later declined.
-- `2025-07-01-07`
-  - Before: Trump now selling $250 Trump cologne/perfume
-  - After: Trump began selling $249 "Victory 45-47" cologne and perfume under his name.
 - `2025-07-01-08`
   - Before: USAID shuts its doors
   - After: USAID officially shut down, with its remaining programs moved to the State Department.
@@ -15085,7 +15087,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
   - After: The Justice Department said it would prioritize cases to revoke the citizenship of naturalized Americans.
 - `2025-06-30-04`
   - Before: Trump announces that he launching his own perfume
-  - After: Trump announced he was launching his own fragrance line.
+  - After: Trump launched a fragrance line, selling $249 "Victory 45-47" cologne and perfume under his name.
 - `2025-06-29-01`
   - Before: A new analysis by the Congressional Budget Office will leave over 11.3 million people uninsured, will add $3.9 trillion to the debt, make ICE one of the largest law enforcement agencies in the country. It could also cause energy prices to rise.
   - After: The Congressional Budget Office estimated the Senate version of the bill would add about $3.3 trillion to deficits and leave 11.8 million more people uninsured by 2034.
@@ -15191,9 +15193,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-25-04`
   - Before: Seniors in wheelchairs have been ziptied while demonstrating with Capitol Police
   - After: Capitol Police arrested protesters, including people in wheelchairs, at a Senate office building protest against Medicaid cuts, using flex cuffs.
-- `2025-06-25-05`
-  - Before: Trump targeting foster kids in Florida to target immigration
-  - After: Florida child welfare officials reported a 17-year-old undocumented boy in foster care to ICE, which advocates said violated state policy.
 - `2025-06-25-06`
   - Before: U.S. government wants to re-arrest Iranians who have been here for 50 years.
   - After: ICE arrested Iranian nationals who had lived in the U.S. for decades.
@@ -15845,9 +15844,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-29-01`
   - Before: Trump invokes God to talk about his “mission” for America
   - After: Trump posted an image of himself captioned "HE'S ON A MISSION FROM GOD."
-- `2025-05-29-02`
-  - Before: Two federal court finds Trump “liberation day” tariffs to be unlawful
-  - After: Two federal courts, the Court of International Trade and the U.S. District Court in Washington, ruled that Trump's emergency tariffs were unlawful. Both rulings were stayed on appeal.
 - `2025-05-29-05`
   - Before: Federal judge blocks Trump Admin decision from stopping Trump from enrolling international students.
   - After: A federal judge blocked the administration's move to bar Harvard from enrolling international students.
@@ -15886,7 +15882,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
   - After: Trump called a reporter's question about the "TACO" ("Trump Always Chickens Out") label used on Wall Street a "nasty question."
 - `2025-05-28-07`
   - Before: Federal judge has struck down most Donald Trump’s tariffs, invalidating the tariffs. Thank God.
-  - After: The Court of International Trade ruled that most of Trump's tariffs, imposed under emergency powers, were unlawful.
+  - After: The Court of International Trade ruled that most of Trump's tariffs, imposed under emergency powers, were unlawful. A federal district court in Washington reached a similar ruling the next day. Both rulings were stayed on appeal.
 - `2025-05-28-08`
   - Before: Marco Rubio says he will revoke the visas of Chinese students.
   - After: Secretary of State Marco Rubio said the U.S. would "aggressively" revoke visas of Chinese students with Communist Party ties or in critical fields.
@@ -15941,9 +15937,6 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-05-26-04`
   - Before: Trump pardons a West Virginia corrupt sheriff who was selling badges for money.
   - After: Trump pardoned former Culpeper County, Virginia, Sheriff Scott Jenkins, convicted of taking bribes in exchange for auxiliary deputy badges.
-- `2025-05-25-01`
-  - Before: ICE prosecutors are changing the ways in which deportations happen, that could expedite the removal process of migrants across the country
-  - After: ICE began having prosecutors move to dismiss immigration cases so officers could arrest migrants at courthouses and place them in fast-track removal.
 - `2025-05-25-02`
   - Before: Pro-Trump influencers who tried to buy off the President with Trump’s meme coin did not get access to the president, and got “Wal Mart” steak.
   - After: Some attendees at Trump's dinner for top memecoin holders said they had little access to the president and criticized the food.
@@ -15997,7 +15990,7 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
   - After: Social Security Commissioner Frank Bisignano told staff that he had to Google what the commissioner's job was when he was offered it.
 - `2025-05-22-07`
   - Before: ICE Agents are now working to remove migrants at their immigration hearing
-  - After: ICE agents began arresting migrants at immigration courthouses after their hearings.
+  - After: ICE began having prosecutors move to dismiss immigration cases so officers could arrest migrants at courthouses after their hearings and place them in fast-track removal.
 - `2025-05-22-08`
   - Before: Some migrants are being sent to South Sudan reports say
   - After: A federal judge ruled that the administration violated a court order by deporting migrants to South Sudan without adequate notice.
