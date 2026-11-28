@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-11-28-03",
+      "date": "2026-11-28",
+      "text": "Stock disclosure forms show that Trump sold up to $1 million worth of NVIDIA stock just days after Secretary of State Marco Rubio briefed him that NVIDIA CEO Jensen Huang was compromised by an alleged Chinese spy.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dailymail.com/news/article-16327459/trump-nvidia-trades-marco-rubio-jensen-huang.html",
+          "outlet": "Daily Mail"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-02",
       "date": "2026-11-28",
       "text": "According to a recent investigative report, Iran exploited Elon Musk’s Starlink satellite internet service to coordinate and execute military attacks against U.S. forces.",
