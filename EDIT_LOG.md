@@ -8085,3 +8085,827 @@ Same rules as batches 1 to 7 (reputable, established outlets, court documents an
 - `2026-01-07-05`
   - Before: A U.S. citizen has been shot by ICE agents in Minneapolis.
   - After: An ICE officer shot and killed Renee Good, a U.S. citizen, in Minneapolis.
+
+## Batch 9 (2026-11-28): January 7 back to December 16, 2026
+
+Same rules as batches 1 to 8 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2026-01-07 back to 2025-12-16 (172 entries remain in the range after deletions; 164 of them now have sources).
+- Entries that got new sources: 159.
+- Rewritten: 167. Deleted: 4. Corrected, with a note: 138.
+- Site-wide entries with at least one source: 1830 of 3971.
+
+### Deleted
+- `2025-12-29-02`: The New York Times is writing that the military has struck Venezuela on Venezuelan soil. If true, it’s an act of war for a sovereign nation.
+  - Reason: True
+- `2025-12-23-09`: Justice Department now says the Epstein-Nassar letter is fake.
+  - Reason: True
+- `2025-12-21-05`: According to Puck News, Bari Weiss killed the 60 Minutes story.
+  - Reason: True
+- `2025-12-20-02`: Apparently Department of Justice deleted one of the only photos of Trump in the files.
+  - Reason: True
+
+### Corrections (the wording changed to match reporting)
+- `2026-01-07-06`: Rewritten to match the video analyses.
+- `2026-01-07-07`: Attributed to witnesses and video.
+- `2026-01-07-08`: Rewritten neutrally.
+- `2026-01-07-09`: Corrected: he was treated and released, so the claim was overstated rather than false. CBS later reported he had internal bleeding of unclear extent.
+- `2026-01-07-10`: Corrected and clarified. Rubio later said the funds would move to a U.S. Treasury blocked account.
+- `2026-01-07-11`: Corrected: the paper described an existing Danish rule, not U.S. tactics.
+- `2026-01-07-12`: Clarified.
+- `2026-01-06-01`: Rewritten neutrally.
+- `2026-01-06-02`: Rewritten neutrally.
+- `2026-01-06-03`: Corrected: the DOJ dropped the claim; the Times did not itself conclude the cartel does not exist.
+- `2026-01-06-04`: A judge later ordered the funds to keep flowing.
+- `2026-01-06-05`: Corrected the wording.
+- `2026-01-06-06`: Clarified.
+- `2026-01-06-08`: Fixed garbled wording.
+- `2026-01-06-09`: The U.S. seized the tanker on January 7.
+- `2026-01-05-01`: Fixed wording.
+- `2026-01-05-02`: Clarified.
+- `2026-01-05-03`: Corrected: the video urged refusing illegal orders. A judge later blocked the action.
+- `2026-01-05-04`: Corrected: the count is 11 diseases.
+- `2026-01-05-05`: Attributed to the Post's sources.
+- `2026-01-05-06`: Corrected: Miller was not formally put in charge.
+- `2026-01-05-07`: Corrected with the police explanation. The case was later dismissed.
+- `2026-01-05-08`: Fixed wording. The override votes failed.
+- `2026-01-05-09`: Fixed wording.
+- `2026-01-05-10`: Corrected the source to ISM.
+- `2026-01-04-02`: Corrected: Rubio did not announce regime change in Cuba.
+- `2026-01-04-03`: Fixed grammar.
+- `2026-01-04-04`: Corrected the attribution. The DOJ submitted the report on February 14.
+- `2026-01-04-05`: Attributed.
+- `2026-01-04-06`: Corrected: it was one factor, not the sole reason.
+- `2026-01-04-08`: Fixed wording.
+- `2026-01-04-10`: Attributed to the Gun Violence Archive.
+- `2026-01-03-01`: Rewritten neutrally.
+- `2026-01-03-02`: Attributed. He later put the toll at 100 to 120 people, including civilians and military personnel.
+- `2026-01-03-03`: Corrected the quote.
+- `2026-01-03-04`: Fixed incomplete wording.
+- `2026-01-03-07`: Rewritten neutrally.
+- `2026-01-03-08`: It advanced 52-47 on January 8 but was blocked 51-50 on January 14.
+- `2026-01-03-09`: Clarified that these were predictions.
+- `2026-01-03-10`: Fixed wording.
+- `2026-01-03-11`: Fixed wording.
+- `2026-01-03-12`: Fixed the name.
+- `2026-01-02-01`: Corrected: the warning was about Iran's treatment of protesters.
+- `2026-01-02-03`: Removed the unsupported claim about the cause.
+- `2026-01-02-04`: Corrected: the post was by DHS.
+- `2026-01-02-05`: Corrected the name. The Kennedy Center said he was never confirmed.
+- `2026-01-02-06`: Clarified. Interior cited unpaid rent and unfinished improvements, which the nonprofit disputes.
+- `2026-01-02-07`: Corrected the details.
+- `2026-01-01-01`: Removed the unsourced claim about experts.
+- `2026-01-01-03`: Fixed wording.
+- `2025-12-31-01`: Corrected to match the reporting.
+- `2025-12-31-02`: Corrected. A federal judge later found the change likely void.
+- `2025-12-31-03`: Corrected: pages, not files.
+- `2025-12-31-04`: Fixed wording.
+- `2025-12-31-05`: Attributed to the Times report.
+- `2025-12-31-06`: Corrected: it was a deposition transcript, not a report.
+- `2025-12-31-07`: Corrected: payments to all states were not frozen.
+- `2025-12-30-01`: Fixed wording.
+- `2025-12-30-02`: Fixed the name.
+- `2025-12-30-03`: Rewritten neutrally.
+- `2025-12-30-04`: Corrected to match the reporting; removed the charge of lying.
+- `2025-12-30-05`: The U.S. lost its measles elimination status in November 2026.
+- `2025-12-30-06`: Corrected the details on Peters.
+- `2025-12-29-01`: Clarified: he described broad pressure, not a formal declaration of war.
+- `2025-12-29-03`: Fixed the name.
+- `2025-12-29-04`: Attributed the quote.
+- `2025-12-29-05`: Corrected the quotes.
+- `2025-12-29-08`: Merged with the duplicate entry 2025-12-29-02. No one was reported hurt.
+- `2025-12-28-01`: Attributed.
+- `2025-12-28-02`: Corrected to match the reporting.
+- `2025-12-28-04`: Corrected: the records were not evidence that the DOJ was monitoring her.
+- `2025-12-27-01`: Corrected the details. A judge later dismissed the center's lawsuit.
+- `2025-12-27-02`: Removed commentary.
+- `2025-12-27-03`: Fixed wording.
+- `2025-12-27-04`: Corrected: the photo was removed and restored, not redacted.
+- `2025-12-26-01`: Rewritten neutrally.
+- `2025-12-26-02`: Rewritten neutrally. No established outlet's report was found.
+- `2025-12-26-03`: Rewritten neutrally.
+- `2025-12-26-04`: Corrected the wording.
+- `2025-12-26-05`: The plan was later scaled back.
+- `2025-12-25-02`: Rewritten neutrally.
+- `2025-12-25-03`: Rewritten neutrally.
+- `2025-12-25-04`: Clarified.
+- `2025-12-25-06`: Corrected: the quote could not be verified.
+- `2025-12-25-07`: Fixed wording.
+- `2025-12-24-01`: Rewritten neutrally.
+- `2025-12-24-03`: Attributed to polling.
+- `2025-12-24-04`: Corrected to match the reporting.
+- `2025-12-24-06`: Clarified.
+- `2025-12-24-08`: Attributed, with the denial.
+- `2025-12-24-09`: Rewritten with a specific example.
+- `2025-12-24-10`: Release ran into late January.
+- `2025-12-24-11`: Corrected the attribution.
+- `2025-12-24-13`: Clarified.
+- `2025-12-23-01`: Removed the unsupported claim about witnesses.
+- `2025-12-23-02`: Corrected: the DOJ says the letter is fake.
+- `2025-12-23-03`: Rewritten neutrally.
+- `2025-12-23-04`: Corrected to match the document.
+- `2025-12-23-05`: The department later delayed garnishment.
+- `2025-12-23-07`: Attributed to critics; the DOJ says the FBI found the letter fake.
+- `2025-12-23-08`: Clarified: an interim ruling.
+- `2025-12-23-10`: Rewritten neutrally.
+- `2025-12-22-01`: Fixed wording.
+- `2025-12-22-02`: Added the FBI's response.
+- `2025-12-22-03`: Attributed.
+- `2025-12-22-04`: Removed the characterization of lying.
+- `2025-12-22-05`: Corrected the attribution.
+- `2025-12-22-07`: Corrected: the funds were for trafficking survivors and were withheld, not cut. The DOJ posted the funding opportunities on December 30.
+- `2025-12-22-09`: Corrected: he described a transformation of the party, not its destruction.
+- `2025-12-21-01`: Added his explanation.
+- `2025-12-21-02`: Removed the unsupported comparison to Kash Patel's testimony.
+- `2025-12-21-03`: Merged with the duplicate entry 2025-12-21-05. Attributed the censorship charge.
+- `2025-12-20-01`: Fixed wording.
+- `2025-12-20-03`: Corrected. The DOJ released the draft indictment on January 30.
+- `2025-12-20-05`: Merged with the duplicate entry 2025-12-20-02. The DOJ later restored the Trump photo.
+- `2025-12-19-01`: Clarified.
+- `2025-12-19-02`: Fixed wording.
+- `2025-12-19-04`: Attributed the cover-up charge to critics.
+- `2025-12-19-06`: Corrected: they were weighing these measures.
+- `2025-12-18-01`: None of the women accused Trump of wrongdoing.
+- `2025-12-18-02`: Rewritten neutrally.
+- `2025-12-18-03`: Removed name-calling.
+- `2025-12-18-04`: Clarified: the board voted.
+- `2025-12-18-05`: Removed commentary.
+- `2025-12-18-06`: Added ICE's position. She was released after 25 days.
+- `2025-12-18-07`: Removed name-calling.
+- `2025-12-17-01`: Rewritten neutrally.
+- `2025-12-17-03`: Corrected: they acted against the Speaker.
+- `2025-12-17-05`: Attributed to the projection.
+- `2025-12-17-06`: Corrected the name. A judge later ordered the grants restored.
+- `2025-12-17-07`: Corrected to his remarks.
+- `2025-12-17-08`: Corrected the details.
+- `2025-12-17-09`: Rewritten neutrally.
+- `2025-12-16-01`: Corrected the job figures.
+- `2025-12-16-02`: Corrected: officials publicly backed Wiles.
+- `2025-12-16-03`: Added her full remark.
+- `2025-12-16-04`: Removed name-calling.
+- `2025-12-16-05`: Clarified the ratings.
+
+### Sources added
+- `2026-01-07-06`: [NBC News](https://www.nbcnews.com/news/us-news/videos-contradict-trump-account-fatal-ice-shooting-minneapolis-rcna253107); [CNN](https://www.cnn.com/2026/01/07/us/minneapolis-shooting-ice-video-analysis-vis)
+- `2026-01-07-07`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/09/federal-officers-blocked-medics-from-scene-of-ice-shooting-witnesses-say); [KARE 11](https://www.kare11.com/article/news/local/ice-in-minnesota/watch-man-claiming-to-be-physician-denied-ability-to-check-on-renee-good-shooting/89-47b9c154-b278-49dd-9560-33cc1a8ae751)
+- `2026-01-07-08`: [USA Today](https://www.usatoday.com/story/news/politics/2026/01/07/trump-radical-left-minneapolis-minnesota-ice-woman-fatal-shooting/88070645007/); [NBC News](https://www.nbcnews.com/news/us-news/videos-contradict-trump-account-fatal-ice-shooting-minneapolis-rcna253107)
+- `2026-01-07-09`: [PBS News](https://www.pbs.org/newshour/nation/what-we-know-so-far-about-the-ice-shooting-in-minneapolis); [NBC News](https://www.nbcnews.com/news/us-news/live-blog/minnesota-ice-shooting-live-updates-rcna252852)
+- `2026-01-07-10`: [Reuters](https://www.reuters.com/business/energy/us-completes-first-venezuelan-oil-sales-valued-500-million-us-official-says-2026-01-14/); [CNN](https://www.cnn.com/2026/01/15/business/qatar-venezuela-oil-sale-account); [BBC](https://www.bbc.com/news/articles/c1evy87qd1no)
+- `2026-01-07-11`: [Snopes](https://www.snopes.com/fact-check/denmark-shoot-first-questions-later/); [The Telegraph](https://www.telegraph.co.uk/world-news/2026/01/07/denmark-usa-trump-shoot-first-ask-questions-later-greenland/)
+- `2026-01-07-12`: [CNN](https://www.cnn.com/2026/01/07/health/dietary-guidelines-rfk-maha); [USDA](https://www.usda.gov/about-usda/news/press-releases/2026/01/07/kennedy-rollins-unveil-historic-reset-us-nutrition-policy-put-real-food-back-center-health)
+- `2026-01-06-01`: [CNN](https://www.cnn.com/2026/01/06/politics/white-house-january-6-website); [The White House](https://www.whitehouse.gov/j6/); [CBS News](https://www.cbsnews.com/news/white-house-webpage-january-6-attack/)
+- `2026-01-06-02`: [Reuters](https://www.reuters.com/world/europe/only-greenland-denmark-can-decide-their-future-european-leaders-say-joint-2026-01-06/); [Élysée (French Presidency)](https://www.elysee.fr/en/emmanuel-macron/2026/01/06/joint-statement-on-greenland)
+- `2026-01-06-03`: [The New York Times](https://www.nytimes.com/2026/01/05/us/trump-venezuela-drug-cartel-de-los-soles.html); [EFE](https://efe.com/latest-news/2026-01-06/us-indictment-no-longer-labels-maduro-head-of-cartel-of-the-suns/)
+- `2026-01-06-04`: [CNN](https://www.cnn.com/2026/01/06/politics/funding-child-care-democratic-states); [HHS](https://www.hhs.gov/press-room/hhs-freezes-child-care-family-assistance-grants-five-states-fraud-concerns.html); [AP](https://apnews.com/article/child-care-democratic-states-trump-programs-c844f4822ebbf7031f7e91cb251d5072)
+- `2026-01-06-05`: [AP](https://apnews.com/article/trump-european-union-greenland-denmark-c5995b27ac8aee84d0064991c86d633e); [Reuters](https://www.reuters.com/world/trump-advisers-discussing-options-acquiring-greenland-us-military-is-always-an-2026-01-06/)
+- `2026-01-06-06`: [NBC News](https://www.nbcnews.com/business/energy/trump-venezuela-oil-companies-reimburse-rcna252434); [Reuters](https://www.reuters.com/business/energy/us-may-subsidize-oil-companies-rebuild-venezuelas-energy-infrastructure-trump-2026-01-05/)
+- `2026-01-06-07`: [The Wall Street Journal](https://www.wsj.com/politics/national-security/rubio-tells-lawmakers-trump-aims-to-buy-greenland-downplays-military-action-5c94e05c); [ABC News](https://abcnews.com/Politics/rubio-trump-buy-greenland-trump-push-military-option/story?id=128994685)
+- `2026-01-06-08`: [CNN](https://www.cnn.com/2026/01/06/business/venezuela-turning-over-oil-trump); [AP](https://apnews.com/article/venezuela-trump-democrats-9d16138866bebdc2644eb009c6326066)
+- `2026-01-06-09`: [Reuters](https://www.reuters.com/world/americas/russia-sends-submarine-escort-tanker-us-tried-seize-off-venezuela-wsj-reports-2026-01-07/); [The Wall Street Journal](https://www.wsj.com/world/russia/russia-sends-submarine-to-escort-tanker-the-u-s-tried-to-seize-off-venezuela-4bd78dc7)
+- `2026-01-05-01`: [Axios](https://www.axios.com/2026/01/06/stephen-miller-greenland-europe-nato); [CNN transcript](https://transcripts.cnn.com/show/lcl/date/2026-01-06/segment/01)
+- `2026-01-05-02`: [Reuters](https://www.reuters.com/world/hiltons-minneapolis-hotel-cancels-reservations-law-enforcement-officers-dhs-says-2026-01-05/); [AP](https://apnews.com/article/ice-immigration-hotel-hilton-minneapolis-minnesota-371da5e888d59c2bf66f53635aaa2acc)
+- `2026-01-05-03`: [NPR](https://www.npr.org/2026/01/05/nx-s1-5667080/mark-kelly-pete-hegseth-pentagon-military-rank-retirement); [AP](https://apnews.com/article/hegseth-kelly-illegal-orders-censure-eaf323b868c118ef490dff7dc667c561)
+- `2026-01-05-04`: [NBC News](https://www.nbcnews.com/health/health-news/rfk-jr-vaccines-overhaul-kids-denmark-fewer-childhood-shots-rcna250055); [CDC](https://www.cdc.gov/media/releases/2026/2026-cdc-acts-on-presidential-memorandum-to-update-childhood-immunization-schedule.html); [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/us-revises-childhood-vaccine-schedule-recommend-fewer-shots-2026-01-05/)
+- `2026-01-05-05`: [The Washington Post](https://www.washingtonpost.com/world/2026/01/06/us-venezuela-trump-maduro-machado/); [The Independent](https://www.independent.co.uk/news/world/americas/trump-machado-snub-nobel-peace-prize-venezuela-b2895216.html)
+- `2026-01-05-06`: [Politico](https://www.politico.com/news/2026/01/05/stephen-miller-asserts-us-authority-venezuela-00711940); [Bloomberg](https://www.bloomberg.com/news/articles/2026-01-06/trump-asks-rubio-to-lead-venezuela-overhaul-after-maduro-arrest)
+- `2026-01-05-07`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/08/venezuela-protester-arrested); [Snopes](https://www.snopes.com/fact-check/venezuela-protester-arrested-grand-rapids/)
+- `2026-01-05-08`: [AP](https://apnews.com/article/trump-vetoes-override-a3d16b0b01cdc059dd3657207e068b7e)
+- `2026-01-05-09`: [ABC News](https://abcnews.com/Politics/trumps-donroe-doctrine-seeks-influence-western-hemisphere-citing/story?id=128926397); [Axios](https://www.axios.com/2026/01/07/trump-monroe-donroe-doctrine-venezuela-greenland-cuba-colombia)
+- `2026-01-05-10`: [Institute for Supply Management](https://www.prnewswire.com/news-releases/manufacturing-pmi-at-47-9-december-2025-ism-manufacturing-pmi-report-302649307.html); [ABA Banking Journal](https://bankingjournal.aba.com/2026/01/ism-manufacturing-sector-contracted-in-december/)
+- `2026-01-04-01`: [Reuters](https://www.reuters.com/world/europe/denmarks-prime-minister-says-trump-is-serious-about-wanting-greenland-takeover-2026-01-05/)
+- `2026-01-04-02`: [NBC News](https://www.nbcnews.com/politics/national-security/marco-rubio-believes-cuba-trouble-havana-maduro-military-venezuela-rcna252150); [U.S. Department of State](https://www.state.gov/releases/office-of-the-spokesperson/2026/01/secretary-of-state-marco-rubio-with-kristen-welker-of-nbcs-meet-the-press)
+- `2026-01-04-03`: [The Guardian](https://www.theguardian.com/world/2026/jan/04/venezuela-trump-rubio-republicans); [NPR](https://www.npr.org/2026/01/04/nx-s1-5666318/new-details-emerging-on-how-the-white-house-intends-to-run-venezuela)
+- `2026-01-04-04`: [Roll Call](https://rollcall.com/2026/01/09/lawmakers-push-for-doj-compliance-with-epstein-disclosure-law); [U.S. Department of Justice](https://www.justice.gov/opa/media/1434856/dl)
+- `2026-01-04-05`: [The New York Times](https://www.nytimes.com/live/2026/01/04/world/trump-us-venezuela-maduro); [Anadolu Agency](https://www.aa.com.tr/en/americas/death-toll-from-saturday-s-us-military-operation-in-venezuela-up-to-80-report/3789722)
+- `2026-01-04-06`: [The New York Times](https://www.nytimes.com/2026/01/04/world/americas/trump-venezuela-leader-rodriguez-machado.html); [TheWrap](https://www.thewrap.com/media-platforms/politics/maduros-dancing-factor-trump-decision-strike-venezuela-nyt/)
+- `2026-01-04-07`: [AP](https://apnews.com/article/denmark-greenland-trump-2b12bb104faaaafda2ed270febfb0522); [The Guardian](https://www.theguardian.com/world/2026/jan/05/trump-must-give-up-fantasies-about-annexation-says-greenland-pm)
+- `2026-01-04-08`: [NPR](https://www.npr.org/2026/01/04/nx-s1-5666339/denmark-trump-greenland-katie-miller); [CBS News](https://www.cbsnews.com/news/denmark-trump-aide-stephen-miller-wife-katie-miller-posts-image-us-flag-greenland/)
+- `2026-01-04-09`: [The Atlantic](https://www.theatlantic.com/national-security/2026/01/trump-venezuela-maduro-delcy-rodriguez/685497/); [Politico](https://www.politico.com/news/2026/01/04/trump-warns-acting-venezuelan-leader-00710314)
+- `2026-01-03-01`: [AP](https://apnews.com/article/venezuela-us-maduro-what-to-know-a57528ff315a7f70ed51a1721f5e0bc2); [AP](https://apnews.com/article/trump-maduro-venezuela-presidential-palace-blowtorches-7969152ae48510003fe9cbde92f3c102)
+- `2026-01-03-02`: [EFE](https://efe.com/mundo/2026-01-23/fiscalia-venezuela-muertos-ataque-eeuu/); [The New Yorker](https://www.newyorker.com/news/the-lede/the-overlooked-deaths-of-the-attack-on-venezuela)
+- `2026-01-03-03`: [dpa](https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:260103-99-64010/); [Foreign Policy](https://foreignpolicy.com/2026/01/03/venezuela-maduro-capture-trump-strikes/)
+- `2026-01-03-04`: [The Hill](https://thehill.com/homenews/senate/5671149-surprise-operation-maduro-arrest/); [CNBC](https://www.cnbc.com/2026/01/03/trumps-maduro-venezuela-congress.html)
+- `2026-01-03-05`: [Axios](https://www.axios.com/2026/01/03/maduro-photo-trump-capture); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-maduro-venezuelan-capture-photo-b2893978.html)
+- `2026-01-03-06`: [AP](https://apnews.com/article/maduro-capture-venezuela-trump-timeline-79d4f2f778702bea4a2a822c9c4bc9c5); [The New York Times](https://www.nytimes.com/live/2026/01/03/world/trump-maduro-venezuela-us-strikes)
+- `2026-01-03-07`: [ABC News](https://abcnews.com/International/trump-venezuelan-opposition-leader-respect-govern-after-maduro/story?id=128868550); [CNN transcript](https://transcripts.cnn.com/show/cnr/date/2026-01-03/segment/13)
+- `2026-01-03-08`: [Politico](https://www.politico.com/news/2026/01/03/senate-war-powers-maduro-ouster-00709715); [Reuters](https://www.reuters.com/world/us/us-senate-blocks-effort-rein-trumps-venezuela-war-powers-2026-01-14/)
+- `2026-01-03-09`: [Reuters](https://www.reuters.com/world/americas/peru-shamans-foretell-illness-trump-maduros-exile-2026-2025-12-29/); [Euronews](https://www.euronews.com/2026/01/08/peruvian-shamans-first-2026-prediction-comes-true-with-nicolas-maduros-fall)
+- `2026-01-03-10`: [CNBC](https://www.cnbc.com/2026/01/06/venezuela-bonds-are-the-hottest-trade-on-wall-street-this-week-but-risks-remain.html); [Reuters](https://www.reuters.com/business/finance/venezuela-debt-rally-belies-complex-creditor-web-political-quagmire-2026-01-06/)
+- `2026-01-03-11`: [Roll Call](https://rollcall.com/2026/01/09/lawmakers-push-for-doj-compliance-with-epstein-disclosure-law)
+- `2026-01-03-12`: [PolitiFact](https://politifact.com/factchecks/2026/jan/06/donald-trump/trump-amplifies-conspiracy-theory-that-gov-tim-wal/); [MPR News](https://www.mprnews.org/story/2026/01/04/trump-circulates-false-claim-about-hortman-killing-democrats-condemn-post-as-depraved)
+- `2026-01-02-01`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-us-will-intervene-if-iran-violently-suppresses-peaceful-protests-2026-01-02/); [BBC](https://www.bbc.com/news/articles/c0q4z33pnnyo)
+- `2026-01-02-02`: [CNN](https://www.cnn.com/2026/01/03/politics/trump-health-disclosures-questions); [AP](https://apnews.com/article/trump-health-mri-ct-scan-b453fdc14c4b130b95b37a13662772fd)
+- `2026-01-02-03`: [Reuters](https://www.reuters.com/business/autos-transportation/teslas-quarterly-deliveries-fall-more-than-expected-lower-ev-demand-2026-01-02/); [BBC](https://www.bbc.com/news/articles/cj9rjwpvmpzo)
+- `2026-01-02-04`: [The Guardian](https://www.theguardian.com/us-news/2026/jan/03/homeland-security-japanese-artist-permission); [Tokyo Weekender](https://www.tokyoweekender.com/japan-life/news-and-opinion/artist-hiroshi-nagai-condemns-us-homeland-security-for-stealing-artwork/)
+- `2026-01-02-05`: [NBC News](https://www.nbcnews.com/politics/trump-administration/wicked-composer-stephen-schwartz-kennedy-center-event-rcna252011); [BBC](https://www.bbc.com/news/articles/c5y2r0yvj25o)
+- `2026-01-02-06`: [NBC News](https://www.nbcnews.com/politics/trump-administration/interior-department-terminates-lease-washington-3-public-golf-courses-rcna251772); [WUSA9](https://www.wusa9.com/article/sports/golf/dc-public-golf-courses-trump-administration-lease-termination/65-6e2ee00e-2b2e-48bd-a99d-7015a40a57c9)
+- `2026-01-02-07`: [MPR News](https://www.mprnews.org/story/2026/01/02/sba-suspends-nearly-7000-minnesota-borrowers-over-suspected-covid-relief-loan-fraud); [CBS Minnesota](https://www.cbsnews.com/minnesota/news/sba-suspends-pandemic-era-loans-minnesota-fraud/)
+- `2026-01-01-01`: [The Wall Street Journal](https://www.wsj.com/us-news/as-signs-of-aging-emerge-trump-responds-with-defiance-769c5dcd); [CNN](https://www.cnn.com/2026/01/01/politics/aspirin-trump-health-dose-bruises-hand)
+- `2026-01-01-02`: [AP](https://apnews.com/article/affordable-care-act-health-subsidies-expire-35060610e82ca3257821c53f2a34ecf6); [Congressional Research Service](https://www.congress.gov/crs-product/R48290)
+- `2026-01-01-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/artist-theft-plagiarism-deportations-homeland-security-b2893702.html); [The Guardian](https://www.theguardian.com/us-news/2026/jan/03/homeland-security-japanese-artist-permission)
+- `2025-12-31-01`: [The Wall Street Journal](https://www.wsj.com/us-news/trump-epstein-mar-a-lago-ban-2011dc53); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/marla-maples-warned-trump-epstein-b2892856.html)
+- `2025-12-31-02`: [The Washington Post](https://www.washingtonpost.com/style/2025/12/31/kennedy-center-board-trustees-bylaws/); [Court order (D.D.C.)](https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2025cv04480/287972/24/)
+- `2025-12-31-03`: [Reuters](https://www.reuters.com/world/us/us-doj-review-52-million-pages-epstein-files-document-shows-2025-12-31/); [AP](https://apnews.com/article/epstein-files-justice-department-trump-9e3a6f572859a5ff12616bb04409ae8c)
+- `2025-12-31-04`: [The Guardian](https://www.theguardian.com/us-news/2025/dec/30/trump-wind-turbine-bald-eagle-falcon); [AFP Fact Check](https://factcheck.afp.com/doc.afp.com.89D88T9)
+- `2025-12-31-06`: [NPR](https://www.npr.org/2026/01/02/nx-s1-5664140/in-transcript-of-closed-door-testimony-jack-smith-defends-his-prosecutions-of-trump); [CNN](https://www.cnn.com/2025/12/31/politics/jack-smith-house-judiciary-committee-deposition-released)
+- `2025-12-31-07`: [Reuters](https://www.reuters.com/legal/litigation/trump-administration-freezes-child-day-care-payments-minnesota-2025-12-31/); [AP](https://apnews.com/article/minnesota-child-care-funds-fraud-trump-1d6edb8511d916fc3a5dc3b339d94e37)
+- `2025-12-31-08`: [The Washington Post](https://www.washingtonpost.com/technology/2025/12/31/ice-wartime-recruitment-push/)
+- `2025-12-30-01`: [AP](https://apnews.com/article/netherlands-american-cemetery-black-liberators-trump-06d7a64d11a29736e999664054d29419); [Jewish Telegraphic Agency](https://www.jta.org/2025/12/10/politics/officials-removed-exhibit-on-black-soldiers-in-wwii-over-fear-of-trumps-ire-emails-show)
+- `2025-12-30-02`: [MS NOW](https://www.ms.now/news/border-czar-tom-homan-didnt-receive-normal-background-check-during-bribery-probe); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-tom-homan-bribery-background-b2892299.html)
+- `2025-12-30-04`: [The New York Times](https://www.nytimes.com/2025/12/29/world/americas/trump-boat-strikes-gulf-of-venezuela-wreckage.html); [Dawn](https://www.dawn.com/news/1964207)
+- `2025-12-30-05`: [CNN](https://www.cnn.com/2025/12/31/health/measles-cases-outbreaks-continue); [CDC](https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html)
+- `2025-12-30-06`: [The Washington Post](https://www.washingtonpost.com/politics/2025/12/31/boebert-trump-veto-political-retribution/); [The Hill](https://thehill.com/homenews/administration/5670311-trump-pardon-tina-peters/)
+- `2025-12-29-01`: [The Times of Israel](https://www.timesofisrael.com/irans-president-says-country-in-midst-of-total-war-with-us-israel-and-europe/); [EFE](https://efe.com/latest-news/2025-12-27/iran-says-it-is-in-total-war-with-us-israel-and-europe/)
+- `2025-12-29-03`: [Reuters](https://www.reuters.com/investigations/epstein-abused-them-justice-department-exposed-them-now-theyre-under-attack-by-2026-06-08/); [CNN](https://www.cnn.com/2026/02/05/politics/justice-department-under-scrutiny-for-revealing-victim-info-and-concealing-possible-enablers-in-epstein-files)
+- `2025-12-29-04`: [CBS News](https://www.cbsnews.com/news/russia-ukraine-war-trump-claims-peace-progress-putin-says/); [BBC](https://www.bbc.com/news/articles/c4g4g5lgngvo)
+- `2025-12-29-05`: [The Hill](https://thehill.com/homenews/house/5665887-trump-greene-epstein-coverup-claims/); [People](https://people.com/trump-yelled-my-friends-will-get-hurt-epstein-investigation-11876878)
+- `2025-12-29-06`: [AP](https://apnews.com/article/trump-netanyahu-gaza-ceasefire-arab-nations-229253766673f18c1195550572edd2ce); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-exchange-with-reporters-during-greeting-with-prime-minister-benjamin-netanyahu)
+- `2025-12-29-07`: [The New York Times](https://www.nytimes.com/2025/12/29/arts/kennedy-center-new-years-eve-concerts-canceled.html); [NBC News](https://www.nbcnews.com/politics/trump-administration/musicians-cancel-kennedy-center-concerts-trump-name-added-building-rcna251450)
+- `2025-12-29-08`: [CNN](https://www.cnn.com/2025/12/29/politics/cia-drone-strike-venezuela); [AP](https://apnews.com/article/trump-venezuela-cia-drone-strike-94d01342b7db67b4795234eb78ce2f5f)
+- `2025-12-28-01`: [The New York Times](https://www.nytimes.com/2025/12/24/business/media/larry-david-ellison-warner-bros-discovery-cbs.html)
+- `2025-12-28-02`: [The Washington Post](https://www.washingtonpost.com/business/2025/12/27/corporate-bankruptcies-economy/); [Reuters](https://www.reuters.com/legal/litigation/us-corporate-bankruptcies-set-hit-15-year-high-amid-credit-jitters-sp-data-shows-2025-11-13/)
+- `2025-12-28-03`: [CNN](https://www.cnn.com/2025/12/31/politics/health-trump-bruises-left-hand)
+- `2025-12-28-04`: [Miami Herald](https://www.miamiherald.com/news/politics-government/article314041281.html)
+- `2025-12-27-01`: [AP](https://apnews.com/article/kennedy-center-jazz-jam-canceled-993fdbcbadb34da635799012e7369452); [BBC](https://www.bbc.com/news/articles/cz68q3p8xqxo)
+- `2025-12-27-02`: [The Hill](https://thehill.com/blogs/in-the-know/5663851-trump-kennedy-center-marble-armrests/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-marble-armrests-b2890854.html)
+- `2025-12-27-03`: [CNN](https://www.cnn.com/2025/12/26/africa/trump-christmas-strike-jabo-nigeria-latam-intl); [The Washington Post](https://www.washingtonpost.com/investigations/2026/01/10/nigeria-strikes-islamist-militants-isis/)
+- `2025-12-27-04`: [Reuters](https://www.reuters.com/world/us/justice-department-restores-trump-photo-public-database-epstein-files-2025-12-21/); [NPR](https://www.npr.org/2025/12/20/nx-s1-5650758/epstein-files-doj-trump-photo)
+- `2025-12-26-01`: [Politico](https://www.politico.com/news/2025/12/26/ice-high-tech-surveillance-lower-privacy-guardrails-00705401)
+- `2025-12-26-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/mora-namdal-promotion-state-department-visas-b2890806.html); [U.S. Department of State](https://www.state.gov/biographies/mora-namdar)
+- `2025-12-26-04`: [CBS News](https://www.cbsnews.com/news/trump-calls-for-release-epstein-files-naming-democrats/); [The Hill](https://thehill.com/homenews/administration/5663953-trump-doj-more-epstein-documents/)
+- `2025-12-26-05`: [The Washington Post](https://www.washingtonpost.com/business/2025/12/24/ice-immigrants-detention-warehouses-deportation-trump/); [The Boston Globe](https://www.bostonglobe.com/2025/12/24/nation/ice-documents-reveal-plan-hold-80000-immigrants-warehouses/)
+- `2025-12-25-01`: [CNN](https://www.cnn.com/2025/12/23/politics/justice-department-redactions-review-epstein-files)
+- `2025-12-25-02`: [USA Today](https://www.usatoday.com/story/news/politics/2025/12/25/trump-christmas-messages-radical-left-scum-putin/87913455007/); [France 24](https://www.france24.com/en/live-news/20251225-trump-takes-christmas-eve-shot-at-radical-left-scum)
+- `2025-12-25-03`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-pardons-drive-big-burgeoning-business-lobbyists-rcna209801)
+- `2025-12-25-04`: [The Washington Post](https://www.washingtonpost.com/entertainment/2025/12/30/trump-kennedy-center-honors-ratings/); [Variety](https://variety.com/2025/tv/news/kennedy-center-honors-ratings-plummet-trump-1236620882/)
+- `2025-12-25-05`: [Reuters](https://www.reuters.com/world/africa/us-launches-strikes-against-islamic-state-militants-northwest-nigeria-trump-says-2025-12-25/); [U.S. Africa Command](https://www.africom.mil/pressrelease/36158/us-africa-command-conducts-strike-against-isis-in-nigeria)
+- `2025-12-25-06`: [Newsweek](https://www.newsweek.com/trump-christmas-message-jeffrey-epstein-democrats-media-11270809)
+- `2025-12-24-01`: [Deadline](https://deadline.com/2025/12/donald-trump-stephen-colbert-late-night-tirade-1236656464/); [France 24](https://www.france24.com/en/live-news/20251224-trump-says-comedian-colbert-should-be-put-to-sleep)
+- `2025-12-24-02`: [The Hill](https://thehill.com/homenews/administration/5660820-trump-condemns-ny-times-epstein/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-new-york-times-truth-social-b2889566.html)
+- `2025-12-24-03`: [Politico](https://www.politico.com/news/2025/12/23/us-allies-trump-trust-poll-00702908)
+- `2025-12-24-04`: [AP](https://apnews.com/article/ice-immigration-raid-body-cameras-ec091d83b68c7a250a5d27071f4ad767); [Syracuse.com](https://www.syracuse.com/news/2025/11/watch-body-cam-video-shows-federal-immigration-raid-inside-cato-nutrition-bar-plant.html)
+- `2025-12-24-05`: [Reuters](https://www.reuters.com/world/americas/white-house-orders-us-forces-focus-quarantine-venezuela-2025-12-24/); [AP](https://apnews.com/article/trump-venezuela-maduro-sanctioned-oil-blockade-fd8fd9aa3da41f826fbabd8752dc9a17)
+- `2025-12-24-06`: [The Hill](https://thehill.com/homenews/administration/5662062-stephen-miller-cbs-news-60-minutes-producers/); [NPR](https://www.npr.org/2025/12/22/g-s1-103282/cbs-chief-bari-weiss-pulls-60-minutes-story)
+- `2025-12-24-07`: [Bloomberg](https://www.bloomberg.com/news/articles/2025-12-31/dollar-set-for-worst-year-since-2017-with-fed-drama-center-stage); [Reuters](https://www.reuters.com/business/dire-year-dollar-has-little-light-end-tunnel-2026-2025-12-22/)
+- `2025-12-24-08`: [Axios](https://www.axios.com/2025/12/24/epstein-files-release-trump-doj-timing); [Snopes](https://www.snopes.com/news/2025/12/26/white-house-doj-x-account/)
+- `2025-12-24-09`: [The Hill](https://thehill.com/homenews/administration/5662458-dojs-response-epstein-letter-fake/)
+- `2025-12-24-10`: [Axios](https://www.axios.com/2025/12/24/epstein-files-release-trump-doj-timing)
+- `2025-12-24-11`: [CNN](https://www.cnn.com/2025/12/24/politics/epstein-documents-doj-million); [NBC News](https://www.nbcnews.com/politics/justice-department/doj-weeks-process-epstein-files-1-million-additional-documents-fbi-rcna250847)
+- `2025-12-24-12`: [Newsweek](https://www.newsweek.com/donald-trumps-christmas-eve-call-sparks-snl-comparison-11270112)
+- `2025-12-24-13`: [AP](https://apnews.com/article/kennedy-center-jazz-jam-canceled-993fdbcbadb34da635799012e7369452)
+- `2025-12-23-01`: [Reuters](https://www.reuters.com/world/us/us-justice-department-releases-new-tranche-epstein-files-2025-12-23/); [BBC](https://www.bbc.com/news/articles/c74xgp81pqgo)
+- `2025-12-23-02`: [Axios](https://www.axios.com/2025/12/23/larry-nassar-letter-jeffrey-epstein-trump-justice-department); [The Guardian](https://www.theguardian.com/us-news/2025/dec/23/epstein-files-larry-nassar-letter)
+- `2025-12-23-03`: [Los Angeles Times](https://www.latimes.com/politics/story/2025-12-23/claims-about-trump-in-epstein-files-untrue-justice-dept-says); [NBC News](https://www.nbcnews.com/politics/justice-department/justice-department-releases-3rd-batch-jeffrey-epstein-files-mention-tr-rcna250533)
+- `2025-12-23-04`: [ABC News](https://abcnews.com/US/justice-department-releases-additional-documents-epstein-files/story?id=128622392); [The New York Times](https://www.nytimes.com/2025/12/23/us/politics/co-conspirators-epstein-case.html)
+- `2025-12-23-05`: [CNN](https://www.cnn.com/2025/12/23/politics/trump-administration-start-garnishing-wages-default-student-loan-borrowers); [AP](https://apnews.com/article/student-loans-debt-wage-garnishment-de1f286a8264cb5b2c0aad939e29c2e2)
+- `2025-12-23-06`: [CNN](https://www.cnn.com/2025/12/23/politics/video/epstein-files-haley-robson-trump-response-vrtc)
+- `2025-12-23-08`: [AP](https://apnews.com/article/supreme-court-trump-national-guard-97192a48f01dd4954f1ba505628b5f21); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf)
+- `2025-12-23-10`: [Snopes](https://www.snopes.com/fact-check/trump-epstein-jet/); [Reuters](https://www.reuters.com/world/us/us-justice-department-releases-new-tranche-epstein-files-2025-12-23/)
+- `2025-12-22-01`: [AP](https://apnews.com/article/trump-greenland-jeff-landry-envoy-louisiana-6babac895313a5ec65b5df79c7f86b45); [Reuters](https://www.reuters.com/world/us/trump-announces-louisiana-governor-greenland-special-envoy-2025-12-22/)
+- `2025-12-22-02`: [MS NOW](https://www.ms.now/news/kash-patels-new-ride-of-choice-an-armored-luxury-bmw); [Forbes](https://www.forbes.com/sites/alisondurkee/2025/12/22/kash-patels-new-armored-bmw-sparks-new-controversy-over-alleged-job-perks/)
+- `2025-12-22-03`: [CNN](https://www.cnn.com/2025/12/21/media/60-minutes-cecot-bari-weiss-cbs-sharyn-alfonsi)
+- `2025-12-22-04`: [CNN](https://www.cnn.com/2025/12/22/politics/epstein-survivors-files-redactions); [ABC News](https://abcnews.com/US/epsteins-alleged-victims-accuse-doj-legal-violations-state/story?id=128612219)
+- `2025-12-22-05`: [USA Today](https://www.usatoday.com/story/news/politics/2025/12/22/bill-clinton-jeffrey-epstein-files-release/87886145007/); [TheWrap](https://www.thewrap.com/media-platforms/politics/bill-clinton-donald-trump-jeffrey-epstein-files/)
+- `2025-12-22-06`: [Reuters](https://www.reuters.com/world/us/trump-announces-plan-new-class-more-powerful-us-battleships-2025-12-22/); [U.S. Navy](https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4366952/trump-announces-new-class-of-battleship/)
+- `2025-12-22-07`: [The Guardian](https://www.theguardian.com/us-news/2025/dec/22/justice-department-human-trafficking-survivors-support-funding); [Snopes](https://www.snopes.com/fact-check/doj-trafficking-surivor-funding/)
+- `2025-12-22-08`: [NPR](https://www.npr.org/2025/12/22/nx-s1-5652187/alien-enemies-act-deportations-case); [CBS News](https://www.cbsnews.com/news/judge-orders-trump-administration-venezuelans-el-salvador-prison-cecot-hearings/)
+- `2025-12-21-01`: [NBC News](https://www.nbcnews.com/politics/justice-department/deputy-ag-blanche-removing-photos-epstein-files-release-trump-rcna250297); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/todd-blanche-epstein-files-photos-trump-b2888615.html)
+- `2025-12-21-03`: [NPR](https://www.npr.org/2025/12/22/g-s1-103282/cbs-chief-bari-weiss-pulls-60-minutes-story); [CNN](https://www.cnn.com/2025/12/21/media/60-minutes-cecot-bari-weiss-cbs-sharyn-alfonsi)
+- `2025-12-21-04`: [Reuters](https://www.reuters.com/legal/government/unprecedented-errors-are-eroding-credibility-trumps-justice-department-2025-12-17/)
+- `2025-12-20-01`: [Los Angeles Times](https://www.latimes.com/politics/story/2025-12-20/lawmakers-weigh-impeachment-articles-for-bondi-over-epstein-file-omissions); [The Hill](https://thehill.com/homenews/house/5659394-khanna-massie-bondi-contempt-epstein/)
+- `2025-12-20-03`: [The New York Times](https://www.nytimes.com/2026/01/30/us/politics/epstein-2007-draft-indictment.html)
+- `2025-12-20-04`: [CNN](https://www.cnn.com/2025/12/20/politics/venezuela-vessel-us-seize); [Reuters](https://www.reuters.com/world/americas/panama-says-venezuela-related-tanker-intercepted-by-us-did-not-follow-maritime-2025-12-22/)
+- `2025-12-20-05`: [AP](https://apnews.com/article/release-epstein-files-justice-department-trump-9290fcaad1cb6fcb1cbc1befabc01994); [NPR](https://www.npr.org/2025/12/20/nx-s1-5650758/epstein-files-doj-trump-photo)
+- `2025-12-20-06`: [CNN](https://www.cnn.com/2025/12/22/politics/epstein-survivors-files-redactions)
+- `2025-12-19-01`: [NBC News](https://www.nbcnews.com/politics/justice-department/full-doj-release-jeffrey-epstein-records-take-couple-weeks-deputy-ag-s-rcna250084); [AP](https://apnews.com/article/jeffrey-epstein-trump-justice-department-takeaways-aad89f1ee1c37ac06b31234d07c01ec3)
+- `2025-12-19-02`: [AP](https://apnews.com/article/trump-kennedy-center-performing-arts-board-rename-ffb6829221bddc012c24ce696ebf0633); [The Washington Post](https://www.washingtonpost.com/entertainment/2025/12/19/trump-kennedy-center-sign/)
+- `2025-12-19-03`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-not-ruling-war-venezuela-rcna250012); [Reuters](https://www.reuters.com/world/americas/trump-says-he-is-not-ruling-out-war-with-venezuela-nbc-news-reports-2025-12-19/)
+- `2025-12-19-04`: [The Guardian](https://www.theguardian.com/us-news/2025/dec/20/trump-justice-department-legal-threats-epstein-files-release); [AP](https://apnews.com/article/jeffrey-epstein-trump-justice-department-takeaways-aad89f1ee1c37ac06b31234d07c01ec3)
+- `2025-12-19-05`: [The Guardian](https://www.theguardian.com/us-news/2025/dec/20/trump-justice-department-legal-threats-epstein-files-release)
+- `2025-12-19-06`: [Los Angeles Times](https://www.latimes.com/politics/story/2025-12-20/lawmakers-weigh-impeachment-articles-for-bondi-over-epstein-file-omissions); [NBC News](https://www.nbcnews.com/politics/congress/ro-khanna-thomas-massie-inherent-contempt-bondi-kaine-epstein-rcna250298)
+- `2025-12-18-01`: [The New York Times](https://www.nytimes.com/2025/12/18/us/jeffrey-epstein-donald-trump.html)
+- `2025-12-18-02`: [AP](https://apnews.com/article/trump-military-dividend-housing-5990b3810a704e46e2b93152253f439c); [Defense One](https://www.defenseone.com/threats/2025/12/the-d-brief-december-18-2025/410261/)
+- `2025-12-18-03`: [CNN](https://www.cnn.com/2025/12/19/politics/congress-obamacare-subsidies-expiring); [AP](https://apnews.com/article/congress-health-care-speaker-johnson-228dde6760bbd2cf98be8f2e676bf175)
+- `2025-12-18-04`: [CNN](https://www.cnn.com/2025/12/18/politics/trump-kennedy-center-name); [The Hill](https://thehill.com/homenews/administration/5655279-kennedy-center-trump-kennedy/)
+- `2025-12-18-05`: [CNN](https://www.cnn.com/2025/12/18/politics/patriot-games-announcement-trump); [BBC](https://www.bbc.com/news/articles/c89n5p4g38eo)
+- `2025-12-18-06`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/12/24/diaz-morales-maryland-woman-detained-ice/); [CBS Baltimore](https://www.cbsnews.com/baltimore/news/maryland-ice-detention-dulce-diaz-morales-released-citizenship/)
+- `2025-12-18-07`: [The Hill](https://thehill.com/homenews/house/5656051-joyce-beatty-disputes-kennedy-center-vote/); [CBS News](https://www.cbsnews.com/news/kennedy-center-board-votes-to-rename-institution-trump-kennedy-center-white-house-says/)
+- `2025-12-17-01`: [AP](https://apnews.com/article/trump-plaques-presidential-walk-fame-e6b496f68862f4b678bbe608a0efde95); [Reuters](https://www.reuters.com/world/us/new-white-house-plaques-attack-trumps-democratic-predecessors-bush-2025-12-17/)
+- `2025-12-17-02`: [NPR](https://www.npr.org/2025/12/17/nx-s1-5647821/fbi-deputy-director-dan-bongino-stepping-down); [AP](https://apnews.com/article/bongino-fbi-trump-patel-3f388cb8ccd9124eff3a7c7aec32c1b3)
+- `2025-12-17-03`: [AP](https://apnews.com/article/health-care-subsidies-aca-speaker-johnson-1087a9f64168d66b2acf9082af16c253); [Roll Call](https://rollcall.com/2025/12/17/house-republicans-join-democrats-to-force-vote-on-aca-subsidies/)
+- `2025-12-17-04`: [Reuters](https://www.reuters.com/legal/litigation/trump-administration-dissolve-key-climate-research-agency-2025-12-17/); [National Science Foundation](https://www.nsf.gov/news/intent-restructure-critical-weather-science-infrastructure)
+- `2025-12-17-05`: [National Energy Assistance Directors Association](https://neada.org/wp-content/uploads/2026/01/winterupdatejan26.pdf)
+- `2025-12-17-06`: [The Washington Post](https://www.washingtonpost.com/health/2025/12/17/aap-hhs-funding-rfk/); [Reuters](https://www.reuters.com/legal/litigation/us-health-department-cancels-millions-dollars-grants-american-academy-pediatrics-2025-12-17/)
+- `2025-12-17-07`: [AP](https://apnews.com/article/trump-venezuela-maduro-oil-tanker-sanctions-dea3b339a818de8687e3d883fb832df0); [PBS News](https://www.pbs.org/newshour/politics/watch-we-want-it-back-trump-demands-venezuela-return-land-oil-rights-to-u-s)
+- `2025-12-17-08`: [The Washington Post](https://www.washingtonpost.com/politics/2025/12/18/alan-dershowitz-trump-third-term/); [The Guardian](https://www.theguardian.com/us-news/2025/dec/18/trump-third-term-alan-dershowitz)
+- `2025-12-17-09`: [PolitiFact](https://politifact.com/article/2025/dec/18/fact-checking-trump-speech-warrior-dividend/); [USA Today](https://www.usatoday.com/story/news/politics/2025/12/18/trumps-1776-warrior-dividends-pentagon-tariffs/87833418007/)
+- `2025-12-16-01`: [U.S. Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/empsit_12162025.htm); [AP](https://apnews.com/article/jobs-economy-trump-unemployment-federal-reserve-cf1280a8466d92fbbc1b5ace7b80bffc)
+- `2025-12-16-02`: [NBC News](https://www.nbcnews.com/politics/trump-administration/white-house-susie-wiles-explosive-vanity-fair-interview-rcna249505); [Axios](https://www.axios.com/2025/12/16/susie-wiles-trump-interviews-white-house)
+- `2025-12-16-03`: [Vanity Fair](https://www.vanityfair.com/news/story/trump-susie-wiles-interview-exclusive-part-2); [Los Angeles Times](https://www.latimes.com/politics/story/2025-12-16/white-house-defends-chief-of-staff-wiles-after-tell-all-profile)
+- `2025-12-16-04`: [AP](https://apnews.com/article/congress-health-care-speaker-johnson-228dde6760bbd2cf98be8f2e676bf175)
+- `2025-12-16-05`: [TheWrap](https://www.thewrap.com/cbs-news-erika-kirk-town-hall-ratings/); [Forbes](https://www.forbes.com/sites/maryroeloffs/2025/12/16/erika-kirk-town-hall-looks-like-a-flop-for-cbs-and-bari-weiss/)
+- `2025-12-16-06`: [Reuters](https://www.reuters.com/world/americas/trump-orders-blockade-sanctioned-oil-tankers-leaving-entering-venezuela-2025-12-16/); [AP](https://apnews.com/article/trump-venezuela-maduro-oil-tankers-625a7c9a3106e316c97ceb68a42a1cb5)
+
+### Rewrites (before / after)
+- `2026-01-07-06`
+  - Before: DHS says that this was self-defense, but the video shows her trying to drive away.
+  - After: DHS said the ICE officer fired in self-defense. Analyses of the videos show Good's SUV turning away from the officer as he fired, and show no sign that he was run over.
+- `2026-01-07-07`
+  - Before: ICE blocked medical treatment for the woman who was shot. A doctor was at the scene, and those vehicles blocked the ambulance.
+  - After: Witnesses say federal agents stopped a man who said he was a physician from checking Renee Good's pulse, and that ICE vehicles blocked the ambulance when it arrived.
+- `2026-01-07-08`
+  - Before: Expectedly, Trump defended the ICE agent without any facts whatsoever.
+  - After: Hours after the shooting, Trump defended the ICE officer, saying the driver "viciously ran over" him and that he appeared to act in self-defense. Videos reviewed by news outlets contradict that account.
+- `2026-01-07-09`
+  - Before: Trump claims the ICE agent is “recovering in the hospital” when in fact the agent is not recovering in the hospital.
+  - After: Trump said the ICE officer was "recovering in the hospital." Videos show the officer walking away from the scene, and Noem said he was treated at a hospital and released the same day.
+- `2026-01-07-10`
+  - Before: Trump wants to put money - not into the U.S. Treasury, but into offshore accounts.
+  - After: Proceeds from U.S. sales of Venezuelan oil were initially held in a U.S.-controlled bank account in Qatar instead of the U.S. Treasury.
+- `2026-01-07-11`
+  - Before: A newspaper stated that the U.S. would be likely to adopt a “shoot first, and ask questions later” approach if it were to invade Greenland.
+  - After: The Danish newspaper Berlingske reported that a 1952 military order is still in force: Danish troops must fight back immediately if Danish territory is attacked, without waiting for orders. Some English-language coverage summarized this as "shoot first, ask questions later."
+- `2026-01-07-12`
+  - Before: Health Secretary RFK announces a new food pyramid that has meats at the top, and some grains at the bottom.
+  - After: HHS Secretary Robert F. Kennedy Jr. and the USDA released new dietary guidelines with an inverted food pyramid: protein, dairy, fats, vegetables and fruit at the wide top, and whole grains at the narrow bottom.
+- `2026-01-06-01`
+  - Before: The White House posted a time online on its website where it proclaims the “truth” about the January 6th, 2021, attack on the Capitol, which includes unfounded and malicious statements such as the “betrayal of Mike Pence.”
+  - After: On the fifth anniversary, the White House published a webpage on the January 6 attack that blames Capitol Police for escalating tensions and accuses Mike Pence of "cowardice and sabotage."
+- `2026-01-06-02`
+  - Before: A joint statement on Greenland has been issued by European allies, including the major European powers, which rebukes Trump’s saber-rattling over Greenland.
+  - After: Leaders of France, Germany, Italy, Poland, Spain, the U.K. and Denmark issued a joint statement saying "Greenland belongs to its people" and only Denmark and Greenland can decide its future.
+- `2026-01-06-03`
+  - Before: The case against Maduro is already on shaky grounds. The New York Times is reporting that the cartel doesn’t exist.
+  - After: The New York Times reports that the Justice Department's new indictment of Maduro no longer describes the "Cartel de los Soles" as an actual organization, calling it a patronage system instead.
+- `2026-01-06-04`
+  - Before: The Trump Administration has cut off child care funding for 5 Democratic states.
+  - After: HHS froze more than $10 billion in child care and family assistance funds for five Democratic-led states (California, Colorado, Illinois, Minnesota and New York), citing fraud concerns.
+- `2026-01-06-05`
+  - Before: White House says that it’s still not ruling out military rule in Greenland.
+  - After: The White House said using the U.S. military to acquire Greenland is "always an option."
+- `2026-01-06-06`
+  - Before: According to NBC News, taxpayers would have to pay to reimburse the oil companies if the companies were to foot the bill to get started in Venezuela.
+  - After: Trump said U.S. oil companies that rebuild Venezuela's oil infrastructure could be reimbursed by the government or through future revenue.
+- `2026-01-06-07`
+  - Before: Secretary of State Marco Rubio privately told lawmakers the Trump administration is not planning to invade Greenland and instead wants to buy it from Denmark, despite increasingly aggressive public rhetoric. Trump and aides refuse to rule out military force publicly, calling Greenland a U.S. national security priority due to Arctic competition with Russia and China and access to critical minerals.
+  - After: Secretary of State Marco Rubio privately told lawmakers the administration wants to buy Greenland from Denmark, not invade it, while Trump and his aides publicly refused to rule out military force.
+- `2026-01-06-08`
+  - Before: Trump claims he will give the United States 30 million barrels of oil, and Trump wants to sell it at market price, and Trump says he will sell it.
+  - After: Trump said Venezuela's interim authorities will turn over 30 to 50 million barrels of oil to the U.S., to be sold at market price, with the proceeds controlled by him.
+- `2026-01-06-09`
+  - Before: The U.S. has been chasing an oil tanker for weeks coming out of Venezuela, and now the Russian Navy is escorting that tanker.
+  - After: Russia sent a submarine and other vessels to escort a tanker the U.S. had pursued for weeks after it left the waters off Venezuela.
+- `2026-01-05-01`
+  - Before: The White House Deputy Chief of Staff stated on CNN that Greenland should be long to the United States, and that no one would ever fight us for it.
+  - After: White House Deputy Chief of Staff Stephen Miller told CNN that Greenland "should be part of the United States" and that "nobody is going to fight the United States militarily" over it.
+- `2026-01-05-02`
+  - Before: The Department of Homeland Security’s official Twitter account complained that Hilton Hotels had cancelled reservations because a group of ICE agents wanted to stay there, but Hilton cancelled the reservations.
+  - After: DHS said a Hilton-brand hotel near Minneapolis canceled reservations made by immigration agents. The operator apologized, and Hilton removed the hotel from its system.
+- `2026-01-05-03`
+  - Before: The Pentagon announced today that it will reduce the retirement rank of Senator Mark Kelly for his video in which he refused to follow orders, and thus, this will reduce his retirement pay.
+  - After: Defense Secretary Pete Hegseth censured Sen. Mark Kelly and began a review that could lower his retirement rank and pay over a video urging troops to refuse illegal orders.
+- `2026-01-05-04`
+  - Before: RFK and Trump overhaul the vaccination schedule for children. They said it is to resemble Denmark’s vaccination schedule. It will recommend 11 vaccines, instead of 18.
+  - After: The CDC cut its routine childhood vaccine schedule to vaccines for 11 diseases, modeling the change partly on Denmark's schedule.
+- `2026-01-05-05`
+  - Before: According to the Washington Post, the reason Trump isn’t backing Machado is because she did not give the Peace Prize to him.
+  - After: The Washington Post reports that Trump has not backed María Corina Machado partly because she accepted the Nobel Peace Prize he wanted.
+- `2026-01-05-06`
+  - Before: Trump is preparing to give Stephen Miller the keys to Venezuela.
+  - After: Stephen Miller asserted U.S. authority over Venezuela after Maduro's capture. Trump asked Secretary of State Marco Rubio to lead the transition effort.
+- `2026-01-05-07`
+  - Before: An anti-war protestor was arrested for apparently no apparent explanation.
+  - After: Grand Rapids police arrested anti-war organizer Jessica Plichta during a TV interview after a protest against U.S. action in Venezuela. Police said she refused orders to leave the roadway.
+- `2026-01-05-08`
+  - Before: Congress is bracing for a rebuke against Trump because Trump vetoed to pieces of bipartisan legislation from Colorado and Florida.
+  - After: Congress prepared for votes on overriding Trump's vetoes of two bipartisan bills, on a Colorado water project and Florida tribal land.
+- `2026-01-05-09`
+  - Before: Trump calls for the U.S. to dominate the Western Hemisphere with his very own Monroe Doctrine or has he calls it “Donroe Doctrine”
+  - After: Trump called for U.S. dominance in the Western Hemisphere, citing the Monroe Doctrine and calling his version the "Donroe Doctrine."
+- `2026-01-05-10`
+  - Before: According to Barron’s Magazine, manufacturing slumped for the 10th straight month in 2025.
+  - After: U.S. manufacturing contracted for the tenth straight month in December 2025, according to the ISM manufacturing index.
+- `2026-01-04-01`
+  - Before: Despite the Danish/Greenlandic governments making it clear that they don’t want to be a part of the U.S., Trump continues to expound on the idea of possibly taking over Greenland.
+  - After: Although Denmark and Greenland have rejected joining the U.S., Trump continued to talk about taking over Greenland.
+- `2026-01-04-02`
+  - Before: According to the Secretary of State Marco Rubio, Cuba is the next step for regime change.
+  - After: Secretary of State Marco Rubio said the Cuban government is "in a lot of trouble" after Maduro's capture.
+- `2026-01-04-03`
+  - Before: Prominent Republicans is walking back the idea that the U.S. should be running Venezuela. There appears to be no clear plan of who is going to run Venezuela.
+  - After: Rubio and other Republicans walked back Trump's statement that the U.S. would "run" Venezuela, leaving it unclear who would govern.
+- `2026-01-04-04`
+  - Before: According to the House Oversight, the Department of Justice failed to provide justifications as to why redactions were made in the Epstein files. This was required by the Epstein Transparency Act.
+  - After: Lawmakers said the Justice Department had not delivered the report the Epstein Files Transparency Act requires to explain its redactions.
+- `2026-01-04-05`
+  - Before: According to the New York Times, the death toll of the Maduro raid exceeds 80. This could possibly rise.
+  - After: The New York Times reported that a senior Venezuelan official said the death toll from the U.S. raid rose to 80, including soldiers and civilians, and could rise further.
+- `2026-01-04-06`
+  - Before: According to the NY Times, the final straw for Trump deciding to invade Venezuela was dancing at public events.
+  - After: The New York Times reports that Maduro's public dancing convinced some Trump aides that he was mocking U.S. threats, which helped prompt the operation.
+- `2026-01-04-07`
+  - Before: The Prime Minister of Denmark keeps warning against the threat of invasion and annexation of Greenland.
+  - After: Danish Prime Minister Mette Frederiksen warned that a U.S. takeover of Greenland could end NATO.
+- `2026-01-04-08`
+  - Before: Katie Miller, wife of Stephen Miller posted a tweet with Greenland on it, and the U.S. flagged draped over it causing outrage.
+  - After: Katie Miller, wife of Stephen Miller, posted a map of Greenland covered in the U.S. flag with the caption "SOON," drawing objections from Denmark.
+- `2026-01-04-09`
+  - Before: Now that the U.S. has removed Maduro, Trump is now issuing threats and ultimatums to the acting President of Venezuela, Delcy Rodriguez.
+  - After: Trump warned Venezuela's acting president, Delcy Rodríguez, that she would "pay a very big price, probably bigger than Maduro" if she didn't "do what's right."
+- `2026-01-04-10`
+  - Before: According to the Gun Violence Archives, there have been six mass shootings in less than 6 days.
+  - After: According to the Gun Violence Archive, there were six mass shootings in the first six days of 2026.
+- `2026-01-03-01`
+  - Before: Donald Trump invaded Venezuela and captured their illegitimate president, Nicolas Maduro.
+  - After: U.S. forces struck Venezuela and captured President Nicolás Maduro, whose 2024 reelection was widely disputed, and flew him to New York to face charges.
+- `2026-01-03-02`
+  - Before: According to the Attorney General of Venezuela, innocent civilians were killed in the strike.
+  - After: Venezuela's attorney general said civilians were among those killed in the U.S. strikes.
+- `2026-01-03-03`
+  - Before: Donald Trump says that something is going to “happen to Mexico” and the cartels in Mexico.
+  - After: Trump said cartels are "running Mexico" and "something is going to have to be done with Mexico."
+- `2026-01-03-04`
+  - Before: Trump is calling people who question whether he needed Congressional authorization to carry out attacks on Venezuela.
+  - After: Trump defended not notifying Congress before the Venezuela operation, saying lawmakers would have leaked it. Congressional leaders were told after it began.
+- `2026-01-03-05`
+  - Before: Trump just posts an image of Nicolas Maduro on Truth Social.
+  - After: Trump posted a photo on Truth Social of a blindfolded, handcuffed Maduro aboard the USS Iwo Jima.
+- `2026-01-03-06`
+  - Before: Trump has just announced the U.S. will run Venezuela until a “peaceful transition” of power occurs.
+  - After: Trump announced that the U.S. would "run" Venezuela until a "peaceful transition" of power occurs.
+- `2026-01-03-07`
+  - Before: Trump threw Maria Corina Machado, the opposition leader to Venezuela, under the bus, calling her a “nice lady” but not respected.
+  - After: Trump said opposition leader María Corina Machado is "a very nice woman" but lacks the "respect" in Venezuela to lead it.
+- `2026-01-03-08`
+  - Before: Senate will vote to block further military action in Venezuela.
+  - After: The Senate will vote on a war powers resolution to block further U.S. military action in Venezuela.
+- `2026-01-03-09`
+  - Before: The Peruvian Shamans predicted that Maduro would be ousted, which came true, the second would that Trump would fall gravely ill.
+  - After: In an annual ritual, Peruvian shamans predicted that Maduro would fall from power in 2026 and that Trump would become seriously ill.
+- `2026-01-03-10`
+  - Before: Wall Street is working to capitalize on the ousting Venezuela.
+  - After: Wall Street investors bet on gains from Maduro's ouster, driving a rally in defaulted Venezuelan bonds.
+- `2026-01-03-11`
+  - Before: Today is the day that Congress is supposed to provide explanations to Congress of its redactions.
+  - After: Under the Epstein Files Transparency Act, the Justice Department faced a deadline to explain its redactions to Congress.
+- `2026-01-03-12`
+  - Before: Donald Trump posted on Truth Social the conspiracy that Tim Walz has Melissa Hortmann assassinated.
+  - After: Trump reposted a video on Truth Social falsely suggesting that Gov. Tim Walz ordered the killing of Minnesota lawmaker Melissa Hortman. No evidence supports the claim.
+- `2026-01-02-01`
+  - Before: Trump, at 3am, tweeted out that the United States is “locked and loaded” to go to war with Iran.
+  - After: Trump posted that if Iran kills peaceful protesters, the U.S. will "come to their rescue," adding, "We are locked and loaded and ready to go."
+- `2026-01-02-02`
+  - Before: Trump tweeted about his cognitive tests again in response to the Wall Street Journal report about his declining health.
+  - After: After a Wall Street Journal report on signs of his aging, Trump again posted about acing his cognitive tests.
+- `2026-01-02-03`
+  - Before: Tesla was dethroned as the world's largest electric vehicle maker in the world, primarily due to his time with DOGE.
+  - After: China's BYD overtook Tesla as the world's largest electric vehicle seller in 2025. Reuters cited competition and the end of the U.S. EV tax credit.
+- `2026-01-02-04`
+  - Before: A Japanese artist, Hiroshi Nagai is blasting the Trump Admin for using (stealing) his artwork.
+  - After: Japanese artist Hiroshi Nagai objected after DHS used his artwork without permission in a post.
+- `2026-01-02-05`
+  - Before: Steven Schwartz, a famous songwriter behind things like “Wicked” is pulling out of the Kennedy Center.
+  - After: "Wicked" composer Stephen Schwartz withdrew from hosting a Washington National Opera gala at the Kennedy Center after Trump's name was added to it.
+- `2026-01-02-06`
+  - Before: The Trump administration has canceled a nonprofit’s 50-year lease to run Washington, D.C.’s public golf courses, clearing the way for Trump—himself a major golf-course owner—to potentially take them over and redesign them.
+  - After: The Interior Department terminated a nonprofit's 50-year lease to run Washington, D.C.'s public golf courses, opening the way for a redesign Trump has sought.
+- `2026-01-02-07`
+  - Before: The Small Business Administration (SBA) cuts off loans to over 7,000 people in Minnesota, as well as EIDL loans.
+  - After: The SBA suspended about 6,900 Minnesota borrowers over suspected fraud in pandemic-era PPP and EIDL loans.
+- `2026-01-01-01`
+  - Before: A Wall Street Journal report shows how Donald Trump has aged significantly over the past year. This is concerning many health experts.
+  - After: A Wall Street Journal report examined signs of Trump's aging over the past year.
+- `2026-01-01-02`
+  - Before: The ACA subsidies have officially expired.
+  - After: The enhanced ACA subsidies expired.
+- `2026-01-01-03`
+  - Before: The Department of Homeland Security’s Twitter account suggests we could possibly have 100 million deportations in 2026, which would amount to about 30% of the U.S. population.
+  - After: DHS posted an image captioned "America After 100 Million Deportations," a number equal to almost a third of the U.S. population and more than the foreign-born population.
+- `2025-12-31-01`
+  - Before: According to the Wall Street Journal, Epstein was not a dues paying member of Mar-a-Lago, but he was still given house calls. Apparently Marla Maples complained that and felt uneasy about Trump.
+  - After: The Wall Street Journal reports that Epstein was not a dues-paying Mar-a-Lago member but was treated as one, and that Marla Maples told staff something about Epstein felt "off."
+- `2025-12-31-02`
+  - Before: The Washington Post reports that Trump changed the bylaws of the Kennedy Center, which previously prevented anyone appointed by Congress from voting. This violets not only the law, but tha charter.
+  - After: The Washington Post reports that the Kennedy Center changed its bylaws months before the vote to add Trump's name, making the congressional members of its board non-voting.
+- `2025-12-31-03`
+  - Before: According the DOJ, there’s now 5.2 million Epstein files found.
+  - After: The Justice Department said it has 5.2 million pages of Epstein files to review.
+- `2025-12-31-04`
+  - Before: Trump posted an image on Truth Social saying that windmills are killing Bald Eagles. The meme that he retweeted was actually a windmill that killed a falcon in Israel.
+  - After: Trump posted an image claiming windmills are killing bald eagles. The photo actually showed a dead falcon beside a wind turbine in Israel.
+- `2025-12-31-05`
+  - Before: Trump called his own Ukraine envoy an “idiot” for praising Zelenskyy.
+  - After: According to The New York Times, Trump called his Ukraine envoy, Keith Kellogg, an "idiot" for praising Zelenskyy.
+- `2025-12-31-06`
+  - Before: Jack Smith’s report just dropped, and Smith lays out clearly why he prosecuted Trump.
+  - After: The House Judiciary Committee released the transcript of Jack Smith's closed-door testimony, in which he explains why he prosecuted Trump.
+- `2025-12-31-07`
+  - Before: Trump Admin is now freezing all child care payments to all child care centers in every state.
+  - After: HHS initially said it was freezing child care payments to Minnesota. It then clarified that it was instead adding new verification requirements for child care payments in all states.
+- `2025-12-31-08`
+  - Before: ICE is planning a $100 million wartime recruitment for ICE.
+  - After: The Washington Post reports that ICE plans a $100 million "wartime recruitment" campaign to hire about 14,000 people.
+- `2025-12-30-01`
+  - Before: The United States has removed two displays in Southern Netherlands two displays of honoring black soldiers, because it violates Trump’s DEI policies.
+  - After: The American Battle Monuments Commission removed two displays honoring Black U.S. soldiers at the Margraten WWII cemetery in the Netherlands. Emails tied the removal to Trump's anti-DEI policies.
+- `2025-12-30-02`
+  - Before: MS NOW reports Trump did not know that there was an open investigation into Tom Hohman for accepting bribes because Trump did not submit Hohman’s name for a background check.
+  - After: MS NOW reports that Trump's transition team did not submit Tom Homan's name for a normal FBI background check until after he was named border czar, so Trump was not aware of an open bribery investigation into Homan.
+- `2025-12-30-03`
+  - Before: Trump is now amplifying calls to remove the Kennedy name from the Kennedy Center, and just call it the “Trump Center for Performing Arts”. Trump retweeted it.
+  - After: Trump shared a Newsmax video calling for the Kennedy name to be dropped from the Kennedy Center.
+- `2025-12-30-04`
+  - Before: Trump Administration has been lying about the strikes on boat. The boat washed ashore, and no traces of drugs. Only traces of marijuana.
+  - After: The New York Times reports that wreckage from a U.S. boat strike washed ashore in Colombia. Most packets found were empty, and a few held traces of what looked like marijuana, which suggests small-scale smuggling.
+- `2025-12-30-05`
+  - Before: U.S. Measles has surged past 2,000, and the U.S. is under threat to losing its Measles elimination status.
+  - After: U.S. measles cases passed 2,000 in 2025, and ongoing outbreaks threaten the country's elimination status.
+- `2025-12-30-06`
+  - Before: Trump vetos a bill to provide clean drinking water to Colorado. Lauren Boebert is claiming it’s because she support the Trump Epstein files, and other reasons may be that Colorado refused to release Tina Peters, a woman who was involved in the election fraud scheme.
+  - After: Trump vetoed a bill to finish a Colorado drinking-water pipeline, citing cost. Rep. Lauren Boebert suggested it might be retaliation for her support of releasing the Epstein files. Colorado officials pointed to Trump's feud with the state over Tina Peters, a former county clerk imprisoned for tampering with election equipment.
+- `2025-12-29-01`
+  - Before: Despite Trump claiming to “end the war with Israel”, the Iranian president has said that Iran is in “total war” with Israel, the U.S., and Europe.
+  - After: Despite Trump's claims to have ended the conflict, Iran's president said Iran is in a "total war" with the U.S., Israel and Europe.
+- `2025-12-29-03`
+  - Before: Danielle Benski, an Epstein survivor, says her name was not properly redacted in the Epstein survivor. Her old phone number was also published. According the Epstein Transparency Act (ETA), this information must have been redacted.
+  - After: Epstein survivor Dani Bensky said her name was not properly redacted in the DOJ's release, which also published her old phone number. The law requires victims' information to be redacted.
+- `2025-12-29-04`
+  - Before: The Kremlin is claiming that Ukraine has launched a drone attack on Putin’s residence. Ukraine denies this. Meanwhile, Karoline Leavitt says that Trump and Putin had a “positive phone call”. Trump is claiming “thank God we didn’t give Tomahawks to Ukraine.
+  - After: The Kremlin said Ukraine attacked a Putin residence with drones, which Ukraine denied. The White House called a Trump-Putin call "positive," and a Kremlin aide said Trump remarked, "Thank God we didn't give them Tomahawks."
+- `2025-12-29-05`
+  - Before: The New York Times is writing that when MTG pushed Trump release the files, Trump said “my friends will get her.” And when she pushed for Trump to meet with the Epstein survivors in the oval office, she said that “the survivors have done nothing to merit the honor.”
+  - After: Marjorie Taylor Greene told The New York Times that when she pushed for the Epstein files' release, Trump yelled that "my friends will get hurt," and that he said survivors had done nothing to merit an Oval Office meeting.
+- `2025-12-29-06`
+  - Before: Trump is issuing a threat to Iran if Iran continues to rebuild its nuclear capabilities.
+  - After: Trump warned that the U.S. would "knock the hell out of" Iran if it rebuilds its nuclear program.
+- `2025-12-29-07`
+  - Before: More boycotts of the Kennedy Center continue
+  - After: More artists canceled Kennedy Center performances after Trump's name was added.
+- `2025-12-29-08`
+  - Before: CNN Confirms: The CIA confirms that the U.S. has launched a strike in Venezeual
+  - After: CNN reports that the CIA carried out a drone strike on a dock on Venezuela's coast, the first known U.S. strike on Venezuelan soil.
+- `2025-12-28-01`
+  - Before: According to reports, Larry Ellison assured Donald Trump that they would move CBS to the right.
+  - After: The New York Times reports that Trump has privately said Larry Ellison assured him CBS News would move to the right.
+- `2025-12-28-02`
+  - Before: WaPo reports that bankruptcies in the manufacturing sector have soared since the Great Recession.
+  - After: U.S. corporate bankruptcies in 2025 reached their highest level since 2010, just after the Great Recession, led by manufacturing-linked industrial companies.
+- `2025-12-28-03`
+  - Before: Bruising on Donald Trump’s hand is back, and now on his left hand.
+  - After: Bruising was seen on Trump's left hand, in addition to the earlier bruising on his right.
+- `2025-12-28-04`
+  - Before: Reports that DOJ was monitoring Julie K. Brown in 2019, which were found in the Epstein files.
+  - After: Flight records for Miami Herald reporter Julie K. Brown appeared in the Epstein files. The Herald found they came from a 2019 flight she booked for an Epstein victim, whose records the FBI had subpoenaed.
+- `2025-12-27-01`
+  - Before: Ric Grenell is now demanding $1,000,000 in damages because musicians are pulling out of the Kennedy Center due to its name change.
+  - After: Kennedy Center president Ric Grenell said he would seek $1 million in damages from musician Chuck Redd, who canceled his Christmas Eve concert after Trump's name was added.
+- `2025-12-27-02`
+  - Before: Trump keeps talking about marble handrests at the Kennedy Center instead of focusing on things that matter like affordability.
+  - After: Trump posted about adding "marble armrests" to seats at the Kennedy Center.
+- `2025-12-27-03`
+  - Before: CNN is reporting that the villages targeted in Northwestern Nigeria because their villages were hit, without any history of ISIS in those villages.
+  - After: CNN reports that residents of a village in northwestern Nigeria hit by debris from the U.S. strike said the area had no history of ISIS.
+- `2025-12-27-04`
+  - Before: The Department of Justice has redacted a photo of Ghislaine Maxwell and Donald Trump, there were no victims on this email, we’re trying to figure out why it was redacted?
+  - After: The Justice Department briefly removed a photo showing Trump from its Epstein files database, citing possible victims, then restored it unchanged after finding no victims shown.
+- `2025-12-26-01`
+  - Before: Politico is reporting that ICE is starting to buy millions and millions of dollars worth of spy equipment, and the Trump Administration is removing the guardrails of privacy.
+  - After: Politico reports that ICE is spending heavily on surveillance technology while privacy safeguards are being loosened.
+- `2025-12-26-02`
+  - Before: Trump is duping his Trump supporters with predatory fundraisers.
+  - After: Critics said a Trump fundraising email used a pre-checked box that would add a $1,000 donation on December 31.
+- `2025-12-26-03`
+  - Before: Trump appoints a woman who owns a chain of beauty salons, and hardly any foreign policy experience to determine who gets in America, and who doesn’t.
+  - After: Trump named Mora Namdar, an attorney who also owns a chain of beauty salons, to lead the State Department's consular affairs bureau, which oversees visas.
+- `2025-12-26-04`
+  - Before: Trump continues to obsess over the Epstein files saying that the Justice Department should release all of the files and embarrass the Democrats.
+  - After: Trump said the Justice Department should release the names of Democrats in the Epstein files to "embarrass them."
+- `2025-12-26-05`
+  - Before: ICE is preparing to house more than 80,000 migrants in warehouses.
+  - After: The Washington Post reports that ICE plans to hold more than 80,000 immigrants in converted warehouses.
+- `2025-12-25-01`
+  - Before: CNN is reporting that the Justice Department is scrambling for more people to do redactions.
+  - After: CNN reports that the Justice Department sought holiday volunteers to help redact the Epstein files.
+- `2025-12-25-02`
+  - Before: Donald Trump chose to attack pretty much everyone in his Christmas message.
+  - After: Trump's Christmas message wished "Merry Christmas to all, including the Radical Left Scum."
+- `2025-12-25-03`
+  - Before: According to the New York Times, the lobbying firms in D.C. are now causing a surge in pay-to-play abuse of pardons. Some pardons can go up to $1 million.
+  - After: Lobbying firms are earning large fees from clients seeking Trump pardons; some reportedly pay up to $1 million.
+- `2025-12-25-04`
+  - Before: Kennedy Center honors tanked
+  - After: The Trump-hosted Kennedy Center Honors broadcast drew its smallest audience ever.
+- `2025-12-25-05`
+  - Before: Trump has announced that the U.S. military is striking ISIS in Nigeria.
+  - After: Trump announced U.S. military strikes against ISIS militants in northwest Nigeria.
+- `2025-12-25-06`
+  - Before: Trump tweeted out all the people who “Merry Christmas to all the sleazebags who supported Epstein.” This was a slap in the face to survivors.
+  - After: In a Christmas post, Trump attacked Democrats and the media over the Epstein files.
+- `2025-12-25-07`
+  - Before: An Epstein survivor is saying his tweet regarding Epstein, and she said “every accusation is a confession.”
+  - After: Epstein survivor Marijke Chartouni responded to Trump's post: "Every accusation is a confession."
+- `2025-12-24-01`
+  - Before: Trump goes on another Truth Social meltdown, this time about Stephen Colbert
+  - After: Trump attacked Stephen Colbert on Truth Social, saying CBS should "put him to sleep."
+- `2025-12-24-02`
+  - Before: Trump says New York Times is a threat to national security
+  - After: Trump called The New York Times "a serious threat to the National Security of our Nation."
+- `2025-12-24-03`
+  - Before: Allies are starting to become increasingly wary of the U.S. as we are unreliable.
+  - After: A poll found that people in major allied countries increasingly see the U.S. as unreliable.
+- `2025-12-24-04`
+  - Before: The New Republic reports that ICE is making their way into women's bathroom.
+  - After: Body-camera footage from a September ICE raid at a factory in Cato, New York, shows agents forcing open a locked women's restroom.
+- `2025-12-24-05`
+  - Before: Trump is ordering a quarantine of Venezuela
+  - After: The White House ordered U.S. forces to focus on a "quarantine" of Venezuelan oil.
+- `2025-12-24-06`
+  - Before: Whitehouse Deputy Chief of Staff Stephen Miller calls for all 60 Minutes people behind the CECOT story to be fired.
+  - After: White House Deputy Chief of Staff Stephen Miller called on CBS to fire the "60 Minutes" producers who objected after its CECOT story was pulled.
+- `2025-12-24-07`
+  - Before: Dollar set for the worst year since 2017
+  - After: The U.S. dollar is on track for its worst year since 2017.
+- `2025-12-24-08`
+  - Before: The Whitehouse is taking over public relations for the DOJ due to massive chaos because of the Epstein files.
+  - After: Axios reported that the White House had begun managing the Justice Department's X account during the Epstein files release. A White House official denied it.
+- `2025-12-24-09`
+  - Before: Whitehouse - DOJ Twitter is now trolling journalists.
+  - After: The Justice Department's X account called a reporter a "dope" after he asked about an Epstein letter the department said was fake.
+- `2025-12-24-10`
+  - Before: Axios is reporting that Trump Admin expects all Epstein files to be released within the next week. They are trying to get the redactions done over the holidays.
+  - After: Axios reports that the administration expected the remaining Epstein files to be released within the next week, with redactions done over the holidays.
+- `2025-12-24-11`
+  - Before: FBI claims they just found more than a million new FBI files.
+  - After: The Justice Department said the FBI and federal prosecutors in New York found more than a million additional documents possibly related to Epstein.
+- `2025-12-24-12`
+  - Before: Trump is calling kids for Christmas as other presidents have done, but then is saying things like he won Pennsylvania three times, when he won it twice.
+  - After: During Christmas Eve calls with children, Trump said he won Pennsylvania "three times." He won it twice, in 2016 and 2024.
+- `2025-12-24-13`
+  - Before: A Christmas Eve jazz concert that’s occurred for 20 years at the Kennedy Center was cancelled after they changed the name of the Kennedy Center.
+  - After: Musician Chuck Redd canceled the Kennedy Center Christmas Eve jazz concert he had hosted for years after Trump's name was added to the building.
+- `2025-12-23-01`
+  - Before: DOJ dropped more Epstein files, some of which report that Trump flew on the Lolita Express more than we were told. He was listed as a passenger on 8 flights between 1993-1996. Furthermore, people who were on the plane may have witnessed the cases
+  - After: Newly released Epstein files include a 2020 prosecutor's email saying flight records list Trump as a passenger on at least eight Epstein jet flights between 1993 and 1996, more than previously reported. The email alleges no wrongdoing.
+- `2025-12-23-02`
+  - Before: A letter sent to Larry Nassar by Epstein states that Epstein sent Nassar a letter basically saying Trump is a pedo.
+  - After: The files included a letter to Larry Nassar, signed "J. Epstein," that referred to "our president." The Justice Department said the FBI determined the letter was fake.
+- `2025-12-23-03`
+  - Before: The DOJ claims that none of the documents released implicate Trump in a crime, despite not doing it to anyone else.
+  - After: The Justice Department said some claims about Trump in the released files are "untrue and sensationalist."
+- `2025-12-23-04`
+  - Before: Epstein documents confirm there are 10 co-conspirators with Epstein/Maxwell, and why they haven’t been indicted. This contradicts Bondi's statement that there was no one more to charge.
+  - After: A 2019 FBI email in the Epstein files refers to "10 co-conspirators." Only Ghislaine Maxwell, Jean-Luc Brunel and Les Wexner are named; the rest are redacted.
+- `2025-12-23-05`
+  - Before: The Trump Admin has begun seizing and garnishing the wages of student loan borrowers who are in default.
+  - After: The Education Department said it would begin garnishing the wages of student loan borrowers in default in January.
+- `2025-12-23-06`
+  - Before: Haley Robson, who previously supported Trump, now supports his impeachment.
+  - After: Epstein survivor Haley Robson, a former Trump supporter, said she would like to see him impeached over his handling of the Epstein files.
+- `2025-12-23-07`
+  - Before: The Justice Department is actively covering up for Trump after walking back the Epstein-Nassar letter.
+  - After: Critics accused the Justice Department of protecting Trump after it said the Epstein letter to Larry Nassar was fake.
+- `2025-12-23-08`
+  - Before: SCOTUS says that the Trump Admin cannot legally deploy the National Guard in Illinois.
+  - After: The Supreme Court refused to let the Trump administration deploy the National Guard in Illinois while the case continues.
+- `2025-12-23-10`
+  - Before: Trump caught in another lie about Epstein, where he says he was never on Epstein’s plane, despite the flight logs.
+  - After: Trump has said he was "never on Epstein's plane," but flight records list him as a passenger on at least eight flights in the 1990s.
+- `2025-12-22-01`
+  - Before: Trump appoints Louisiana Governor as a Special Envoy to once again try to make Greenland a part of the United States, despite Denmark and Greenland not wanting it too.
+  - After: Trump appointed Louisiana Gov. Jeff Landry as special envoy to Greenland to pursue making it part of the U.S., which Denmark and Greenland reject.
+- `2025-12-22-02`
+  - Before: FBI Director Kash Patel requested that he gets driven around in an armored BMW X5 instead of the traditional Chevy SUV
+  - After: FBI Director Kash Patel reportedly asked the bureau to buy armored BMW X5s instead of the usual Chevrolet Suburbans. The FBI said the purchase was cheaper.
+- `2025-12-22-03`
+  - Before: Many employees are threatening to quit CBS news after Weiss killed the CECOT story.
+  - After: CNN reports that some CBS News staffers threatened to quit after editor-in-chief Bari Weiss pulled a "60 Minutes" story on CECOT.
+- `2025-12-22-04`
+  - Before: Epstein survivors are calling out the DOJ for lying. Claims the DOJ never had any communication with survivors.
+  - After: Epstein survivors said the Justice Department never contacted them about what was withheld from the release or how victims' names would be protected.
+- `2025-12-22-05`
+  - Before: Clinton demands ALL files be released, and that he needs no protection.
+  - After: Bill Clinton's spokesman called for the release of all Epstein files that mention Clinton, saying, "We need no such protection."
+- `2025-12-22-06`
+  - Before: Trump will announce a new class of battleships that will be named after himself.
+  - After: Trump announced a new "Trump-class" of Navy battleships.
+- `2025-12-22-07`
+  - Before: Trump has cut $90 million in funding that is meant to protect survivors, according to the U.K. Guardian. This $90 million has already appropriated by Congress.
+  - After: The Guardian reports that the Justice Department had not released nearly $90 million Congress appropriated for services for human-trafficking survivors.
+- `2025-12-22-08`
+  - Before: Judge Boasberg has ordered the Trump Administration to grant due process hearings to all migrants sent to CECOT.
+  - After: Judge James Boasberg ruled that the Venezuelan men sent to CECOT were denied due process. He ordered the administration to help return them or give them hearings.
+- `2025-12-22-09`
+  - Before: Donald Trump Jr. admits in a speech he destroyed the Republican party.
+  - After: At Turning Point's AmericaFest, Donald Trump Jr. said the Republican Party is now "the America First Party" and "the Make America Great Again Party."
+- `2025-12-21-01`
+  - Before: DAG Todd Blanche admitted to deleting photos from the DOJ website.
+  - After: Deputy Attorney General Todd Blanche confirmed that photos were removed from the DOJ's Epstein files site. He said it was because of concerns raised by victims' rights groups, not because Trump appeared in them.
+- `2025-12-21-02`
+  - Before: AG Bondi is now saying that any survivors can come forward, and they will investigate Epstein’s criminal activities. This contradicts Kash Patel’s testimony that there were no other people involved with Epstein.
+  - After: Attorney General Pam Bondi urged Epstein survivors to come forward and said the Justice Department would investigate.
+- `2025-12-21-03`
+  - Before: CBS announced a programming change regarding CBS’s profile on CECOT prison in El Salvador. They took that episode off the air. It is gross media censorship.
+  - After: CBS pulled a scheduled "60 Minutes" segment on the CECOT prison in El Salvador at the direction of editor-in-chief Bari Weiss. Critics called it censorship.
+- `2025-12-21-04`
+  - Before: Under U.S. Attorney Janine Pirro, criminal complaints being dismissed due to errors have skyrocketed from.5 to 21%.
+  - After: Reuters found that under U.S. Attorney Jeanine Pirro, about 21% of criminal complaints in Washington, D.C., were dismissed during an eight-week period, compared with under 0.5% over the previous decade.
+- `2025-12-20-01`
+  - Before: There are growing calls from both Republicans and Democrats to call Bondi to unredact all files.
+  - After: Lawmakers from both parties are pressing Attorney General Pam Bondi to release the Epstein files without excessive redactions.
+- `2025-12-20-03`
+  - Before: Two documents that Epstein survivors were looking for: #1. Was a 60 page indictment of Epstein back in 2005. #2. Was a document justifying that indictment. Because of this, they’re assuming the DOJ is violating the ETA.
+  - After: Survivors said key documents were missing from the release, including a draft federal indictment of Epstein from the 2000s, and argued the DOJ was not complying with the law.
+- `2025-12-20-04`
+  - Before: U.S. seizes an oil tanker of the coast of Venezuela which was flying a Panamanian flag.
+  - After: The U.S. Coast Guard boarded and seized a Panama-flagged oil tanker off Venezuela.
+- `2025-12-20-05`
+  - Before: Sixteen Epstein files just disappeared off of the DOJ website, no reason why.
+  - After: At least 16 files, including a photo showing Trump, disappeared from the Justice Department's Epstein files website a day after their release, with no explanation at first.
+- `2025-12-20-06`
+  - Before: A Jane Doe Epstein survivor’s name was not redacted by the Justice Department despite this being mandated by law. She claims she reported Epstein to the FBI in 2009.
+  - After: An Epstein survivor who reported Epstein to the FBI as "Jane Doe" said the Justice Department failed to redact her name, as the law requires.
+- `2025-12-19-01`
+  - Before: The DOJ will release the files today, but not all the files.
+  - After: The Justice Department released part of the Epstein files and said the rest would follow in the coming weeks.
+- `2025-12-19-02`
+  - Before: Trump Admin affixed that Trump already changed the sign of the Kennedy Center to the Trump-Kennedy Center.
+  - After: Workers installed Trump's name on the Kennedy Center building a day after the board vote, despite questions about whether Congress must approve a name change.
+- `2025-12-19-03`
+  - Before: Trump stated he is not ruling out going to war with Venezuela
+  - After: Trump said he is not ruling out war with Venezuela.
+- `2025-12-19-04`
+  - Before: The Epstein files came out heavily redacted, suggesting a cover up
+  - After: The first Epstein files release was heavily redacted. Lawmakers and survivors accused the Justice Department of withholding material.
+- `2025-12-19-05`
+  - Before: Congressman Thomas Massie said a future AG could prosecute Pam Bondi for her not abiding with the Epstein Transparency Act.
+  - After: Rep. Thomas Massie warned that a future attorney general could prosecute Pam Bondi for failing to comply with the Epstein Files Transparency Act.
+- `2025-12-19-06`
+  - Before: Khanna/Massie begin drafting articles of impeachment against Pam Bondi
+  - After: Reps. Ro Khanna and Thomas Massie said they are weighing impeachment articles and contempt measures against Pam Bondi over the Epstein files.
+- `2025-12-18-01`
+  - Before: A new New York Times report says that Epstein and Trump were closer than Trump likes to lead on. It claims that at least 6 women were introduced to Trump through Epstein.
+  - After: A New York Times investigation found that Epstein and Trump were closer than Trump has acknowledged, and that at least six women who later accused Epstein or Maxwell of abuse were introduced to Trump through them.
+- `2025-12-18-02`
+  - Before: According to Defense One, the “warrior dividends” Trump lied about the money came from tariffs funds, but it turns out the money actually came from already allocated BAH money that they were already going to get from OBBBA.
+  - After: Trump said his $1,776 "warrior dividend" for troops was made possible by tariffs, but the money came from military housing funds Congress had already approved.
+- `2025-12-18-03`
+  - Before: Mini Mike Johnson announced a vacation to avoid extending ACA subsidies.
+  - After: House Speaker Mike Johnson sent the House home for the holidays without a vote on extending ACA subsidies.
+- `2025-12-18-04`
+  - Before: Trump renames the Kennedy Center to the Trump-Kennedy Center.
+  - After: The Kennedy Center board, chaired by Trump, voted to rename it the Trump-Kennedy Center.
+- `2025-12-18-05`
+  - Before: Trump announces something called the “Patriot Games,” where one teenage boy and one teenage girl compete in an Olympic-style event, which is basically the plot to The Hunger Games.
+  - After: Trump announced the "Patriot Games," a competition in which one boy and one girl from each state compete in athletic events as part of the 250th anniversary celebration.
+- `2025-12-18-06`
+  - Before: ICE is holding an American citizen in custody despite the fact she has proven she is an American citizen.
+  - After: ICE detained a Maryland woman whose lawyers provided a U.S. birth certificate and other proof of citizenship. ICE said she is a Mexican national.
+- `2025-12-18-07`
+  - Before: KKKaroline Leavitt lied about a unanimous decision about the name of the Kennedy Center. Turns out the muted the microphone of someone who dissented.
+  - After: Press Secretary Karoline Leavitt said the Kennedy Center vote was unanimous. Rep. Joyce Beatty, a board member, said she was muted when she tried to object.
+- `2025-12-17-01`
+  - Before: Trump Whitehouse posts bizarre plaques in the Hall of Presidents. One of the, shows Joe Biden with an autopen with grammatical and mechanical errors that make a mockery of Biden call him the “worst president in history.”
+  - After: The White House installed plaques written by Trump on its "Presidential Walk of Fame." Biden's plaque shows an autopen in place of a portrait and calls him "the worst President in American History."
+- `2025-12-17-02`
+  - Before: FBI Deputy Director Dan Bongino announces his resignation from the FBI after 9 months on the job.
+  - After: FBI Deputy Director Dan Bongino announced he will leave the FBI in January, after less than a year in the job.
+- `2025-12-17-03`
+  - Before: Republicans have voted with the Speaker to force a vote on ACA extensions.
+  - After: Four House Republicans defied Speaker Mike Johnson and signed a discharge petition to force a vote on extending ACA subsidies.
+- `2025-12-17-04`
+  - Before: Trump is dismantling the National Center Atmospheric Research
+  - After: The administration announced plans to break up the National Center for Atmospheric Research.
+- `2025-12-17-05`
+  - Before: Heating costs are expected to rise 9.2% this winter
+  - After: The National Energy Assistance Directors Association projected that home heating costs would rise about 9.2% this winter.
+- `2025-12-17-06`
+  - Before: The National Academy of Pediatrics has lost millions after criticizing RFK Jr.
+  - After: HHS cut about $12 million in grants to the American Academy of Pediatrics after the group criticized Robert F. Kennedy Jr.'s vaccine policies.
+- `2025-12-17-07`
+  - Before: Trump confirms that he effectively wants to go to war with Venezuela for the oil
+  - After: Trump said Venezuela "illegally" took U.S. oil rights and assets, and "we want it back."
+- `2025-12-17-08`
+  - Before: An attorney has confirmed that Trump has spoken with an attorney to discuss a third term as President.
+  - After: Attorney Alan Dershowitz said he told Trump the Constitution is "not clear" on whether he could serve a third term.
+- `2025-12-17-09`
+  - Before: Trump’s speech to the nation was an unhinged speech where nothing of substance was discussed, with respect to a warrior dividend of $1,776.00
+  - After: In a primetime address, Trump announced a $1,776 "warrior dividend" for troops. Fact-checkers found several claims in the speech misleading.
+- `2025-12-16-01`
+  - Before: Unemployment spikes to 4.6% with a net loss of 41,000 jobs
+  - After: The unemployment rate rose to 4.6% in November. Employers added 64,000 jobs in November after losing 105,000 in October.
+- `2025-12-16-02`
+  - Before: White House is furious about Chief of Staff Susie Wiles, as featured in her Vanity Fair issues.
+  - After: The White House scrambled to respond to Chief of Staff Susie Wiles's candid Vanity Fair interviews. Officials publicly defended her.
+- `2025-12-16-03`
+  - Before: Wiles admits Trump is in the Epstein files.
+  - After: Susie Wiles told Vanity Fair that Trump is mentioned in the Epstein files but is "not doing anything awful."
+- `2025-12-16-04`
+  - Before: Mini Mike Johnson confirms there will be no vote to extend ACA subsidies
+  - After: Speaker Mike Johnson said there would be no House vote on extending the ACA subsidies before they expired.
+- `2025-12-16-05`
+  - Before: The Erika Kirk town hall with CBS News was a ratings flop
+  - After: CBS News' town hall with Erika Kirk drew 1.9 million viewers, below the network's usual audience in that time slot among younger adults.
+- `2025-12-16-06`
+  - Before: Trump orders a blockade of all sanctioned oil tankers coming out of Venezuela
+  - After: Trump ordered a blockade of sanctioned oil tankers entering or leaving Venezuela.
