@@ -1912,15 +1912,15 @@ Same rules as batches 1 and 2 (James's expanded source rules: reputable, establi
   - Before: Puerto Rico has started ration water over a once in a life time drought.
   - After: Puerto Rico began rationing water in San Juan and nearby cities during a severe drought.
 
-## Batch 4 (2026-11-27): Aug 6 back to July 14, 2026
+## Batch 4 (2026-11-27): Aug 6 back to June 9, 2026
 
 Same rules as batches 1 to 3 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2026-08-06 back to 2026-07-14 (111 entries remain in the range after deletions; 100 of them now have sources).
-- Entries that got new sources: 100.
-- Rewritten: 104. Deleted: 4. Corrected, with a note: 41.
-- Site-wide entries with at least one source: 532 of 4029.
+- Batch range: 2026-08-06 back to 2026-06-09 (280 entries remain in the range after deletions; 266 of them now have sources).
+- Entries that got new sources: 266.
+- Rewritten: 276. Deleted: 10. Corrected, with a note: 131.
+- Site-wide entries with at least one source: 697 of 4023.
 
 ### Deleted
 - `2026-08-03-05`: It’s been reported that Trump had bank accounts closed at Capitol One due to potential fraud flags.
@@ -1930,6 +1930,18 @@ Same rules as batches 1 to 3 (reputable, established outlets, court documents an
 - `2026-07-19-05`: Spain posted images of the World Cup after their win, but they edited out Donald Trump.
   - Reason: True
 - `2026-07-17-03`: Trump’s own intelligence release shows that Vladimir Putin really did try and help him in the 2016 election.
+  - Reason: True
+- `2026-07-11-04`: Trump Admin is telling employers to begin firing hundreds of thousands of foreign born workers.
+  - Reason: True
+- `2026-07-11-06`: Trump has said that if he does, he left instructions for his death in case he was assassinated.
+  - Reason: True
+- `2026-06-30-02`: Republicans on the Supreme Court are calling SCOTUS illegitimate because of their Barbara decision.
+  - Reason: True
+- `2026-06-30-03`: Trump Admin approved dangerous pesticides that could be caused cancer
+  - Reason: True
+- `2026-06-27-03`: Trump calls for the separation of church and state
+  - Reason: True
+- `2026-06-15-04`: A Haitian woman named Daphne Michelle who is mentally ill.
   - Reason: True
 
 ### Corrections (the wording changed to match reporting)
@@ -1973,7 +1985,97 @@ Same rules as batches 1 to 3 (reputable, established outlets, court documents an
 - `2026-07-15-02`: The quote was "I'm his lawyer," not "I'm the President's lawyer."
 - `2026-07-15-04`: Officials described routine planning with no decision to act.
 - `2026-07-15-06`: This is a bill introduced in the House, not a measure announced by Congress as a whole.
+- `2026-07-14-01`: Marks seen on the pool floor were debris lines, not tire tracks, according to fact-checkers.
+- `2026-07-14-02`: Original said DHS ordered more traffic stops; it ordered fewer, and Trump reversed that order.
 - `2026-07-14-07`: Trump fired two members and a third resigned; one seat was already vacant.
+- `2026-07-13-03`: Removed speculation about Trump's motive.
+- `2026-07-13-04`: The judge referred lawyers for discipline; she did not bar anyone from practicing.
+- `2026-07-13-05`: Trump shared another person's video without comment rather than making the call himself.
+- `2026-07-13-06`: Removed the "11th shooting" count; tallies of immigration-agent shootings vary and are higher than that.
+- `2026-07-13-08`: Officials acknowledged he was not the target; reporting does not show ICE admitting he was not driving toward an agent.
+- `2026-07-11-01`: Removed the legal conclusion; added that the subpoenas were withdrawn.
+- `2026-07-11-03`: The post referred to his May exam, not a new visit.
+- `2026-07-11-07`: DHS set work-permit expiration dates; it did not directly order employers to fire workers.
+- `2026-07-10-02`: This is a plan in the market-research stage, not an operating airline.
+- `2026-07-10-03`: Trump did not name JD Vance or say he gave Vance instructions.
+- `2026-07-10-04`: Reworded "murdering" to the shooting, since no charges have been filed.
+- `2026-07-10-05`: Removed the claim of credible evidence of buried bodies at Zorro Ranch; a March search found no remains, and the tip was unverified.
+- `2026-07-09-01`: Removed commentary about inflation, war and poverty.
+- `2026-07-09-02`: The deal bars Trump from revenue on merchandise sold at the airport, so the profit claim was removed.
+- `2026-07-09-03`: This came from a source, not a formal ICE admission.
+- `2026-07-07-02`: The EPA says the pesticides pose no unreasonable risk; the cancer link was removed as unverified.
+- `2026-07-07-03`: Removed speculation about the motive.
+- `2026-07-07-05`: The visit took place in March 2026 and was reported later.
+- `2026-07-07-06`: The letters came from the Justice Department; "citizens don't vote" was corrected to noncitizen voting being rare.
+- `2026-07-06-02`: Reworded "attacked" to describe the post itself.
+- `2026-07-05-02`: Original said she had not been charged; she was indicted on two counts of first-degree murder.
+- `2026-07-05-03`: FIFA suspended the one-match ban rather than revoking the red card.
+- `2026-07-05-05`: Death figures are research estimates, so the claim is attributed.
+- `2026-07-04-01`: The ring came before the tariff exemption, not as thanks for it, and the group says the two are unrelated.
+- `2026-07-03-01`: FIU called them reflection videos, which students described as apologies; FIU later dropped the charges.
+- `2026-07-03-03`: Original said "birthday"; it is his signature.
+- `2026-07-03-04`: The claim came from pro-Trump activists such as Kylie Jane Kremer, not Republicans generally; meteorologists attributed the weather to a heat dome.
+- `2026-07-02-01`: The suspension is temporary and covers certain duties, not all of them.
+- `2026-07-02-02`: These are allegations in a minority report based partly on unverified sources, not findings of fraud.
+- `2026-07-02-06`: Trump was describing the potential for conflicts of interest; he did not admit his sons traded on insider information.
+- `2026-07-01-01`: Reporting covers one nun, not several.
+- `2026-07-01-02`: Reworded the claim about slashed monitoring programs to match reporting.
+- `2026-06-30-01`: The plan was only under discussion; Trump granted six pardons on July 4.
+- `2026-06-29-02`: The ruling concerns states counting late-arriving ballots, not the federal government.
+- `2026-06-29-03`: The ruling covers firing agency commissioners, not the agencies themselves.
+- `2026-06-29-06`: No such eagle was installed; the image appears to be AI-generated.
+- `2026-06-28-01`: The Guardian found no required privacy assessments, so the claim that the tracking complied with privacy laws was removed.
+- `2026-06-27-02`: Organizers said more than 150,000 people attended in the first three days, so "dismal failure" was softened.
+- `2026-06-27-05`: Marketplace enrollment fell by about 3 million; not all of those people became uninsured, so the 4 million figure was removed.
+- `2026-06-26-03`: The stone is granite, not marble.
+- `2026-06-26-04`: It was a false child-endangerment report rather than a SWAT-style raid.
+- `2026-06-26-05`: The phrase "Welcome, but be good" does not appear in the published passport images.
+- `2026-06-25-03`: The list has been approved and phases in starting in 2030; the constitutional claim is attributed to critics.
+- `2026-06-24-02`: Trump called them "losers," not "traitors."
+- `2026-06-24-04`: The policy gives the attorney general authority in certain circumstances, not unlimited power.
+- `2026-06-24-06`: The CDC ended its own diagnostic testing, not all testing; the decision came from the CDC under RFK Jr.'s HHS.
+- `2026-06-23-01`: One duckling was seen in the pool and two other ducks were found nearby; no link to the renovation has been confirmed.
+- `2026-06-23-02`: The detention happened in January 2026; the claim about animal-control protocol was removed as unverified.
+- `2026-06-23-05`: Removed speculation about dementia.
+- `2026-06-22-01`: Prosecutors later blamed the damage on botched contractor work rather than vandalism.
+- `2026-06-22-05`: This was an idea Trump reportedly raised, not part of the arch design.
+- `2026-06-21-01`: The woman was later identified; speculation about Trump's health was removed.
+- `2026-06-21-03`: An official familiar with the talks said Iran remained engaged.
+- `2026-06-21-05`: The remark came from Trump appointee Tom Dans, not Trump.
+- `2026-06-20-03`: The OCC granted conditional approval on Aug 14, 2026. A claim that the charter sends money straight to the Trump family was removed.
+- `2026-06-20-05`: CENTCOM said ships kept transiting the strait that day.
+- `2026-06-19-03`: The contract covered a water purification system, and it hasn't been shown that the company caused the damage. An unverified campaign-finance claim was removed.
+- `2026-06-19-04`: Hearn was stopped after touching the liner, not just for looking at the pool.
+- `2026-06-18-02`: The hydrogen peroxide cause wasn't confirmed, so it was removed.
+- `2026-06-18-03`: The CNN poll had Trump at 34%, not 31%.
+- `2026-06-17-02`: Speculation about Trump's health was removed.
+- `2026-06-16-05`: It's unconfirmed whether the tapes exist; the reporters won't discuss their sources.
+- `2026-06-15-01`: The claim about Trump's reaction was removed as unverified.
+- `2026-06-15-05`: Her name is Daphy Michel. A homicide ruling means someone else's actions or failures caused the death; it is not a criminal finding.
+- `2026-06-15-06`: The act is the "Save Our Bacon Act."
+- `2026-06-15-07`: The search was on June 11; the warrant claim comes from the group.
+- `2026-06-14-01`: UFC paid the $60 million. Federal agencies provided security and other services at an undisclosed cost.
+- `2026-06-13-02`: The findings come from climate models, not an observed tipping point.
+- `2026-06-13-03`: A court later ordered about $241 million released; in November, the agency agreed to give up HUD funding by the end of 2027.
+- `2026-06-13-04`: Trump didn't say what he meant, and he didn't explicitly threaten a nuclear strike.
+- `2026-06-12-01`: Rubio compared the founding of the UFC to the moon landing, not the White House fight.
+- `2026-06-12-02`: Judge Christopher Cooper ruled on May 29; the name came down after appeals failed.
+- `2026-06-12-03`: The $3,100 figure is extra spending, not money lost, and comes from the committee's Democrats.
+- `2026-06-12-05`: One pilot filed the report. The FAA said the lighting issue was fixed.
+- `2026-06-11-01`: This was one Democrat's description; "collude" was removed.
+- `2026-06-11-02`: Trump later said an attack on the island was off the table for now; no invasion was announced.
+- `2026-06-11-04`: The "39th time" count was removed as unverified.
+- `2026-06-11-05`: The targets were water reservoirs, not a dam. CENTCOM said it was looking into the reports.
+- `2026-06-11-06`: The warning covers paid content made on tourist visas.
+- `2026-06-11-07`: It was Trump and his allies, not the WSJ, pushing the plan. Expunging is symbolic; the Constitution has no way to undo an impeachment.
+- `2026-06-11-08`: The rule suggests loans but doesn't require insurers to offer them.
+- `2026-06-10-01`: Trump later said he meant he liked that it came in lower than expected.
+- `2026-06-10-03`: Senior advisers reportedly opposed a pardon. The claim about the meetings' motive was removed.
+- `2026-06-10-04`: The trustees said the projection is roughly in line with last year's. The claim that the administration will do nothing was removed as opinion.
+- `2026-06-10-07`: States would submit lists of mail-ballot recipients, not full voter registration data. Courts blocked the rule for 2026.
+- `2026-06-09-02`: Vance made the referral, and it also named Ellison.
+- `2026-06-09-05`: The denials cited a general immigration provision (Section 214(b)) rather than giving a specific reason.
+- `2026-06-09-07`: The count comes from CNN; the Mirror attribution was removed.
 
 ### Sources added
 - `2026-08-06-01`: [CNN](https://www.cnn.com/2026/08/06/world/live-news/iran-war-trump)
@@ -2074,8 +2176,174 @@ Same rules as batches 1 to 3 (reputable, established outlets, court documents an
 - `2026-07-15-04`: [CBS News](https://www.cbsnews.com/news/cuba-military-options-pentagon/)
 - `2026-07-15-05`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-secret-service-travel-helicopter-b3015964.html)
 - `2026-07-15-06`: [KUNM](https://www.kunm.org/public-health-new-mexico/2026-07-21/nm-lawmakers-help-epstein-investigation-new-transparency-act)
+- `2026-07-14-01`: [NBC4 Washington](https://www.nbcwashington.com/news/local/reflecting-pool-being-drained-after-july-4-algae-issues/4129693/); [Snopes](https://www.snopes.com/fact-check/reflecting-pool-tire-tracks/)
+- `2026-07-14-02`: [AP](https://apnews.com/article/maine-ice-shooting-man-killed-73681fcf59fceb8b43b198ccaec554d3); [CBS News](https://www.cbsnews.com/news/ice-agents-halt-vehicle-stops-after-shootings-maine-texas/)
+- `2026-07-14-03`: [AP](https://apnews.com/article/trump-e-jean-carroll-lawsuit-award-payment-c02b153cdc88fe0dafbf5146a1be6be2)
+- `2026-07-14-04`: [Wisconsin Law Journal](https://wislawjournal.com/2026/07/15/wec-refers-elon-musk-election-bribery-complaint/)
+- `2026-07-14-05`: [Reuters](https://www.reuters.com/world/us/trump-slashes-size-two-utah-national-monuments-2026-07-13/)
 - `2026-07-14-06`: [Axios](https://www.axios.com/2026/07/15/epstein-investigation-new-mexico-justice-department-us-doj)
 - `2026-07-14-07`: [Reuters](https://www.reuters.com/legal/government/trump-terminates-election-assistance-commission-members-2026-07-10/)
+- `2026-07-13-01`: [New York Magazine](https://nymag.com/intelligencer/article/trumps-lindsey-graham-tributes-are-mostly-criticism-free.html)
+- `2026-07-13-02`: [Reuters](https://www.reuters.com/world/us/person-killed-ice-involved-shooting-maine-media-reports-2026-07-13/)
+- `2026-07-13-03`: [CNN](https://www.cnn.com/2026/07/13/politics/rubio-dismantle-international-criminal-court)
+- `2026-07-13-04`: [Reuters](https://www.reuters.com/world/us-judge-voids-trumps-settlement-with-irs-2026-07-13/)
+- `2026-07-13-05`: [The Hill](https://thehill.com/homenews/administration/5965306-savage-video-trump-shares/)
+- `2026-07-13-06`: [Maine Morning Star](https://mainemorningstar.com/2026/07/13/hundreds-protest-fatal-ice-shooting-in-biddeford/)
+- `2026-07-13-07`: [HuffPost](https://www.huffpost.com/entry/jeffrey-epstein-survivors-todd-blanche-attorney-general_n_6a566ceee4b0540b8c7b23b6)
+- `2026-07-13-08`: [NPR](https://www.npr.org/2026/07/14/nx-s1-5891859/man-killed-in-ice-shooting-was-not-subject-of-arrest-warrant-maine-sen-king-says)
+- `2026-07-11-01`: [Reuters](https://www.reuters.com/business/media-telecom/trump-administration-subpoenas-new-york-times-journalists-over-air-force-one-2026-07-11/)
+- `2026-07-11-02`: [WaPo](https://www.washingtonpost.com/climate-environment/2026/07/10/trump-rule-says-habitat-destruction-does-not-harm-endangered-species/)
+- `2026-07-11-03`: [Reuters](https://www.reuters.com/world/us/trump-says-he-just-finished-physical-walter-reed-2026-07-11/)
+- `2026-07-11-05`: [Reuters](https://www.reuters.com/world/asia-pacific/iran-declares-strait-hormuz-closed-unauthorised-vessel-hit-2026-07-11/)
+- `2026-07-11-07`: [Newsweek](https://www.newsweek.com/us-companies-to-lose-thousands-of-migrant-workers-within-weeks-12184479)
+- `2026-07-10-01`: [AP](https://apnews.com/article/mexican-ice-shooting-salgado-killed-houston-d608b1f553dd139015843c5e710f9998)
+- `2026-07-10-02`: [Bloomberg](https://www.bloomberg.com/news/articles/2026-07-10/dhs-wants-to-create-its-own-round-the-clock-deportation-airline)
+- `2026-07-10-03`: [AP](https://apnews.com/article/trump-iran-threats-dead-mans-switch-vance-9f2fd9085fac9a0d67629ee9424d1fa4)
+- `2026-07-10-04`: [WaPo](https://www.washingtonpost.com/immigration/2026/07/10/migrants-who-saw-man-killed-by-ice-houston-say-he-did-not-ram-officers/)
+- `2026-07-10-05`: [New Mexico Department of Justice](https://nmdoj.gov/press-release/attorney-general-raul-torrez-usdoj-is-hindering-our-criminal-investigation-by-withholding-unredacted-epstein-files/)
+- `2026-07-10-06`: [Politico Europe](https://www.politico.eu/article/donald-trump-praises-allah-threatens-obliterate-iran/)
+- `2026-07-09-01`: [USA Today](https://www.usatoday.com/story/news/politics/2026/07/09/trump-white-house-renovations-makeover-columns/90864395007/)
+- `2026-07-09-02`: [NPR](https://www.npr.org/2026/07/09/nx-s1-5825868/trump-airport-florida-pbi-trademark)
+- `2026-07-09-03`: [CNN](https://www.cnn.com/2026/07/09/us/lorenzo-salgado-araujo-houston-ice-shooting)
+- `2026-07-08-01`: [The Guardian](https://www.theguardian.com/world/2026/jul/08/trump-declares-ceasefire-iran-over-broadside-nato-summit)
+- `2026-07-08-02`: [HuffPost](https://www.huffpost.com/entry/trump-japan-zelenskyy-nato_n_6a4e6f22e4b094d71e717a75)
+- `2026-07-08-03`: [AP](https://apnews.com/article/ice-houston-shooting-lorenzo-salgado-araujo-b716621b52f7acea3cac0b7ea43fcc37)
+- `2026-07-08-04`: [CNN](https://www.cnn.com/2026/07/11/politics/meridian-hill-park-water-trump-renovation)
+- `2026-07-08-05`: [Politico Europe](https://www.politico.eu/article/the-boy-who-cried-wolf-nato-allies-take-us-donald-trump-bluster-in-stride-at-crunch-summit/)
+- `2026-07-07-01`: [WaPo](https://www.washingtonpost.com/sports/2026/07/07/belgian-national-team-mocks-us-trump-after-world-cup-win/)
+- `2026-07-07-02`: [The Hill](https://thehill.com/policy/energy-environment/5950487-epa-pesticides-forever-chemicals-pfas/)
+- `2026-07-07-03`: [CNN](https://www.cnn.com/2026/07/09/business/trump-freedom-fuel-stations)
+- `2026-07-07-04`: [ProPublica](https://www.propublica.org/article/trump-defense-department-iran-hegseth-civilian-casualties); [CNN](https://www.cnn.com/2026/07/07/politics/us-commanders-intelligence-iran-school)
+- `2026-07-07-05`: [FOCUS](https://www.focus.de/politik/ausland/und-dann-fuehrte-trump-den-kanzler-ins-lewinsky-zimmer_2a241822-3dc3-4564-855c-7eaf66198f2b.html)
+- `2026-07-07-06`: [NBC News](https://www.nbcnews.com/politics/elections/doj-warns-criminal-charges-state-election-officials-non-citizen-voting-rcna353433)
+- `2026-07-06-01`: [Reuters](https://www.reuters.com/business/media-telecom/italy-will-no-longer-respond-trumps-provocations-foreign-minister-says-2026-07-07/)
+- `2026-07-06-02`: [WaPo](https://www.washingtonpost.com/politics/2026/07/10/somali-school-minn-faces-threats-after-trump-posts-clip-kindergartners/)
+- `2026-07-06-03`: [AP](https://apnews.com/article/cuba-blackout-oil-embargo-trump-44f447bb5da48391c1199627ab11cc08)
+- `2026-07-06-04`: [Wired](https://www.wired.com/story/ices-internal-watchdog-is-now-investigating-online-critics/)
+- `2026-07-06-05`: [Politico](https://www.politico.com/news/2026/07/06/weather-warnings-budget-cuts-00986178)
+- `2026-07-05-01`: [Forbes](https://www.forbes.com/sites/zacharyfolk/2026/07/05/dc-air-quality-reaches-code-purple-after-fireworks-and-heat-wave/)
+- `2026-07-05-02`: [AP](https://apnews.com/article/andrea-shaw-idaho-mother-twins-death-vaccines-b9939f118a03619765c7dccf2c479e4c)
+- `2026-07-05-03`: [Reuters](https://www.reuters.com/sports/soccer/trump-intervention-sparks-world-cup-storm-fifa-clears-balogun-face-belgium-2026-07-06/)
+- `2026-07-05-04`: [Forbes](https://www.forbes.com/sites/siladityaray/2026/07/06/trump-reignites-feud-with-meloni-with-restraining-order-post-ahead-of-nato-summit/)
+- `2026-07-05-05`: [WaPo](https://www.washingtonpost.com/politics/2026/07/06/elon-musks-us-doge-service-announces-its-formal-end/)
+- `2026-07-04-01`: [AP](https://apnews.com/article/antwerp-belgium-diamond-ring-trump-3d23fb3ff8a7bab763dd51880a1987ca); [Reuters](https://www.reuters.com/world/us/democratic-senators-question-belgian-diamond-industry-about-ring-given-trump-2026-08-11/)
+- `2026-07-04-02`: [The Guardian](https://www.theguardian.com/us-news/2026/jul/04/dc-state-fair-pickle-company-withdrawal)
+- `2026-07-03-01`: [Tallahassee Democrat](https://www.tallahassee.com/story/news/state/2026/07/06/students-protested-ice-fiu-video-reflection/90774052007/)
+- `2026-07-03-02`: [CBS News](https://www.cbsnews.com/news/trump-weighs-pardons-for-sean-diddy-combs-others/)
+- `2026-07-03-03`: [CNN](https://www.cnn.com/2026/07/03/politics/trump-100-dollar-bill-signature)
+- `2026-07-03-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/dc-weather-cancellation-fourth-of-july-extreme-heat-b3008969.html)
+- `2026-07-02-01`: [Reuters](https://www.reuters.com/world/us/us-suspend-some-duties-phosphate-fertilizer-morocco-2026-06-30/)
+- `2026-07-02-02`: [AP](https://apnews.com/article/america250-freedom-250-trump-894f0f29a3d3d6020829a833234e3e84)
+- `2026-07-02-03`: [The Guardian](https://www.theguardian.com/us-news/2026/jul/02/trump-ai-video-doctor)
+- `2026-07-02-04`: [NBC News](https://www.nbcnews.com/politics/trump-administration/babies-born-year-receive-freedom-250-social-security-cards-trump-admin-rcna352786)
+- `2026-07-02-05`: [WaPo](https://www.washingtonpost.com/climate-environment/2026/07/01/july-fourth-fireworks-likely-cause-hazardous-air-pollution-documents-show/)
+- `2026-07-02-06`: [CNBC](https://www.cnbc.com/2026/07/02/cnbc-transcript-president-donald-trump-speaks-with-cnbcs-joe-kernen-today-.html)
+- `2026-07-01-01`: [AP](https://apnews.com/article/nun-ice-immigration-texas-mcallen-96582ec2ab9582b0b0b5a6ba3c38153b)
+- `2026-07-01-02`: [CBS News](https://www.cbsnews.com/news/disease-threats-trump-administration-health-program-cuts/)
+- `2026-06-30-01`: [The Atlantic](https://www.theatlantic.com/politics/2026/06/trump-250-pardons-250th-birthday/687736/)
+- `2026-06-29-01`: [AP](https://apnews.com/article/trump-supreme-court-e-jean-carroll-sexual-abuse-1a50d1e9e1d12898e78e0803c4627771)
+- `2026-06-29-02`: [AP](https://apnews.com/article/supreme-court-mailed-ballots-trump-elections-5f24f718ea92a33838485ce6302e079e)
+- `2026-06-29-03`: [Reuters](https://www.reuters.com/world/us-supreme-court-backs-trumps-firing-ftc-member-2026-06-29/)
+- `2026-06-29-04`: [The Hill](https://thehill.com/homenews/administration/5946331-trump-slams-democratic-socialists-threat/)
+- `2026-06-29-05`: [The Hill](https://thehill.com/homenews/administration/5946894-donald-trump-gas-companies-prices-iran-war/)
+- `2026-06-29-06`: [CNN](https://www.cnn.com/2026/06/29/politics/trump-ai-generated-eagle-truman-balcony)
+- `2026-06-28-01`: [The Guardian](https://www.theguardian.com/us-news/2026/jun/28/government-website-visitor-tracking-surveillance-fears)
+- `2026-06-28-02`: [Reuters](https://www.reuters.com/world/supreme-court-lets-trump-end-deportation-protections-syrians-haitians-2026-06-25/)
+- `2026-06-27-01`: [AP](https://apnews.com/article/iran-us-israel-war-hormuz-strait-june-27-2026-dca83ec0b72f498eea7146df5311b39c)
+- `2026-06-27-02`: [USA Today](https://www.usatoday.com/story/news/usa250/2026/06/29/trump-great-american-state-fair-crowds-sparse/90743634007/)
+- `2026-06-27-04`: [BBC](https://www.bbc.com/news/articles/c89n5p4g38eo)
+- `2026-06-27-05`: [AP](https://apnews.com/article/affordable-care-act-obamacare-health-subsidies-premiums-3dc9a0cd249a7622ce31e8559bfff729)
+- `2026-06-27-06`: [Newsweek](https://www.newsweek.com/donald-trump-bbc-lawsuit-january-6-trial-12119508)
+- `2026-06-27-07`: [HuffPost](https://www.huffpost.com/entry/trump-obama-derangement-syndrome-young-post-mogging_n_6a403e2ae4b0fe0f0077e4aa)
+- `2026-06-26-01`: [CBS Minnesota](https://www.cbsnews.com/minnesota/news/rep-tom-emmer-says-somalis-who-dont-assimilate-should-go-the-hell-back-to-where-they-came-from/)
+- `2026-06-26-02`: [CNN](https://www.cnn.com/2026/06/26/politics/trump-communists-democrats-attack)
+- `2026-06-26-03`: [The Atlantic](https://www.theatlantic.com/politics/2026/06/national-parks-trump-white-house-renovations/687700/)
+- `2026-06-26-04`: [AP](https://apnews.com/article/buttigieg-police-false-report-anonymous-0e0a586db4efcb63e70344f2b1f8fe98)
+- `2026-06-26-05`: [CNN](https://www.cnn.com/2026/06/26/politics/passport-trump-photo-rendering)
+- `2026-06-26-06`: [Newsweek](https://www.newsweek.com/mike-johnson-warns-impeachment-not-the-big-concern-if-dems-win-midterms-12128568)
+- `2026-06-25-02`: [NPR](https://www.npr.org/2026/06/26/nx-s1-5871369/new-york-ice-instagram-immigration-dhs-paigelynne-gonyea)
+- `2026-06-25-03`: [AP](https://apnews.com/article/texas-curriculum-bible-board-vote-06530403ff91c10462382422003e109f)
+- `2026-06-25-04`: [HuffPost](https://www.huffpost.com/entry/jalen-brunson-knicks-visit-white-house-havent-discussed_n_6a3e342ce4b0e695b2ecfdf5)
+- `2026-06-24-01`: [Reuters](https://www.reuters.com/business/energy/trump-instructs-doj-probe-oil-companies-over-higher-gasoline-prices-2026-06-24/)
+- `2026-06-24-02`: [The Hill](https://thehill.com/homenews/administration/5937788-donald-trump-gop-senators-iran-war-powers-resolution/)
+- `2026-06-24-03`: [CBS News](https://www.cbsnews.com/news/wounded-soldiers-families-accuse-army-downplaying-war-injuries/)
+- `2026-06-24-04`: [Bureau of Prisons](https://www.bop.gov/policy/progstat/5100_008_cn-3.pdf)
+- `2026-06-24-05`: [Reuters](https://www.reuters.com/world/us/trump-cancels-signing-bipartisan-us-housing-bill-2026-06-24/)
+- `2026-06-24-06`: [CIDRAP](https://www.cidrap.umn.edu/new-world-screwworm/quick-takes-more-new-world-screwworm-cdc-cease-measles-mumps-testing-hantavirus)
+- `2026-06-24-07`: [CNN](https://www.cnn.com/2026/06/24/politics/trump-cassidy-senate-republicans)
+- `2026-06-24-08`: [Bloomberg Law](https://news.bloomberglaw.com/us-law-week/stephen-miller-said-to-drive-doj-memo-eroding-disability-rights)
+- `2026-06-23-01`: [WaPo](https://www.washingtonpost.com/dc-md-va/2026/06/22/dead-duck-was-seen-reflecting-pool-then-two-more-were-found-nearby/)
+- `2026-06-23-02`: [The Independent](https://www.independent.co.uk/news/world/americas/kristi-noem-ice-dogs-abandoned-b3001577.html)
+- `2026-06-23-03`: [Stateline](https://stateline.org/2026/06/26/federal-health-agency-cancels-most-of-its-teen-pregnancy-prevention-grants/)
+- `2026-06-23-04`: [USA Today](https://www.usatoday.com/story/news/usa250/2026/06/24/trump-rally-dc-great-american-state-fair--live/90661812007/)
+- `2026-06-22-01`: [Reuters](https://www.reuters.com/business/media-telecom/washingtons-reflecting-pool-be-drained-again-trump-warns-vandals-face-prison-2026-06-22/)
+- `2026-06-22-02`: [CNN](https://www.cnn.com/2026/06/22/politics/homeland-security-grants-election-changes)
+- `2026-06-22-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-troll-videos-kennedy-denter-dc-b3000660.html)
+- `2026-06-22-04`: [WaPo](https://www.washingtonpost.com/politics/2026/06/22/trump-says-vandals-slashed-reflecting-pool-hasnt-shown-evidence/)
+- `2026-06-21-01`: [The Guardian](https://www.theguardian.com/us-news/2026/jun/22/trump-great-daughter-mystery-woman-fathers-day-post)
+- `2026-06-21-02`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-threatens-iran-tehran-hormuz-ceasefire-b3000120.html)
+- `2026-06-21-03`: [The Guardian](https://www.theguardian.com/world/2026/jun/21/us-iran-talks-jd-vance-switzerland-strait-of-hormuz-lebanon)
+- `2026-06-21-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-troll-videos-kennedy-denter-dc-b3000660.html)
+- `2026-06-21-05`: [The New Yorker](https://www.newyorker.com/magazine/2026/06/22/inside-the-ludicrous-deadly-serious-plan-to-take-over-greenland)
+- `2026-06-20-01`: [CNN](https://www.cnn.com/2026/06/20/politics/reflecting-pool-lincoln-memorial-algae-renovation)
+- `2026-06-20-02`: [CNN](https://www.cnn.com/2026/06/19/politics/italy-trump-meloni-tajani)
+- `2026-06-20-03`: [Reuters](https://www.reuters.com/legal/transactional/trump-linked-world-liberty-financial-seeks-license-launch-trust-bank-2026-01-07/)
+- `2026-06-20-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-democrats-nickname-dumb-truth-social-b2999705.html)
+- `2026-06-20-05`: [Axios](https://www.axios.com/2026/06/20/iran-strait-hormuz-closed-israel-lebanon)
+- `2026-06-19-01`: [BBC](https://www.bbc.com/news/articles/c20y1ygn707o)
+- `2026-06-19-03`: [CBS News](https://www.cbsnews.com/news/company-trump-donor-cafaro-reflecting-pool-no-bid-contract/)
+- `2026-06-19-04`: [WaPo](https://www.washingtonpost.com/nation/2026/06/20/cyclist-arrested-reflecting-pool-denies-trump-vandalism-claims/)
+- `2026-06-18-01`: [The Guardian](https://www.theguardian.com/us-news/2026/jun/19/trump-hitler-mao-stalin)
+- `2026-06-18-02`: [AP](https://apnews.com/article/reflecting-pool-trump-algae-coating-a41bbf59575f221d28e70452d0757f78)
+- `2026-06-18-03`: [WaPo](https://www.washingtonpost.com/politics/2026/06/18/trump-mocks-obama-library-rivals-build-dueling-monuments/); [CNN](https://www.cnn.com/2026/06/18/politics/cnn-poll-presidents-obama-biden-trump)
+- `2026-06-18-05`: [AP](https://apnews.com/article/pentagon-flu-shot-requirement-boot-camp-outbreak-4255f063ef99ea2d00cb24fec8793c32)
+- `2026-06-17-01`: [The Hill](https://thehill.com/homenews/senate/5929430-trump-iran-deal-republican-backlash/)
+- `2026-06-17-02`: [AP](https://apnews.com/article/trump-g7-iran-france-india-2b13227bfc63d5c7c92c64488e3e2753)
+- `2026-06-16-01`: [BBC](https://www.bbc.com/sport/football/articles/cze9wp8r6lno)
+- `2026-06-16-02`: [Reuters](https://www.reuters.com/world/us/crews-battle-algae-bloom-washingtons-newly-repainted-reflecting-pool-2026-06-16/); [WTOP](https://wtop.com/dc/2026/06/workers-treating-algae-in-newly-renovated-reflecting-pool-with-hydrogen-peroxide-and-nanobubbles/)
+- `2026-06-16-03`: [The Guardian](https://www.theguardian.com/us-news/2026/jun/17/kash-patel-slush-fund-bonus-loyalist-agents); [House Judiciary Democrats](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-15-raskin-to-patel-fbi-re-bonuses.pdf)
+- `2026-06-16-04`: [AP](https://apnews.com/article/trump-civil-rights-special-education-3483478a51ea8001fcc70e8a77d08d9a)
+- `2026-06-16-05`: [Axios](https://www.axios.com/2026/06/14/trump-situation-room-tapes-haberman-swan-regime-change)
+- `2026-06-15-01`: [WaPo](https://www.washingtonpost.com/politics/2026/06/15/after-white-house-bout-ufc-fighter-disparages-michelle-obama-man/)
+- `2026-06-15-03`: [NPR](https://npr.org/2026/06/26/nx-s1-5869320/great-american-state-fair-trump-national-mall-controversy); [NPR](https://www.npr.org/2026/07/30/nx-s1-5913172/freedom-250-july-fourth-10-million)
+- `2026-06-15-05`: [AP](https://apnews.com/article/haiti-woman-homicide-ice-e31e7109eba053b41f6b0319640df042)
+- `2026-06-15-06`: [Animal Legal Defense Fund](https://aldf.org/article/farm-bill-faq-what-it-means-for-animals-2026/)
+- `2026-06-15-07`: [WaPo](https://www.washingtonpost.com/national-security/2026/06/12/fbi-searches-offices-ohio-voter-registration-group-seizing-computers/)
+- `2026-06-14-01`: [AP](https://apnews.com/article/trump-ufc-costs-federal-agencies-lawsuit-5bd8382d8d106d7685b024508a178748)
+- `2026-06-13-01`: [AP](https://apnews.com/article/trump-name-removal-kennedy-center-5a32c569d72c333e9d65c76b4224b617)
+- `2026-06-13-02`: [Royal Society](https://royalsocietypublishing.org/rsta/article/384/2322/20250087/482181/Global-stability-of-the-Atlantic-overturning)
+- `2026-06-13-03`: [CalMatters](https://calmatters.org/housing/homelessness/2026/06/lahsa-hud-funding/)
+- `2026-06-13-04`: [The Guardian](https://www.theguardian.com/world/2026/jun/13/preliminary-peace-deal-could-be-signed-within-days-says-us-iran-and-mediators)
+- `2026-06-13-05`: [The Telegraph](https://www.telegraph.co.uk/us/news/2026/06/12/epstein-files-washington-trump/)
+- `2026-06-13-06`: [Racer X](https://racerxonline.com/2026/06/13/pastrana-mcgrath-carmichael-deegan-twitch-and-sayers-jump-at-the-white-house)
+- `2026-06-13-07`: [The Telegraph](https://www.telegraph.co.uk/us/news/2026/06/12/epstein-files-washington-trump/)
+- `2026-06-12-01`: [CNN](https://www.cnn.com/2026/06/11/politics/rubio-ufc-dana-white-moon)
+- `2026-06-12-02`: [AP](https://apnews.com/article/trump-kennedy-center-renovations-closure-1857159baf8db4692324acb7ef62f249)
+- `2026-06-12-03`: [BBC](https://www.bbc.com/news/articles/c4gypy3wwl7o); [Joint Economic Committee Democrats](https://www.jec.senate.gov/public/index.cfm/democrats/2026/6/new-data-trump-says-i-love-the-inflation-as-families-have-had-to-spend-3-100-more-on-everyday-essentials)
+- `2026-06-12-04`: [The Guardian](https://www.theguardian.com/us-news/2026/jun/13/texas-elephant-republican-convention)
+- `2026-06-12-05`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-ufc-lights-dc-pilots-b2995207.html)
+- `2026-06-11-01`: [Newsweek](https://www.newsweek.com/epstein-files-update-key-revelations-major-report-donald-trump-white-house-12055753)
+- `2026-06-11-02`: [Military Times](https://www.militarytimes.com/news/pentagon-congress/2026/06/11/trump-vows-to-seize-irans-kharg-island/)
+- `2026-06-11-03`: [AP](https://apnews.com/article/trump-ufc-costs-federal-agencies-lawsuit-5bd8382d8d106d7685b024508a178748)
+- `2026-06-11-04`: [Reuters](https://www.reuters.com/world/trump-says-attack-kharg-island-off-table-now-2026-06-11/)
+- `2026-06-11-05`: [The Guardian](https://www.theguardian.com/world/2026/jun/11/strikes-water-facilities-iran-war-crime-experts)
+- `2026-06-11-06`: [El País](https://english.elpais.com/usa/2026-06-10/us-warns-foreign-influencers-ahead-of-world-cup-creating-content-on-a-tourist-visa-is-illegal.html)
+- `2026-06-11-07`: [WSJ](https://www.wsj.com/politics/elections/trump-and-allies-are-working-on-plan-to-expunge-impeachments-49ee2874); [Congress.gov](https://www.congress.gov/bill/119th-congress/house-resolution/1211/text)
+- `2026-06-11-08`: [Federal Register](https://www.federalregister.gov/documents/2026/05/20/2026-10050/patient-protection-and-affordable-care-act-hhs-notice-of-benefit-and-payment-parameters-for-2027-and)
+- `2026-06-11-09`: [WaPo](https://www.washingtonpost.com/style/power/2026/06/11/algae-forms-reflecting-pool-its-residual-trump-officials-say/)
+- `2026-06-10-01`: [AP](https://apnews.com/article/trump-love-inflation-democrats-affordability-midterms-603791c93c785221dae8be6df14d807d)
+- `2026-06-10-02`: [WaPo](https://www.washingtonpost.com/politics/2026/06/10/trump-sees-22-medical-specialists-white-house-hasnt-said-why/)
+- `2026-06-10-03`: [CNN](https://www.cnn.com/2026/06/10/politics/vance-tucker-carlson-ghislaine-maxwell-epstein)
+- `2026-06-10-04`: [Social Security Administration](https://www.ssa.gov/news/en/press/releases/2026-06-09.html)
+- `2026-06-10-06`: [CNN](https://www.cnn.com/2026/06/09/politics/epstein-assistant-lesley-groff-house-oversight)
+- `2026-06-10-07`: [CNN](https://www.cnn.com/2026/06/10/politics/postal-service-deliver-mail-in-ballots); [Federal Register](https://www.federalregister.gov/documents/2026/06/02/2026-10968/ballot-mail-for-federal-elections)
+- `2026-06-09-01`: [The Hill](https://thehill.com/homenews/administration/5920532-rubio-signs-ufc-mou/)
+- `2026-06-09-02`: [CNN](https://www.cnn.com/2026/06/08/politics/vance-criminal-referral-minnesota-fraud)
+- `2026-06-09-03`: [AP](https://apnews.com/article/trump-knicks-jinx-home-team-05b2acc879ffb3fc86920535d5231047)
+- `2026-06-09-04`: [AP](https://apnews.com/article/iran-us-ceasefire-helicopter-hezbollah-israel-9-june-2026-50d7a8ecbb2cf33836af152679adb40e)
+- `2026-06-09-05`: [Hespress](https://en.hespress.com/139375-at-least-40-moroccan-fans-denied-us-visas-for-world-cup-losing-thousands-in-tickets-hotel-booking.html)
+- `2026-06-09-06`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-us-helicopter-pilots-who-went-down-strait-hormuz-are-fine-2026-06-09/)
+- `2026-06-09-07`: [Indian Express](https://indianexpress.com/article/world/trump-iran-deal-predictions-37-times-cnn-analysis-strait-of-hormuz-ceasefire-10731182/)
 
 ### Rewrites (before / after)
 - `2026-08-06-01`
@@ -2384,9 +2652,525 @@ Same rules as batches 1 to 3 (reputable, established outlets, court documents an
 - `2026-07-15-06`
   - Before: Congress has announce Epstein Transparency 2.0 to allow states to sue the Attorney General to get records, and require them to cooperate in state investigations such as New Mexico.
   - After: New Mexico lawmakers introduced the Epstein Files Transparency Act II, which would let states and victims sue the attorney general to get Epstein records.
+- `2026-07-14-01`
+  - Before: Reflecting has been drained again in Washington, and there are tire marks from the pool.
+  - After: The Reflecting Pool was drained again after July 4 because of algae problems.
+- `2026-07-14-02`
+  - Before: DHS ordered more traffic stops in order to stop people from getting killed.
+  - After: After fatal ICE shootings during vehicle stops in Texas and Maine, DHS ordered ICE to suspend most traffic stops. Trump reversed the pause a day later.
+- `2026-07-14-03`
+  - Before: Trump has officially paid E. Jean Carroll the $5 million for the sexual assault.
+  - After: E. Jean Carroll collected $5.6 million from Trump, the $5 million sexual abuse and defamation verdict plus interest.
+- `2026-07-14-04`
+  - Before: Elon Musk has been referred for criminal prosecution for election bribery laws in Wisconsin.
+  - After: The Wisconsin Elections Commission referred Elon Musk for possible prosecution under election bribery law over his $1 million payouts to voters. A district attorney later declined to charge him.
+- `2026-07-14-05`
+  - Before: Trump Admin shrinks Bears Ears and the Grand Staircase National Monuments in Utah.
+  - After: Trump cut Bears Ears and Grand Staircase-Escalante national monuments in Utah by more than 90% each, opening the land to grazing, logging and development.
 - `2026-07-14-06`
   - Before: New Mexico Attorney General confirmed that the federal government will not cooperate with them that could possibly help prosecute those responsible in the Epstein files.
   - After: New Mexico's attorney general said federal prosecutors in New York refused to share materials or cooperate with the state's Epstein investigation.
 - `2026-07-14-07`
   - Before: Trump removed all members of the Election Assistance Commission (EAC) which is a bipartisan commission to assist in holding free and fair elections.
   - After: Trump fired the Election Assistance Commission's two Democratic members, and its last Republican resigned, leaving the bipartisan election commission with no commissioners ahead of the midterms.
+- `2026-07-13-01`
+  - Before: Donald Trump posted a strange photo tribute to Lindsay Graham of him holding up a large photo of a fake Wikipedia page of Trump as “acting president of Venezuela”.
+  - After: Trump's tribute to Lindsey Graham was a photo of Graham holding a printout of a fake Wikipedia page calling Trump "Acting President of Venezuela."
+- `2026-07-13-02`
+  - Before: Another ICE shooting involved in Biddiford, Maine.
+  - After: An ICE agent fatally shot a driver in Biddeford, Maine, six days after a similar death in Texas.
+- `2026-07-13-03`
+  - Before: Trump is launching an effort to isolate the International Criminal Court because he’s afraid he will prosecuted.
+  - After: Secretary of State Marco Rubio vowed to "dismantle" the International Criminal Court.
+- `2026-07-13-04`
+  - Before: A federal judge nullified Trump’s sham settlement calling it “illegal”. The Judge also referred one of Trump’s lawyers, barred another lawyer for practicing, and sending another order to the New York state bar where Todd Blanche is licensed.
+  - After: A federal judge found Trump's IRS lawsuit was brought for an improper purpose and blocked the settlement from taking effect. She referred one Trump lawyer for discipline and sent her ruling to the bars where Todd Blanche and another DOJ official are licensed.
+- `2026-07-13-05`
+  - Before: Trump is now calling for Democratic Socialists to thrown in prison and deported.
+  - After: Trump shared a video by commentator Michael Savage calling for democratic socialism to be criminalized and its leaders, including Zohran Mamdani, deported.
+- `2026-07-13-06`
+  - Before: More protests erupt over the Maine ICE shooting. This is the 11th shooting since Trump has been president.
+  - After: Hundreds protested in Biddeford, Maine, after an ICE agent fatally shot a driver.
+- `2026-07-13-07`
+  - Before: Epstein survivors have released a powerful ad urging people to vote “no” on Todd Blanche.
+  - After: Epstein survivors released a video urging senators to vote "no" on Todd Blanche for attorney general.
+- `2026-07-13-08`
+  - Before: ICE admits that the guy who was murdered was not driving toward any ICE agent.
+  - After: The man killed in the Maine ICE shooting was not the target of the arrest operation, officials acknowledged.
+- `2026-07-11-01`
+  - Before: Trump served subpoenas to journalists who reported on security issues with not being able to fly his Qatari luxury just… a clear First Amendment violation.
+  - After: The Justice Department subpoenaed New York Times reporters over their reporting on security problems with the Qatari-gifted Air Force One. Prosecutors later withdrew the subpoenas.
+- `2026-07-11-02`
+  - Before: Trump greenlights destruction of endangered species habitats
+  - After: A new Trump rule says destroying habitat no longer counts as harming endangered species.
+- `2026-07-11-03`
+  - Before: Trump is getting another physical exam at Walter Reed, again.
+  - After: Trump posted that he had "just finished" a physical at Walter Reed.
+- `2026-07-11-05`
+  - Before: Iran has closed the Strait of Hormuz once again, violating his own ceasefire.
+  - After: Iran declared the Strait of Hormuz closed again, putting the U.S.-Iran ceasefire in jeopardy.
+- `2026-07-11-07`
+  - Before: The Department of Homeland Security is ordering people to start to fire workers here on protected status. Meaning they will not extend their status.
+  - After: DHS set near-term end dates for work permits of Temporary Protected Status holders from Haiti and six other countries, meaning employers will have to stop employing them unless they have other authorization.
+- `2026-07-10-01`
+  - Before: The three men who were shot at along with Lorenzo Salgado have all said that ICE’s claim is lying.
+  - After: Passengers in Lorenzo Salgado Araujo's van dispute ICE's claim that he tried to run over officers, saying agents were never in danger.
+- `2026-07-10-02`
+  - Before: Deportation Air is going to start operating around the clock where the government will be running its own airline.
+  - After: DHS is seeking a contractor to run its own round-the-clock deportation airline using government-owned planes.
+- `2026-07-10-03`
+  - Before: Trump tweeted today that he left instructions for J.D. Vance in the event of his death, he tells Vance exactly what to do.
+  - After: Trump said he has left orders for the military to "decimate and destroy" Iran if he is assassinated.
+- `2026-07-10-04`
+  - Before: According to Lorenzo Salgado’s brother, ICE mocked Lorenzo after murdering, but also took his I.D. so that his family couldn’t identify him, and he’d be a John Doe.
+  - After: Lorenzo Salgado Araujo's brother says an ICE agent mocked him after the shooting, and Lorenzo was admitted to the hospital as a "John Doe" after agents took his ID.
+- `2026-07-10-05`
+  - Before: Trump Admin is impeding in the investigation of Epstein in New Mexico. There is credible evidence that bodies could be buried at Epstein’s former Zorro Ranch
+  - After: New Mexico's attorney general says the Justice Department is hindering the state's Epstein investigation by withholding unredacted files.
+- `2026-07-10-06`
+  - Before: Trump, in another odd tweet, said that he confirms his missed are “locked and loaded” and ready, and then mocked billions of muslims by saying “praise be to Allah.”
+  - After: Trump posted that "1000 Missiles are Locked and Loaded" to destroy Iran if it tries to assassinate him, ending with "PRAISE BE TO ALLAH!"
+- `2026-07-09-01`
+  - Before: The President is now putting up tarps in front of the White House with fake columns on it. His latest construction project is to redo the columns at the White House. This despite inflation, war, poverty, losing our standing in the world.
+  - After: Trump's latest White House project is a renovation of the North Portico columns, now covered by a tarp printed with an image of the columns.
+- `2026-07-09-02`
+  - Before: The Palm Beach International Airport has now been renamed the Donald J. Trump International airport. They will also be selling merch to the airport, which means the Trump family will further grift off their connections to the government.
+  - After: Palm Beach International Airport is now President Donald J. Trump International Airport. Trump's trademark company controls branding on airport merchandise.
+- `2026-07-09-03`
+  - Before: ICE admitted that they shot the wrong man when shooting Lorenzo Salgado.
+  - After: Lorenzo Salgado Araujo, fatally shot by ICE in Houston, was not the target of the immigration operation, a source told CNN.
+- `2026-07-08-01`
+  - Before: Trump crashed out at the NATO summit saying that the ceasefire is “over” and that Iran was run by “sick people”. He also said some things about Spain.
+  - After: At the NATO summit, Trump declared the ceasefire with Iran "over," called Iran's leaders "sick people," and demanded the U.S. cut off trade with Spain.
+- `2026-07-08-02`
+  - Before: Trump called Japan the “Islam Republic of Japan” and confused Zelenskyy with Putin
+  - After: At the NATO summit, Trump referred to Iran as the "Islamic Republic of Japan" and appeared to call Zelenskyy "President Putin."
+- `2026-07-08-03`
+  - Before: ICE shot an undocumented immigrant named Lorenzo Salgado. ICE has said he was trying to run them over, the problem is, there is no video we know of, and much of the public does not believe ICE.
+  - After: An ICE agent fatally shot Lorenzo Salgado Araujo during a vehicle stop in Houston. DHS says he tried to ram an agent; the men in his van dispute that account.
+- `2026-07-08-04`
+  - Before: The water is now brown at Meridian Hill park which is one of Trump’s signature renovations in D.C.
+  - After: The fountain at Meridian Hill Park, one of Trump's signature D.C. renovations, ran brown after the work. The Park Service blamed sediment from reopened water lines.
+- `2026-07-08-05`
+  - Before: European leaders are now believing that Trump is now the “boy who cried wolf” because of Trump’s behavior. We are currently losing our leadership place in the world because of him.
+  - After: A senior NATO diplomat said European allies increasingly see Trump's threats as "the boy who cried wolf."
+- `2026-07-07-01`
+  - Before: Belgians have been mocking Americans because of Trump, further proving that people do not respect him.
+  - After: Belgium's national team mocked the U.S. and Trump after beating the U.S. at the World Cup.
+- `2026-07-07-02`
+  - Before: The Trump Administration just approved three more forever chemicals to used on crops in the United States, it is said that these forever chemicals are linked to cancer.
+  - After: The EPA approved three new pesticides for crops that meet a broad international definition of "forever chemicals" (PFAS), though not the EPA's own definition.
+- `2026-07-07-03`
+  - Before: White House today has launched something called “Freedom Fuel”, which is supposed to cheaper gas so that Trump does better in November. This is ethical boundary issue with Trump for promoting this.
+  - After: The White House promoted the launch of "Freedom Fuel," a network of privately owned stations selling cheap gas. Who owns it and how it keeps prices low are unclear.
+- `2026-07-07-04`
+  - Before: A Pro Publica investigation indicates that the United States cut out CHMR, which is a program that used to protect civilians against targeted strikes by the U.S., and despite these warnings, U.S. military commanders severely bypassed these warnings, and this explains why a girls school was bombed in Iran.
+  - After: ProPublica reports the Pentagon gutted its civilian harm mitigation program, and CNN reports commanders bypassed warnings about outdated intelligence before a strike that hit a girls' school in Iran.
+- `2026-07-07-05`
+  - Before: In a strange story, Trump has something that he calls the “Lewinsky Room” and he brought the German Chancellor into that room with Trump memorabilia, and he said that the allies could sell the memorabilia for thousands of dollars.
+  - After: Trump reportedly took German Chancellor Friedrich Merz into a study he calls the "Lewinsky Room," filled with MAGA memorabilia, and told the delegation their wives could sell the items for thousands of dollars.
+- `2026-07-07-06`
+  - Before: Trump is threatening election officials across the country with criminal prosecution and jail time over supposed citizen voting, despite citizens don’t vote.
+  - After: The Justice Department warned election officials in every state they could face criminal prosecution over noncitizen voting, which studies show is rare.
+- `2026-07-06-01`
+  - Before: Trump, who somehow managed to ruin our relationships with countries like Canada, Denmark, Spain, the U.K., Mexico, is now running relations with Italy.
+  - After: Trump's relationship with Italy has soured, as he blames Prime Minister Giorgia Meloni for not helping with the Iran war.
+- `2026-07-06-02`
+  - Before: In a Truth Social post, Trump attacked kindergarteners wearing a hijab.
+  - After: Trump posted a video of a St. Paul kindergarten graduation with the caption, "Every girl is in a hijab," raising safety concerns in the Somali community.
+- `2026-07-06-03`
+  - Before: Cuba’s national electric grid has collapsed, much of which has to do with a U.S. oil blockade
+  - After: Cuba's national power grid collapsed again amid severe fuel shortages worsened by U.S. measures cutting off its oil supplies.
+- `2026-07-06-04`
+  - Before: ICE internal watchdog is now investigation online critics.
+  - After: ICE's internal watchdog is investigating online critics of the agency.
+- `2026-07-06-05`
+  - Before: The National Weather Service is in crisis mode after many DOGE cuts caused missing data could have them get the weather wrong.
+  - After: Staffing cuts at the National Weather Service have caused gaps in weather balloon data, which forecasters warn could weaken severe weather warnings.
+- `2026-07-05-01`
+  - Before: A code purple is in effect following the firework celebration in Washington despite warnings.
+  - After: Washington, D.C. was under a "Code Purple" air quality alert after the Freedom 250 fireworks.
+- `2026-07-05-02`
+  - Before: An Idaho mother, Andrea Shaw, who claimed her sons were killed by the vaccine, has not been charged with murder.
+  - After: Idaho mother Andrea Shaw, who claimed vaccines killed her twins, has been charged with their murders. Prosecutors say the evidence points to suffocation.
+- `2026-07-05-03`
+  - Before: Trump made it so that Folarin Balogun will have his red card revoked, and will be able to play in the World Cup.
+  - After: After Trump reportedly urged FIFA to review the case, U.S. striker Folarin Balogun's red-card suspension was lifted so he could play in the World Cup.
+- `2026-07-05-04`
+  - Before: Trump amplifies calls for restraining order against Italy’s PM as a launches a 100+ Truth Social post spree
+  - After: During a spree of more than 100 Truth Social posts, Trump shared a doctored image of Italy's Giorgia Meloni captioned "RESTRAINING ORDER NEEDED."
+- `2026-07-05-05`
+  - Before: DOGE has officially shut down, and reports are showing that it has already killed thousands, and could kill millions more.
+  - After: DOGE formally shut down. Researchers have linked the foreign aid cuts it pushed to large numbers of deaths.
+- `2026-07-04-01`
+  - Before: The President of Antwerp Diamonds, a Belgian company who offers tariff relief, sent Trump a really nice diamond ring as a thank you.
+  - After: A Belgian diamond group gave Trump a ring set with 321 diamonds. Weeks later, the U.S. exempted European diamonds from new tariffs, and Democratic senators questioned the timing.
+- `2026-07-04-02`
+  - Before: Mt. Olive pickle pulled out the American State Fair after seeing Confederate flags
+  - After: Mt. Olive Pickle Company pulled out of the Great American State Fair after a Confederate flag appeared in North Carolina's booth video.
+- `2026-07-03-01`
+  - Before: Florida University threatens to withhold diplomas of students unless they record a video apologizing for being anti-ICE.
+  - After: Florida International University told students who silently protested its ICE agreement that they could not get their diplomas or transcripts until they submitted "reflection" videos.
+- `2026-07-03-02`
+  - Before: Trump is considering granting a pardon or clemency to Diddy
+  - After: Trump is privately weighing clemency for Sean "Diddy" Combs, sources told CBS News.
+- `2026-07-03-03`
+  - Before: Trump’s birthday will not appear on the $100 bill, this is has never happened before. Normally its the Treasurer and Secretary of Treasury
+  - After: Trump's signature now appears on the $100 bill alongside Treasury Secretary Scott Bessent's, replacing the U.S. treasurer's signature for the first time in 165 years.
+- `2026-07-03-04`
+  - Before: Republicans are claiming that Democrats are geoengineering weather in order to ruin Trump’s events.
+  - After: Some Trump allies falsely claimed the heat and storms disrupting his July 4 events were "geoengineered" by his opponents.
+- `2026-07-02-01`
+  - Before: Trump declares food supply emergency and lifts all duties on fertilizer from Morocco because the U.S. is not making enough fertilizer.
+  - After: Trump declared a fertilizer supply emergency and temporarily suspended some duties on phosphate fertilizer from Morocco.
+- `2026-07-02-02`
+  - Before: A new Congressional report finds that the Trump Administration has engaged in massive wire fraud over America 250 events. That they misled donors, participated in pay-to-play, collected and data for political purposes.
+  - After: A report by House Democrats alleges Trump-linked fundraisers for Freedom 250 misled donors, sold access to Trump and harvested visitors' data, possibly amounting to wire fraud. Freedom 250 denies the donor claims.
+- `2026-07-02-03`
+  - Before: Trump posts a video calling himself Dr. Trump in another weird Truth Social post
+  - After: Trump posted an AI video casting himself as "Dr. Trump" treating celebrity critics for "Trump Derangement Syndrome."
+- `2026-07-02-04`
+  - Before: Babes born in 2026 will receive a “Freedom 250” insignia on their social security card. The Freedom 250 is non-partisan.
+  - After: Babies born in the second half of 2026 will receive Social Security cards with a "Freedom 250" logo.
+- `2026-07-02-05`
+  - Before: Trump’s firework displays are so unhealthy, experts are recommending wearing an N95 mask.
+  - After: Pollution from the Freedom 250 fireworks on the National Mall was expected to be so hazardous that experts recommended N95 masks.
+- `2026-07-02-06`
+  - Before: Trump admitted in an interview that his son do indeed investing on insider information
+  - After: In a CNBC interview, Trump acknowledged that almost any investment his children make could be seen as based on "inside information" because of his policies.
+- `2026-07-01-01`
+  - Before: ICE is now detaining nuns who are also registered nurses.
+  - After: ICE detained a Catholic nun who is a registered nurse in McAllen, Texas, as she walked to Mass. She was released after lawmakers intervened.
+- `2026-07-01-02`
+  - Before: A flesheating bacteria with a 20% mortality is now being found in multiple waters ways, and yes, Trump slashed programs to monitor bacteria in waterways.
+  - After: Flesh-eating Vibrio bacteria, which can kill about one in five people infected, are turning up in more waterways. CBS reports Trump administration health program cuts have weakened disease monitoring.
+- `2026-06-30-01`
+  - Before: Trump wants to 250 pardons for 250 people who can millions, not low-level offenders.
+  - After: The White House considered issuing 250 pardons for America's 250th birthday, drawing heavy lobbying from wealthy convicts.
+- `2026-06-29-01`
+  - Before: Supreme Court rejected Trump’s petition to overturn E. Jean Carroll’s endorsement
+  - After: The Supreme Court rejected Trump's bid to overturn E. Jean Carroll's $5 million sexual abuse and defamation verdict.
+- `2026-06-29-02`
+  - Before: SCOTUS said that federal government can keep ballot counting as long as its postmarked by election day.
+  - After: The Supreme Court ruled states may count mail ballots that are postmarked by Election Day and arrive afterward, a loss for Trump.
+- `2026-06-29-03`
+  - Before: SCOTUS issued a ruling allowing Trump to fire independent agencies at any time for any reason.
+  - After: The Supreme Court ruled Trump can fire FTC commissioners at will, overturning a 90-year-old precedent and putting removal protections at other independent agencies in doubt.
+- `2026-06-29-04`
+  - Before: Trump is claiming that a Communist take over in America is more dangerous than World War I, World War II, and 9/11
+  - After: Trump called communism, which he equated with democratic socialism, the greatest threat to the U.S. since World War I, World War II and 9/11.
+- `2026-06-29-05`
+  - Before: Trump is now DEMANDING retailers drop their prices.
+  - After: Trump demanded that gasoline retailers lower their prices "IMMEDIATELY," warning of "big problems" if they don't.
+- `2026-06-29-06`
+  - Before: Trump for some reason ads a golden eagle in front of the WH balcony
+  - After: Trump posted an apparently AI-generated image of a large golden eagle on the White House's Truman Balcony.
+- `2026-06-28-01`
+  - Before: The Guardian is reporting the Trump Administration is redesigning government websites and installing tracking software to track data while complying with federal privacy laws. These are staffed by DOGE trackers.
+  - After: The Guardian reports a White House design team staffed largely by former DOGE workers added visitor-tracking software to federal websites. The tracking was removed after the Guardian asked about it.
+- `2026-06-28-02`
+  - Before: Trump will start to deport Haitians here on Temporary Protected Status may be deported soon.
+  - After: The Supreme Court let the Trump administration end Temporary Protected Status for Haitians, exposing them to possible deportation.
+- `2026-06-27-01`
+  - Before: Attacks on Iran has began again in the Middle East
+  - After: U.S. airstrikes hit Iran again after an Iranian drone struck a tanker, as Iran struck Kuwait.
+- `2026-06-27-02`
+  - Before: The Great American State Fair turns out to be a dismal failure
+  - After: The Great American State Fair on the National Mall drew sparse crowds in its opening days, despite Trump's claims it was packed.
+- `2026-06-27-04`
+  - Before: Preparations for a Hunger Games like games in the U.S.
+  - After: Preparations are underway for Trump's "Patriot Games," a youth athletic competition that critics compare to "The Hunger Games."
+- `2026-06-27-05`
+  - Before: According to the ending of the ACA subsidies, 4 million people have lost their healthcare.
+  - After: Millions of people dropped their Affordable Care Act plans after enhanced subsidies expired and premiums rose.
+- `2026-06-27-06`
+  - Before: Trump’s lawsuit is opening him up to discovery, and it’s starting to backfire because he doesn’t want to give up those files.
+  - After: Trump's $10 billion lawsuit against the BBC is opening him up to discovery, with the BBC seeking his January 6 records. His lawyers are fighting the requests.
+- `2026-06-27-07`
+  - Before: Trump posts a photo of him in his military school uniform despite all of our other problems.
+  - After: Trump posted a teenage photo of himself in his New York Military Academy uniform next to a young photo of Barack Obama.
+- `2026-06-26-01`
+  - Before: Republican Minnesota Congressman has been saying that if they don’t assimilate, they need to leave the country.
+  - After: Minnesota Rep. Tom Emmer, the House majority whip, said Somalis who "don't assimilate" should "go the hell back to where they came from."
+- `2026-06-26-02`
+  - Before: Trump said that he’s declaring war on Communists because of the recent wins of Democratic Socialist
+  - After: After democratic socialist candidates won New York primaries, Trump ramped up attacks on Democrats as "godless communists."
+- `2026-06-26-03`
+  - Before: National Parks is cutting employees is being used for African marble which was cut in Italy.
+  - After: The Atlantic reports the National Park Service, after losing nearly a quarter of its staff, is diverting workers and funds to Trump's D.C. projects, including a White House walkway of African granite carved in Italy.
+- `2026-06-26-04`
+  - Before: Former Secretary of Transportation says that he was SWATTED and kept the former Secretary and his husband on phony allegations.
+  - After: Former Transportation Secretary Pete Buttigieg said an anonymous false report sent police and child protective services to his home, briefly separating him from his children.
+- `2026-06-26-05`
+  - Before: Donald Trump has released new passports with his photo on it. It says welcome but be good, which is absurd.
+  - After: Trump unveiled a special-edition U.S. passport for the 250th anniversary featuring his portrait.
+- `2026-06-26-06`
+  - Before: Mike Johnson is panicking about losing the mid-terms, and then fear mongering.
+  - After: Speaker Mike Johnson warned that if Democrats win the House, they will investigate Trump's family, cabinet and donors, and promised a "protection program" for allies.
+- `2026-06-25-02`
+  - Before: ICE has visited a woman in New York of a woman who said name of Jonathan Ross, the guy who murdered Renee Good.
+  - After: Federal agents visited a Syracuse woman and told her to take down a post naming Jonathan Ross, the ICE agent who fatally shot Renee Good.
+- `2026-06-25-03`
+  - Before: Texas is on the verge to require children to read the Bible violating the First Amendment.
+  - After: The Texas State Board of Education approved a required reading list that includes Bible passages for public school students. Critics say it violates the separation of church and state.
+- `2026-06-25-04`
+  - Before: The players of the Knicks are starting to hesitate as to whether or not they will attend the White House.
+  - After: Knicks star Jalen Brunson said players had not decided whether to visit the White House, despite owner James Dolan saying they accepted.
+- `2026-06-24-01`
+  - Before: Trump is lashing out at oil companies for not lowering oil prices, and he is calling for a DOJ investigation
+  - After: Trump accused oil companies, naming Exxon and Chevron, of gouging on gas prices and called for a Justice Department investigation.
+- `2026-06-24-02`
+  - Before: Trump called the Senators who voted for a War Powers resolution a “traitors to the country”.
+  - After: Trump called the four Republican senators who backed an Iran war powers resolution "Republican Losers" and said their vote helped Iran.
+- `2026-06-24-03`
+  - Before: CBS servicemembers injured in Iran are saying that the DoD is downplaying the injuries of veterans of this war.
+  - After: Soldiers wounded in an Iranian strike and their families told CBS News the Army and Pentagon downplayed their injuries. The Army denies it.
+- `2026-06-24-04`
+  - Before: DOJ quietly changed a rule to give Todd Blanche unlimited power to send them to whatever prison they want.
+  - After: The Bureau of Prisons quietly changed its policy so the attorney general can, in certain circumstances, decide where federal prisoners serve their sentences. Democrats tied the change to Ghislaine Maxwell's transfer.
+- `2026-06-24-05`
+  - Before: Trump refuses to sign a rare bipartisan bill that helps lower housing, and he won’t sign it until Congress pass the SAVE Act.
+  - After: Trump canceled the signing of a rare bipartisan housing bill, saying he wouldn't sign it until Congress passes the SAVE America Act. It later became law without his signature.
+- `2026-06-24-06`
+  - Before: RFK Jr. announces that he will be ending all testing for Measles and Mumps.
+  - After: The CDC is ending its federal diagnostic testing for measles and mumps during a national measles surge, leaving testing to state and commercial labs.
+- `2026-06-24-07`
+  - Before: It is being reported that Senator Bill Cassidy got into a screaming match with Trump to stop his war.
+  - After: Trump and Sen. Bill Cassidy got into a shouting match at a Senate GOP lunch over the Iran war powers vote.
+- `2026-06-24-08`
+  - Before: Stephen Miller was behind the controversial opinion to institutionalize disabled Americans, instead of putting them into community based settings.
+  - After: Stephen Miller reportedly drove a Justice Department opinion saying states may institutionalize people with disabilities instead of providing community-based care. The White House and DOJ deny his involvement.
+- `2026-06-23-01`
+  - Before: Two more ducklings have been found dead at the reflecting pool. This could face affect their habitat.
+  - After: A dead duckling was seen in the Reflecting Pool and two more dead ducks were found nearby. The cause has not been determined.
+- `2026-06-23-02`
+  - Before: ICE Agents left 2 dogs without food or water after detaining their owner without ever notifying animal control, which is protocol for most police.
+  - After: After ICE detained an Oklahoma woman, her two dogs were reportedly left locked in her apartment for about a week without food or water.
+- `2026-06-23-03`
+  - Before: Trump Admin is now terminating $67 million in teen pregnancy branch
+  - After: HHS canceled most of its teen pregnancy prevention grants, worth about $67 million.
+- `2026-06-23-04`
+  - Before: Alexis Wilkins, the girlfriend of FBI Director Kash Patel, will perform that Great American State Fair.
+  - After: Alexis Wilkins, FBI Director Kash Patel's girlfriend, sang the national anthem at the Great American State Fair kickoff.
+- `2026-06-23-05`
+  - Before: At a campaign event, Trump made some very strange sound on stage which is furthering peoples thoughts that he is going deeper into dementia.
+  - After: At a campaign-style event at a Pennsylvania truck plant, Trump made exaggerated grunting noises while doing his recurring imitation of weightlifters.
+- `2026-06-22-01`
+  - Before: The President of the United States is threatening people with 10 years in prison for touching his reflecting pool, despite him being the one that destroyed it.
+  - After: Trump warned that anyone who damages the Reflecting Pool could face up to 10 years in prison.
+- `2026-06-22-02`
+  - Before: According to CNN, the Department of Homeland Security is threatening to withhold critical funding to states if they no longer they do not approve certain election changes that Trump wants.
+  - After: CNN reports the administration plans to withhold DHS grant money from states unless they adopt election changes Trump wants, such as hand-marked paper ballots.
+- `2026-06-22-03`
+  - Before: A group is now displaying swamp images in D.C. in response to Trump’s response to the reflecting pool.
+  - After: A guerrilla art group projected satirical "swamp creature" images of Trump officials onto the Reflecting Pool and other D.C. sites.
+- `2026-06-22-04`
+  - Before: The President, without evidence, said that a vandal with a box cutter is responsible for cutting 300 feet in length of the reflecting pool.
+  - After: Trump claimed, without evidence, that a vandal with a box cutter made a 300-foot cut in the Reflecting Pool's liner.
+- `2026-06-22-05`
+  - Before: Trump wanted to put his fist on the Triumph Arch
+  - After: Trump reportedly asked aides about adding a giant replica of his raised fist to his proposed triumphal arch in Washington.
+- `2026-06-21-01`
+  - Before: Trump posted a photo of some random woman on Truth Social, and no one knows who it is, it’s not Ivanka or Tiffany. It could be a sign of him sundowning?
+  - After: Trump posted an unexplained Father's Day photo of a woman captioned "Great daughter." She was later identified as Margo Catsimatidis, the wife of donor John Catsimatidis.
+- `2026-06-21-02`
+  - Before: Trump is now threatening to “occupy” Iran now. And threatens them again.
+  - After: Trump threatened that the U.S. would "take over" Iran if it kept enriching uranium or closed the Strait of Hormuz.
+- `2026-06-21-03`
+  - Before: According to Iranian State Media, the Iranian delegation walked out of the room because of Trump’s threats.
+  - After: Iranian state media said Iran's delegation left the talks venue in Switzerland over Trump's threats.
+- `2026-06-21-04`
+  - Before: Earlier last week, Trump put up a tarp at the sign of the Kennedy Center. Now people are displaying a loop of Trumps relationship with Epstein.
+  - After: Protesters projected a looping video of archival clips of Trump and Jeffrey Epstein onto the tarp covering the Kennedy Center's portico.
+- `2026-06-21-05`
+  - Before: According to the New Yorker, one of the reasons that Trump wanted to take Greenland was to bring back ‘All You Can Eat Shrimp’ at Red Lobster.
+  - After: Tom Dans, Trump's appointee as chair of the U.S. Arctic Research Commission, told The New Yorker that taking Greenland could give the U.S. control of its seafood and "bring back all-you-can-eat shrimp at Red Lobster."
+- `2026-06-20-01`
+  - Before: Trump, without evidence, is blaming vandalism for the Reflecting Pool looking the way it is.
+  - After: Trump blamed vandals, without evidence, for the algae and damage at the newly renovated Reflecting Pool.
+- `2026-06-20-02`
+  - Before: Trump is doubling down on the fake photo story with Giorgio Meloni
+  - After: Trump doubled down on his claim that Italian Prime Minister Giorgia Meloni asked him for a photo, which she denies.
+- `2026-06-20-03`
+  - Before: World Liberty Financial, the Trump family-linked crypto/DeFi project, applied in January 2026 for a national trust bank charter through its subsidiary, World Liberty Trust Company, N.A. This will allow money to go directly into Trump family coffers.
+  - After: World Liberty Financial, the Trump family-linked crypto project, applied in January 2026 for a national trust bank charter through its subsidiary, World Liberty Trust Company.
+- `2026-06-20-04`
+  - Before: Trump, for some reason, is polling his Truth Social users on they prefer to the term Democrat or Dumborat.
+  - After: Trump polled his Truth Social followers on whether to call Democrats "Dumocrats" or "Dumbocrats."
+- `2026-06-20-05`
+  - Before: Iran closes the Strait again.
+  - After: Iran said it was closing the Strait of Hormuz again, citing Israeli strikes in Lebanon.
+- `2026-06-19-01`
+  - Before: Trump stated that Italian PM Georgio Meloni “begged” to have a picture taken with Trump. Meloni responded with “I and Italy never beg.” She also stated that she does not understand why he’s making stuff up. U.S./Italy relations have never been worse.
+  - After: Trump said Italian Prime Minister Giorgia Meloni "begged" for a photo with him. Meloni called the claim fabricated, saying "I and Italy never beg."
+- `2026-06-19-02`
+  - Before: According to the Wall Street Journal, anyone who is trying to give him advice he says “I’m the president, you’re not.”
+  - After: The Wall Street Journal reported that Trump has repeatedly told aides and advisers in private, "I'm the president, you're not."
+- `2026-06-19-03`
+  - Before: A man by the name of John Cafaro who owns Greenwater Services is the name of the company that ruined the reflecting pool. He has previously plead guilty in bribery and campaign finance violations. This was a no bid contract.
+  - After: Greenwater Services, owned by Trump donor John Cafaro's family trust, won a $1.7 million no-bid contract for a Reflecting Pool water system. Cafaro pleaded guilty in 2001 to conspiring to bribe a congressman.
+- `2026-06-19-04`
+  - Before: National Guard has been deployed to the reflecting pool, and Guard members are arresting people, including a former olympian who just stopped to look at it.
+  - After: National Guard troops now patrol the Reflecting Pool. Former Olympian David Hearn was arrested there after touching a partly detached liner; he denies damaging it.
+- `2026-06-18-01`
+  - Before: Trump is embracing Truth Social posts that are saying that he is the most powerful person to have ever lived on the planet. People like Genghis Kahn, Napoleon. This is a sign of a narcissist.
+  - After: Trump shared a post calling him the most powerful person ever, ahead of figures like Genghis Khan and Napoleon, and wrote "Sounds good to me!"
+- `2026-06-18-02`
+  - Before: Videos are showing paint being peeled at the Reflecting Pool because of all the hydrogen peroxide. Trump is going to blame other people, not himself.
+  - After: Videos show the coating peeling at the newly renovated Reflecting Pool.
+- `2026-06-18-03`
+  - Before: Donald Trump is lashing out at Obama’s presidential library as polls are showing that Obama is more popular than Trump. According to the poll 57% have a positive view of Obama, whereas 31% have a positive view of Trump.
+  - After: Trump attacked Obama's new presidential center as a CNN poll found 57% of Americans view Obama favorably, compared with 34% for Trump.
+- `2026-06-18-04`
+  - Before: Giant posters around Washington D.C. are all around, calling him “loser” and having him wearing a party hat.
+  - After: Posters calling Trump a "loser" appeared around Washington, D.C., around his birthday.
+- `2026-06-18-05`
+  - Before: There is a massive flu outlet at Lackland Air Force Base in Texas weeks after Hegseth said troops say that flu vaccine is now optional.
+  - After: A flu outbreak hit Air Force basic trainees at Lackland weeks after Hegseth made flu vaccines optional. The Pentagon has since restored the shots for recruits.
+- `2026-06-17-01`
+  - Before: Many people are saying that Trump’s nuclear deal is worse than Obama. This is not Democrats saying this, but Republicans.
+  - After: Several Republican senators criticized Trump's Iran deal, and some said it was worse than Obama's 2015 nuclear deal.
+- `2026-06-17-02`
+  - Before: Trump has had an embarrassing visit to the G7 in France, it’s showing his declining physical and cognitive health.
+  - After: Trump wrapped up the G7 summit in France facing questions about his Iran deal.
+- `2026-06-16-01`
+  - Before: FIFA is about to let Donald Trump break protocol where they are going to allow Trump to hand the trophy to whoever wins. This comes on the hells of FIFA renting space in a Trump office building.
+  - After: FIFA said Trump will help present the trophy at the World Cup final. FIFA also has an office in Trump Tower.
+- `2026-06-16-02`
+  - Before: Workers are now dumping hydrogen peroxide into the reflecting pool due to all the algae
+  - After: Workers are treating an algae bloom in the newly renovated Reflecting Pool with hydrogen peroxide.
+- `2026-06-16-03`
+  - Before: MS Now is citing Jamie Raskin that says there are reports that Kash Patel has a personal slush fund to give bonuses for agents who are carrying out Patel’s personal orders.
+  - After: Rep. Jamie Raskin accused FBI Director Kash Patel of using more than $1 million in FBI funds for bonuses to agents on his advisory team and security detail.
+- `2026-06-16-04`
+  - Before: Trump decides to move the Office of Special Education under RFK, and the office Civil Rights under the Department of Justice
+  - After: The administration is moving the day-to-day running of the Education Department's special education office to HHS and its civil rights investigations to the Justice Department.
+- `2026-06-16-05`
+  - Before: Journalists Jonathan Swann and Maggie Haberman apparently have recordings of Trumps meetings in the Situation Room. Trump is getting paranoid.
+  - After: Axios reports Trump aides fear New York Times reporters Maggie Haberman and Jonathan Swan got Situation Room recordings for their book "Regime Change."
+- `2026-06-15-01`
+  - Before: A UFC fighter during the UFC fight called Former First Lady Michelle Obama a man, and Donald Trump smirked.
+  - After: After winning his bout at the White House UFC event, fighter Josh Hokit falsely claimed former first lady Michelle Obama is a man.
+- `2026-06-15-02`
+  - Before: The New York Times is reporting that Stephen Miller, Deputy Chief of Staff at the White House, we came incredibly close to have habeas corpus suspended back during the Minnesota invasion of Minnesota.
+  - After: The New York Times reported that the administration came close to suspending habeas corpus for detained immigrants, a move pushed by Stephen Miller.
+- `2026-06-15-03`
+  - Before: Trump will hold a “Trump rally” on the national mall that will be taxpayer funded
+  - After: Trump will hold a rally on the National Mall to open the Great American State Fair. The administration later asked for $10 million in public funds for related Park Service costs.
+- `2026-06-15-05`
+  - Before: Daffy Michelle, a 31-year-old Haitian asylum seeker, entered the U.S. legally in late 2022 and settled in Charleroi, Pennsylvania. In September 2025, she suffered a mental health crisis, was arrested on minor charges, and spent six months in jail because her family couldn’t afford bond. After the charges were dismissed in late February 2026, she was released to ICE custody, fitted with an ankle monitor, and dropped off in Pittsburgh — far from her home and support network. Just days later, on March 2, 2026, she was found unresponsive at a bus shelter after spending several days outside in freezing temperatures wearing only a hoodie. She died of hypothermia, and her death was later ruled a homicide by the medical examiner.
+  - After: Daphy Michel, a 31-year-old Haitian asylum seeker, died of hypothermia days after ICE released her in Pittsburgh, far from her home. She was found at a bus shelter on March 2, 2026, and the medical examiner ruled her death a homicide.
+- `2026-06-15-06`
+  - Before: Republicans in Congress are trying to put an act into the farm bill that would weaken animal welfare laws. It’s called the “save our back act”.
+  - After: House Republicans added the "Save Our Bacon Act" to the farm bill. It would stop states from enforcing stricter farm-animal welfare rules, such as California's Proposition 12.
+- `2026-06-15-07`
+  - Before: This morning, the FBI raided an voter organization, including going to their homes without warrants.
+  - After: The FBI searched the Cleveland office of the Ohio Organizing Collaborative, a voter registration group, and agents visited members' homes. The group says some visits had no warrant or subpoena.
+- `2026-06-14-01`
+  - Before: Donald Trump’s birthday party is expected to cost the American taxpayer over $60 million dollars.
+  - After: The White House UFC event on Trump's birthday cost more than $60 million and drew on seven federal agencies.
+- `2026-06-13-01`
+  - Before: Trump’s name is officially off the John F. Kennedy Center of Performing Arts, and Trump tried to cut it off.
+  - After: Workers removed Trump's name from the Kennedy Center facade after the courts ruled it was added illegally.
+- `2026-06-13-02`
+  - Before: Scientists are warning that the AMOC is heading to a tipping point that could head to a global catastrophe.
+  - After: A new modeling study warns that the Atlantic Ocean's overturning circulation (AMOC) could collapse at CO2 levels that might be reached within two decades.
+- `2026-06-13-03`
+  - Before: Trump Admin has pulled all funding to L.A. Homeless authority citing “fraud”.
+  - After: HUD suspended federal homelessness funding to the Los Angeles Homeless Services Authority, citing alleged fraud and mismanagement.
+- `2026-06-13-04`
+  - Before: Trump threatens to launch a nuke at Iran.
+  - After: Trump warned Iran of "the ultimate alternative" if a peace deal fails.
+- `2026-06-13-05`
+  - Before: Thousands of postcards are being send to Trump from the Trump/Epstein Reading Room, and it gets sent to Trump. On the postcard it says “they were children”.
+  - After: Visitors to the Trump-Epstein reading room in Washington are writing postcards to Trump at the White House that say "They were children."
+- `2026-06-13-06`
+  - Before: The Nitro circus is at the Whitehouse for Trumps 80 birthday.
+  - After: Nitro Circus riders did freestyle motocross jumps on the White House South Lawn ahead of Trump's 80th birthday.
+- `2026-06-13-07`
+  - Before: Epstein survivors have a clear message for Trump on his birthday.
+  - After: Ahead of Trump's 80th birthday, Epstein survivors called the "Trump-Epstein Reading Room" in Washington their birthday message to him and urged Congress to release more files.
+- `2026-06-12-01`
+  - Before: Secretary Marco Rubio is calling the UFC fight on the South Lawn to the moon landing
+  - After: Secretary of State Marco Rubio compared the founding of the UFC to the moon landing.
+- `2026-06-12-02`
+  - Before: Judge in a fal ruled that Trump’s name has to come down from the Kennedy Center.
+  - After: A federal judge ruled that Trump's name was added to the Kennedy Center illegally and must be removed.
+- `2026-06-12-03`
+  - Before: On the same day that Elon Musk became the first trillionaire, the average family has lost an average of $3,100 on average.
+  - After: Elon Musk became the world's first trillionaire, while Joint Economic Committee Democrats estimate the average family is spending more than $3,100 extra on everyday costs under Trump.
+- `2026-06-12-04`
+  - Before: The Texas Republican Party bought an elephant to the Texas Republican party, and the elephant peed everywhere.
+  - After: The Texas Republican Party brought a live elephant to its state convention, and it urinated on the convention floor.
+- `2026-06-12-05`
+  - Before: Pilots flying into the Washington into Reagan National filed a safety report with the FAA because its so bright, it makes it difficult to see.
+  - After: A pilot landing at Reagan National filed safety reports saying bright lights from the White House UFC setup made it hard to see.
+- `2026-06-11-01`
+  - Before: Many members of Congress are saying that this is Trumps Watergate, because Trump used the Situation Room to collude with the Justice Department.
+  - After: Rep. Melanie Stansbury called it "Trump's Watergate" after the New York Times reported that senior White House and Justice Department officials met in the Situation Room to manage the Epstein files fallout.
+- `2026-06-11-02`
+  - Before: Trump announces the imminent version of Kargh Island with boots on the ground.
+  - After: Trump vowed that the U.S. could seize Iran's Kharg Island but said he didn't want "boots on the ground."
+- `2026-06-11-03`
+  - Before: Government resources are being used for this lame U.F.C. fight. The event itself being paid for by the U.F.C., but government resources from the National Parks Service, and the Department of Homeland Security are being expended for this fight.
+  - After: UFC is paying for the White House fight, but seven federal agencies, including the National Park Service and DHS, are providing support.
+- `2026-06-11-04`
+  - Before: Trump chickens out bombing Iran for the 39th time
+  - After: Trump again held off on attacking Iran, saying an attack on Kharg Island is off the table for now.
+- `2026-06-11-05`
+  - Before: Iran is accusing the U.S. of striking a dam, which is a war crime.
+  - After: Iran accused the U.S. of deliberately bombing water reservoirs in southern Iran, cutting off water to more than 20,000 people. Experts say the strikes could be a war crime.
+- `2026-06-11-06`
+  - Before: Trump Administration is telling foreign content creators that they can be deported if they make content.
+  - After: U.S. officials warned foreign influencers that earning money from content made in the U.S. on a tourist visa counts as unauthorized work and can lead to deportation.
+- `2026-06-11-07`
+  - Before: WSJ are seeking to void his 2 impeachments.
+  - After: The WSJ reports that Trump and his allies are pushing a House resolution to "expunge" his two impeachments.
+- `2026-06-11-08`
+  - Before: Trump Admin is seeking to change the ACA so that they can give loans to people who need care.
+  - After: A new ACA marketplace rule suggests insurers could offer enrollees loans to cover their deductibles.
+- `2026-06-11-09`
+  - Before: Algae has gotten back into D.C. reflecting pool
+  - After: Algae reappeared in the Reflecting Pool days after its $14.2 million renovation. Officials called it residual algae.
+- `2026-06-10-01`
+  - Before: The consumer price index rose to 4.2%. Trump commented he “loves inflation”.
+  - After: Annual inflation reached 4.2%. Trump said, "I love the inflation."
+- `2026-06-10-02`
+  - Before: According to WaPo, Trump saw 22 specialists in his latest slew of health exams
+  - After: The Washington Post reports that Trump saw 22 medical specialists during his latest health exam.
+- `2026-06-10-03`
+  - Before: According to the New York Times, there was chaos in 2025 among the White House. An DOJ/FBI memo denying the existence of a secret "client list" backfired, fueling backlash and conspiracy theories especially among the MAGA base. This was a meeting without Trump present, and there were even discussions of pardoning Maxwell, a convicted sex trafficker. This was a way to protect Trump from the Epstein files.
+  - After: A new book by New York Times reporters says the 2025 DOJ/FBI memo denying an Epstein "client list" set off backlash and White House Situation Room meetings without Trump, where a pardon for Ghislaine Maxwell was raised.
+- `2026-06-10-04`
+  - Before: Social Security is set to run out of funds sooner than expected, in 2032, and the Trump Administration will do nothing about it.
+  - After: Social Security's trustees project the retirement trust fund will run out of reserves in late 2032. After that, incoming taxes would cover about 78% of benefits.
+- `2026-06-10-05`
+  - Before: The White House is arguing that a UFC on the South Lawn is like when George Bush allowed Little Leaguers to play teaball.
+  - After: The White House defended the South Lawn UFC event by comparing it to past sports events there, such as George W. Bush's Little League tee-ball games.
+- `2026-06-10-06`
+  - Before: Epstein’s long time associate stated that she did set up several calls between Trump and Epstein.
+  - After: Lesley Groff, Epstein's longtime assistant, told House investigators she set up calls between Trump and Epstein about once a quarter before the two fell out.
+- `2026-06-10-07`
+  - Before: A new proposed rule by the USPS say states who do not give voter registration may not be sent ballots. They also want to build a large database.
+  - After: A proposed USPS rule says it won't deliver mail ballots for states that don't submit lists of their mail-ballot recipients through a federal portal.
+- `2026-06-09-01`
+  - Before: According to the so-called Secretary of State, Marco Rubio will be signing a Memorandum of Understanding to do UFC fights to promote diplomacy.
+  - After: Secretary of State Marco Rubio signed a sports diplomacy agreement with UFC.
+- `2026-06-09-02`
+  - Before: Trump Admin is referring Minnesota Governor Tim Walz to the D.O.J. for possibly prosecution for fraud that they’ve been fighting.
+  - After: Vice President Vance referred Minnesota Gov. Tim Walz and Attorney General Keith Ellison to the Justice Department for a possible criminal investigation over the state's fraud scandal.
+- `2026-06-09-03`
+  - Before: The official White House account labeled Trump the “King of New York”. This is a taxpayer funded account.
+  - After: The official White House account called Trump the "King of New York" after he was booed at an NBA Finals game at Madison Square Garden.
+- `2026-06-09-04`
+  - Before: Iran has successfully shot down an Apache helicopter, Trump has announced, despite him saying that the Iranian military is decimated.
+  - After: Trump blamed Iran for downing a U.S. Army Apache helicopter, even though he has said Iran's military is decimated.
+- `2026-06-09-05`
+  - Before: The United States denied Moroccan soccer fans' denials, without explanation, despite the person spending thousands on tickets, flights, hotels, etc.
+  - After: Dozens of Moroccan soccer fans were denied U.S. visas for the World Cup, after many had already spent thousands on tickets, flights and hotels.
+- `2026-06-09-06`
+  - Before: U.S. has launched more strikes on Iran
+  - After: The U.S. launched new strikes on Iran after a U.S. helicopter was downed.
+- `2026-06-09-07`
+  - Before: The U.K. Mirror is reporting that for the 38th time, Trump has promised a deal with Iran, and doesn’t follow through on it.
+  - After: A CNN analysis found Trump has predicted an imminent Iran deal at least 37 times since March, and none has happened.
