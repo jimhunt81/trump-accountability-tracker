@@ -96,6 +96,22 @@
   },
   "entries": [
     {
+      "id": "2026-11-28-04",
+      "date": "2026-11-28",
+      "text": "Despite Republicans insisting that children would remain unaffected by record cuts to food stamps, as many as two million children have lost SNAP benefits under the Trump administration’s policies, with especially steep declines in states like Louisiana.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Health and science",
+        "Economy"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+          "outlet": "NYT"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-03",
       "date": "2026-11-28",
       "text": "Stock disclosure forms show that Trump sold up to $1 million worth of NVIDIA stock just days after Secretary of State Marco Rubio briefed him that NVIDIA CEO Jensen Huang was compromised by an alleged Chinese spy.",
