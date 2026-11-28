@@ -14426,3 +14426,840 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
 - `2025-07-04-10`
   - Before: In a fiery Fourth of July speech, Trump declares his hatred for Dems
   - After: In a speech in Des Moines on the eve of July Fourth, Trump said of Democrats, "I hate them," adding that he believed they "hate our country."
+
+## Batch 13 (2026-11-28): July 3, 2025 back to June 12, 2025
+
+Same rules as batches 1 to 12 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2025-07-03 back to 2025-06-12 (180 entries remain in the range after deletions; 177 of them now have sources).
+- Entries that got new sources: 177.
+- Rewritten: 180. Deleted: 1. Corrected, with a note: 100.
+- Site-wide entries with at least one source: 3131 of 3943.
+
+### Deleted
+- `2025-06-24-10`: Accord to intel community, the uranium was moved before the bombing, and the Iranian nuclear program wasn’t destroyed.
+  - Reason: Duplicate of 2025-06-24-07 (same intelligence assessment).
+
+### Corrections (the wording changed to match reporting)
+- `2025-07-03-01`: Rewritten neutrally.
+- `2025-07-03-02`: Corrected the details.
+- `2025-07-03-03`: Added the stated reasons.
+- `2025-07-03-04`: Rewritten neutrally.
+- `2025-07-03-05`: Added his explanation.
+- `2025-07-03-06`: Corrected: their role was administrative.
+- `2025-07-02-02`: Rewritten neutrally; added the withdrawal.
+- `2025-07-02-04`: Rewritten neutrally.
+- `2025-07-02-05`: Corrected: the Pentagon ordered the pause.
+- `2025-07-02-07`: Attributed to the court filing.
+- `2025-07-02-10`: Corrected: the reporting showed false claims about the bill, not that he did not know its contents.
+- `2025-07-01-02`: Corrected to match his remarks.
+- `2025-07-01-03`: Added the later ruling.
+- `2025-07-01-04`: Rewritten neutrally.
+- `2025-07-01-05`: Rewritten neutrally; added the legal context.
+- `2025-07-01-06`: Corrected the name; added that she declined.
+- `2025-06-30-01`: Corrected the facility name.
+- `2025-06-30-02`: Corrected the details.
+- `2025-06-29-01`: Corrected the figures.
+- `2025-06-29-03`: Rewritten for clarity.
+- `2025-06-28-04`: Removed an unverified detail; added the release.
+- `2025-06-28-05`: Corrected to match the report.
+- `2025-06-28-09`: Corrected the details; added her release.
+- `2025-06-28-10`: Rewritten neutrally.
+- `2025-06-27-01`: Rewritten neutrally.
+- `2025-06-27-02`: Corrected: the ruling rested on statutory authority, not the Constitution.
+- `2025-06-27-04`: Added the outcome.
+- `2025-06-27-05`: Corrected the details.
+- `2025-06-27-06`: Corrected the details.
+- `2025-06-27-07`: Corrected: the decision covered Haitians.
+- `2025-06-26-01`: Corrected the details; added CNN's response.
+- `2025-06-26-02`: Corrected: the report was by WIRED.
+- `2025-06-26-04`: Rewritten neutrally.
+- `2025-06-26-05`: Added the later findings.
+- `2025-06-26-08`: Added a documented example.
+- `2025-06-26-09`: Corrected: he joined the Social Security Administration.
+- `2025-06-26-10`: Added the outcome.
+- `2025-06-25-02`: Corrected: the cited figure is from CBS News.
+- `2025-06-25-03`: Rewritten neutrally.
+- `2025-06-25-05`: Corrected the details.
+- `2025-06-25-06`: Corrected the details.
+- `2025-06-25-08`: Corrected: this was a closed briefing, not testimony.
+- `2025-06-25-09`: Corrected: this was a House bill, not a DHS rule.
+- `2025-06-24-01`: Rewritten neutrally.
+- `2025-06-24-02`: Added the department's response.
+- `2025-06-24-03`: Rewritten neutrally.
+- `2025-06-24-04`: Corrected: a nomination was withdrawn; Trump had not won the prize.
+- `2025-06-24-05`: Added DHS's response.
+- `2025-06-24-06`: Added officials' response.
+- `2025-06-24-07`: Merged a duplicate entry.
+- `2025-06-24-09`: Added his office's response.
+- `2025-06-24-12`: Removed an unverified quotation.
+- `2025-06-23-02`: Rewritten neutrally.
+- `2025-06-23-05`: Corrected: she is the wife of a Marine veteran; added her release.
+- `2025-06-22-01`: Corrected: the final decision rested with the security council.
+- `2025-06-22-03`: Corrected: no death was reported on this date; added nearby reported deaths.
+- `2025-06-22-06`: Rewritten neutrally.
+- `2025-06-22-07`: Added his later reversal.
+- `2025-06-22-08`: Corrected: the warning came from DHS, not an Iranian threat.
+- `2025-06-21-01`: Corrected the reported wording; no primary source found.
+- `2025-06-21-03`: Corrected the details.
+- `2025-06-21-04`: Added a documented example.
+- `2025-06-21-05`: Corrected the details.
+- `2025-06-20-01`: Corrected: the remarks were by Vance.
+- `2025-06-20-02`: Corrected the wording; added the later ruling.
+- `2025-06-20-03`: Added the later reversal.
+- `2025-06-20-05`: Rewritten neutrally.
+- `2025-06-20-06`: Corrected: he complained about not receiving the prize.
+- `2025-06-19-01`: Rewritten neutrally.
+- `2025-06-19-02`: Rewritten neutrally.
+- `2025-06-19-03`: Corrected: the rule covers student and exchange visas.
+- `2025-06-19-05`: Added DHS's response.
+- `2025-06-19-07`: Corrected: the cells monitored were in the U.S.
+- `2025-06-19-08`: Corrected to match the report; added officials' response.
+- `2025-06-18-06`: Added Trump's response.
+- `2025-06-17-04`: Rewritten as an attributed report.
+- `2025-06-17-07`: Corrected the details.
+- `2025-06-17-08`: Rewritten neutrally.
+- `2025-06-16-04`: Corrected: the warning was about Tehran.
+- `2025-06-15-01`: Rewritten neutrally.
+- `2025-06-15-02`: Corrected: the number was 36.
+- `2025-06-15-04`: Rewritten neutrally.
+- `2025-06-15-05`: Rewritten neutrally.
+- `2025-06-15-06`: Corrected to match reporting.
+- `2025-06-15-07`: Rewritten neutrally.
+- `2025-06-15-08`: Corrected: the figure is reported income, mostly before he took office.
+- `2025-06-14-01`: Corrected the details; rewritten neutrally.
+- `2025-06-14-02`: Corrected: the writings were mainly a list of targets.
+- `2025-06-14-03`: Added the later reversal.
+- `2025-06-14-05`: Rewritten neutrally.
+- `2025-06-14-06`: Corrected: the estimate was 4 million to 6 million.
+- `2025-06-14-08`: Removed an unsupported assertion.
+- `2025-06-13-05`: Rewritten neutrally.
+- `2025-06-13-07`: Removed an unsupported legal conclusion.
+- `2025-06-13-08`: Removed an unsupported conclusion.
+- `2025-06-12-01`: Added the Pentagon's response.
+- `2025-06-12-03`: Added the outcome.
+- `2025-06-12-07`: Corrected: the statement came from DHS.
+- `2025-06-12-08`: Removed an unsupported characterization.
+- `2025-06-12-09`: Added DHS's response.
+
+### Sources added
+- `2025-07-03-01`: [AP](https://apnews.com/article/alligator-alcatraz-immigration-detainees-florida-56670910db4c88800d9df42ac3ce7f91); [Miami Herald](https://www.miamiherald.com/news/local/immigration/article309817040.html)
+- `2025-07-03-02`: [Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/southwest-nebraska-hospital-announces-plans-to-close-blames-uncertainty-over-funding/); [Community Hospital](https://chmccook.org/community-hospital-announces-closure-curtis-medical-center)
+- `2025-07-03-03`: [AP](https://apnews.com/article/julio-cesar-chavez-arrest-ice-immigration-boxer-mexican-33177521bd54b1fcfd53c28b4a9c3705); [Reuters](https://www.reuters.com/world/us/mexican-boxer-chavez-jr-arrested-by-us-immigration-officers-dhs-says-2025-07-03/)
+- `2025-07-03-04`: [China Daily](http://global.chinadaily.com.cn/a/202507/04/WS6866f563a31000e9a573a067.html); [Democracy Now!](https://www.democracynow.org/2025/7/7/trump_spending_bill)
+- `2025-07-03-05`: [Rolling Stone](https://www.rollingstone.com/politics/politics-news/trump-medicaid-cuts-republicans-celebrate-1235378986/); [TheWrap](https://www.thewrap.com/derrick-van-orden-deletes-post-praising-cuts-to-healthcare/)
+- `2025-07-03-06`: [Reuters](https://www.reuters.com/world/us/us-military-says-200-marines-being-sent-support-ice-florida-2025-07-03/); [U.S. Northern Command](https://www.northcom.mil/Newsroom/Press-Releases/Article/4235259/usnorthcom-to-provide-dod-support-to-ice/)
+- `2025-07-03-07`: [Reuters](https://www.reuters.com/legal/government/us-supreme-court-sides-with-trump-south-sudan-deportation-fight-2025-07-03/); [AP](https://apnews.com/article/supreme-court-immigration-trump-south-sudan-5070ecbebf896a4010998d0b30d238ea)
+- `2025-07-02-01`: [AP](https://apnews.com/article/trump-media-harris-minutes-paramount-6415042fe910ae60b432dd8c73ef61b2); [CBS News](https://www.cbsnews.com/news/paramount-trump-60-minutes-lawsuit-settlement/)
+- `2025-07-02-02`: [CNN](https://www.cnn.com/2025/07/02/politics/kfile-paul-ingrassia-office-of-special-counsel-nomination); [The Washington Post](https://www.washingtonpost.com/politics/2025/10/21/paul-ingrassia-trump-senate-confirmation-nomination/)
+- `2025-07-02-03`: [Politico](https://www.politico.com/news/2025/07/01/trump-zohran-mamdani-citizenship-00435613); [Axios](https://www.axios.com/2025/07/01/trump-mamdani-arrest-ice-immigration)
+- `2025-07-02-04`: [NBC News](https://www.nbcnews.com/politics/congress/republicans-scramble-corral-support-trump-megabill-ahead-house-vote-rcna216363); [AP](https://apnews.com/article/jeffries-trump-record-speech-house-tax-bill-f75825c61f0cb75f294c9eb25b739306)
+- `2025-07-02-05`: [AP](https://apnews.com/article/ukraine-russia-war-hegseth-trump-pentagon-weapons-1df59a85dbfaa5085b56d84820737376); [NBC News](https://www.nbcnews.com/politics/national-security/pentagon-halts-weapons-shipment-ukraine-concerns-us-stockpile-rcna216358)
+- `2025-07-02-06`: [The New York Times](https://www.nytimes.com/2025/07/01/us/politics/justice-department-rioter-weaponization.html); [ABC News](https://abcnews.com/Politics/former-fbi-agent-pardoned-trump-jan-6-charges/story?id=123397023)
+- `2025-07-02-07`: [AP](https://apnews.com/article/kilmar-abrego-garcia-deportation-mistake-salvadoran-prison-40ce4ab7e93517e018715943afa0464e); [NPR](https://www.npr.org/2025/07/03/g-s1-75775/abrego-garcia-el-salvador-prison-beaten-torture)
+- `2025-07-02-08`: [The New York Times](https://www.nytimes.com/2025/07/02/us/politics/justice-department-election-data.html); [Washington Examiner](http://www.washingtonexaminer.com/news/justice/3461203/voting-security-doj-criminal-charge-state-officials-election-integrity/)
+- `2025-07-02-09`: [Reuters](https://www.reuters.com/legal/government/us-judge-blocks-trump-asylum-ban-us-mexico-border-says-he-exceeded-authority-2025-07-02/); [AP](https://apnews.com/article/immigration-asylum-lawsuit-trump-border-aclu-af374b821fb3872078beb5a495e01d8e)
+- `2025-07-02-10`: [FactCheck.org](https://www.factcheck.org/2025/07/unraveling-the-big-beautiful-bill-spin/); [The Washington Post](https://www.washingtonpost.com/politics/2025/07/10/trump-democrats-tax-spending-bill-fact-checker/)
+- `2025-07-01-01`: [The New York Times](https://www.nytimes.com/2025/07/01/us/politics/trump-musk-policy-bill-feud.html); [ABC News](https://abcnews.com/Politics/trump-hell-deporting-musk-feud-reignites/story?id=123372908)
+- `2025-07-01-02`: [Florida Today](https://www.floridatoday.com/story/news/local/environment/2018/06/15/alligator-facts/704655002/); [WINK News](https://www.winknews.com/avoiding-gator-attacks-glades-county-experts-share-crucial-tips/article_1f51535d-065a-47bd-b593-72047bf98533.html)
+- `2025-07-01-03`: [House Oversight Committee Democrats](https://oversightdemocrats.house.gov/news/press-releases/ranking-member-garcia-and-committee-democrats-demand-department-homeland); [AP](https://apnews.com/article/congress-ice-notice-policy-noem-1ddd1c5f1b02fe5ea8b98dd219555e74)
+- `2025-07-01-04`: [AP](https://apnews.com/article/congress-tax-cuts-trump-big-bill-bf3f94471b13db3e5d50f0cd1f8fe793); [AP](https://apnews.com/article/trump-tax-bill-murkowski-senate-alaska-9a5b0538bb4eb510d5438a2dacc76627)
+- `2025-07-01-06`: [Reuters](https://www.reuters.com/world/us/trump-floats-daughter-in-law-lara-trump-senate-run-north-carolina-2025-07-01/); [Axios](https://www.axios.com/2025/07/24/lara-trump-declines-north-carolina-senate-seat)
+- `2025-07-01-07`: [Reuters](https://www.reuters.com/world/us/whats-that-smell-trump-unveils-new-fragrances-with-his-name-brand-2025-07-01/); [USA Today](https://www.usatoday.com/story/news/politics/2025/07/01/president-donald-trump-victory-fragrances/84429755007/)
+- `2025-07-01-08`: [NPR](https://www.npr.org/2025/07/01/nx-s1-5451372/usaid-officially-shuts-down-and-merges-remaining-operations-with-state-department); [BBC](https://www.bbc.com/news/articles/c307zq8ppj6o)
+- `2025-06-30-01`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article309702105.html); [ICE](https://www.ice.gov/news/releases/cuban-national-dies-ice-custody)
+- `2025-06-30-02`: [ProPublica](https://www.propublica.org/article/kristi-noem-political-donations-income-dark-money-dhs-ethics); [The Guardian](https://www.theguardian.com/us-news/2025/jul/01/kristi-noem-payment-south-dakota-governor)
+- `2025-06-30-03`: [AP](https://apnews.com/article/denaturalization-memo-justice-department-trump-271516babd88591dc2e2a9fb462c4ce2); [NPR](https://www.npr.org/2025/06/30/nx-s1-5445398/denaturalization-trump-immigration-enforcement)
+- `2025-06-30-04`: [ABC News](https://abcnews.com/US/trumps-latest-business-venture-fragrance-winning/story?id=123376093); [Snopes](https://www.snopes.com/fact-check/trump-fragrance-victory-45-47/)
+- `2025-06-29-01`: [AP](https://apnews.com/article/cbo-trump-tax-bill-republicans-senate-5f591bea21bd95eec45ba90c93c50687); [The New York Times](https://www.nytimes.com/2025/06/29/us/politics/trump-policy-bill-health-insurance-cuts.html)
+- `2025-06-29-02`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/28/civilians-impersonating-ice-officers); [Houston Public Media](https://www.houstonpublicmedia.org/articles/news/crime/2025/06/26/525009/man-arrested-for-allegedly-posing-as-ice-agent-during-houston-robbery/)
+- `2025-06-29-03`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/06/26/hegseth-caine-iran-nuclear-damage-assessment/); [The Washington Post](https://www.washingtonpost.com/investigations/2025/06/22/iran-strikes-nuclear-site-damage-visuals/)
+- `2025-06-29-04`: [The Hill](https://thehill.com/homenews/senate/5375408-louisiana-hospitals-press-johnson-over-megabill-medicaid-cut-proposals/); [Politico](https://www.politico.com/live-updates/2025/06/28/congress/louisiana-hospitals-warn-mike-johnson-of-devastation-from-megabill-00431385)
+- `2025-06-28-01`: [NBC News](https://www.nbcnews.com/politics/justice-department/attorney-general-pam-bondi-fires-jan-6-prosecutors-capitol-riot-doj-rcna215661); [Reuters](https://www.reuters.com/legal/government/ex-doj-employees-sue-bondi-wrongful-termination-2025-07-25/)
+- `2025-06-28-02`: [AP](https://apnews.com/article/trump-tax-breaks-spending-cuts-senate-deadline-8c72d6db7c9725d9d56db8294012809e); [U.S. Senate](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00329.htm)
+- `2025-06-28-03`: [CNN](https://www.cnn.com/2025/07/08/us/jamaica-deportation-migrant-ice-us); [The Austin Chronicle](https://www.austinchronicle.com/news/texas-man-born-to-us-soldier-on-us-army-base-abroad-deported-13286878/)
+- `2025-06-28-04`: [Los Angeles Times](https://www.latimes.com/california/story/2025-06-26/mother-of-6-year-old-l-a-boy-battling-leukemia-files-lawsuit-to-stop-immediate-deportation); [NBC News](https://www.nbcnews.com/news/us-news/ice-releases-honduran-boy-leukemia-immigration-rcna216951)
+- `2025-06-28-05`: [The New York Times](https://www.nytimes.com/2025/06/28/us/immigrant-detention-conditions.html)
+- `2025-06-28-06`: [AP](https://apnews.com/article/florida-alligator-alcatraz-immigration-detention-trump-desantis-cc060aa6528acbd91a87ec1922578146); [Reuters](https://www.reuters.com/world/us/florida-plans-alligator-alcatraz-migrant-detention-center-2025-06-24/)
+- `2025-06-28-07`: [CBS News](https://www.cbsnews.com/news/comparing-medicaid-cuts-house-senate-trump-big-beautiful-bill/); [Senate Finance Committee](https://www.finance.senate.gov/ranking-members-news/wyden-statement-on-new-cbo-numbers-showing-more-than-930-billion-in-medicaid-cuts-in-new-senate-draft)
+- `2025-06-28-08`: [NABTU](https://nabtu.org/press_releases/nabtu-statement-on-the-u-s-senate-republican-proposed-one-big-beautiful-bill/)
+- `2025-06-28-09`: [AP](https://apnews.com/article/ice-iranian-woman-release-detain-louisiana-mandonna-kashanian-3d5c868bbc43f152b7e8ec54db7fe49a); [NOLA.com](https://www.nola.com/news/politics/national_politics/iran-new-orleans-woman-arrested/article_bcfdc93e-01dc-4021-b5f8-a91ded5ed784.html)
+- `2025-06-28-10`: [Axios](https://www.axios.com/2025/06/29/trump-netanyahu-trial-israel-iran-hamas)
+- `2025-06-27-01`: [The Times of Israel](https://www.timesofisrael.com/court-rejects-pms-request-to-delay-trial-testimony-lawyer-cited-diplomatic-developments/); [RTÉ](https://www.rte.ie/news/middle-east/2025/0627/1520710-netanyahu-corruption-trial/)
+- `2025-06-27-02`: [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a884_8n59.pdf); [Congressional Research Service](https://www.congress.gov/crs-product/R48600)
+- `2025-06-27-03`: [NJ.com](https://www.nj.com/politics/2025/06/trump-mocked-after-failing-to-remember-basic-fact-about-us-history.html); [Smithsonian](https://civilwar.si.edu/appomattox_intro.html)
+- `2025-06-27-04`: [Reuters](https://www.reuters.com/sustainability/boards-policy-regulation/trump-says-us-ending-trade-discussions-with-canada-over-digital-tax-2025-06-27/); [Reuters](https://www.reuters.com/world/americas/canada-rescinds-digital-services-tax-bid-advance-trade-talks-with-us-2025-06-30/)
+- `2025-06-27-05`: [Reuters](https://www.reuters.com/world/us/university-virginia-president-resigns-amid-pressure-trump-administration-nyt-2025-06-27/); [UVA Today](https://news.virginia.edu/content/university-virginia-president-jim-ryan-resigns)
+- `2025-06-27-06`: [Earthjustice](https://earthjustice.org/press/2025/trump-and-his-epa-sued-for-creating-email-shortcut-around-clean-air-protections); [AP](https://apnews.com/article/trump-coal-epa-clean-air-exemption-mercury-7b800db8d6cf6fffbee28039f42d2daf)
+- `2025-06-27-07`: [AP](https://apnews.com/article/tps-trump-immigration-haiti-temporary-ce021d96aeb81af607fcd5c7f9784c3b); [DHS](https://www.dhs.gov/news/2025/06/27/dhs-terminates-haiti-tps-encourages-haitians-obtain-lawful-status)
+- `2025-06-26-01`: [AP](https://apnews.com/article/trump-strike-iran-media-criticism-cnn-new-york-times-ea103c36bf197901da30750d35a47c45); [Deadline](https://deadline.com/2025/06/trump-cnn-iran-intelligence-report-1236442606/)
+- `2025-06-26-02`: [WIRED](https://www.wired.com/story/ice-detention-center-911-emergencies/)
+- `2025-06-26-03`: [Reuters](https://www.reuters.com/legal/litigation/us-supreme-court-backs-south-carolina-effort-defund-planned-parenthood-2025-06-26/); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/23-1275%5Fe2pg.pdf)
+- `2025-06-26-04`: [NBC News](https://www.nbcnews.com/politics/congress/republicans-dealt-setback-bill-senate-referee-disqualifies-provisions-rcna215224); [AP](https://apnews.com/article/trump-big-bill-hospital-provider-tax-f6f4343bbc9c9a279bd7861c2e5c1b7b)
+- `2025-06-26-05`: [CBC News](https://www.cbc.ca/news/politics/canadian-dies-in-ice-custody-1.7571876); [ICE](https://www.ice.gov/news/releases/canadian-national-ice-custody-passes-away); [The Globe and Mail](https://www.theglobeandmail.com/canada/article-johnny-noviello-ice-custody-death-preventable-autopsy-experts/)
+- `2025-06-26-06`: [The Hill](https://thehill.com/homenews/house/5372203-tennessee-republican-calls-for-mamdani-to-be-denaturalized-deported/); [The Washington Times](https://www.washingtontimes.com/news/2025/jun/26/zohran-mamdani-needs-deported-says-andy-ogles/)
+- `2025-06-26-07`: [Axios](https://www.axios.com/2025/06/26/trump-democrats-iran-leak-prosecution-threat); [New York Post](https://nypost.com/2025/06/26/us-news/trump-accuses-democrats-of-leaking-intel-assessment-of-iran-strikes/)
+- `2025-06-26-08`: [Alabama Reflector](https://alabamareflector.com/2025/10/01/baldwin-county-man-says-ice-detained-him-twice-despite-proof-of-citizenship/)
+- `2025-06-26-09`: [NBC News](https://www.nbcnews.com/politics/politics-news/teen-doge-staffer-big-balls-left-trump-administration-rcna214900); [The New York Times](https://www.nytimes.com/2025/06/24/us/politics/big-balls-edward-coristine-musk-doge.html)
+- `2025-06-26-10`: [NBC News](https://www.nbcnews.com/news/us-news/ice-detained-us-citizen-l-charged-obstructing-arrest-rcna215481); [NBC Los Angeles](https://www.nbclosangeles.com/news/local/us-citizen-detained-by-ice-was-held-without-water-for-24-hours-she-says/3762874/)
+- `2025-06-25-01`: [Reuters](https://www.reuters.com/world/europe/zelenskiy-hails-substantive-meeting-with-trump-2025-06-25/); [The Telegraph](https://www.telegraph.co.uk/world-news/2025/06/25/nato-summit-trump-ukraine-war-zelensky-starmer/)
+- `2025-06-25-02`: [CBS News](https://www.cbsnews.com/news/ice-record-59000-immigrant-detainees-half-no-criminal-record/)
+- `2025-06-25-03`: [Axios](https://www.axios.com/2025/06/25/iran-bombing-intelligence-trump-congress); [The Hill](https://thehill.com/homenews/administration/5368255-trump-hegseth-iran-leak/)
+- `2025-06-25-04`: [Snopes](https://www.snopes.com/fact-check/medicaid-wheelchair-protesters-arrested/); [Scripps News](https://www.scrippsnews.com/politics/health-care/people-in-wheelchairs-zip-tied-and-escorted-out-of-us-capitol-during-medicaid-cuts-protest)
+- `2025-06-25-05`: [Miami Herald](https://www.miamiherald.com/news/politics-government/state-politics/article308254995.html); [Miami Herald](https://www.miamiherald.com/news/politics-government/article309334350.html)
+- `2025-06-25-06`: [AP](https://apnews.com/article/iran-immigration-arrests-us-trump-deportations-9a4136657bda3a277125738807848368); [DHS](https://www.dhs.gov/news/2025/06/24/ice-arrests-11-iranian-nationals-illegally-us-over-weekend)
+- `2025-06-25-07`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-netanyahus-trial-should-be-canceled-2025-06-25/); [AP](https://apnews.com/article/israel-us-trump-netanyahu-trial-iran-e7cedec1c1a48101f83dc3fff0c2ac28)
+- `2025-06-25-08`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/06/25/iran-intelligence-sharing-gabbard/); [AP](https://apnews.com/article/iran-strikes-israel-congress-trump-nuclear-facilities-8cbb969ff7056addc110d11af0cddf0a)
+- `2025-06-25-09`: [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/4213/text); [National Immigrant Justice Center](https://immigrantjustice.org/wp-content/uploads/2025/06/FY2026-House-Homeland-Security-Appropriations-Bill-Analysis_June2025.pdf)
+- `2025-06-24-01`: [NBC News](https://www.nbcnews.com/politics/white-house/trump-lashes-israel-iran-dont-know-f-re-rcna214712); [AP](https://apnews.com/article/trump-israel-iran-war-ceasefire-a7438b98a26c2141558a71263df92559)
+- `2025-06-24-02`: [AP](https://apnews.com/article/justice-department-emil-bove-judge-deportations-trump-3800859fc5035bfa7f091ebc97711fb8); [NBC News](https://www.nbcnews.com/politics/justice-department/whistleblower-says-top-doj-official-suggested-ignoring-court-orders-de-rcna214763)
+- `2025-06-24-03`: [Axios](https://www.axios.com/2025/06/24/trump-aoc-iran-impeachment-israel-middle-east); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-june-24-2025)
+- `2025-06-24-04`: [The Telegraph](https://www.telegraph.co.uk/us/news/2025/06/24/trumps-nobel-peace-prize-nomination-withdrawn-ukraine/); [The Guardian](https://www.theguardian.com/world/2025/jun/25/pakistan-trump-nobel-peace-prize-nomination-iran-strikes)
+- `2025-06-24-05`: [Nashville Banner](https://nashvillebanner.com/2025/05/27/iris-monterroso-pregnancy-loss/); [DHS](https://www.dhs.gov/news/2025/06/26/fact-check-ice-provided-full-medical-care-guatemalan-illegal-alien-history-child)
+- `2025-06-24-06`: [USA Today](https://www.usatoday.com/story/travel/news/2025/06/25/tourist-denied-entry-us-phone-search-vance-meme/84342280007/); [Time](https://time.com/7297472/jd-vance-meme-mads-mikkelsen-tourist-denied-entry-cbp-ice/)
+- `2025-06-24-07`: [CNN](https://www.cnn.com/2025/06/24/politics/intel-assessment-us-strikes-iran-nuclear-sites); [AP](https://apnews.com/article/iran-nuclear-program-military-strikes-trump-f0fc085a2605e7da3e2f47ff9ac0e01d)
+- `2025-06-24-08`: [White House (financial disclosure)](https://www.whitehouse.gov/wp-content/uploads/2025/06/Miller-Stephen.pdf); [Project On Government Oversight](https://www.pogo.org/investigates/stephen-miller-conflicts-of-interest)
+- `2025-06-24-09`: [Kentucky Lantern](https://kentuckylantern.com/2025/06/24/theyll-get-over-it-mcconnell-reportedly-assures-gop-colleagues-about-medicaid-cuts/); [Lexington Herald-Leader](https://www.kentucky.com/news/politics-government/article309339695.html)
+- `2025-06-24-11`: [Reuters](https://www.reuters.com/world/us/doge-employee-big-balls-has-resigned-white-house-official-says-2025-06-25/); [The Hill](https://thehill.com/homenews/administration/5367819-doge-aide-big-balls-resigns/)
+- `2025-06-24-12`: [The Hill](https://thehill.com/blogs/blog-briefing-room/5367873-trump-posts-video-with-bomb-iran-song-amid-ceasefire/); [Snopes](https://www.snopes.com/fact-check/trump-bomb-iran-beach-boys-video/)
+- `2025-06-23-01`: [Reuters](https://www.reuters.com/business/aerospace-defense/us-bombing-iran-started-with-fake-out-2025-06-22/); [The New York Times](https://www.nytimes.com/2025/06/22/us/politics/trump-iran-decision-strikes.html)
+- `2025-06-23-02`: [CNBC](https://www.cnbc.com/2025/06/23/trump-iran-russia-medvedev-nuclear.html); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-june-23-2025)
+- `2025-06-23-03`: [AP](https://apnews.com/article/iran-qatar-udeid-air-base-attack-us-aace65a65a0ce69090a7b65fe85cfac8); [Reuters](https://www.reuters.com/world/middle-east/iran-weighs-retaliation-against-us-strikes-nuclear-sites-2025-06-23/)
+- `2025-06-23-04`: [Reuters](https://www.reuters.com/legal/government/us-supreme-court-lifts-limits-deporting-migrants-countries-not-their-own-2025-06-23/); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a1153_l5gm.pdf)
+- `2025-06-23-05`: [AP](https://apnews.com/article/ice-detains-marine-veteran-wife-clouatre-802305fe0a364ef86a7cb61805129ee1); [CBS News](https://www.cbsnews.com/news/wife-of-marine-veteran-released-ice-detention/)
+- `2025-06-23-06`: [France 24](https://www.france24.com/en/middle-east/20250624-uncertainty-shrouds-israel-iran-ceasefire-as-attacks-persist-after-trump-announcement)
+- `2025-06-23-07`: [Anadolu Agency](https://www.aa.com.tr/en/middle-east/iran-says-no-agreement-on-ceasefire-with-israel-as-of-now/3610526)
+- `2025-06-22-01`: [Reuters](https://www.reuters.com/world/middle-east/irans-top-security-body-decide-hormuz-closure-press-tv-reports-2025-06-22/); [Gulf News](https://gulfnews.com/world/mena/iran-parliament-approves-closure-of-strait-of-hormuz-amid-regional-tensions-1.500172722)
+- `2025-06-22-02`: [Reuters](https://www.reuters.com/world/middle-east/jd-vance-says-us-war-with-irans-nuclear-program-not-iran-2025-06-22/); [NBC News](https://www.nbcnews.com/politics/trump-administration/vance-says-us-not-war-iran-re-war-irans-nuclear-program-rcna214329)
+- `2025-06-22-03`: [ICE](https://www.ice.gov/detain/detainee-death-reporting); [ICE](https://www.ice.gov/news/releases/cuban-national-dies-ice-custody)
+- `2025-06-22-04`: [Reuters](https://www.reuters.com/world/china/us-urges-china-dissuade-iran-closing-strait-hormuz-2025-06-22/); [BBC](https://www.bbc.com/news/articles/c056pyv723vo)
+- `2025-06-22-05`: [The Washington Post](https://www.washingtonpost.com/politics/2025/06/22/trump-iran-bombing-maga/); [Politico](https://www.politico.com/news/2025/06/21/maga-largely-falls-in-line-on-trumps-iran-strikes-00416450)
+- `2025-06-22-06`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/22/kat-cammack-republican-florida-abortion-law-ectopic-pregnancy); [The Wall Street Journal](https://www.wsj.com/politics/policy/republicans-life-threatening-pregnancy-collided-with-floridas-abortion-politics-ad96f8d4)
+- `2025-06-22-07`: [Reuters](https://www.reuters.com/world/trump-asks-why-there-would-not-be-regime-change-iran-2025-06-22/); [AP](https://apnews.com/article/iran-trump-nuclear-sites-strikes-503eb17f991a8509604b4b3aaf93cb5c)
+- `2025-06-22-08`: [Reuters](https://www.reuters.com/world/middle-east/advisory-warns-heightened-threat-environment-us-after-iran-strikes-2025-06-22/); [DHS](https://www.dhs.gov/ntas/advisory/national-terrorism-advisory-system-bulletin-june-22-2025)
+- `2025-06-22-09`: [NPR](https://www.npr.org/2025/06/22/g-s1-73970/federal-judge-kilmar-abrego-garcia-bail-ice-detention); [U.S. District Court (M.D. Tenn.)](https://storage.courtlistener.com/recap/gov.uscourts.tnmd.104622/gov.uscourts.tnmd.104622.44.0_1.pdf)
+- `2025-06-22-10`: [The New York Times](https://www.nytimes.com/2025/06/22/us/politics/iran-uranium-stockpile-whereabouts.html?smid=bsky-nytimes&smtyp=cur); [ABC News](https://abcnews.com/Politics/week-transcript-6-22-25-vice-president-united/story?id=123077912)
+- `2025-06-22-11`: [Los Angeles Times](https://www.latimes.com/california/story/2025-06-22/father-of-3-marines-violently-detained-federal-agents); [CNN](https://www.cnn.com/2025/06/23/us/narciso-barranco-father-detained-santa-ana)
+- `2025-06-21-02`: [Reuters](https://www.reuters.com/world/middle-east/houthis-threaten-us-ships-if-washington-joins-strikes-iran-2025-06-21/)
+- `2025-06-21-03`: [AP](https://apnews.com/article/migrants-child-supervision-texas-e4994b2b6786717ea79a4be230e476bf); [U.S. District Court (C.D. Cal.)](https://storage.courtlistener.com/recap/gov.uscourts.cacd.45170/gov.uscourts.cacd.45170.1584.7.pdf)
+- `2025-06-21-04`: [Los Angeles Times](https://www.latimes.com/california/story/2025-06-20/border-patrol-agents-brag-in-front-of-detained)
+- `2025-06-21-05`: [ABA Journal](https://www.abajournal.com/news/article/law-student-who-argued-constitution-protects-white-people-received-award-for-top-grade-in-seminar); [The New York Times](https://www.nytimes.com/2025/06/21/us/white-supremacist-university-of-florida-paper.html)
+- `2025-06-21-06`: [JURIST](https://www.jurist.org/news/2025/06/texas-mandates-religious-ten-commandments-posters-in-public-school-classrooms/); [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-signs-over-600-critical-bills-passed-during-89th-regular-legislative-session)
+- `2025-06-21-07`: [AP](https://apnews.com/article/israel-iran-war-nuclear-talks-geneva-news-06-21-2025-a7b0cdaba28b5817467ccf712d214579)
+- `2025-06-20-01`: [Reuters](https://www.reuters.com/world/us/vance-los-angeles-says-troops-need-stay-blasts-newsom-over-immigration-2025-06-21/); [AP](https://apnews.com/article/jd-vance-los-angeles-immigration-raids-trump-2cc6ce3b95aa40419ba7cf1e0f887293)
+- `2025-06-20-02`: [Reuters](https://www.reuters.com/legal/government/trump-administration-puts-new-limits-congress-visits-immigration-centers-2025-06-19/); [Roll Call](https://www.rollcall.com/2025/12/17/judge-halts-dhs-policy-on-oversight-visits-to-ice-detention-facilities)
+- `2025-06-20-03`: [AP](https://apnews.com/article/epa-trump-biden-asbestos-ban-ed91d880ca88522ea689165234df1afd); [The New York Times](https://www.nytimes.com/2025/07/07/climate/asbestos-ban-trump.html)
+- `2025-06-20-04`: [UNICEF](https://www.unicef.org/press-releases/gazas-taps-running-dry-fuel-crisis-deepens-daily-struggle-families); [Reuters](https://www.reuters.com/world/middle-east/gaza-faces-man-made-drought-water-systems-collapse-unicef-says-2025-06-20/)
+- `2025-06-20-05`: [AP](https://apnews.com/article/trump-iran-israel-conflict-gabbard-wrong-4b6195625fe1c028e42860b2428c55eb); [Reuters](https://www.reuters.com/world/middle-east/trump-says-his-spy-chief-gabbard-wrong-irans-nuclear-program-2025-06-20/)
+- `2025-06-20-06`: [The Hill](https://thehill.com/homenews/administration/5361632-trump-gripes-he-wont-get-nobel-peace-prize-no-matter-what-as-global-conflicts-persist/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-june-20-2025)
+- `2025-06-20-07`: [Politico](https://www.politico.com/news/2025/06/20/ed-artau-trump-judge-nomination-florida-00415408); [ABA Journal](https://www.abajournal.com/news/article/florida-judge-discussed-federal-judgeship-before-ruling-for-trump-and-getting-nominated-articles-report)
+- `2025-06-20-08`: [CNN](https://www.cnn.com/2025/06/20/politics/jd-vance-calls-alex-padilla-jose-california); [NBC News](https://www.nbcnews.com/politics/jd-vance/vance-travel-los-angeles-rcna214063)
+- `2025-06-20-09`: [AP](https://apnews.com/article/dodgers-immigration-statement-donation-adf221f779fdd2826e8ec580b47f1883); [MLB](https://www.mlb.com/press-release/dodgers-announce-steps-in-plan-to-support-the-community)
+- `2025-06-19-01`: [AP](https://apnews.com/article/trump-juneteenth-slavery-statement-holiday-28afec7cd532295437d53d3ec29f549f); [CBS News](https://www.cbsnews.com/news/juneteenth-trump-too-many-non-working-holidays/)
+- `2025-06-19-02`: [CNN](https://www.cnn.com/2025/06/19/politics/trump-non-working-holidays-juneteenth); [NBC News](https://www.nbcnews.com/politics/politics-news/trump-says-us-many-non-working-holidays-juneteenth-rcna214019)
+- `2025-06-19-03`: [U.S. Department of State](https://www.state.gov/releases/office-of-the-spokesperson/2025/06/announcement-of-expanded-screening-and-vetting-for-visa-applicants); [AP](https://apnews.com/article/student-visas-trump-social-media-6632a2c585245edcd6a63594345dd8c7)
+- `2025-06-19-04`: [CBS News](https://www.cbsnews.com/news/us-airlines-suspend-middle-east-flights-iran-israel/)
+- `2025-06-19-05`: [AP](https://apnews.com/article/dodger-stadium-ice-denied-entry-8c71b0a569b7bec167d52e99390e2e82); [Reuters](https://www.reuters.com/sports/la-dodgers-say-they-denied-ice-agents-access-dodger-stadium-parking-lot-2025-06-19/)
+- `2025-06-19-06`: [WFLX](https://www.wflx.com/2025/06/20/alligator-alcatraz-proposed-by-florida-attorney-general-james-uthmeier-house-undocumented-migrants/); [BBC](https://www.bbc.com/news/articles/c0rvq1eg8w9o)
+- `2025-06-19-07`: [CBS News](https://www.cbsnews.com/news/trump-administration-monitor-iran-backed-cells-trump-weighs-strikes/); [CNN](https://www.cnn.com/2025/06/20/politics/us-law-enforcement-reexamining-hezbollah-intel)
+- `2025-06-19-08`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/06/18/iran-war-trump-hegseth-gabbard/); [NewsNation](https://www.newsnationnow.com/politics/trump-deny-gabbard-hegseth-sidelined/)
+- `2025-06-18-01`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/17/los-angeles-curfew-lifted)
+- `2025-06-18-02`: [AP](https://apnews.com/article/trump-iran-nuclear-us-strike-israel-eeaad923bb2df019b05f31f2e11d486c); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-the-installation-new-white-house-flagpoles-and-exchange-with-reporters)
+- `2025-06-18-03`: [Axios](https://www.axios.com/2025/06/18/trump-white-house-meeting-iran-nuclear); [New York Post](https://nypost.com/2025/06/18/us-news/trump-says-its-really-late-for-iran-to-begin-talks-after-getting-the-hell-beaten-out-of-them/)
+- `2025-06-18-04`: [Axios](https://www.axios.com/2025/06/18/ted-cruz-tucker-carlson-iran-interview); [The New York Times](https://www.nytimes.com/2025/06/18/us/politics/trump-maga-base-iran-israel.html)
+- `2025-06-18-05`: [AP](https://apnews.com/article/embassy-israel-iran-united-states-7b4ebf294f390b47a5174413d3ef2682)
+- `2025-06-18-06`: [Reuters](https://www.reuters.com/world/middle-east/trump-privately-approved-attack-plans-iran-pending-final-order-wsj-reports-2025-06-18/); [The Wall Street Journal](https://www.wsj.com/politics/national-security/trump-privately-approved-attack-plans-for-iran-but-has-withheld-final-order-4563c526)
+- `2025-06-18-07`: [AP](https://apnews.com/article/988-lgbtq-suicide-prevention-hotline-trump-382342828b381b6a32964f09fe9aa59c); [SAMHSA](https://www.samhsa.gov/about/news-announcements/statements/2025/samhsa-statement-988-press-3-option)
+- `2025-06-17-01`: [Reuters](https://www.reuters.com/world/us/ice-walks-back-limits-raids-targeting-farms-restaurants-hotels-2025-06-17/); [The Washington Post](https://www.washingtonpost.com/immigration/2025/06/16/trump-farms-hotels-immigration-raids/)
+- `2025-06-17-02`: [Reuters](https://www.reuters.com/world/us/historic-first-naacp-will-not-invite-trump-convention-2025-06-17/); [NAACP](https://naacp.org/articles/naacp-announces-president-trump-will-not-be-invited-116th-national-convention)
+- `2025-06-17-03`: [Reuters](https://www.reuters.com/business/aerospace-defense/trump-contradicts-his-spy-chief-irans-nuclear-program-2025-06-17/); [AP](https://apnews.com/article/gabbard-trump-intelligence-iran-nuclear-program-51c8d85d536f8628870c110ac05bb518)
+- `2025-06-17-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-hegseth-military-parade-birthday-b2771585.html)
+- `2025-06-17-05`: [CBS News](https://www.cbsnews.com/news/trump-claims-complete-control-iran-skies/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-june-17-2025)
+- `2025-06-17-06`: [The New York Times](https://www.nytimes.com/2025/06/17/us/politics/trump-iran-surrender-khamenei.html); [NPR](https://www.npr.org/2025/06/17/nx-s1-5436819/trump-iran-israel)
+- `2025-06-17-07`: [USA Today](https://www.usatoday.com/story/news/politics/2025/06/17/army-tank-kills-dc-pedestrian-birthday-parade/84246151007/); [Stars and Stripes](https://www.stripes.com/theaters/us/2025-06-18/woman-killed-army-equipment-washington-18163715.html)
+- `2025-06-17-08`: [WIRED](https://www.wired.com/story/far-right-appeal-to-heaven-flag-sba-government-agency-dc/); [Senate Small Business Committee](https://www.sbc.senate.gov/public/index.cfm/2025/6/ranking-member-markey-demands-answers-on-sba-s-use-of-white-supremacist-appeal-to-heaven-flag-for-flag-day-ceremony)
+- `2025-06-16-01`: [Axios](https://www.axios.com/2025/06/16/ice-cash-crisis-immigration-crackdown-trump); [Federal News Network](https://federalnewsnetwork.com/budget/2025/07/house-appropriators-slam-dhs-for-egregious-ice-overspending/)
+- `2025-06-16-02`: [Politico](https://www.politico.com/news/2025/06/16/judge-rebuke-trump-nih-cuts-00409095); [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/federal-judge-says-trump-cuts-nih-grants-are-illegal-politico-reports-2025-06-16/)
+- `2025-06-16-03`: [Reuters](https://www.reuters.com/world/us/us-bolsters-military-options-trump-with-refueling-aircraft-officials-say-2025-06-16/); [AP](https://apnews.com/article/us-military-middle-east-iran-israel-a4287f29c84b6eee954011ecd8a670d3)
+- `2025-06-16-04`: [CNN](https://www.cnn.com/2025/06/16/politics/trump-israel-iran-g7-statement); [Axios](https://www.axios.com/2025/06/16/trump-evacuate-tehran-warning-israel)
+- `2025-06-16-05`: [AP](https://apnews.com/article/trump-g7-carney-canada-trade-iran-75c17fffe96c9031d8ebb22af923d86c); [NPR](https://www.npr.org/2025/06/16/nx-s1-5436119/trump-leave-g7-iran-israel)
+- `2025-06-16-06`: [Reuters](https://www.reuters.com/world/trump-requests-nsc-be-prepared-he-returns-early-g7-summit-fox-news-reports-2025-06-17/)
+- `2025-06-16-07`: [The New York Times](https://www.nytimes.com/2025/06/16/us/politics/trump-iran-diplomacy-conflict.html); [CNBC](https://www.cnbc.com/2025/06/17/trump-iran-israel-khamenei.html)
+- `2025-06-15-01`: [AP](https://apnews.com/article/trump-army-parade-troops-tanks-birthday-protests-4cca4da0e89908d39c820240744375a1)
+- `2025-06-15-02`: [Reuters](https://www.reuters.com/world/us/trump-administration-weighs-adding-36-countries-travel-ban-memo-says-2025-06-15/); [AP](https://apnews.com/article/travel-ban-trump-vetting-state-department-28d434519562ecb245df4101ccdb1ff2)
+- `2025-06-15-03`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-iran-israel-will-have-peace-soon-2025-06-15/); [The Kyiv Independent](https://kyivindependent.com/trump-open-to-putin-mediating-israel-iran/)
+- `2025-06-15-05`: [KUTV](https://kutv.com/news/local/utah-sen-mike-lee-facing-backlash-for-reaction-to-minnesota-lawmaker-killings)
+- `2025-06-15-06`: [AP](https://apnews.com/article/trump-ice-deportations-protests-65fa8d64ea12a78a0ee0ebeea008ee4d); [Reuters](https://www.reuters.com/world/us/trump-says-must-expand-efforts-deport-those-who-are-illegally-us-2025-06-16/)
+- `2025-06-15-07`: [MPR News](https://www.mprnews.org/story/2025/06/15/manhunt-vance-boelter-suspect-shootings-minnesota-lawmakers-melissa-hortman-john-hoffman); [Reuters](https://www.reuters.com/business/media-telecom/police-arrest-vance-luther-boelter-allegedly-shooting-minnesota-lawmakers-while-2025-06-16/)
+- `2025-06-15-08`: [Reuters](https://www.reuters.com/world/us/trump-reports-tens-millions-income-crypto-ventures-2025-06-14/); [Forbes](https://www.forbes.com/sites/danalexander/2025/06/05/this-is-how-much-trump-has-made-from-crypto-so-far/)
+- `2025-06-14-01`: [AP](https://apnews.com/article/minnesota-shooting-lawmakers-timeline-boelter-08189f917904a9e5e79f5df948503a4f); [U.S. Department of Justice](https://www.justice.gov/opa/pr/after-two-day-manhunt-suspect-charged-shooting-two-minnesota-lawmakers-and-their-spouses)
+- `2025-06-14-02`: [The New York Times](https://www.nytimes.com/2025/06/15/us/minnesota-shootings-suspect-targets.html); [Star Tribune](https://www.startribune.com/investigators-boelter-manifesto-mainly-comprised-of-names-pieced-together-from-multiple-searches/601373544)
+- `2025-06-14-03`: [AP](https://apnews.com/article/trump-immigration-arrests-pause-hotels-restaurants-farms-aa8f503a8d6d797021a70601e6a1d918); [Reuters](https://www.reuters.com/world/us/us-immigration-officials-told-largely-pause-raids-farms-hotels-nyt-reports-2025-06-14/)
+- `2025-06-14-04`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/06/15/no-kings-culpeper-motorist-arrested/); [USA Today](https://www.usatoday.com/story/news/nation/2025/06/14/man-arrested-driving-into-protesters-virginia-no-kings/84211083007/)
+- `2025-06-14-05`: [Axios](https://www.axios.com/local/washington-dc/2025/06/16/trump-military-parade-crowd-size-no-kings-protest); [Snopes](https://www.snopes.com/news/2025/06/19/trump-parade-attendance/)
+- `2025-06-14-06`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/19/no-kings-how-many-protesters-attended); [Strength in Numbers (G. Elliott Morris)](https://www.gelliottmorris.com/p/no-kings-day-protests-turn-out-millions)
+- `2025-06-14-07`: [AP](https://apnews.com/article/no-kings-day-ah-loo-utah-protests-shooting-f09f4813cd0b2f96ccaf5bc439dead77); [Salt Lake County District Attorney](https://www.saltlakecounty.gov/district-attorney/press-release-archives/2025/slco-da-announces-manslaughter-charge-filed-against-matthew-scott-alder-in-death-of-arthur-folasa-ah-loo-at-slc-no-kings-rally/)
+- `2025-06-14-08`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-iran-israel-will-have-peace-soon-2025-06-15/)
+- `2025-06-13-01`: [Reuters](https://www.reuters.com/world/middle-east/trump-urges-iran-make-deal-2025-06-13/); [CBS News](https://www.cbsnews.com/news/trump-urges-iran-make-a-deal-after-israeli-strikes-nuclear-sites/)
+- `2025-06-13-02`: [AP](https://apnews.com/article/trump-e-jean-carroll-sexual-abuse-appeal-8e2db7bdb881ff0b9353b6fb17750f48); [Justia (U.S. Court of Appeals, 2nd Cir.)](https://law.justia.com/cases/federal/appellate-courts/ca2/23-793/23-793-2025-06-13.html)
+- `2025-06-13-03`: [Reuters](https://www.reuters.com/world/middle-east/how-trump-self-proclaimed-peacemaker-embraced-israels-campaign-against-iran-2025-06-19/)
+- `2025-06-13-04`: [Reuters](https://www.reuters.com/world/us/us-marines-have-moved-into-los-angeles-will-protect-federal-building-official-2025-06-13/)
+- `2025-06-13-05`: [USA Today](https://www.usatoday.com/story/news/nation/2025/06/13/protests-violence-florida-sheriff/84186122007/); [Snopes](https://www.snopes.com/fact-check/florida-sheriff-protesters/)
+- `2025-06-13-06`: [CBS New York](https://www.cbsnews.com/newyork/news/ice-detains-us-citizen-long-island-video/); [NBC New York](https://www.nbcnewyork.com/long-island/video-long-island-man-driving-to-work-handcuffed-by-ice-despite-being-citizen/6301068/)
+- `2025-06-13-07`: [AP](https://apnews.com/article/los-angeles-marines-man-detained-491a1a6a1328ade60cb3e2e341336e53); [Reuters](https://www.reuters.com/world/us/us-marines-carry-out-first-known-detention-civilian-los-angeles-video-shows-2025-06-13/)
+- `2025-06-13-08`: [FOX 11 Los Angeles](https://www.foxla.com/news/us-citizen-arrested-by-ice-montebello)
+- `2025-06-12-01`: [Military.com](https://www.military.com/daily-news/2025/06/11/guard-soldiers-deployed-trumps-la-crackdown-arent-getting-paid-yet.html); [U.S. Northern Command](https://www.northcom.mil/Newsroom/News/Article/Article/4214356/update-to-dod-federal-protection-mission-june-11-2025/)
+- `2025-06-12-02`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/12/gavin-newsom-trump-liar-national-guard)
+- `2025-06-12-03`: [NBC News](https://www.nbcnews.com/news/latino/trump-backtracks-ice-arrests-farmers-hotel-workers-rcna213469); [AP](https://apnews.com/article/trump-immigration-arrests-pause-hotels-restaurants-farms-aa8f503a8d6d797021a70601e6a1d918)
+- `2025-06-12-04`: [ABC News](https://abcnews.com/US/trump-merchandise-sold-army-base-presidents-speech-now/story?id=122764288); [Military.com](https://www.military.com/daily-news/2025/06/12/army-officials-pushed-back-pop-maga-shop-ahead-of-fort-bragg-trump-speech.html)
+- `2025-06-12-05`: [NDTV](https://www.ndtv.com/world-news/los-angeles-protests-amid-unrest-donald-trump-sends-more-us-troops-to-la-than-in-iraq-syria-combined-8646763); [National Review](https://www.nationalreview.com/corner/why-wouldnt-there-be-more-troops-in-los-angeles-than-syria-and-iraq)
+- `2025-06-12-06`: [AP](https://apnews.com/article/alex-padilla-noem-immigration-protest-california-f67d220a0254473c53c16aa96f554239); [Reuters](https://www.reuters.com/world/us/sen-padilla-says-he-was-forced-ground-handcuffed-during-noem-press-conference-2025-06-12/)
+- `2025-06-12-07`: [Roll Call](https://rollcall.com/2025/06/12/sen-alex-padilla-forcibly-removed-from-noem-press-conference); [AP](https://apnews.com/live/donald-trump-news-updates-6-12-2025)
+- `2025-06-12-08`: [The Hill](https://thehill.com/homenews/house/5347773-johnson-padilla-press-conference-censure/); [The Hill](https://thehill.com/homenews/senate/5351728-paul-padilla-censuring-noem/)
+- `2025-06-12-09`: [NBC News](https://www.nbcnews.com/news/latino/pregnant-us-citizen-went-hospital-immigration-agents-detained-rcna212033); [NBC Los Angeles](https://www.nbclosangeles.com/news/local/i-cant-fight-back-im-pregnant-us-citizen-detained-by-ice-in-hawthorne/3719581/)
+- `2025-06-12-10`: [AP](https://apnews.com/article/iran-explosions-israel-tehran-00234a06e5128a8aceb406b140297299)
+- `2025-06-12-11`: [Roll Call](https://rollcall.com/2025/06/12/judge-orders-trump-to-return-control-of-california-national-guard/)
+- `2025-06-12-12`: [AP](https://apnews.com/article/california-immigration-national-guard-newsom-trump-lawsuit-aedf8cdd95ee899c9559d5e54a2e4833); [Reuters](https://www.reuters.com/world/us/trump-can-keep-national-guard-deployed-los-angeles-now-appeals-court-rules-2025-06-13/)
+
+### Rewrites (before / after)
+- `2025-07-03-01`
+  - Before: First detainees will arrive at Alligator Auschwitz despite its flooding
+  - After: The first detainees arrived at "Alligator Alcatraz" a day after rain seeped into the facility's tents during its opening.
+- `2025-07-03-02`
+  - Before: First rural clinic in Southwest Nebraska due to anticipation Medicaid cuts
+  - After: A rural medical clinic in Curtis, in southwest Nebraska, announced it would close, with its operator citing anticipated federal Medicaid cuts and inflation.
+- `2025-07-03-03`
+  - Before: ICE detains Julio Ceasar Chavez Jr.
+  - After: ICE arrested Mexican boxer Julio César Chávez Jr. for overstaying his visa and lying on a green card application, officials said. He faced organized crime charges in Mexico.
+- `2025-07-03-04`
+  - Before: House Republicans danced to “YMCA” after they passed the One Big Beautiful Bill Act (OBBBA), despite the fact that millions will lose healthcare.
+  - After: House Republicans danced to "YMCA" as Speaker Mike Johnson signed the One Big Beautiful Bill Act after its passage. Analysts projected the law would leave millions more people uninsured.
+- `2025-07-03-05`
+  - Before: Rep Derek Derrick Van Orden cheered on the fact someone tweeted “millions of kids lost free lunch.”
+  - After: Rep. Derrick Van Orden replied "YES!" to a post saying millions of children would lose school meals under the bill. He deleted the reply and said it was meant for a different post.
+- `2025-07-03-06`
+  - Before: Military is sending Marines to Florida to assist in deportations
+  - After: About 200 Marines were sent to Florida to give ICE administrative and logistical support. They were barred from law enforcement duties.
+- `2025-07-03-07`
+  - Before: SCOTUS greenlights deporting undocumented migrants to places that they aren’t from
+  - After: The Supreme Court cleared the administration to deport eight men to South Sudan, a country most of them were not from.
+- `2025-07-02-01`
+  - Before: Paramount settles lawsuit with Trump for $16 million
+  - After: Paramount agreed to pay $16 million to settle Trump's lawsuit over a "60 Minutes" interview with Kamala Harris.
+- `2025-07-02-02`
+  - Before: Paul Ingrasia, Trump’s nominee to be the head of the Office of Special Council believes that “straight white men” are the smartest demographic, and should be given priority in education etc. He also a 9/11 truther, and is cozy with Nick Fuentes, a Holocaust denier.
+  - After: Paul Ingrassia, Trump's nominee to lead the Office of Special Counsel, had shared a 9/11 conspiracy video and said education should prioritize "straight White men." His nomination was later withdrawn.
+- `2025-07-02-03`
+  - Before: Trump attacks Mamdani, even floats the idea of even having him denaturalized. Threatens him with arrest.
+  - After: Trump questioned Zohran Mamdani's citizenship and said he would be arrested if he obstructed ICE. Mamdani became a U.S. citizen in 2018.
+- `2025-07-02-04`
+  - Before: Big Beautiful Bill delayed due to chaos in the house
+  - After: The House vote on the One Big Beautiful Bill Act was delayed overnight as Republican holdouts resisted.
+- `2025-07-02-05`
+  - Before: Trump kills shipment to Ukraine as Russia hits them hard militarily
+  - After: The Pentagon paused shipments of some air defense missiles and other weapons to Ukraine, citing low U.S. stockpiles, as Russia stepped up its attacks. Some shipments later resumed.
+- `2025-07-02-06`
+  - Before: DOJ adds a pardoned Jan 6er to their retribution team.
+  - After: The Justice Department hired Jared Wise, a former FBI agent whose Jan. 6 case was dropped after Trump's pardons, to work with its Weaponization Working Group.
+- `2025-07-02-07`
+  - Before: Reports: Kilmar Abrego Garcia was beaten and tortured inside CECOT prison.
+  - After: Kilmar Abrego Garcia's lawyers said in a court filing that he was beaten and psychologically tortured in El Salvador's CECOT prison.
+- `2025-07-02-08`
+  - Before: Trump Administration exploring whether or not they can bring charges against local election officials if the Trump Administration determines they have not sufficiently safeguarded their computer system.
+  - After: The Justice Department explored whether election officials could face criminal charges if they did not adequately secure voting systems.
+- `2025-07-02-09`
+  - Before: A federal judge ruled that the “invasion proclamation is unlawful, and exceeds his executive authority.”
+  - After: A federal judge ruled that Trump's "invasion" proclamation barring asylum at the southern border was unlawful and exceeded his authority.
+- `2025-07-02-10`
+  - Before: Trump doesn’t know whats inside the OBBBA besides championing it
+  - After: Fact-checkers found that Trump misdescribed parts of the One Big Beautiful Bill Act, including claiming that Medicaid was left alone.
+- `2025-07-01-01`
+  - Before: Trump says that he has not ruled out deporting Elon Musk
+  - After: Asked whether he would deport Elon Musk, a naturalized U.S. citizen, Trump said, "We'll have to take a look."
+- `2025-07-01-02`
+  - Before: Trump says that the entire idea of Alligator Alcatraz would be if they escape, they would be “eaten by alligators”.
+  - After: Touring "Alligator Alcatraz," Trump joked that escaping detainees should run in a zigzag to avoid alligators, a tactic experts call a myth.
+- `2025-07-01-03`
+  - Before: Ranking Member Garcia of the Oversight Committee is challenging Noem’s policies of the Oversight committee where she is making the Oversight Committee members wait 7 days to visit a detention facility. Garcia feels this is unlawful.
+  - After: Oversight Committee Ranking Member Robert Garcia challenged Homeland Security Secretary Kristi Noem's policy requiring members of Congress to give seven days' notice before visiting detention facilities, calling it unlawful. A federal judge later suspended the policy.
+- `2025-07-01-04`
+  - Before: Senate BBB has passed the Senate. Murkowski caved.
+  - After: The Senate passed the One Big Beautiful Bill Act 51–50, with Vice President J.D. Vance breaking the tie. Sen. Lisa Murkowski voted yes after securing concessions for Alaska.
+- `2025-07-01-05`
+  - Before: Trump calls for the deportations of American citizens, referring to American citizens who commit violent crimes.
+  - After: Trump said he would like to remove violent criminals who are U.S. citizens from the country. U.S. citizens cannot legally be deported.
+- `2025-07-01-06`
+  - Before: Trump floats Laura Trump to replace Thom Thillis for North Carolina senate
+  - After: Trump suggested his daughter-in-law Lara Trump could run for the North Carolina Senate seat being vacated by Thom Tillis. She later declined.
+- `2025-07-01-07`
+  - Before: Trump now selling $250 Trump cologne/perfume
+  - After: Trump began selling $249 "Victory 45-47" cologne and perfume under his name.
+- `2025-07-01-08`
+  - Before: USAID shuts its doors
+  - After: USAID officially shut down, with its remaining programs moved to the State Department.
+- `2025-06-30-01`
+  - Before: Another death occurred at the Krone Processing Center in Miami
+  - After: Isidro Perez, a 75-year-old Cuban national, died after falling ill while detained at the Krome processing center in Miami.
+- `2025-06-30-02`
+  - Before: Pro Publica announces that Krist Noem took secret donations while Governor of South Dakota.
+  - After: ProPublica reported that while governor of South Dakota, Kristi Noem received an $80,000 cut of donations she raised for a dark money group and did not disclose it on federal forms.
+- `2025-06-30-03`
+  - Before: According the AP, Trump Administration is trying to turbocharge denaturalization.
+  - After: The Justice Department said it would prioritize cases to revoke the citizenship of naturalized Americans.
+- `2025-06-30-04`
+  - Before: Trump announces that he launching his own perfume
+  - After: Trump announced he was launching his own fragrance line.
+- `2025-06-29-01`
+  - Before: A new analysis by the Congressional Budget Office will leave over 11.3 million people uninsured, will add $3.9 trillion to the debt, make ICE one of the largest law enforcement agencies in the country. It could also cause energy prices to rise.
+  - After: The Congressional Budget Office estimated the Senate version of the bill would add about $3.3 trillion to deficits and leave 11.8 million more people uninsured by 2034.
+- `2025-06-29-02`
+  - Before: Major rise in people trying to impersonate ICE and CPB in America.
+  - After: Police in several states arrested people accused of impersonating ICE officers.
+- `2025-06-29-03`
+  - Before: WaPo reports how not surprised as the lack of destruction at the facilities
+  - After: The Washington Post reported on questions about how much damage U.S. strikes did to Iran's nuclear sites.
+- `2025-06-29-04`
+  - Before: Every major health system in Louisiana sent a letter to House Speaker Mike Johnson that the Senate’s medicaid cut would be historic in its devastation
+  - After: Leaders of major Louisiana health systems wrote to Speaker Mike Johnson warning that the Senate's Medicaid cuts would be devastating.
+- `2025-06-28-01`
+  - Before: AG Bondi terminates three prosecutors who worked in Jan 6th case.
+  - After: Attorney General Pam Bondi fired three prosecutors who had worked on Jan. 6 cases.
+- `2025-06-28-02`
+  - Before: Big Beautiful Bills clears cloture vote in Senate 51-49
+  - After: The One Big Beautiful Bill Act cleared a key procedural vote in the Senate, 51–49.
+- `2025-06-28-03`
+  - Before: Texas man born on a U.S. Army base is deported to a country he’s never been to
+  - After: Jermaine Thomas, a Texas man born to a U.S. soldier on an Army base in Germany, was deported to Jamaica, a country he had never been to.
+- `2025-06-28-04`
+  - Before: ICE allegedly detained a 6 year old boy with leukemia, and it caused one of the six year old boys with to soil himself.
+  - After: ICE detained a Honduran mother and her children, including a 6-year-old boy with leukemia, after a Los Angeles immigration court hearing. The family was released in July.
+- `2025-06-28-05`
+  - Before: New York Times report systematic abuses of the American immigration system
+  - After: The New York Times reported on worsening conditions in overcrowded immigration detention, including inadequate food, hygiene and medical care.
+- `2025-06-28-06`
+  - Before: Florida will spend $450m a year for Alligator Alcatraz
+  - After: "Alligator Alcatraz" was estimated to cost Florida about $450 million a year to operate.
+- `2025-06-28-07`
+  - Before: Senate bill cuts $930 billion from Medicaid, more than the House bill
+  - After: The Congressional Budget Office estimated the Senate bill would cut Medicaid by about $930 billion over 10 years, more than the House version.
+- `2025-06-28-08`
+  - Before: NABTU, the trade union, came out against the Big Beautiful Bill as a job killer
+  - After: North America's Building Trades Unions opposed the Senate version of the bill, warning that cuts to energy tax credits would cost construction jobs.
+- `2025-06-28-09`
+  - Before: Iranian woman who has lived in America for 47 year has been detained by ICE while gardening. She came here in 1978 where she was given a reprieve on asylum as long as she checked in, she did, she’s now being deported.
+  - After: ICE detained Mandonna Kashanian, an Iranian-born woman who had lived in New Orleans for 47 years, while she was gardening. She was released after Rep. Steve Scalise intervened.
+- `2025-06-28-10`
+  - Before: Donald Trump is trying to meddle in the Israeli justice system by leveraging the money we give them, potentially conditioning aid.
+  - After: Trump demanded that Benjamin Netanyahu's corruption trial be canceled and pointed to U.S. aid to Israel, which was seen as leveraging the aid.
+- `2025-06-27-01`
+  - Before: Netanyahu’s corruption charges not dropped despite Trump’s best effort
+  - After: An Israeli court rejected Benjamin Netanyahu's request to delay his corruption trial testimony, after Trump called for the trial to be canceled.
+- `2025-06-27-02`
+  - Before: SCOTUS issues ruling that “nationwide injunction” are unconstitutional.
+  - After: The Supreme Court ruled that universal, or nationwide, injunctions likely exceed federal courts' authority.
+- `2025-06-27-03`
+  - Before: Trump did not know wear the Civil War ended, he said it ended in 1869
+  - After: Trump suggested the Civil War ended in 1869. It effectively ended in 1865.
+- `2025-06-27-04`
+  - Before: Trump announces he’s ending all trade discussions with Canada
+  - After: Trump announced he was ending trade talks with Canada over its digital services tax. Talks resumed after Canada dropped the tax.
+- `2025-06-27-05`
+  - Before: UVA president Jim Ryan says he will resigning over pressure from the schools DEI policies
+  - After: University of Virginia President Jim Ryan resigned after the Justice Department pressed for his departure as part of an investigation into the school's DEI practices.
+- `2025-06-27-06`
+  - Before: Trump is allowing major corporations to cite “national security” in order to allow them skirt pollution rules.
+  - After: The EPA invited companies to email requests for presidential exemptions from pollution rules, and Trump later granted two-year exemptions to many facilities citing national security.
+- `2025-06-27-07`
+  - Before: Trump Administration is ending protective status for over 500,000 on protective status
+  - After: The Trump administration ended Temporary Protected Status for about 500,000 Haitians.
+- `2025-06-26-01`
+  - Before: Trump wants reporters fired who made up “fake stories” on Iran nuclear sites not being completely destroyed.
+  - After: Trump demanded that CNN fire reporter Natasha Bertrand over her report on a preliminary intelligence assessment that the Iran strikes did not destroy the nuclear sites. CNN stood by her reporting.
+- `2025-06-26-02`
+  - Before: The Wire is reporting allegations of major human rights abuses at migrant detention facilities
+  - After: WIRED reported on hundreds of 911 calls from major ICE detention centers, describing medical emergencies, delayed care and overcrowding.
+- `2025-06-26-03`
+  - Before: SCOTUS sided against Planned Parenthood in major decision
+  - After: The Supreme Court ruled 6–3 that Medicaid patients cannot sue to challenge South Carolina's exclusion of Planned Parenthood from its Medicaid program.
+- `2025-06-26-04`
+  - Before: Chaos in the Big Beautiful Bill provisions are being cut out by parliamentarian
+  - After: The Senate parliamentarian ruled that several provisions of the Republican budget bill, including Medicaid provider-tax limits, violated Senate rules.
+- `2025-06-26-05`
+  - Before: Another death in ICE custody, which is a 49 year old Canadian citizen. Cause of death stull under investigation.
+  - After: Johnny Noviello, a 49-year-old Canadian citizen, died in ICE custody in Miami. A later ICE review found his care deviated from safe practice.
+- `2025-06-26-06`
+  - Before: Rep. Andy Ogles called for the deportation of New York mayoral candidate Mamdani, who is an American citizen.
+  - After: Rep. Andy Ogles asked the Justice Department to investigate denaturalizing New York mayoral candidate Zohran Mamdani, a naturalized U.S. citizen, and called for his deportation.
+- `2025-06-26-07`
+  - Before: Trump calls for Democrat prosecutions over Iranian nuclear leaks.
+  - After: Trump accused Democrats, without evidence, of leaking an intelligence assessment of the Iran strikes and said they should be prosecuted.
+- `2025-06-26-08`
+  - Before: Another U.S. citizen has been detained by ICE
+  - After: ICE agents detained U.S. citizens during immigration operations, including Leonardo Garcia Venegas in Alabama, who was held even after showing a state ID.
+- `2025-06-26-09`
+  - Before: “Big Balls” now working again for the federal government, this time he’s not in Social Security.
+  - After: Former DOGE staffer Edward Coristine, known as "Big Balls," took a job at the Social Security Administration.
+- `2025-06-26-10`
+  - Before: ICE detain a U.S. citizen in Los Angeles
+  - After: Federal agents detained Andrea Velez, a U.S. citizen, during an immigration operation in Los Angeles and charged her with obstructing an arrest. The charge was later dismissed.
+- `2025-06-25-01`
+  - Before: Trump admits that ending the war in Ukraine was “more difficult than anyone would have imagined”, despite promising to end it in 24 hours.
+  - After: Trump said ending the war in Ukraine had been more difficult than expected. During the campaign, he had said he could end it within 24 hours.
+- `2025-06-25-02`
+  - Before: NBC news report says half of people who were detained by ICE were never convicted of a crime.
+  - After: Internal ICE data showed nearly half of the roughly 59,000 people in ICE detention had no criminal record.
+- `2025-06-25-03`
+  - Before: Trump is “declaring war on leakers.”
+  - After: After a leaked intelligence assessment of the Iran strikes, the Trump administration moved to limit classified information shared with Congress and opened a leak investigation.
+- `2025-06-25-04`
+  - Before: Seniors in wheelchairs have been ziptied while demonstrating with Capitol Police
+  - After: Capitol Police arrested protesters, including people in wheelchairs, at a Senate office building protest against Medicaid cuts, using flex cuffs.
+- `2025-06-25-05`
+  - Before: Trump targeting foster kids in Florida to target immigration
+  - After: Florida child welfare officials reported a 17-year-old undocumented boy in foster care to ICE, which advocates said violated state policy.
+- `2025-06-25-06`
+  - Before: U.S. government wants to re-arrest Iranians who have been here for 50 years.
+  - After: ICE arrested Iranian nationals who had lived in the U.S. for decades.
+- `2025-06-25-07`
+  - Before: Trump demands all charges against Netanyahu is dropped
+  - After: Trump called for Benjamin Netanyahu's corruption trial to be canceled or for Netanyahu to be pardoned.
+- `2025-06-25-08`
+  - Before: Whitehouse is not allowing Tulsi Gabbard to testify in front of Congress. The intel community has been contradicting Trump.
+  - After: The White House left Director of National Intelligence Tulsi Gabbard out of a Senate briefing on the Iran strikes and moved to limit intelligence sharing with Congress.
+- `2025-06-25-09`
+  - Before: DHS would require all nondetained immigrants coming across the border to wear GPS monitoring.
+  - After: A House Republican Homeland Security spending bill would require GPS monitoring for every immigrant on ICE's non-detained docket.
+- `2025-06-24-01`
+  - Before: Trump flips out over ceasefire violation
+  - After: Trump said Israel and Iran had both violated the ceasefire and criticized them in profane terms.
+- `2025-06-24-02`
+  - Before: Trumps DOJ suggested to employees to violate court order. Former DOJ Reveni blew the whistle, as he said he would not lie for them
+  - After: Fired Justice Department lawyer Erez Reuveni alleged in a whistleblower complaint that senior official Emil Bove suggested ignoring court orders on deportations. The department called the allegations false.
+- `2025-06-24-03`
+  - Before: Trump blasts AOC calling her the “dumbest member of Congress”. He’s a sitting president.
+  - After: Trump called Rep. Alexandria Ocasio-Cortez one of the "dumbest" members of Congress after she said the Iran strikes were grounds for impeachment.
+- `2025-06-24-04`
+  - Before: Trump’s Nobel Peace Prize was withdrawn
+  - After: A Ukrainian lawmaker withdrew his Nobel Peace Prize nomination of Trump, citing stalled ceasefire efforts.
+- `2025-06-24-05`
+  - Before: Woman in ICE custody lost her baby after begging for help
+  - After: Iris Monterroso-Lemus, a Guatemalan woman in ICE custody in Louisiana, lost her pregnancy after saying she begged for medical help. DHS said she received full care.
+- `2025-06-24-06`
+  - Before: Norweigian tourist says that he was banned entering the United States for the J.D. Vance.
+  - After: A Norwegian tourist said he was denied entry to the U.S. over a JD Vance meme on his phone. U.S. officials said he was denied for admitted drug use.
+- `2025-06-24-07`
+  - Before: CNN reports intelligence concludes that the bombing did not obliterate nuclear sites. Possibly only set them back a month.
+  - After: A preliminary Defense Intelligence Agency assessment found the U.S. strikes did not destroy Iran's nuclear sites and likely set the program back by only months; it said some enriched uranium had been moved beforehand.
+- `2025-06-24-08`
+  - Before: Stephen Miller, Whitehouse Deputy Chief of Staff has a financial stake in Palantir, what ICE uses for data.
+  - After: White House Deputy Chief of Staff Stephen Miller's financial disclosure showed a stake of $100,001–$250,000 in Palantir, an ICE contractor.
+- `2025-06-24-09`
+  - Before: Mitch McConnell says that people will “get over it” referring to people possibly losing their Medicaid from the Big Beautiful Bill.
+  - After: Sen. Mitch McConnell reportedly told Republican colleagues that people worried about Medicaid cuts would "get over it." His office said he was referring to people abusing the program.
+- `2025-06-24-11`
+  - Before: The infamous “Big Balls” resigned from DOGE.
+  - After: DOGE staffer Edward Coristine, known as "Big Balls," resigned from his government role.
+- `2025-06-24-12`
+  - Before: Trump posts a music video called “Bomb Iran” in the sound of Beach Boys’ “Barbara Ann”, and in it says “turn Iran into a parking lot.”
+  - After: Trump posted a video of B-2 bombers set to "Bomb Iran," a parody of the Beach Boys' "Barbara Ann."
+- `2025-06-23-01`
+  - Before: Pentagon war planners had to work on a diversionary planned because they were worried Trump would give away their position on social media.
+  - After: The Pentagon used decoy bomber flights to mislead Iran before the strikes. The New York Times reported that planners worried Trump's social media posts could reveal the plan.
+- `2025-06-23-02`
+  - Before: Trump gives a veiled threat of a retaliation over something Medvedev said about giving Iran some of Russia’s nukes.
+  - After: Trump criticized former Russian President Dmitry Medvedev for suggesting other countries could supply Iran with nuclear warheads.
+- `2025-06-23-03`
+  - Before: Iran retaliates against American military base in Qatar
+  - After: Iran fired missiles at Al Udeid Air Base in Qatar in retaliation for the U.S. strikes. Most were intercepted, and no one was injured.
+- `2025-06-23-04`
+  - Before: Supreme Court allows third country removals where you can deport a Mexican to Panama etc.
+  - After: The Supreme Court allowed the administration to resume deporting migrants to countries other than their own while litigation continues.
+- `2025-06-23-05`
+  - Before: ICE detains a Marine veterans who was breastfeed
+  - After: ICE detained Paola Clouatre, the wife of a Marine veteran and mother of a breastfeeding infant, at a green card appointment. She was released about two months later.
+- `2025-06-23-06`
+  - Before: Bombings continues after ceasefire announces
+  - After: Israel and Iran continued to exchange strikes after Trump announced a ceasefire.
+- `2025-06-23-07`
+  - Before: Iran foreign minister says no “agreement” has been in place
+  - After: Iranian Foreign Minister Abbas Araghchi said there was no agreement on a ceasefire, though Iran would stop if Israel halted its strikes.
+- `2025-06-22-01`
+  - Before: Iranian parliament agrees to close the Strait of Hormuz
+  - After: Iran's parliament reportedly approved a measure to close the Strait of Hormuz, with the final decision left to the Supreme National Security Council.
+- `2025-06-22-02`
+  - Before: Vance says we aren’t at war with Iran
+  - After: Vice President JD Vance said the U.S. was not at war with Iran but with Iran's nuclear program.
+- `2025-06-22-03`
+  - Before: ICE detainee has died in ICE custody
+  - After: Deaths in ICE custody continued in June 2025, including Johnny Noviello on June 23 and Isidro Perez on June 26.
+- `2025-06-22-04`
+  - Before: United States is urging China to speak to Iran about the Strait of Hormuz
+  - After: Secretary of State Marco Rubio urged China to press Iran not to close the Strait of Hormuz.
+- `2025-06-22-05`
+  - Before: A schism is occurring in the GOP over the bombing of Iran
+  - After: The Iran strikes exposed divisions among Republicans, with some, including Rep. Thomas Massie, opposing them, though most of the party backed Trump.
+- `2025-06-22-06`
+  - Before: Florida Republican Congresswoman had an ectopic pregnancy, could not get care for the pregnancy, the staff refused, she blames Democrats
+  - After: Rep. Kat Cammack, a Florida Republican, said hospital staff hesitated to treat her life-threatening ectopic pregnancy under Florida's abortion law. She blamed Democrats' "fearmongering" about the law.
+- `2025-06-22-07`
+  - Before: Trump is endorsing regime change in Iran
+  - After: Trump raised the possibility of regime change in Iran. Two days later, he said he did not want it.
+- `2025-06-22-08`
+  - Before: Iran threatened to activate sleeper cells in the U.S.
+  - After: DHS warned of a heightened threat environment in the U.S. after the Iran strikes, including possible cyberattacks and attacks by Iran-backed extremists.
+- `2025-06-22-09`
+  - Before: Federal judge orders a release of Kilmar Abregu-Garcia
+  - After: A federal magistrate judge ordered Kilmar Abrego Garcia released while he awaits trial on smuggling charges.
+- `2025-06-22-10`
+  - Before: U.S. officials say that they don’t know whereabouts of the uranium
+  - After: U.S. officials said they did not know the location of Iran's stockpile of highly enriched uranium after the strikes.
+- `2025-06-22-11`
+  - Before: Father of three United States Marines was detained by ICE. He was taken to the ground, pepper sprayed, and punched in the face.
+  - After: Federal agents detained Narciso Barranco, the father of three Marines, in Santa Ana. Video showed agents pinning him down and striking him.
+- `2025-06-21-01`
+  - Before: Trump claims that WH Deputy Chief of Staff Stephen Miller says that if it were up to Miller, there would only be 100,000,000 people in the U.S., and they’d all be white.
+  - After: Trump reportedly said that if it were up to Stephen Miller, the U.S. would have only 100 million people, all of whom would look like Miller.
+- `2025-06-21-02`
+  - Before: Houthis claims they were attack U.S. ships if the U.S. ships attack Iran
+  - After: The Houthis threatened to attack U.S. ships if the U.S. joined Israel's strikes on Iran.
+- `2025-06-21-03`
+  - Before: Report of an ICE detention facility in Texas report horrid conditions
+  - After: Court filings described poor conditions at Texas family detention centers, including scarce water and inadequate food and medical care.
+- `2025-06-21-04`
+  - Before: Another U.S. citizen has been detained by ICE
+  - After: A U.S. citizen said he was detained during an immigration raid at a Home Depot in the Los Angeles area.
+- `2025-06-21-05`
+  - Before: A Trump appointed federal judge gave an award to a student who said that the Constitution for white people only
+  - After: A University of Florida law student who argued the Constitution protects only white people received an award for the top grade in a seminar co-taught by a Trump-appointed federal judge.
+- `2025-06-21-06`
+  - Before: Texas Governor Greg Abbott signs a law require all public school classrooms to display the 10 Commandments in all classrooms
+  - After: Texas Gov. Greg Abbott signed a law requiring the Ten Commandments to be displayed in public school classrooms.
+- `2025-06-21-07`
+  - Before: Trump bombed Iranian nuclear sites
+  - After: The U.S. struck three Iranian nuclear sites: Fordo, Natanz and Isfahan.
+- `2025-06-20-01`
+  - Before: Donald Trump threatens to put the National Guard in almost all American cities
+  - After: Vice President JD Vance, visiting Los Angeles, said troops needed to stay and suggested federal law enforcement would be sent to cities that allowed violent unrest.
+- `2025-06-20-02`
+  - Before: ICE is making it harder for ICE to conduct a detention centers in almost ALL facilities
+  - After: DHS issued new rules limiting congressional visits to ICE facilities. A federal judge later blocked the policy.
+- `2025-06-20-03`
+  - Before: Trump Administration considers rolling back regulations on asbestos.
+  - After: The EPA said it would reconsider parts of the Biden-era asbestos ban. It dropped that plan in July.
+- `2025-06-20-04`
+  - Before: Gaza’s water system is collapsing, many children can die
+  - After: UNICEF warned that Gaza's water systems were collapsing for lack of fuel and that children could die of thirst.
+- `2025-06-20-05`
+  - Before: Trump doubts his own intelligence community in front of the media, not the first time
+  - After: Trump said Director of National Intelligence Tulsi Gabbard was "wrong" about her earlier testimony that Iran was not building a nuclear weapon.
+- `2025-06-20-06`
+  - Before: Donald Trump is asking the Nobel Committee to give him a peace prize
+  - After: Trump said he would not get a Nobel Peace Prize "no matter what I do," after announcing a Rwanda-Congo agreement.
+- `2025-06-20-07`
+  - Before: Judge Ed Artau who was lobbying to be on the federal bench. He sided with Trump, and got a nomination to the district courtship
+  - After: Politico reported that Florida appellate Judge Ed Artau was seeking a federal judgeship while ruling in Trump's favor in a defamation case. Trump then nominated him to a federal district court.
+- `2025-06-20-08`
+  - Before: J.D. Vance called Senator Alex Padilla “Jose” Padilla.
+  - After: Vice President JD Vance referred to Sen. Alex Padilla as "José Padilla." His spokesperson said he mixed up two names.
+- `2025-06-20-09`
+  - Before: Dodgers announce a $1 million to help those being affected by ICE detentions and raids, and deportations
+  - After: The Los Angeles Dodgers pledged $1 million to help immigrant families affected by federal raids.
+- `2025-06-19-01`
+  - Before: Whitehouse Press Secretary Karoline Leavitt popoos Juneteeth, says the Whitehouse will not celebrate it
+  - After: Press Secretary Karoline Leavitt said Trump had no plans to sign a Juneteenth proclamation.
+- `2025-06-19-02`
+  - Before: Trump tweets that Americans have too many days off despite all the days he spends golfing
+  - After: On Juneteenth, Trump posted that the U.S. has "too many non-working holidays."
+- `2025-06-19-03`
+  - Before: State Department says that anyone who wants to apply for a social media will have to have their social media examined.
+  - After: The State Department required student and exchange visitor visa applicants to make their social media profiles public for review.
+- `2025-06-19-04`
+  - Before: Major airlines suspends flights to the Middle East.
+  - After: United and American suspended some flights to the Middle East amid the Israel-Iran conflict.
+- `2025-06-19-05`
+  - Before: ICE agents tried to access to Dodger Stadium, they were denied.
+  - After: The Dodgers said they denied federal immigration agents access to Dodger Stadium parking lots. DHS said the agents were not there for the team.
+- `2025-06-19-06`
+  - Before: Florida Attorney General proposes the “Alligator Alcatraz” which is a prison in the Florida Everglades surrounded alligators in the Everglades.
+  - After: Florida Attorney General James Uthmeier proposed "Alligator Alcatraz," a migrant detention site at an airfield in the Everglades.
+- `2025-06-19-07`
+  - Before: FBI is ramping up surveillance on sleeper cells in Iran
+  - After: Federal officials increased monitoring of possible Iran-backed cells in the U.S. They said there was no specific, credible threat.
+- `2025-06-19-08`
+  - Before: WaPo is reporting no one is talking to Pete Hegseth at the Whitehouse
+  - After: The Washington Post reported that Defense Secretary Pete Hegseth was largely bypassed in early White House deliberations on Iran. Officials disputed that he was sidelined.
+- `2025-06-18-01`
+  - Before: Migrants are living in deplorable conditions at migrant detention facilities, called “deplorable”.
+  - After: California lawmakers said people detained in Los Angeles immigration raids were being held in deplorable conditions.
+- `2025-06-18-02`
+  - Before: Trump said he may or may not strike Iran?
+  - After: Asked whether the U.S. would strike Iran, Trump said: "I may do it. I may not do it."
+- `2025-06-18-03`
+  - Before: Trump says he tells Netanyahiu to “keep going”.
+  - After: Trump said he told Benjamin Netanyahu to "keep going" with Israel's strikes on Iran.
+- `2025-06-18-04`
+  - Before: Rift occurs in MAGA over attacking Iran
+  - After: A public dispute between Tucker Carlson and Sen. Ted Cruz highlighted divisions among Trump supporters over possible U.S. involvement in Iran.
+- `2025-06-18-05`
+  - Before: American diplomats began leaving Israel
+  - After: The U.S. began evacuating some diplomats and their families from its embassy in Israel.
+- `2025-06-18-06`
+  - Before: Trump approves plans to strike Iran
+  - After: The Wall Street Journal reported that Trump approved attack plans for Iran but withheld a final order. Trump disputed the report.
+- `2025-06-18-07`
+  - Before: Trump ends specialized services for LGBTQ+ youth, including a suicide hotline
+  - After: The administration announced it would end the 988 suicide hotline's specialized service for LGBTQ+ youth.
+- `2025-06-17-01`
+  - Before: Ice reverses their earlier reversal, and will resume worksite raids.
+  - After: ICE reversed its pause on worksite raids at farms, hotels and restaurants.
+- `2025-06-17-02`
+  - Before: The NAACP did not invite Trump to their convention. This is the first time this has happened in its 116 year history. Both Republicans and Democrats presidents have always been invited.
+  - After: The NAACP did not invite Trump to its national convention, the first time in its 116-year history that a sitting president was not invited.
+- `2025-06-17-03`
+  - Before: Trump contradicts DNI Tulsi Gabbard’s own intelligence
+  - After: Trump dismissed DNI Tulsi Gabbard's testimony that Iran was not building a nuclear weapon, saying, "I don't care what she said."
+- `2025-06-17-04`
+  - Before: Trump apparently raged at Secretary Hegseth according to the U.K. Independent
+  - After: The Independent reported, citing others' reporting, that Trump was angry with Defense Secretary Pete Hegseth over aspects of the military parade.
+- `2025-06-17-05`
+  - Before: Trump tweets that we have “control” of the skies over Iran
+  - After: Trump posted that "we" have "complete and total control of the skies over Iran," raising questions about U.S. involvement.
+- `2025-06-17-06`
+  - Before: Trump calls for Iran’s unconditional surrender. Says that they know where the Ayatollah is hiding.
+  - After: Trump called for Iran's "unconditional surrender" and said the U.S. knew where Supreme Leader Ayatollah Ali Khamenei was hiding.
+- `2025-06-17-07`
+  - Before: Tank in the Trump fascist parade ended up hitting and killing a woman
+  - After: A woman was killed in Washington when she was struck by a contractor's truck hauling a tank from the Army's 250th anniversary parade. Police found no negligence by the driver.
+- `2025-06-17-08`
+  - Before: The “Appeal to Heaven” is flying on the building of the SBA for some reason
+  - After: The Small Business Administration flew an "Appeal to Heaven" flag, which was carried by some Jan. 6 rioters, at its headquarters during a Flag Day ceremony.
+- `2025-06-16-01`
+  - Before: ICE is almost $1 billion over budget
+  - After: ICE was reported to be about $1 billion over budget amid the immigration crackdown.
+- `2025-06-16-02`
+  - Before: Reagan appointed judge declares Trump’s cuts to the NIH null being that it is a clear cut case of racial discrimination.
+  - After: Judge William Young, a Reagan appointee, ruled that the NIH's termination of hundreds of grants was void and illegal, and said the cuts reflected racial discrimination.
+- `2025-06-16-03`
+  - Before: U.S. starts to shift major resources to Middle East
+  - After: The U.S. moved refueling aircraft and fighter jets toward the Middle East.
+- `2025-06-16-04`
+  - Before: Trump tweets everyone to evacuate Iran
+  - After: Trump posted that "everyone should immediately evacuate Tehran."
+- `2025-06-16-05`
+  - Before: Trump left the G7 early
+  - After: Trump left the G7 summit in Canada a day early as the Israel-Iran conflict intensified.
+- `2025-06-16-06`
+  - Before: Trump summons’ the National Security Council
+  - After: Trump asked the National Security Council to be ready in the Situation Room on his return from the G7.
+- `2025-06-16-07`
+  - Before: Trump is weighing bombing a nuclear facility in Iran
+  - After: Trump weighed whether to strike Iran's Fordo enrichment site with bunker-busting bombs or pursue diplomacy.
+- `2025-06-15-01`
+  - Before: Trump embarrassed the country with his fascist themed parade
+  - After: Trump held a military parade for the Army's 250th anniversary, which coincided with his birthday.
+- `2025-06-15-02`
+  - Before: Trump considers extending travel ban list to 32
+  - After: The administration considered adding 36 countries to its travel ban.
+- `2025-06-15-03`
+  - Before: Trump said he’s open to have Putin mediate a war with Israel and Iran
+  - After: Trump said he was open to Vladimir Putin mediating between Israel and Iran.
+- `2025-06-15-04`
+  - Before: Trump says climate change doesn’t exist because it didn’t rain on his parade?
+  - After: After the parade, Trump said forecasters had predicted rain that did not fall and questioned how scientists could predict the climate decades ahead.
+- `2025-06-15-05`
+  - Before: Senator Lee from Utah makes fun of the killing of the victims in Minnesota
+  - After: Sen. Mike Lee of Utah drew criticism for social media posts about the Minnesota shootings, including "This is what happens when Marxists don't get their way."
+- `2025-06-15-06`
+  - Before: Trump is retaliating against the ‘No Kings’ protest
+  - After: After the "No Kings" protests, Trump directed ICE to expand deportations in Democratic-run cities including Los Angeles, Chicago and New York.
+- `2025-06-15-07`
+  - Before: Minnesota MAGA gunman caught
+  - After: Vance Boelter, the suspect in the Minnesota lawmaker shootings, was taken into custody.
+- `2025-06-15-08`
+  - Before: Daily Beast reporting that Trump has profited more than $600 million since taking office.
+  - After: Trump's financial disclosure reported more than $600 million in income from crypto, golf, licensing and other ventures, mostly from 2024.
+- `2025-06-14-01`
+  - Before: Two Minnesota lawmakers were shot, two were killed by a crazed MAGA gunman.
+  - After: A gunman killed Minnesota House Speaker Emerita Melissa Hortman and her husband and wounded state Sen. John Hoffman and his wife.
+- `2025-06-14-02`
+  - Before: Law enforcement found a manifesto of the shooter
+  - After: Investigators found writings by the suspect that listed about 70 targets, mostly Democratic officials and abortion providers.
+- `2025-06-14-03`
+  - Before: Trump is pausing raids on hotels, farms, eateries
+  - After: The administration paused most immigration arrests at farms, hotels and restaurants. The pause was reversed days later.
+- `2025-06-14-04`
+  - Before: Man in Colpepper, VA, drove into a crowd
+  - After: A man was arrested after driving an SUV into a crowd of "No Kings" protesters in Culpeper, Virginia. No serious injuries were reported.
+- `2025-06-14-05`
+  - Before: Trump’s fascist parade appears to be a dud
+  - After: Attendance at the military parade appeared lower than organizers had expected.
+- `2025-06-14-06`
+  - Before: It is estimated over 5,000,000 people took place in the ‘No Kings’ protests
+  - After: Data journalists estimated that 4 million to 6 million people took part in the "No Kings" protests.
+- `2025-06-14-07`
+  - Before: Shooting at the ‘No Kings’ protest in Salt Lake City
+  - After: Arthur Folasa Ah Loo, a bystander, was shot and killed at the "No Kings" protest in Salt Lake City by a volunteer safety team member, who was later charged with manslaughter.
+- `2025-06-14-08`
+  - Before: Trump tweeted that no one is giving him enough credit for trying to forge peace, which is something he’s not actually doing.
+  - After: Trump posted that he does not get credit for his peace efforts, citing India-Pakistan and other conflicts.
+- `2025-06-13-01`
+  - Before: Trump issues ultimatum with Iran
+  - After: After Israel's strikes, Trump urged Iran to make a nuclear deal "before there is nothing left."
+- `2025-06-13-02`
+  - Before: Trump loses an appeal in the E. Jean Carroll sexual assault case
+  - After: A federal appeals court declined to rehear Trump's appeal of the $5 million verdict in E. Jean Carroll's sexual abuse and defamation case.
+- `2025-06-13-03`
+  - Before: Israeli officials claimed that Trump did not veto or attempt to veto any attack to Iran
+  - After: Israeli officials said the Trump administration privately did not oppose Israel's attack on Iran.
+- `2025-06-13-04`
+  - Before: United States have officially entered Los Angeles to protect a building
+  - After: U.S. Marines moved into Los Angeles to protect a federal building.
+- `2025-06-13-05`
+  - Before: Florida Sheriff Wayne “Douchebag” Ivey says he will kill people if they throw bricks.
+  - After: Brevard County, Florida, Sheriff Wayne Ivey warned that deputies would kill protesters who threw bricks or firebombs or pointed guns at them.
+- `2025-06-13-06`
+  - Before: ICE detains another U.S. citizen. A 23 year old electrician from Long Island. He was place in handcuffs, and detained for 25 minutes.
+  - After: Elzon Lemus, a 23-year-old U.S. citizen and electrician on Long Island, said ICE agents handcuffed and held him for about 25 minutes before releasing him.
+- `2025-06-13-07`
+  - Before: U.S. Marines detain an American citizen, which is illegal
+  - After: U.S. Marines guarding a Los Angeles federal building briefly detained a civilian, the first known detention by Marines during the deployment.
+- `2025-06-13-08`
+  - Before: Another U.S. citizen was detained by ICE. Shows its purely racial.
+  - After: A family said a U.S. citizen was detained by immigration agents in Montebello, California.
+- `2025-06-12-01`
+  - Before: National Guard who has been deployed to Los Angeles, have no been paid yet as of 06/12. This includes a lack of food, water, or lodging.
+  - After: National Guard troops deployed to Los Angeles had not yet been paid and reportedly lacked adequate lodging and supplies. The Pentagon later said supplies were in place.
+- `2025-06-12-02`
+  - Before: Gavin Newsom has said that Trump has “lost it.” He’s putting peoples lives at risk.
+  - After: Gov. Gavin Newsom sharply criticized Trump over the Los Angeles deployment, saying he had "lost it."
+- `2025-06-12-03`
+  - Before: Trump says that he will ease up on farmers and hotels, reversing course other times.
+  - After: Trump said immigration enforcement was taking long-time workers from farms and hotels and that "changes are coming." The administration briefly paused those raids, then reversed course.
+- `2025-06-12-04`
+  - Before: American soldiers who attended Trump’s Fort Bragg speech purchased MAGA merchandise.
+  - After: Soldiers at Trump's Fort Bragg speech were seen buying pro-Trump merchandise. The Army said the vendor lacked approval.
+- `2025-06-12-05`
+  - Before: It was reported there are more troops in Los Angeles than in Iraq and Syria combined.
+  - After: About 4,800 National Guard members and Marines were deployed to Los Angeles, more than the U.S. troops in Iraq and Syria combined.
+- `2025-06-12-06`
+  - Before: California Senator Alex Padilla was forced to the ground, and forcibly detained at a Kristi Noem press conference.
+  - After: Sen. Alex Padilla was forcibly removed from a news conference held by Homeland Security Secretary Kristi Noem, forced to the ground and handcuffed. He was released and not charged.
+- `2025-06-12-07`
+  - Before: Secret Service claims Padilla was an “attacker”.
+  - After: DHS said the Secret Service "thought he was an attacker" when officers removed Sen. Alex Padilla, who it said did not identify himself.
+- `2025-06-12-08`
+  - Before: House Speaker Mike Johnson is calling for the censure of Senator Alex Padilla, even though he didn’t do anything wrong.
+  - After: House Speaker Mike Johnson said Sen. Alex Padilla's conduct at the news conference warranted censure.
+- `2025-06-12-09`
+  - Before: ICE agents an American citizen who is pregnant, shoved her, put her in a patrol car.
+  - After: Cary López Alvarado, a pregnant U.S. citizen, said immigration agents shoved her and detained her in Hawthorne, California. DHS said she obstructed agents.
+- `2025-06-12-10`
+  - Before: Israel launches missile strikes against Iran
+  - After: Israel struck Iran's nuclear sites and killed top military commanders. Iran retaliated with missiles.
+- `2025-06-12-11`
+  - Before: Federal judge orders Trump to return control of the National Guard to California
+  - After: A federal judge ordered Trump to return control of the California National Guard to Gov. Gavin Newsom.
+- `2025-06-12-12`
+  - Before: 9th circuit stayed the previous order
+  - After: The 9th Circuit temporarily stayed the order, leaving the Guard under federal control.
