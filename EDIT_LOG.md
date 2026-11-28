@@ -4242,15 +4242,15 @@ Same rules as batches 1 to 4 (reputable, established outlets, court documents an
   - Before: Florida has passed new maps that eliminate 4 Congressional seats, which blatantly violates the Florida state Constitution.
   - After: Florida Republicans passed a congressional map aimed at flipping four Democratic seats.
 
-## Batch 6 (2026-11-27): April 28 back to April 6, 2026
+## Batch 6 (2026-11-27): April 28 back to March 18, 2026
 
 Same rules as batches 1 to 5 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2026-04-28 back to 2026-04-06 (129 entries remain in the range after deletions; 118 of them now have sources).
-- Entries that got new sources: 116.
-- Rewritten: 122. Deleted: 7. Corrected, with a note: 50.
-- Site-wide entries with at least one source: 1029 of 4003.
+- Batch range: 2026-04-28 back to 2026-03-18 (240 entries remain in the range after deletions; 229 of them now have sources).
+- Entries that got new sources: 227.
+- Rewritten: 238. Deleted: 11. Corrected, with a note: 126.
+- Site-wide entries with at least one source: 1140 of 3999.
 
 ### Deleted
 - `2026-04-27-05`: Leaked recordings show that Peter Thiel urged J.D. Vance to reject the Pope’s teaching because the Pope is the “anti-Christ.”
@@ -4265,7 +4265,15 @@ Same rules as batches 1 to 5 (reputable, established outlets, court documents an
   - Reason: True
 - `2026-04-08-03`: The Pentagon summoned the Vatican Ambassador and said the Catholic church better get on board, Pope Leo cancels his visit.
   - Reason: True
+- `2026-04-06-03`: Melania Trump was asked about the children in Iran, and wouldn’t the bombing hurt those children, and she said: “Those children are saving Iran in the future.” An absurd statement.
+  - Reason: True
 - `2026-04-06-07`: Congressman Yasmin Ansari has filed Articles of Impeachment against Hegseth.
+  - Reason: True
+- `2026-04-02-05`: Bondi allegedly begged Trump to be able to keep her job
+  - Reason: True
+- `2026-04-02-08`: Acting Attorney General Todd Blanche confirmed he will no longer be releasing any more Epstein files.
+  - Reason: True
+- `2026-04-01-02`: Trump left Supreme Court early after the first half of oral arguments were completed. Reports are it was not going well.
   - Reason: True
 
 ### Corrections (the wording changed to match reporting)
@@ -4318,7 +4326,83 @@ Same rules as batches 1 to 5 (reputable, established outlets, court documents an
 - `2026-04-09-03`: The Vatican announced this in February and did not cite Trump's actions.
 - `2026-04-08-01`: Corrected: the ceasefire was threatened, not ended.
 - `2026-04-08-04`: Selective Service later withdrew its implementing rule.
+- `2026-04-06-01`: CAIR denounced the posts as racist.
+- `2026-04-06-02`: Removed the "war crime" characterization and the MIT comparison, which are opinions.
+- `2026-04-06-04`: Their deputized authority was limited to protecting Musk.
+- `2026-04-06-05`: The Venezuela remark was made as a joke.
 - `2026-04-06-08`: About 130 Guard members are deploying on a planned rotation.
+- `2026-04-05-01`: Corrected: the government made a voluntary request. Removed the constitutional claim, which is an opinion.
+- `2026-04-05-02`: Removed the "war crimes" characterization, which is an opinion.
+- `2026-04-05-05`: Corrected: the alleged abuser was an older child in the foster home. She has since been reunited with her father.
+- `2026-04-05-06`: Removed "mostly under his watch," which was not supported as stated.
+- `2026-04-04-02`: Removed the nickname.
+- `2026-04-04-04`: This is a budget request; Congress has not approved the funding.
+- `2026-04-03-03`: Corrected the details of the helicopter and A-10 incidents.
+- `2026-04-02-01`: Corrected: White compared Trump to Jesus.
+- `2026-04-02-07`: The opinion is being challenged in court.
+- `2026-04-01-01`: Merged with 2026-04-01-02. Removed the speculation about his motive and about how the arguments were going.
+- `2026-03-31-02`: Removed speculation about his motive.
+- `2026-03-31-03`: Corrected: the location is Parris Island, not Camp Pendleton. DHS said no arrests were planned.
+- `2026-03-31-04`: Corrected: the refusal concerned the Sigonella base, not Italian airspace.
+- `2026-03-31-05`: Removed a personal insult.
+- `2026-03-31-07`: Courts later blocked a related USPS rule.
+- `2026-03-31-09`: Corrected: he was sentenced. Removed "not the first time this month," which was not supported.
+- `2026-03-30-01`: Removed the "war crime" characterization; some experts warned that strikes on such civilian infrastructure could violate international humanitarian law.
+- `2026-03-30-02`: Forbes denies being a plant.
+- `2026-03-30-03`: Corrected: Republicans, not Axios, are weighing the cuts.
+- `2026-03-30-04`: The White House defended the renovations.
+- `2026-03-30-05`: Removed the claims about Republicans panicking and the Biden economy poll, which were not supported as stated.
+- `2026-03-30-06`: Removed the nickname.
+- `2026-03-29-01`: Corrected: the threat concerned campuses in the Middle East.
+- `2026-03-29-02`: Corrected: he called for replacing the law with direct payments. Removed the mocking quote.
+- `2026-03-29-03`: The "set ablaze" wording was removed; reporting attributes that language to threats against regional energy infrastructure, not U.S. troops.
+- `2026-03-29-05`: Corrected the site's name. Removed editorial language.
+- `2026-03-29-06`: Corrected: the estimate covers travel and security for his golf trips. It is based on the GAO's 2019 methodology.
+- `2026-03-29-07`: His office said the visit was part of a business trip. Removed editorial language.
+- `2026-03-28-02`: The turnout figure is an organizer estimate. Removed the claim that it was one of the largest protests in U.S. history.
+- `2026-03-28-03`: Trump had not approved any such plan.
+- `2026-03-27-02`: The FBI said the material was historical and contained no government information.
+- `2026-03-27-03`: Corrected: the reported reason was not established. A separate report said Hegseth's chief of staff told the Army secretary Trump would not want to stand next to a Black female officer; the aide denies it.
+- `2026-03-27-04`: Removed editorial language.
+- `2026-03-27-06`: The 14th Amendment guarantees citizenship to people born in the U.S. Removed editorial language.
+- `2026-03-27-07`: Lyons and the White House denied that White House pressure caused the stress.
+- `2026-03-27-08`: The 2027 budget released April 3 included the proposed cut.
+- `2026-03-27-09`: Sharpie's parent company said it had no information about the conversation he described.
+- `2026-03-27-10`: He then called it a "terrible mistake" and joked that "there's no accidents with me."
+- `2026-03-26-02`: They turned out to be teasers for the White House's new app.
+- `2026-03-26-03`: Corrected: Flynn pleaded guilty and was not convicted at trial. The settlement includes no admission of liability.
+- `2026-03-26-04`: Removed the comparison to the Biden years, which was not supported as stated.
+- `2026-03-26-05`: Corrected: the maximum age was raised, not the minimum.
+- `2026-03-26-06`: The memo covered other courthouses, not immigration courts.
+- `2026-03-26-07`: Corrected the outlet's name.
+- `2026-03-26-08`: Corrected the attribution and the wording.
+- `2026-03-25-01`: Corrected the details to match the memo.
+- `2026-03-25-02`: The White House said he receives comprehensive briefings.
+- `2026-03-25-04`: Corrected: the strike was in Ecuador, not Iran, and the U.S. reportedly supported an Ecuadorian operation.
+- `2026-03-25-05`: The inspector general later referred the Lewandowski matter to the Justice Department.
+- `2026-03-24-01`: He later said it was Iran letting 10 oil tankers through the Strait of Hormuz.
+- `2026-03-24-02`: Corrected: Potteiger is a Hegseth adviser, and his defenders say he meant spiritual conversion.
+- `2026-03-24-03`: Corrected: these were state legislative races, and official results show Republicans held House District 51.
+- `2026-03-23-02`: Rewritten as critics' view; it had been stated as fact.
+- `2026-03-23-05`: Corrected: the reporting documents the trades, not who profited.
+- `2026-03-23-06`: DHS said it does not plan to send ICE agents en masse to polling places.
+- `2026-03-21-01`: They did not perform TSA screening.
+- `2026-03-21-03`: Iran's Revolutionary Guards later appeared to narrow the threat to power plants.
+- `2026-03-20-02`: Corrected: the "anti-fake news" line came from an earlier FCC filing.
+- `2026-03-20-03`: Zampolli denies asking for her detention, and officials cited her expired visa and pending charges.
+- `2026-03-20-05`: Corrected: the halt covers new licenses to the U.S., not all weapons sales.
+- `2026-03-20-07`: The jury rejected the claim that he ran a scheme to defraud investors. Musk plans to appeal.
+- `2026-03-20-08`: Rewritten neutrally. See 2026-03-28-03 for the Pentagon's ground-operation planning.
+- `2026-03-20-09`: Removed speculation about its effects.
+- `2026-03-19-01`: Corrected to match his remarks.
+- `2026-03-19-02`: Lewandowski denies seeking payment. Removed a personal insult.
+- `2026-03-19-04`: DR's sources said there were no concrete U.S. attack plans.
+- `2026-03-19-05`: Corrected: the bill calls for de-identified data, and the Senate version removed county-level data from public reports.
+- `2026-03-18-01`: He was released in May.
+- `2026-03-18-02`: Blanche denies it and says the file is available to members of Congress.
+- `2026-03-18-04`: The WHO said this was planning, not a warning of imminent danger.
+- `2026-03-18-05`: Corrected: she would not commit; she did not say she would refuse. She later did not appear for the April 14 deposition after being fired.
+- `2026-03-18-06`: The request had not yet been formally sent to Congress.
 
 ### Sources added
 - `2026-04-28-01`: [AP](https://apnews.com/article/trump-white-house-ballroom-lawsuit-b2b3121ef594cf3006c24ddd306e50aa)
@@ -4435,8 +4519,119 @@ Same rules as batches 1 to 5 (reputable, established outlets, court documents an
 - `2026-04-07-04`: [AP](https://apnews.com/article/wisconsin-supreme-court-chris-taylor-maria-lazar-fcbe748aced2ea7cdee8e7e75855a21f)
 - `2026-04-07-05`: [CNN](https://www.cnn.com/2026/04/08/politics/negotiations-trump-iran-ceasefire-deal)
 - `2026-04-07-06`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-netanyahu-meeting-iran-war-b2953804.html)
+- `2026-04-06-01`: [Star Tribune](https://www.startribune.com/trump-social-media-posts-showing-muslim-shoppers-at-mall-of-america-denounced-by-cair-as-racist/601661931)
+- `2026-04-06-02`: [AP](https://apnews.com/video/ict-building-at-tehrans-sharif-university-of-technology-reduced-to-rubble-after-more-us-israeli-strikes-b9a5dcd64f444ad193f8b68dd08b9be7)
+- `2026-04-06-04`: [NBC News](https://www.nbcnews.com/tech/elon-musk/elon-musk-trump-government-doge-security-rcna266088)
+- `2026-04-06-05`: [Reuters](https://www.reuters.com/business/media-telecom/trump-threatens-jail-reporter-who-revealed-iran-airman-rescue-2026-04-06/); [Fox News](https://www.foxnews.com/politics/trump-claims-hed-win-president-venezuela-just-needs-quickly-learn-spanish)
+- `2026-04-06-06`: [The Independent](https://www.independent.co.uk/tv/news/trump-easter-egg-roll-biden-harris-iq-video-b2953110.html)
 - `2026-04-06-08`: [Arkansas Democrat-Gazette](https://www.arkansasonline.com/news/2026/apr/03/arkansas-set-to-deploy-130-national-guard-members/)
 - `2026-04-06-09`: [Reuters](https://www.reuters.com/world/middle-east/trump-says-a-whole-civilization-will-die-tonight-if-iran-does-not-make-deal-2026-04-07/)
+- `2026-04-05-01`: [Reuters](https://www.reuters.com/business/media-telecom/satellite-firm-planet-labs-indefinitely-withhold-iran-war-images-2026-04-05/)
+- `2026-04-05-02`: [BBC](https://www.bbc.com/news/live/cm29zmpdj3vt)
+- `2026-04-05-03`: [PolitiFact](https://politifact.com/article/2026/apr/06/trump-iran-truth-social-25th-amendment-vance/)
+- `2026-04-05-04`: [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/4/5/iran-war-live-tehran-rejects-trumps-ultimatum-fire-at-kuwait-oil-complex)
+- `2026-04-05-05`: [ABC News](https://abcnews.com/US/immigrant-toddler-sexually-abused-custody-father-sought-release/story?id=131779790)
+- `2026-04-04-01`: [ProPublica](https://www.propublica.org/article/trump-midterm-elections-takeover)
+- `2026-04-04-03`: [CNN](https://www.cnn.com/2026/04/01/politics/fema-official-gregg-phillips-defends-teleportation-claim)
+- `2026-04-04-04`: [Reuters](https://www.reuters.com/legal/government/trump-seeks-152-million-reopen-alcatraz-active-prison-2026-04-03/)
+- `2026-04-04-05`: [The Independent](https://www.independent.co.uk/news/world/middle-east/trump-iran-us-war-strait-hormuz-deadline-b2952106.html)
+- `2026-04-03-01`: [NBC News](https://www.nbcnews.com/news/military/us-fighter-jet-went-iran-search-rescue-mission-underway-officials-say-rcna266523)
+- `2026-04-03-02`: [NPR](https://www.npr.org/2026/03/27/nx-s1-5763863/hegseth-soldiers-promotions); [ABC News](https://abcnews.com/Politics/army-secretary-calls-fired-general-transformational-after-hegseth/story?id=132109951)
+- `2026-04-03-03`: [NBC News](https://www.nbcnews.com/world/iran/second-airman-f-15e-was-shot-iran-rescued-safely-us-officials-say-rcna266688)
+- `2026-04-03-04`: [Reuters](https://www.reuters.com/world/middle-east/tehran-rejected-48-hour-ceasefire-proposal-us-iranian-media-citing-source-says-2026-04-03/)
+- `2026-04-02-01`: [AL.com](https://www.al.com/politics/2026/04/trumps-spiritual-adviser-compares-him-to-jesus-at-easter-event-no-one-has-paid-the-price-like-you.html)
+- `2026-04-02-02`: [Al Jazeera](https://www.aljazeera.com/news/2026/4/2/bomb-back-to-the-stone-age-us-history-of-threats-and-carpet-bombing)
+- `2026-04-02-03`: [The Wall Street Journal](https://www.wsj.com/politics/policy/i-think-its-time-the-inside-story-of-pam-bondis-ouster-c16167d0)
+- `2026-04-02-04`: [AP](https://apnews.com/article/trump-2027-annual-budget-congress-defense-f95715d838be17afd9799208cd3182e3)
+- `2026-04-02-06`: [AP](https://apnews.com/article/buffalo-new-york-refugee-death-482894a96ba31b8945f4186f823c38d2)
+- `2026-04-02-07`: [Justice Department (OLC)](https://www.justice.gov/olc/opinion/constitutionality-presidential-records-act); [The Washington Post](https://www.washingtonpost.com/national-security/2026/04/02/trump-doj-presidential-records-act/)
+- `2026-04-01-01`: [AP](https://apnews.com/article/supreme-court-immigration-trump-birthright-citizenship-e97c0c6f37fc68a70acc6075ff7d8e47)
+- `2026-04-01-03`: [The Kyiv Independent](https://kyivindependent.com/trump-threatened-to-halt-weapons-to-ukraine-unless-europe-helped-open-strait-of-hormuz-ft-reports/)
+- `2026-04-01-04`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-says-not-possible-us-pay-medicaid-medicare-daycare-re-fighting-w-rcna266381)
+- `2026-03-31-01`: [AP](https://apnews.com/article/gas-prices-4-gallon-iran-war-de8b7ccea254a1585cab86f336db57a6)
+- `2026-03-31-02`: [AP](https://apnews.com/article/iran-war-trump-europe-nato-strait-hormuz-f6aeaa9a8dad050a54a26ba339af4545)
+- `2026-03-31-03`: [NBC News](https://www.nbcnews.com/politics/national-security/ice-agents-will-stationed-marine-corps-graduation-events-south-carolin-rcna265941); [NBC News](https://www.nbcnews.com/news/us-news/marines-graduation-ice-fears-parris-island-rcna266019)
+- `2026-03-31-04`: [Reuters](https://www.reuters.com/business/aerospace-defense/italy-refuses-us-aircraft-use-sicily-base-middle-east-operations-source-says-2026-03-31/)
+- `2026-03-31-05`: [Newsweek](https://www.newsweek.com/kristi-noem-reacts-husband-cross-dresses-wears-fake-breasts-11764423)
+- `2026-03-31-06`: [Reuters](https://www.reuters.com/world/us-judge-halts-trumps-400-million-white-house-ballroom-project-now-2026-03-31/)
+- `2026-03-31-07`: [The White House](https://www.whitehouse.gov/presidential-actions/2026/03/ensuring-citizenship-verification-and-integrity-in-federal-elections/)
+- `2026-03-31-08`: [AP](https://apnews.com/article/kid-rock-nashville-helicopter-army-suspended-4c836ebc661bce8aa4e4d5ae5b98a246)
+- `2026-03-31-09`: [NBC News](https://www.nbcnews.com/politics/justice-department/jan-6-rioter-pardoned-by-trump-sentenced-child-pornography-collection-rcna265963)
+- `2026-03-30-01`: [AP](https://apnews.com/article/trump-iran-threat-desalination-plants-war-f624bed66bee79f68454d581ae1d624a)
+- `2026-03-30-02`: [CNN](https://www.cnn.com/2026/03/30/politics/nebraska-senate-trump-pastor)
+- `2026-03-30-03`: [Axios](https://www.axios.com/2026/03/30/gop-health-care-pay-iran-war)
+- `2026-03-30-04`: [Reuters](https://www.reuters.com/world/us/golden-toilet-mocks-trump-decor-white-house-defends-renovations-2026-03-30/)
+- `2026-03-30-05`: [UMass Amherst](https://www.umass.edu/news/article/president-trumps-approval-sinks-33-new-umass-poll)
+- `2026-03-30-06`: [The Wall Street Journal](https://www.wsj.com/world/middle-east/trump-iran-war-strait-of-hormuz-ee950ad4)
+- `2026-03-29-01`: [The Hill](https://thehill.com/policy/international/5806893-iran-warns-that-us-college-campuses-in-middle-east-could-become-legitimate-targets/)
+- `2026-03-29-02`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-march-29-2026)
+- `2026-03-29-04`: [Reuters](https://www.reuters.com/world/pope-leo-says-god-rejects-prayers-leaders-who-wage-wars-2026-03-29/)
+- `2026-03-29-05`: [NewsNation](https://www.newsnationnow.com/politics/onlyfarms-white-house-trump-farmers-politics/)
+- `2026-03-29-06`: [Staten Island Advance](https://www.silive.com/politics/2026/03/taxpayer-cost-of-trumps-golf-trips-soars-past-staggering-milestone.html)
+- `2026-03-29-07`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/lindsey-graham-disney-world-dhs-shutdown-b2948690.html)
+- `2026-03-29-08`: [Archinect](https://archinect.com/news/article/150533956/architects-raise-alarm-over-white-house-ballroom-in-nyt-deep-dive)
+- `2026-03-28-01`: [Reuters](https://www.reuters.com/world/middle-east/yemens-houthis-confirm-launching-attack-israel-first-time-current-war-2026-03-28/)
+- `2026-03-28-02`: [The Guardian](https://www.theguardian.com/us-news/2026/mar/28/no-kings-protests-trump); [The Washington Post](https://www.washingtonpost.com/nation/2026/03/28/no-kings-protests-marches-record-turnout/)
+- `2026-03-28-03`: [The Washington Post](https://www.washingtonpost.com/national-security/2026/03/28/trump-iran-ground-troops-marines/)
+- `2026-03-27-01`: [ABC News](https://abcnews.com/US/house-oversight-panel-seeks-testimony-private-investigators-removed/story?id=131446031)
+- `2026-03-27-02`: [Reuters](https://www.reuters.com/world/us/iran-linked-hackers-claim-breach-of-fbi-directors-personal-email-doj-official-2026-03-27/)
+- `2026-03-27-03`: [The Hill](https://thehill.com/policy/defense/5804541-pete-hegseth-pentagon-promotion-list/)
+- `2026-03-27-04`: [CNN](https://www.cnn.com/2026/03/27/politics/dhs-shutdown-funding-bill-senate-house-vote)
+- `2026-03-27-05`: [Newsweek](https://www.newsweek.com/matthew-schlapp-cpac-impeachment-cheers-texas-11749091)
+- `2026-03-27-06`: [Fox News](https://www.fox.com/watch/clip/fmc-q0vofdt81obyk3r8/pam-bondi-asserts-that-being-a-citizen-is-a-privilege-not-a-right)
+- `2026-03-27-07`: [Politico](https://www.politico.com/news/2026/03/27/todd-lyons-ice-stress-hospital-00848458)
+- `2026-03-27-08`: [Roll Call](https://rollcall.com/2026/03/27/sources-white-house-to-propose-20-percent-cut-to-nih-funding/); [Axios](https://www.axios.com/2026/04/03/trump-budget-medical-research-cut)
+- `2026-03-27-09`: [AP](https://apnews.com/article/trump-cabinet-sharpie-pen-iran-war-153a483dc7fcb6c110c69a47481287ae); [The Washington Post](https://www.washingtonpost.com/politics/2026/03/27/trump-sharpie-story/)
+- `2026-03-27-10`: [CNBC](https://www.cnbc.com/2026/03/27/trump-strait-of-hormuz-iran-war.html)
+- `2026-03-26-01`: [Reuters](https://www.reuters.com/world/asia-pacific/iran-says-it-is-reviewing-us-ceasefire-plan-no-talks-trump-says-tehran-leaders-2026-03-26/)
+- `2026-03-26-02`: [CNBC](https://www.cnbc.com/2026/03/26/trump-white-house-mysterious-videos-x-instagram.html)
+- `2026-03-26-03`: [AP](https://apnews.com/article/trump-michael-flynn-russia-justice-department-7b1d493300b5336900cb508c855fd59d)
+- `2026-03-26-04`: [Reuters](https://www.reuters.com/world/china/oecd-iran-war-erases-global-growth-upgrade-fans-inflation-2026-03-26/)
+- `2026-03-26-05`: [Stars and Stripes](https://www.stripes.com/branches/army/2026-03-24/army-raises-enlistment-age-42-21170859.html)
+- `2026-03-26-06`: [NBC News](https://www.nbcnews.com/politics/immigration/doj-says-erroneously-relied-ice-memo-justify-immigration-courthouse-ar-rcna265206)
+- `2026-03-26-07`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-trump-iran-nickname-dumb-mcnamara-b2946740.html)
+- `2026-03-26-08`: [U.S. Treasury](https://home.treasury.gov/news/press-releases/sb0425); [Reuters](https://www.reuters.com/world/us/trumps-signature-appear-us-currency-treasury-says-ending-165-year-tradition-2026-03-26/)
+- `2026-03-25-01`: [The Washington Post](https://www.washingtonpost.com/national-security/2026/03/25/trump-classified-map-private-plane/); [Politico](https://www.politico.com/news/2026/03/25/trump-documents-jack-smith-00844279)
+- `2026-03-25-02`: [NBC News](https://www.nbcnews.com/politics/white-house/trump-gets-daily-video-montage-briefing-iran-war-rcna263912)
+- `2026-03-25-03`: [Reuters](https://www.reuters.com/world/middle-east/iran-military-spokesperson-says-us-is-negotiating-with-itself-state-media-2026-03-25/)
+- `2026-03-25-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/drug-camp-bombed-ecuador-dairy-farm-b2945383.html)
+- `2026-03-25-05`: [CNN](https://www.cnn.com/2026/03/26/politics/kristi-noem-corey-lewandowski-investigation-inspector-general)
+- `2026-03-25-06`: [USPS](https://about.usps.com/newsroom/national-releases/2026/0325-usps-announces-transportation-related-time-limited-price-change.htm)
+- `2026-03-24-01`: [ABC News](https://abcnews.com/Politics/questions-swirl-status-peace-talks-trump-touts-progress/story?id=131360794); [Reuters](https://www.reuters.com/world/asia-pacific/trump-suggests-that-iran-let-ten-oil-tankers-through-strait-hormuz-2026-03-26/)
+- `2026-03-24-02`: [The Hill](https://thehill.com/homenews/state-watch/5800122-james-talarico-pete-hegseth-death-comments/)
+- `2026-03-24-03`: [NBC News](https://www.nbcnews.com/politics/elections/democrat-flips-republican-florida-house-seat-includes-trump-mar-lago-rcna264660); [Florida Division of Elections](https://results.elections.myflorida.com/DetailRpt.Asp?DATAMODE=&DIST=051&ELECTIONDATE=3%2F24%2F2026&GRP=&PARTY=&RACE=STR)
+- `2026-03-23-01`: [Reuters](https://www.reuters.com/world/middle-east/iran-threatens-retaliate-against-gulf-energy-water-after-trump-ultimatum-2026-03-23/)
+- `2026-03-23-04`: [CNN](https://www.cnn.com/2026/03/23/politics/trump-dhs-shutdown-save-america-act)
+- `2026-03-23-05`: [CBS News](https://www.cbsnews.com/news/insider-trading-oil-futures-trump-iran-post/)
+- `2026-03-23-06`: [The Hill](https://thehill.com/policy/transportation/5797390-bannon-ice-airports-2026-elections/)
+- `2026-03-22-01`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-march-22-2026)
+- `2026-03-22-02`: [NBC News](https://www.nbcnews.com/world/cuba/cuba-foreign-minister-military-aggression-us-oil-trump-rubio-rcna264568)
+- `2026-03-22-03`: [The Hill](https://thehill.com/homenews/senate/5796192-lindsey-graham-kharg-island/)
+- `2026-03-22-04`: [U.S. Embassy Singapore](https://sg.usembassy.gov/worldwide-caution-security-alert-march-22-2026/)
+- `2026-03-21-01`: [Reuters](https://www.reuters.com/world/us/ice-agents-begin-deploying-some-us-airports-2026-03-23/)
+- `2026-03-21-02`: [The Hill](https://thehill.com/homenews/administration/5794930-trump-reacts-mueller-death/)
+- `2026-03-21-03`: [The Guardian](https://www.theguardian.com/world/2026/mar/22/iran-says-destroy-middle-east-infrastructure-us-energy-sites)
+- `2026-03-20-01`: [The Wall Street Journal](https://www.wsj.com/politics/policy/trump-told-inner-circle-some-mass-deportation-policies-went-too-far-01518550)
+- `2026-03-20-02`: [The Washington Post](https://www.washingtonpost.com/business/2026/03/19/nexstar-tegna-tv-merger-approved/); [Poynter](https://www.poynter.org/business-work/2025/nexstar-perry-sook-trump-tegna-merger-fcc-ownership-cap/)
+- `2026-03-20-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/paolo-zampolli-trump-melania-ice-b2942903.html)
+- `2026-03-20-04`: [Reuters](https://www.reuters.com/world/trump-calls-nato-cowards-over-lack-support-iran-war-2026-03-20/)
+- `2026-03-20-05`: [Reuters](https://www.reuters.com/world/europe/switzerland-halts-weapons-exports-us-due-iran-war-citing-neutrality-2026-03-20/)
+- `2026-03-20-06`: [Reuters](https://www.reuters.com/sports/thunder-wont-visit-white-house-due-timing-issue--flm-2026-03-20/)
+- `2026-03-20-07`: [Reuters](https://www.reuters.com/sustainability/boards-policy-regulation/musk-found-liable-twitter-shareholders-fraud-lawsuit-over-44-billion-takeover-2026-03-20/)
+- `2026-03-20-09`: [Reuters](https://www.reuters.com/business/energy/us-authorizes-temporary-delivery-sale-oil-originating-iran-2026-03-20/)
+- `2026-03-19-01`: [CNN](https://www.cnn.com/2026/03/18/politics/joe-kent-iran-tucker-carlson)
+- `2026-03-19-02`: [NBC News](https://www.nbcnews.com/news/us-news/dhs-contractors-told-white-house-officials-asked-pay-corey-lewandowski-rcna263744)
+- `2026-03-19-03`: [Reuters](https://www.reuters.com/world/asia-pacific/trump-draws-parallel-between-pearl-harbor-us-strikes-iran-meeting-with-japanese-2026-03-19/)
+- `2026-03-19-04`: [The Guardian](https://www.theguardian.com/world/2026/mar/19/denmark-prepared-for-us-attack-donald-trump-greenland)
+- `2026-03-19-05`: [AP](https://apnews.com/article/tennessee-transgender-healthcare-tracking-bill-f53bd669a5ebec8854e5864ff54b4403)
+- `2026-03-19-06`: [Reuters](https://www.reuters.com/legal/litigation/fcc-approves-combination-nexstar-tegna-tv-stations-2026-03-19/)
+- `2026-03-19-07`: [NBC News](https://www.nbcnews.com/politics/donald-trump/father-servicemember-killed-iran-war-never-told-hegseth-finish-the-job-rcna264297)
+- `2026-03-18-01`: [PBS NewsHour](https://www.pbs.org/newshour/show/daca-recipient-detained-by-ice-while-delivering-milk-to-premature-daughter-in-nicu)
+- `2026-03-18-02`: [Senate Finance Committee](https://www.finance.senate.gov/ranking-members-news/wyden-sounds-alarm-as-dag-blanche-intervenes-to-conceal-details-of-mystery-epstein-investigation); [CBS News](https://www.cbsnews.com/news/justice-department-blocked-release-of-secret-epstein-drug-probe-file-u-s-senator-says/)
+- `2026-03-18-03`: [ABC News](https://abcnews.com/US/epstein-files-questions-swirl-redacted-2009-email-subject/story?id=130036353)
+- `2026-03-18-04`: [Politico Europe](https://www.politico.eu/article/were-preparing-for-a-nuclear-incident-in-the-middle-east-top-health-official-says-who-hanan-balkhy/)
+- `2026-03-18-05`: [Politico](https://www.politico.com/news/2026/03/18/pam-bondi-jeffrey-epstein-testimony-00835377); [The Hill](https://thehill.com/homenews/house/5831322-democrats-move-contempt-bondi/)
+- `2026-03-18-06`: [AP](https://apnews.com/article/iran-war-us-pentagon-972ec1bd956a2c3633e6ab7fff389791)
 
 ### Rewrites (before / after)
 - `2026-04-28-01`
@@ -4799,9 +4994,357 @@ Same rules as batches 1 to 5 (reputable, established outlets, court documents an
 - `2026-04-07-06`
   - Before: The New York Times ran a story where it is reported that Netanyahu came to the White House on February 11th and sat with Trump, in a highly classified meeting, in the Situation Room. This is odd because foreigners are rarely granted access to the Situation Room, especially with regard to national security.
   - After: The New York Times reports Netanyahu gave Trump a classified briefing in the Situation Room on February 11 making the case for war with Iran.
+- `2026-04-06-01`
+  - Before: Overnight, Trump has posted another Islamophobic meme saying that most people who are at the Mall of America, who are dressed in Muslim garb are “on welfare.”
+  - After: Trump reposted a 2019 video of Muslim shoppers at the Mall of America during Eid with a caption claiming "85% of these people are on welfare."
+- `2026-04-06-02`
+  - Before: Trump destroyed Sharif University, which is equal to MIT in America, which constitutes a war crime.
+  - After: U.S.-Israeli strikes reduced the computing center at Tehran's Sharif University of Technology to rubble.
+- `2026-04-06-04`
+  - Before: According to NBC News, some of Elon Musk’s bodyguards were deputized by the U.S. Marshall Service. This gave them federal agent powers.
+  - After: NBC News reports that the U.S. Marshals Service deputized members of Elon Musk's private security team in February 2025 and waived its usual training rules to do so.
+- `2026-04-06-05`
+  - Before: In a press conference, Trump made some bizarre claims, like he wanted to run for President of Venezuela and jail a journalist.
+  - After: At a press conference, Trump threatened to jail the reporter who revealed details of the rescue of a U.S. airman in Iran, and joked that he might run for president of Venezuela.
+- `2026-04-06-06`
+  - Before: During an Easter even at the White House, Trump told kids that Kamala Harris got no egg industry votes because she’s low I.Q.
+  - After: At the White House Easter Egg Roll, Trump called Kamala Harris "a low IQ person" and asked attendees, including children, whether Biden or Harris had the lower IQ.
 - `2026-04-06-08`
   - Before: Senator Tom Cotton confirms that members of Arksansas 142nd Field Artillery Brigade is heading to the Middle East.
   - After: Sen. Tom Cotton said members of Arkansas's 142nd Field Artillery Brigade are deploying to the Middle East.
 - `2026-04-06-09`
   - Before: Trump tweets out threats of a genocide (another war crime) by tweeting out that “an entire civilization will die tonight.”
   - After: Trump posted that "a whole civilization will die tonight" if Iran did not make a deal.
+- `2026-04-05-01`
+  - Before: U.S. satellite imagery companies have been told by the feds to stop sharing satellite imagery indefinitely. It violates so many Constitutional Amendments.
+  - After: Planet Labs said it will indefinitely withhold satellite images of the Middle East after the U.S. government asked imagery providers to do so.
+- `2026-04-05-02`
+  - Before: Trump’s tweeted on an Easter morning message was completely where in message, he threatened war crimes about bombing bridges and power plants, called them crazy bastards, and then insulted billions of Muslims.
+  - After: In an expletive-laden Easter morning post, Trump threatened to strike Iran's bridges and power plants unless the Strait of Hormuz was reopened.
+- `2026-04-05-03`
+  - Before: Members of Congress are calling for the 25th Amendment to be invoked with regards to his unhinged tweets.
+  - After: Some members of Congress called for the 25th Amendment to be invoked after Trump's Easter posts threatening Iran.
+- `2026-04-05-04`
+  - Before: Iran called delusional, and rejects a cease on the table about his threats with regards to his delusional.
+  - After: Iran rejected Trump's ultimatum over the Strait of Hormuz and dismissed his threats.
+- `2026-04-05-05`
+  - Before: According to ABC News, immigration agents place three year old in a foster home where she was sexually abused. Her father waited months to get her out of custody.
+  - After: ABC News reports that a 3-year-old girl in federal immigration custody was allegedly sexually abused by an older child in an ORR-funded foster home in Texas while her father spent months seeking her release.
+- `2026-04-05-06`
+  - Before: Reason Magazine reported that on March 31, 2016, Donald Trump promised to pay off the national debt within 8 years. Ten years after he said that, the national debt has doubled, mostly under his watch.
+  - After: On March 31, 2016, Trump promised to pay off the national debt within eight years. The national debt has since roughly doubled.
+- `2026-04-04-01`
+  - Before: It is being reported that Trump has installed several election deniers to interfere with the November midterms.
+  - After: ProPublica reports that the administration has placed people who denied the 2020 election results in key election-related positions ahead of the November midterms.
+- `2026-04-04-02`
+  - Before: TACO has made another threat via Truth Social.
+  - After: Trump made another threat against Iran on Truth Social.
+- `2026-04-04-03`
+  - Before: CNN is reporting a top Greg Phillips, a top FEMA official, that he was teleported to a Waffle House in Rome, Georgia. He mentioned this on his podcast.
+  - After: Senior FEMA official Gregg Phillips defended a claim, made on a podcast in January 2025, that he was teleported to a Waffle House about 50 miles away.
+- `2026-04-04-04`
+  - Before: Trump’s new budget wants $152 million to reopen long closed Alcatraz
+  - After: Trump's 2027 budget requests $152 million to reopen Alcatraz as a working prison.
+- `2026-04-04-05`
+  - Before: An Iranian responded to Trump’s empty threat with his own empty threat of sending troops to hell.
+  - After: Iranian parliament speaker Mohammad Bagher Ghalibaf responded to Trump's threats by warning that his "reckless moves" were dragging the U.S. into a "living hell."
+- `2026-04-03-01`
+  - Before: Axios is reporting that Iran has shot down an American fighter jet
+  - After: Iran shot down a U.S. F-15E fighter jet, prompting a search-and-rescue mission for its crew.
+- `2026-04-03-02`
+  - Before: Several outlets are reporting that Pete Hegseth has fired the Army Chief of Staff, as well as many other established Army brass. It is also being reported that he has personally intervened with promotions of many qualified female, and POC people who were set to receive promotions.
+  - After: Hegseth fired Army Chief of Staff Gen. Randy George and other senior officers. He had earlier removed two Black and two female colonels from a promotion list.
+- `2026-04-03-03`
+  - Before: NBC is reporting that two more helicopter pilots conducting search & rescue for a downed F-15 pilot. Another A-10 went down in Persian Gulf, the pilot was rescued.
+  - After: During the search for the crew of a downed F-15E, two Black Hawk helicopters were hit by Iranian fire, and an A-10 went down after reaching Kuwaiti airspace; its pilot ejected and was rescued.
+- `2026-04-03-04`
+  - Before: Iran has rejected a ceasefire.
+  - After: Iran rejected a U.S. proposal for a 48-hour ceasefire, according to Iranian media.
+- `2026-04-02-01`
+  - Before: Paula White, Trump’s spiritual advisor, at a Whitehouse event, is being compared to Jesus.
+  - After: At a White House Easter event, Trump's spiritual adviser Paula White compared Trump to Jesus, telling him "no one has paid the price like you."
+- `2026-04-02-02`
+  - Before: Pete Hegseth has said we should “bomb Iran to the Stoneage”.
+  - After: After Trump's address on Iran, Hegseth posted that Iran would be bombed "back to the Stone Age."
+- `2026-04-02-03`
+  - Before: Trump fires Bondi
+  - After: Trump fired Attorney General Pam Bondi, who had asked to keep her job. Deputy Attorney General Todd Blanche became acting attorney general.
+- `2026-04-02-04`
+  - Before: Trump wants to increase defense spending to $1.5 trillion, all while cutting vital domestic spending.
+  - After: Trump's 2027 budget proposes raising defense spending to $1.5 trillion while cutting domestic programs.
+- `2026-04-02-06`
+  - Before: NBC News reports that Shah Alam, a blind refugee, his death was ruled a homicide due to an ulcer bursting from hypothermia. A horrible way to go.
+  - After: The death of Nurul Amin Shah Alam, a nearly blind Myanmar refugee left outside by Border Patrol after his release in Buffalo, was ruled a homicide.
+- `2026-04-02-07`
+  - Before: Trump’s Justice Department just entered a “legal opinion” saying that the Presidential Records Act of 1978 is unconstitutional, and he doesn’t have to turn those documents over.
+  - After: The Justice Department's Office of Legal Counsel issued an opinion concluding that the Presidential Records Act is unconstitutional.
+- `2026-04-01-01`
+  - Before: Trump becomes the first president in American history to attend Supreme Court hearings, possibly to intimidate.
+  - After: Trump became the first sitting president to attend Supreme Court oral arguments, in the birthright citizenship case. He left after about 90 minutes.
+- `2026-04-01-03`
+  - Before: Trump is threatening to stop further support to Ukraine unless European nations who want nothing to do with the Iran war will come together and help the him in his war.
+  - After: The Financial Times reports that Trump threatened to halt weapons for Ukraine unless European countries helped reopen the Strait of Hormuz.
+- `2026-04-01-04`
+  - Before: In a speech today, Trump said that the federal government cannot take care of “daycare, medicaid, medicare” despite the president doing find with medicaid and medicare for over 60 years. He also told Erica Kirk to sue Druski.
+  - After: In a speech, Trump said it is "not possible" for the federal government to pay for daycare, Medicaid and Medicare while it is fighting wars. He also told Erika Kirk she should sue the comedian Druski.
+- `2026-03-31-01`
+  - Before: For the first time since 2022, the U.S. gas prices have reached $4.
+  - After: U.S. gas prices topped $4 a gallon for the first time since 2022.
+- `2026-03-31-02`
+  - Before: Trump is mad his approval ratings are low, so he’s lashing out at our allies on Truth Social
+  - After: Trump criticized European allies on Truth Social over their reluctance to help with the Iran war.
+- `2026-03-31-03`
+  - Before: According to NBC News, ICE is going to be stationed outside of the Marine Corps graduation ceremony at Camp Pendleton to check their citizenship status.
+  - After: NBC News reports that ICE agents will be stationed at Marine Corps graduation events at Parris Island, South Carolina.
+- `2026-03-31-04`
+  - Before: Now Italy joins the group of nations that do not want the U.S. to use its airspace for US/Israeli operations.
+  - After: Italy refused to let U.S. aircraft use its Sigonella base in Sicily for Middle East operations.
+- `2026-03-31-05`
+  - Before: Krist Noem states she’s been devastated that her husband is a secret cross-dresser despite the fact that she's a philanderer.
+  - After: Kristi Noem said she was "devastated" by a report about her husband Bryon's private cross-dressing.
+- `2026-03-31-06`
+  - Before: A judge blocks the construction of Trump’s hideous ballroom until Congress approves it.
+  - After: A federal judge halted construction of Trump's White House ballroom until Congress approves it.
+- `2026-03-31-07`
+  - Before: Trump signs an Executive Order overhauling mail in ballots, despite the fact that he mailed in his ballot.
+  - After: Trump signed an executive order on citizenship verification and mail-in ballots, though he has voted by mail himself.
+- `2026-03-31-08`
+  - Before: Hegseth lifted a suspension for an unauthorized flyby at Kid Rock’s house, despite the fact that they were on taxpayer's dime.
+  - After: Hegseth lifted the suspension of Army helicopter crews who hovered near Kid Rock's home.
+- `2026-03-31-09`
+  - Before: Convicted January 6th perpetrator, who was later pardoned by Trump, Daniel Tocci, has now been convicted for possession of CSAM, and other related charges. This is not even the first time that this has happened this month.
+  - After: Daniel Tocci, a January 6 defendant pardoned by Trump, was sentenced to four years in prison for possessing child sexual abuse material.
+- `2026-03-30-01`
+  - Before: Trump is threatening to bomb desalination plants and other energy plants in Iran, which would be a war crime.
+  - After: Trump threatened to destroy Iran's power plants, oil wells, Kharg Island and possibly its desalination plants if a deal is not reached and the Strait of Hormuz is not reopened.
+- `2026-03-30-02`
+  - Before: A “Democrat” candidate is running against an Independent to trick voters in Nebraska.
+  - After: Nebraska Democrats allege that William Forbes, a pastor who voted for Trump and is running in their Senate primary, is a plant meant to hurt independent Dan Osborn.
+- `2026-03-30-03`
+  - Before: Axios is weighing cutting more healthcare money in order to fund the war in Iran.
+  - After: Axios reports that Republicans are weighing health care cuts, including to ACA subsidies, to help pay for the Iran war.
+- `2026-03-30-04`
+  - Before: An art exhibit on the National Mall, a giant golden toilet, was made to mock Trump and his tacky and unnecessary remodeling of the White House.
+  - After: A golden toilet sculpture placed on the National Mall by an anonymous group mocks Trump's White House renovations.
+- `2026-03-30-05`
+  - Before: Trump's approval rating reached a record low of 33%. Republicans are panicking. A new poll shows that the economy was better under Biden.
+  - After: Trump's approval rating fell to 33% in a UMass Amherst poll, a low for his second term.
+- `2026-03-30-06`
+  - Before: Trump is telling people, aides that he is willing to capitulate to Iran, even if the Strait of Hormuz stays closed. TACO!
+  - After: The Wall Street Journal reports that Trump told aides he is willing to end the Iran war even if the Strait of Hormuz largely remains closed.
+- `2026-03-29-01`
+  - Before: Iran has threatened strikes on American universities that have campuses all over the world.
+  - After: Iran's Revolutionary Guards warned that U.S.-affiliated university campuses in the Middle East could become "legitimate targets" after strikes damaged Iranian universities.
+- `2026-03-29-02`
+  - Before: Trump has no called for the complete repeal of the ACA, without any “concepts of a plan”.
+  - After: Trump called for the Affordable Care Act to be replaced with direct payments to individuals to buy their own health coverage.
+- `2026-03-29-03`
+  - Before: Iran says it is waiting for Americans to arrive so it can set American troops “ablaze”.
+  - After: Iranian officials warned that any U.S. ground forces sent into Iran would face a fierce response.
+- `2026-03-29-04`
+  - Before: Pope Leo said in a Sunday mass that God rejects prayers from leaders who wage war.
+  - After: At Palm Sunday Mass, Pope Leo said God rejects the prayers of leaders who wage war.
+- `2026-03-29-05`
+  - Before: In a strange move, the White House launched a website called “Onlyfarmers.com”, ironically being the worst president for farmers in decades.
+  - After: The White House launched a website called OnlyFarms.gov to promote its agriculture policies.
+- `2026-03-29-06`
+  - Before: According to HuffPo, Trump’s cost to playing golf at his tournaments, has exceeded $100m
+  - After: The estimated taxpayer cost of Trump's golf trips in his second term has passed $100 million.
+- `2026-03-29-07`
+  - Before: In a strange photo, TMZ has caught South Carolina Senator Lindsay Graham, who spearheaded the war in Iran, vacationing at Disney World while people are suffering.
+  - After: Sen. Lindsey Graham was photographed at Walt Disney World during the partial government shutdown.
+- `2026-03-29-08`
+  - Before: According to the NYT, Trump’s ballroom is being mocked by professional architects for its aesthetics and the fact it makes no sense.
+  - After: A New York Times feature presented architects' criticisms of Trump's ballroom, including its rushed approval, a grand staircase that leads nowhere and its scale relative to the White House.
+- `2026-03-28-01`
+  - Before: The Yemeni Houthis have gotten involved in the war in Iran
+  - After: Yemen's Houthis joined the Iran war, launching their first missile attack on Israel since the conflict began.
+- `2026-03-28-02`
+  - Before: The ‘No Kings’ protest was one the largest protest in American history, and extended to across the world. Organizers say more than 8 million.
+  - After: Organizers said more than 8 million people took part in the third No Kings protest at more than 3,300 events in the U.S. and abroad.
+- `2026-03-28-03`
+  - Before: According to WaPo, the Pentagon is preparing for boots on the ground in Iran.
+  - After: The Washington Post reports that the Pentagon is preparing for weeks of possible ground operations in Iran.
+- `2026-03-27-01`
+  - Before: About 20 years ago, it was reported that Private Investigators removed digital hard drives and other documents before the feds got their hands on them back in 2005.
+  - After: House Oversight Democrats are seeking testimony from private investigators who removed computers from Epstein's Palm Beach home in 2005, before police executed a search warrant.
+- `2026-03-27-02`
+  - Before: Iranian hackers appear to have hacked FBI Director Kash Patel’s email
+  - After: Iran-linked hackers breached FBI Director Kash Patel's personal email and published photos and documents.
+- `2026-03-27-03`
+  - Before: The NYT is reporting that Hegseth removed two promotions from two black female officers because Trump did not want to stand next to a black female at military events.
+  - After: The New York Times reports that Hegseth removed two Black and two female Army officers from a one-star promotion list.
+- `2026-03-27-04`
+  - Before: MAGA Civil War continues as Johnson torpedoes the end of the partial government shutdown.
+  - After: Speaker Mike Johnson and House Republicans rejected a Senate-passed deal to fund DHS, prolonging the partial government shutdown.
+- `2026-03-27-05`
+  - Before: At the CPAC convention, one speaker mentioned wanting “impeachment hearings,” and people actually cheered.
+  - After: At CPAC, chairman Matt Schlapp asked the crowd whether they wanted impeachment hearings. Some attendees cheered, and he replied, "That was the wrong answer."
+- `2026-03-27-06`
+  - Before: Attorney General Pam Bondi claimed on Fox News that being a citizens NOT a right. WTF??
+  - After: Attorney General Pam Bondi said on Fox News that "being a citizen in our country is a privilege, not a right," while discussing denaturalization.
+- `2026-03-27-07`
+  - Before: Politico is reporting that Acting Director Todd Lyons is reported to have been hospitalized several times due to the stress of running ICE.
+  - After: Politico reports that acting ICE Director Todd Lyons was hospitalized at least twice in seven months for stress-related issues.
+- `2026-03-27-08`
+  - Before: Budget plans have leaked, showing that Trump wants to cut the NIH by 20%. The NIH does a lot of disease research.
+  - After: Sources said the White House planned to propose a 20% cut to NIH funding, which supports disease research.
+- `2026-03-27-09`
+  - Before: During his cabinet, Trump made up a story about reducing the cost of sharpies that was completely made up.
+  - After: At a Cabinet meeting, Trump told a long story about negotiating a price for custom Sharpie pens.
+- `2026-03-27-10`
+  - Before: Trump called the Strait of Hormuz the “Strait of Trump”.
+  - After: Trump referred to the Strait of Hormuz as the "Strait of Trump."
+- `2026-03-26-01`
+  - Before: Trump is still claiming, without evidence, that Iran is ready for a deal when Iran categorically denies it.
+  - After: Trump said Iran was "begging" for a deal, while Iran's foreign minister said no negotiations had taken place.
+- `2026-03-26-02`
+  - Before: White House keeps posting cryptic 4-second videos without explanation
+  - After: The White House posted cryptic short videos without explanation.
+- `2026-03-26-03`
+  - Before: AP reports that the DOJ has settled with former National Security Advisor Michael Flynn on a “malicious prosecution” charge. The only problem is that he was found guilty in court, and Trump pardoned him.
+  - After: The Justice Department agreed to pay Michael Flynn about $1.25 million to settle his malicious prosecution lawsuit. Flynn had pleaded guilty to lying to the FBI and was later pardoned by Trump.
+- `2026-03-26-04`
+  - Before: According to the Financial TimesAccording to an OECD forecast, the Iran war will surge inflation possibly up to 4.2%, which will be the highest in the G& world. During the Biden Administration, the U.S. had among the lowest in the G7.
+  - After: The OECD forecast U.S. inflation of 4.2% in 2026 because of the Iran war energy shock, the highest in the G7.
+- `2026-03-26-05`
+  - Before: The Army raises its minimum enlistment age to 42
+  - After: The Army raised its maximum enlistment age to 42.
+- `2026-03-26-06`
+  - Before: According to NBC the DOJ relied on an erroneous ICE memo to rely on civil arrests across the country. Turns out, they weren’t allowed to arrest people during their routine visits, but the Trump Admin did it anyway.
+  - After: The Justice Department admitted that it wrongly relied on an ICE memo to justify civil arrests at immigration courts.
+- `2026-03-26-07`
+  - Before: According to ZTA News, Pentagon staffers mock Secretary Hegseth, calling him “Dumb McNamara.”
+  - After: Zeteo reports that some Pentagon staffers call Hegseth "Dumb McNamara."
+- `2026-03-26-08`
+  - Before: According to Vanity Fair, for the first time in American history, Trumps signature will be on the dollar bill, despite this never being the case in history.
+  - After: Treasury announced that Trump's signature will appear on future U.S. paper currency, the first time a sitting president's signature will do so.
+- `2026-03-25-01`
+  - Before: WaPo is reporting that Trump showed heavily classified documents in 2022 to people who weren’t supposed to see it. This possibly could to advance his business interests.
+  - After: A memo from Jack Smith's team says Trump showed a classified map to passengers on his plane in 2022 and that some documents at Mar-a-Lago were relevant to his business interests.
+- `2026-03-25-02`
+  - Before: Trump is getting video briefings every day with regard to the war in Iran, but there is concern that he is only being shown the good stuff.
+  - After: NBC News reports that Trump gets a daily video montage of successful U.S. strikes on Iran, and some allies worry he is not seeing the full picture.
+- `2026-03-25-03`
+  - Before: Iran mocks the U.S., saying it is negotiating with itself.
+  - After: An Iranian military spokesperson said the U.S. was "negotiating with itself," rejecting Trump's claims of peace talks.
+- `2026-03-25-04`
+  - Before: The NYT is reporting that strikes conducted against “narco-terrorists” in Iran actually hit a dairy farm, and not narco-terrorists.
+  - After: The New York Times reports that a site in Ecuador that the U.S. and Ecuador described as a narco-terrorist camp was actually a dairy farm.
+- `2026-03-25-05`
+  - Before: Noem and Lewandowski are facing an investigation regarding the ad she ran on a $220 million ad buy. And they are questioning how these contracts were awarded.
+  - After: The DHS inspector general opened an investigation into how DHS contracts were handled under Kristi Noem and Corey Lewandowski, including a $220 million ad campaign featuring Noem.
+- `2026-03-25-06`
+  - Before: USPS will implement a surcharge to cover rising fuel costs.
+  - After: USPS announced a temporary 8% price increase on several package services to cover rising fuel and transportation costs.
+- `2026-03-24-01`
+  - Before: Trump made an odd statement that Trump was given a LARGE present having to do with oil and gas. He wouldn’t say what the present was, but he said it was worth a lot.
+  - After: Trump said Iran had given the U.S. a "very big present" related to oil and gas, without saying what it was.
+- `2026-03-24-02`
+  - Before: Pete Hegseth’s pastor is calling for Texas Senate candidate James Talarico to die.
+  - After: Texas Senate candidate James Talarico said Brooks Potteiger, a pastor who advises Hegseth, had prayed for his death.
+- `2026-03-24-03`
+  - Before: Democrats flipped 2 House districts in Florida, both went heavy for Trump in 2024. Granted, they were tight races.
+  - After: In a Florida special election, a Democrat flipped the Republican-held state House district that includes Mar-a-Lago.
+- `2026-03-23-01`
+  - Before: Trump said he is easing talking with Iran, and will be postponing any plans to bomb their power plants, and Iran said Trump has not been talking to Iran.
+  - After: Trump postponed strikes on Iran's power plants for five days, citing productive talks, while Iran denied any talks were taking place.
+- `2026-03-23-02`
+  - Before: Trump is actively manipulating the stock market and oil markets with his uneasy statements.
+  - After: Critics say Trump's shifting statements on Iran are moving stock and oil markets.
+- `2026-03-23-04`
+  - Before: Trump was offered an offramp with the TSA, FEMA, Coast Guard, CISA etc. crisis, and Trump rejected it because the SAVE Act wouldn’t be passed.
+  - After: Trump rejected a proposed compromise to end the DHS shutdown, saying there should be no deal until Democrats back the SAVE America Act.
+- `2026-03-23-05`
+  - Before: Financial Times is reporting that traders have place massive bets against the oil markets, and then Trump said something, and those traders made millions betting against the markets.
+  - After: The Financial Times reports that about $580 million in oil futures traded roughly 15 minutes before Trump posted that talks with Iran were "productive," raising questions about advance knowledge.
+- `2026-03-23-06`
+  - Before: Steve Bannon is saying putting ICE at airports is a test run for the 2026 elections.
+  - After: Steve Bannon said putting ICE at airports is a "test run" for the 2026 elections.
+- `2026-03-22-01`
+  - Before: Trump, who said after Iran, the greatest threat to the United States is the “radical left”.
+  - After: Trump posted that "with the death of Iran," America's greatest enemy is the "Radical Left, Highly Incompetent, Democrat Party."
+- `2026-03-22-02`
+  - Before: Cuba is preparing for possible military aggression by the United States of America, as their power grid has collapsed again because of the United States blockade.
+  - After: Cuba's deputy foreign minister said its military is preparing for possible U.S. aggression, as the island's power grid collapsed again amid fuel shortages after the U.S. blocked oil shipments.
+- `2026-03-22-03`
+  - Before: Lindsay Graham is pressing Trump to put boots on the ground at Kargh Island, comparing it to Iwo Jima.
+  - After: Sen. Lindsey Graham urged Trump to send forces to take Kharg Island, saying, "We did Iwo Jima, we can do this."
+- `2026-03-22-04`
+  - Before: The U.S. State Department has issued a worldwide alert to all Americans overseas.
+  - After: The State Department issued a worldwide caution alert urging Americans abroad, especially in the Middle East, to exercise increased caution.
+- `2026-03-21-01`
+  - Before: Trump deploys ICE to airports across America.
+  - After: During the DHS shutdown, ICE agents were deployed to more than a dozen U.S. airports to help with crowd control.
+- `2026-03-21-02`
+  - Before: Trump makes a tacky statement regarding Trump’s statement saying that hes glad that Mueller is dead.
+  - After: After Robert Mueller died, Trump posted, "Good, I'm glad he's dead."
+- `2026-03-21-03`
+  - Before: Trump wants to bomb Iran’s powerplants. Iran responds with saying they will bomb desalinization plants in the region which could destroy drinking water in allied regions.
+  - After: After Trump threatened Iran's power plants, Iran said it would strike energy and desalination facilities in the region, which supply much of the Gulf's drinking water.
+- `2026-03-20-01`
+  - Before: WSJ is reporting that privately, Trump is telling advisors that mass deportations have gone too far.
+  - After: The Wall Street Journal reports that Trump privately told advisers some of his mass deportation policies went too far.
+- `2026-03-20-02`
+  - Before: Nextar came out and praised Trump and the FCC chair for the merger saying that it is “the anti-fake news”.
+  - After: Nexstar thanked Trump and FCC Chair Brendan Carr after its Tegna merger was approved. It had earlier described itself to regulators as "the anti-fake news."
+- `2026-03-20-03`
+  - Before: Trump’s close friend Paulo Zampoli, who introduced Trump to Melania, called ICE on his ex, and ICE deported Zampoli baby mama.
+  - After: The New York Times reports that Paolo Zampolli, the Trump friend who introduced him to Melania, asked an ICE official to detain his ex-partner amid a custody dispute. She was later deported to Brazil.
+- `2026-03-20-04`
+  - Before: Trump is calling NATO allies “cowards” for not helping us.
+  - After: Trump called NATO allies "cowards" for not helping reopen the Strait of Hormuz.
+- `2026-03-20-05`
+  - Before: Switzerland has banned all weapons sales as a result to the war in Iran.
+  - After: Switzerland halted new weapons export licenses to the U.S. because of the Iran war, citing its neutrality.
+- `2026-03-20-06`
+  - Before: Oklahoma City Thunder will not visit the White House to celebrate their win.
+  - After: The NBA champion Oklahoma City Thunder will not visit the White House, citing a "timing issue."
+- `2026-03-20-07`
+  - Before: Elon Musk has been found liable for defrauding Twitter
+  - After: A jury found Elon Musk liable for misleading Twitter shareholders during his 2022 takeover.
+- `2026-03-20-08`
+  - Before: Trump declared victory again with the war in Iran while at the same time wanting to put boots on the ground.
+  - After: Trump said the U.S. had won the war in Iran while his administration weighed sending ground troops.
+- `2026-03-20-09`
+  - Before: The U.S. government said it is easing sanctions of Iranian oil stuck at sea, which will help fund Iranians who could kill Americans.
+  - After: The Treasury temporarily allowed the sale of Iranian oil already loaded on ships, in a bid to lower prices.
+- `2026-03-19-01`
+  - Before: Joe Kent, former Counterterrorism Chief, said on Tucker Carlson that Iran posed no threat, and was not building nuclear weapons.
+  - After: Joe Kent, the former counterterrorism chief, told Tucker Carlson that Iran posed no imminent threat and that no intelligence showed Iran was close to a nuclear weapon.
+- `2026-03-19-02`
+  - Before: NBC News reports that Cory Lewandowski, who was an advisor and boytoy to Noem, was charging people a “success fee” in order to achieve government contracts.
+  - After: NBC News reports that some DHS contractors told White House officials they were asked to pay Corey Lewandowski a "success fee" tied to contracts.
+- `2026-03-19-03`
+  - Before: Trump, sitting next to the Japanese PM, was asked why he didn’t tell people about the attacks on Iran, and Trump responded with “why didn’t the Japanese tell us about Pearl Harbor?”
+  - After: Seated next to Japan's prime minister, Trump was asked why he had not told allies before striking Iran and replied, "Why didn't you tell me about Pearl Harbor?"
+- `2026-03-19-04`
+  - Before: Denmark apparently flew blood bags and explosives in the event that the U.S. would invade Greenland. They took it very seriously.
+  - After: Danish broadcaster DR reports that Denmark flew blood supplies and explosives to Greenland in January to prepare for a possible U.S. attack.
+- `2026-03-19-05`
+  - Before: Tennessee Republicans HB 754, which would publicly expose trans people who are seeking a sex change.
+  - After: Tennessee Republicans advanced HB 754, which would require gender clinics to report statistics on transition treatment to the state.
+- `2026-03-19-06`
+  - Before: The FCC has approved the deal between Nextar and Tegna
+  - After: The FCC approved Nexstar's acquisition of Tegna.
+- `2026-03-19-07`
+  - Before: The father of one of the fallen in the Iran war said that Hegseth said, “finish the job”. The father disputes that claim.
+  - After: Hegseth said families of fallen service members urged him to "finish the job" in Iran, but the father of one of them said he never said that.
+- `2026-03-18-01`
+  - Before: ICE has detained a DACA recipient who was delivering milk to his wife who had a baby that was in the NICU.
+  - After: ICE detained Juan Chavez Velasco, a DACA recipient, while he was bringing breast milk to his premature daughter in the NICU.
+- `2026-03-18-02`
+  - Before: Senator Ron Wyden said that DAG Todd Blanche is blocking documents regarding an investigation into a DEA probe linked to Epstein.
+  - After: Sen. Ron Wyden said Deputy Attorney General Todd Blanche blocked the DEA from releasing an unredacted file on a DEA investigation linked to Epstein.
+- `2026-03-18-03`
+  - Before: An unredacted Epstein contradicts the claim stating that Trump never kicked out Epstein out of Mar-a-Lago as claimed. This goes back to 2009.
+  - After: A previously redacted 2009 email reportedly says Trump's lawyer told Epstein's lawyers that Epstein was "never asked to leave" Mar-a-Lago, contradicting Trump's claim that he kicked him out.
+- `2026-03-18-04`
+  - Before: The WHO has stated that it is preparing for a worst-case scenario for a possible nuclear incident.
+  - After: The World Health Organization said it is preparing for a worst-case scenario of a nuclear incident in the Middle East.
+- `2026-03-18-05`
+  - Before: Pam Bondi said that she will not abide by a congressional subpoena.
+  - After: Democrats say Pam Bondi would not commit to complying with a congressional subpoena in the Epstein investigation.
+- `2026-03-18-06`
+  - Before: DoD is seeking $200b more to fight the Iran war.
+  - After: The Pentagon is seeking about $200 billion in extra funding for the Iran war.
