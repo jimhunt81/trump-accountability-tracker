@@ -9599,3 +9599,820 @@ Same rules as batches 1 to 8 (reputable, established outlets, court documents an
 - `2025-11-25-11`
   - Before: Republicans are considering rolling back key safety measures including alarms that remind people that babies are made in the back of the car.
   - After: Congressional Republicans were reported to be weighing rollbacks of some vehicle safety technology requirements. Safety advocates said these could include rear-seat child reminder alerts.
+
+## Batch 10 (2026-11-28): November 24, 2025 back to November 1, 2025
+
+Same rules as batches 1 to 9 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2025-11-24 back to 2025-11-01 (165 entries remain in the range after deletions; 163 of them now have sources).
+- Entries that got new sources: 162.
+- Rewritten: 165. Deleted: 4. Corrected, with a note: 134.
+- Site-wide entries with at least one source: 2127 of 3965.
+
+### Deleted
+- `2025-11-21-07`: Congress Eugene Vindman claims to have records of a phone call between Trump and MBS regarding the murder of Jamal Kashoggi.
+  - Reason: Duplicate of 2025-11-19-03 (Vindman on the Trump-MBS call); merged.
+- `2025-11-17-05`: A federal judge states that the prosecutors actions was egregious, and gave the Comey team access to grand jury materials. This almost never happens.
+  - Reason: Duplicate of 2025-11-17-03 (the magistrate judge's ruling in the Comey case); merged.
+- `2025-11-12-07`: It is reported that Ghislaine Maxwell is receiving rockstar treatment at FCI Bryan in Texas, even though she doesn’t qualify for a minimum security prison. She even gets a service dog.
+  - Reason: Duplicate of 2025-11-10-02 (reports of special treatment for Ghislaine Maxwell at FPC Bryan); merged.
+- `2025-11-10-04`: Trump insults Air Traffic Controllers on Truth Social
+  - Reason: Duplicate of 2025-11-11-02 (Trump's post criticizing air traffic controllers); merged.
+
+### Corrections (the wording changed to match reporting)
+- `2025-11-24-01`: Removed editorial wording.
+- `2025-11-24-02`: Corrected the description of the video.
+- `2025-11-24-03`: The dismissals were without prejudice.
+- `2025-11-24-04`: Added figures.
+- `2025-11-24-05`: Fixed the name. Quote softened.
+- `2025-11-24-06`: Corrected to match the reporting.
+- `2025-11-24-07`: Rewritten neutrally.
+- `2025-11-24-08`: Corrected: the taxes were from 2009, not 15 years.
+- `2025-11-23-01`: Corrected: Bacon named Witkoff.
+- `2025-11-23-02`: Corrected: the death figures are researchers' estimates for the USAID cuts.
+- `2025-11-23-03`: Added DHS's account.
+- `2025-11-22-01`: Corrected the wording.
+- `2025-11-22-02`: Clarified.
+- `2025-11-22-04`: Corrected: the top JAGs were fired in February, before the strikes began.
+- `2025-11-22-05`: Attributed, with the State Department's denial.
+- `2025-11-22-06`: Corrected: some accounts, not thousands. Locations can be masked by VPNs.
+- `2025-11-22-07`: Rewritten neutrally.
+- `2025-11-21-01`: Corrected the details.
+- `2025-11-21-02`: Corrected: no court has ruled on the boat strikes.
+- `2025-11-21-03`: Removed editorial wording. Trump later dropped the deadline.
+- `2025-11-21-04`: Corrected the wording.
+- `2025-11-21-05`: Removed the nickname. Johnson later denied planning a threshold change.
+- `2025-11-21-09`: Corrected: the order came from a federal district court.
+- `2025-11-20-01`: Rewritten neutrally. The White House said he was not calling for executions.
+- `2025-11-20-02`: Rewritten neutrally.
+- `2025-11-20-04`: Corrected: these were informal discussions.
+- `2025-11-20-05`: Attributed.
+- `2025-11-20-06`: Removed the nickname. Corrected the quote.
+- `2025-11-20-07`: Corrected: the policy was reversed.
+- `2025-11-20-08`: Corrected: contractors placed signs; there was no invasion.
+- `2025-11-20-09`: Corrected: the reporting describes an internal review.
+- `2025-11-20-10`: Fixed the name and wording.
+- `2025-11-19-01`: Corrected: the dispute was over this provision.
+- `2025-11-19-02`: Clarified.
+- `2025-11-19-03`: Merged with 2025-11-21-07.
+- `2025-11-19-04`: Attributed. Removed the legal conclusion.
+- `2025-11-19-05`: Added the reason.
+- `2025-11-19-06`: Attributed.
+- `2025-11-19-07`: Rewritten neutrally.
+- `2025-11-18-01`: The Supreme Court later allowed the map to be used.
+- `2025-11-17-01`: Fixed the name.
+- `2025-11-17-02`: Corrected: it was Bondi's office, and the firing was in July.
+- `2025-11-17-03`: Merged with 2025-11-17-05. The order was later stayed.
+- `2025-11-17-04`: Corrected the attribution.
+- `2025-11-17-06`: Rewritten neutrally.
+- `2025-11-17-07`: Corrected the charge.
+- `2025-11-17-08`: Corrected the attribution: The New York Times reported this in November, and Reuters earlier.
+- `2025-11-16-01`: Removed editorial wording.
+- `2025-11-16-02`: Fixed garbled wording.
+- `2025-11-16-03`: Clarified. Swiss lawmakers later asked prosecutors to examine the gifts.
+- `2025-11-16-04`: Rewritten neutrally.
+- `2025-11-15-01`: The White House later said it covered his heart and abdomen.
+- `2025-11-15-03`: Corrected, with the department's explanation.
+- `2025-11-15-04`: Corrected: the report found no criminal charges against those arrested. DHS denied zip-tying children.
+- `2025-11-15-06`: Fixed the name.
+- `2025-11-14-02`: Rewritten neutrally.
+- `2025-11-14-03`: Corrected: it was a proposed rule.
+- `2025-11-14-04`: Rewritten neutrally.
+- `2025-11-14-05`: Added the reversal.
+- `2025-11-14-06`: Removed the nickname and an unverified number.
+- `2025-11-14-07`: Removed editorial wording.
+- `2025-11-14-08`: Added specifics.
+- `2025-11-14-09`: Removed an unverified quote.
+- `2025-11-14-11`: Rewritten neutrally.
+- `2025-11-13-01`: Rewritten neutrally.
+- `2025-11-13-02`: Added the fact-check findings.
+- `2025-11-13-03`: Corrected: it was displayed on 14th Street, not the National Mall.
+- `2025-11-13-04`: Attributed, with Gaetz's denial.
+- `2025-11-13-06`: Fixed the name. Attributed the criticism.
+- `2025-11-12-01`: Corrected: Giuffre did not confirm Trump's presence. Removed unverified claims.
+- `2025-11-12-02`: Corrected. Removed unverified quotes and figures.
+- `2025-11-12-03`: Corrected the sequence. Removed editorial wording.
+- `2025-11-12-04`: Corrected the details. Removed unverified claims.
+- `2025-11-12-05`: Corrected and rewritten neutrally. The Virginia bar declined to investigate.
+- `2025-11-12-06`: Rewritten neutrally. The ballroom provision is unverified.
+- `2025-11-12-09`: Corrected the details.
+- `2025-11-11-01`: Rewritten neutrally.
+- `2025-11-11-02`: Merged with 2025-11-10-04. Removed an unverified quote.
+- `2025-11-11-03`: Clarified.
+- `2025-11-11-04`: Removed editorial wording.
+- `2025-11-11-05`: Corrected: this was a stated plan, not a record number of students.
+- `2025-11-11-06`: Corrected: removed an unverified claim.
+- `2025-11-10-01`: Corrected the figure.
+- `2025-11-10-02`: Attributed to Raskin's whistleblower.
+- `2025-11-10-03`: Attributed.
+- `2025-11-10-05`: Clarified. The duties were sharply cut after a review.
+- `2025-11-10-06`: Clarified.
+- `2025-11-10-07`: Rewritten neutrally.
+- `2025-11-10-08`: Corrected: the probe targets former Obama officials.
+- `2025-11-10-09`: Corrected the wording.
+- `2025-11-10-10`: Clarified.
+- `2025-11-09-01`: Rewritten neutrally.
+- `2025-11-09-02`: Corrected the figures.
+- `2025-11-09-03`: Added the mixed reaction.
+- `2025-11-09-04`: Clarified.
+- `2025-11-08-02`: Clarified.
+- `2025-11-08-03`: Attributed.
+- `2025-11-07-01`: Clarified.
+- `2025-11-07-02`: Clarified the phased cuts.
+- `2025-11-07-03`: Fixed the name. Added the outcome.
+- `2025-11-07-04`: Corrected: removed an unlisted condition.
+- `2025-11-07-05`: Clarified.
+- `2025-11-07-07`: Corrected the wording.
+- `2025-11-07-08`: Clarified.
+- `2025-11-07-09`: Clarified.
+- `2025-11-06-01`: Corrected: removed an unverified comparison.
+- `2025-11-06-02`: Rewritten neutrally.
+- `2025-11-06-03`: Clarified.
+- `2025-11-06-04`: Fixed garbled wording.
+- `2025-11-06-07`: Rewritten neutrally.
+- `2025-11-05-03`: Corrected: he said this publicly.
+- `2025-11-05-05`: Added the outcome.
+- `2025-11-05-06`: Removed editorial wording.
+- `2025-11-04-01`: Clarified.
+- `2025-11-04-02`: Corrected: the post targeted Jewish voters who support Mamdani.
+- `2025-11-04-03`: Rewritten neutrally.
+- `2025-11-04-05`: Corrected: the statement was made in October.
+- `2025-11-04-06`: Fixed the name.
+- `2025-11-04-07`: Clarified.
+- `2025-11-03-01`: Clarified.
+- `2025-11-03-02`: Corrected: the low was for the second term.
+- `2025-11-03-03`: Clarified.
+- `2025-11-03-04`: Removed insulting wording.
+- `2025-11-02-01`: Clarified both accounts.
+- `2025-11-02-02`: Removed an unverified claim about the poll's sample.
+- `2025-11-02-03`: Corrected: the memo requires approval; it is not an outright ban.
+- `2025-11-02-04`: Fixed garbled wording.
+- `2025-11-02-05`: Corrected: charges were later filed.
+- `2025-11-01-01`: Rewritten neutrally.
+- `2025-11-01-03`: Clarified that the report is unconfirmed.
+- `2025-11-01-04`: Clarified.
+- `2025-11-01-06`: Corrected: he said "probably illegal."
+- `2025-11-01-07`: Corrected: ProPublica reported on the rules; it did not write them.
+- `2025-11-01-08`: Fixed garbled wording.
+
+### Sources added
+- `2025-11-24-02`: [NPR](https://www.npr.org/2025/11/24/nx-s1-5619314/pentagon-mark-kelly-trump-hegseth-military); [ABC News](https://abcnews.com/Politics/pentagon-launching-review-democratic-sen-mark-kelly/story?id=127827953)
+- `2025-11-24-03`: [NBC News](https://www.nbcnews.com/politics/justice-department/judge-dismisses-cases-james-comey-letitia-james-finding-prosecutor-was-rcna244775); [Reuters](https://www.reuters.com/world/us-judge-tosses-case-against-ex-fbi-chief-comey-rebuking-trump-prosecutor-2025-11-24/)
+- `2025-11-24-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-family-crypto-crash-net-worth-billion-b2871258.html); [ABC News](https://abcnews.com/US/bitcoin-sell-off-halts-trump-familys-crypto-windfall/story?id=128035773)
+- `2025-11-24-05`: [The Hill](https://thehill.com/homenews/senate/5620723-mark-kelly-court-martial-hegseth-dod-gallego-arizona/); [NBC News](https://www.nbcnews.com/politics/congress/defense-department-investigation-sen-mark-kelly-rcna245675)
+- `2025-11-24-06`: [Politico](https://www.politico.com/news/2025/11/24/trump-health-care-subsidies-backlash-00667751); [Axios](https://www.axios.com/2025/11/25/white-house-delay-obamacare-subsidy-plan)
+- `2025-11-24-07`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-x-impeachment-b2872271.html)
+- `2025-11-24-08`: [AP](https://apnews.com/article/jim-justice-west-virginia-debts-267eebf070f1b56b1efcb4bc153aea48); [NBC News](https://www.nbcnews.com/politics/congress/jim-justice-west-virginia-republican-sued-5-million-back-taxes-irs-doj-rcna245767)
+- `2025-11-23-01`: [The Hill](https://thehill.com/homenews/5622909-bacon-criticizes-witkoff-negotiator/); [The Guardian](https://www.theguardian.com/us-news/2025/nov/26/republicans-steve-witkoff-leaked-call-russia-ukraine)
+- `2025-11-23-02`: [Reuters](https://www.reuters.com/world/us/doge-doesnt-exist-with-eight-months-left-its-charter-2025-11-23/); [Harvard T.H. Chan School of Public Health](https://hsph.harvard.edu/news/usaid-shutdown-has-led-to-hundreds-of-thousands-of-deaths/)
+- `2025-11-23-03`: [The Guardian](https://www.theguardian.com/us-news/2025/nov/23/ice-oregon-student-citizen-detained-immigration); [OPB](https://www.opb.org/article/2025/11/21/mcminville-high-school-oregon-ice-immigration-customs-enforcement/)
+- `2025-11-22-01`: [NBC News](https://www.nbcnews.com/politics/congress/sen-elissa-slotkin-receives-bomb-threat-urging-military-refuse-illegal-rcna245288); [Michigan Public](https://www.michiganpublic.org/politics-government/2025-11-25/slotkin-says-she-faces-fbi-inquiry-more-death-threats-after-video-trump-called-seditious)
+- `2025-11-22-02`: [The Washington Post](https://www.washingtonpost.com/politics/2025/11/22/eugene-vindman-ukraine-pentagon-consulting/); [Rep. Eugene Vindman](https://vindman.house.gov/2025/11/22/trumps-retribution-campaign-silence-intimidate-vindman-for-speaking-the-truth/)
+- `2025-11-22-03`: [Washingtonian](https://washingtonian.com/2025/11/24/photos-thousands-rally-to-demand-trumps-impeachment/); [Washington Blade](https://www.washingtonblade.com/2025/11/24/photos-remove-the-regime-rally-march/)
+- `2025-11-22-04`: [CNN](https://www.cnn.com/2025/10/15/politics/pentagon-lawyers-sidelined-jags); [The New York Times](https://www.nytimes.com/2025/02/22/us/politics/hegseth-firings-military-lawyers-jag.html)
+- `2025-11-22-05`: [AP](https://apnews.com/article/ukraine-peace-plan-security-confernece-halifax-senators-6041a181cbe0de6498e1043d9a982f4b); [Reuters](https://www.reuters.com/world/europe/us-peace-plan-ukraine-drew-russian-document-sources-say-2025-11-26/)
+- `2025-11-22-06`: [AP](https://apnews.com/article/x-location-accounts-maga-screenshots-251894a9a5d2290503ce5d726322470d); [The Guardian](https://www.theguardian.com/us-news/2025/nov/23/rightwing-influencers-outside-us-x-twitter-tool)
+- `2025-11-22-07`: [The Hill](https://thehill.com/homenews/senate/5620723-mark-kelly-court-martial-hegseth-dod-gallego-arizona/)
+- `2025-11-21-01`: [The Guardian](https://www.theguardian.com/us-news/2025/nov/21/fbi-signal-group-chat-immigration); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/fbi-signal-immigration-new-york-ice-agents-b2870049.html)
+- `2025-11-21-02`: [Reuters](https://www.reuters.com/world/us/us-judge-halts-trumps-national-guard-deployment-washington-dc-2025-11-20/); [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/11/20/trump-dc-national-guard-ruling/)
+- `2025-11-21-03`: [Reuters](https://www.reuters.com/world/europe/top-ukraine-security-official-denies-accepting-terms-trumps-peace-plan-2025-11-21/); [Reuters](https://www.reuters.com/world/europe/trump-says-no-firm-deadline-ukraine-russia-reach-peace-deal-2025-11-26/)
+- `2025-11-21-04`: [ProPublica](https://www.propublica.org/article/texas-abortion-ban-tierra-walker-preeclampsia); [CNN](https://www.cnn.com/2025/11/19/health/tierra-walker-death-texas-propublica)
+- `2025-11-21-05`: [Axios](https://www.axios.com/2025/11/21/mike-johnson-house-discharge-petitions-epstein)
+- `2025-11-21-06`: [The Guardian](https://www.theguardian.com/us-news/2025/nov/21/epstein-survivors-death-threats); [Axios](https://www.axios.com/2025/11/22/epstein-files-death-threats-survivors-trump)
+- `2025-11-21-08`: [AP](https://apnews.com/article/marjorie-taylor-green-congress-resigns-trump-maga-5f42d4893343babc8e87da1491a0de2b); [ABC News](https://abcnews.com/Politics/rep-marjorie-taylor-greene-resign-congress-january/story?id=127771912)
+- `2025-11-21-09`: [Reuters](https://www.reuters.com/world/us/texas-asks-us-supreme-court-allow-pro-republican-voting-map-2025-11-21/); [U.S. Supreme Court](https://www.supremecourt.gov/orders/courtorders/112125zr_5536.pdf)
+- `2025-11-20-01`: [Reuters](https://www.reuters.com/world/us/trump-says-democrats-who-told-us-military-refuse-illegal-orders-deserve-death-2025-11-20/); [AP](https://apnews.com/article/trump-military-traitors-sedition-illegal-orders-c5fc3c5bd2fbc6b1204550e4203c24b2)
+- `2025-11-20-02`: [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-white-house-says-trump-calling-a-reporter-piggy-shows-hes-frank-and-open); [The Washington Post](https://www.washingtonpost.com/politics/2025/11/20/trump-reporters-piggy/)
+- `2025-11-20-03`: [AP](https://apnews.com/article/immigration-border-patrol-surveillance-drivers-ice-trump-9f5d05469ce8c629d6fecf32d32098cd); [AP](https://apnews.com/article/immigration-border-patrol-surveillance-drivers-trump-takeaways-48a6056d5661c676d33867afe4724464)
+- `2025-11-20-04`: [The Guardian](https://www.theguardian.com/us-news/2025/nov/20/warner-bros-discovery-takeover-paramount-skydance-larry-ellison); [TheWrap](https://www.thewrap.com/larry-ellison-white-house-cnn-hosts-paramount-wbd/)
+- `2025-11-20-05`: [The Hill](https://thehill.com/policy/defense/5628685-service-members-boat-strikes-orders-hegseth/); [NPR](https://www.npr.org/2025/12/12/nx-s1-5629164/boat-strikes-service-members-legal-risk)
+- `2025-11-20-06`: [ABC News](https://abcnews.com/Politics/trump-calls-democratic-veterans-congress-traitors-telling-service/story?id=127711253)
+- `2025-11-20-07`: [AP](https://apnews.com/article/coast-guard-swastikas-nooses-hate-symbols-policy-43b1ff282da18694184ff20ff8ce7c4a); [The Washington Post](https://www.washingtonpost.com/national-security/2025/11/21/coast-guard-policy-hate-symbols-swastika/)
+- `2025-11-20-08`: [The Telegraph](https://www.telegraph.co.uk/us/news/2025/11/21/us-accidentially-invades-mexico/); [KRGV](https://www.krgv.com/news/mexico-responds-after-u-s-military-contractors-install-no-trespassing-signs-along-matamoros-beach/)
+- `2025-11-20-09`: [ABC News](https://abcnews.com/US/doj-fbi-probing-top-trump-administration-officials-investigations/story?id=127602305); [Reuters](https://www.reuters.com/world/us/us-doj-investigating-handling-senator-schiff-mortgage-fraud-probe-cnn-reports-2025-11-20/)
+- `2025-11-20-10`: [Michigan Public](https://www.michiganpublic.org/politics-government/2025-11-25/slotkin-says-she-faces-fbi-inquiry-more-death-threats-after-video-trump-called-seditious); [NBC News](https://www.nbcnews.com/politics/congress/sen-elissa-slotkin-receives-bomb-threat-urging-military-refuse-illegal-rcna245288)
+- `2025-11-19-01`: [AP](https://apnews.com/article/arctic-frost-senate-lawsuits-c266167102b9c367179618b6cd8bd697); [Reuters](https://www.reuters.com/legal/government/us-house-vote-senate-january-6-provision-bares-fresh-republican-rift-2025-11-19/)
+- `2025-11-19-02`: [NBC News](https://www.nbcnews.com/politics/congress/obamacare-premium-subsidies-likely-expire-trump-opposes-extension-rcna244650); [Bloomberg](https://www.bloomberg.com/news/articles/2025-11-18/trump-tells-congress-to-not-waste-time-on-obamacare-subsidies)
+- `2025-11-19-03`: [Rep. Eugene Vindman](https://vindman.house.gov/2025/11/22/trumps-retribution-campaign-silence-intimidate-vindman-for-speaking-the-truth/); [The Washington Post](https://www.washingtonpost.com/politics/2025/11/22/eugene-vindman-ukraine-pentagon-consulting/)
+- `2025-11-19-04`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/11/19/comey-trump-abuse-power-hearing/); [The Hill](https://thehill.com/regulation/court-battles/5612407-comeys-challenge-trump-prosecution/)
+- `2025-11-19-05`: [Reuters](https://www.reuters.com/world/us-canceling-octobers-employment-report-after-shutdown-prevented-data-collection-2025-11-19/); [Bureau of Labor Statistics](https://www.bls.gov/bls/2025-lapse-revised-release-dates.htm)
+- `2025-11-19-06`: [Reuters](https://www.reuters.com/investigations/inside-trump-familys-global-crypto-cash-machine-2025-10-28/); [House Judiciary Committee Democrats](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2025-11-24.hjc-dem-staff-report-trump-crypto-corruption-small_0.pdf)
+- `2025-11-18-01`: [Reuters](https://www.reuters.com/world/federal-judges-block-texas-using-new-congressional-map-2025-11-18/); [The Texas Tribune](https://www.texastribune.org/2025/11/18/texas-redistricting-ruling-lawsuit-el-paso-court-2026-midterms/)
+- `2025-11-18-02`: [Politico](https://www.politico.com/news/2025/11/18/house-approves-epstein-files-bill-in-near-unanimous-vote-00656764); [Office of the Clerk, U.S. House](https://clerk.house.gov/Votes/2025289)
+- `2025-11-18-03`: [Reuters](https://www.reuters.com/world/us/trump-calls-abcs-broadcasting-licenses-be-revoked-2025-11-18/); [AP](https://apnews.com/article/media-trump-saudi-arabia-epstein-khashoggi-mbs-6cb0300433689c914250e475c4ae8483)
+- `2025-11-18-04`: [The Hill](https://thehill.com/homenews/senate/5611756-senate-epstein-files-bill/); [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/4405/actions)
+- `2025-11-17-01`: [The New York Times](https://www.nytimes.com/2025/11/23/us/politics/kash-patel-girlfriend-fbi-protection.html); [MS NOW](https://www.ms.now/news/kash-patel-girlfriend-fbi-detail-alexis-wilkins-rcna243999)
+- `2025-11-17-02`: [Bloomberg Law](https://news.bloomberglaw.com/us-law-week/bondi-fires-her-personal-ethics-chief-as-doj-purge-continues); [The Guardian](https://www.theguardian.com/us-news/2026/jan/03/pam-bondi-doj-joseph-tirell-fired)
+- `2025-11-17-03`: [Reuters](https://www.reuters.com/world/us-judge-orders-doj-turn-over-comey-grand-jury-materials-citing-misconduct-2025-11-17/)
+- `2025-11-17-04`: [NPR](https://www.npr.org/2025/11/17/nx-s1-5610955/doj-official-told-prosecutors-that-u-s-should-just-sink-drug-boats); [Reuters](https://www.reuters.com/legal/government/us-official-advocated-sinking-boats-carrying-suspected-drugs-witnesses-say-2025-11-17/)
+- `2025-11-17-06`: [Reuters](https://www.reuters.com/world/us/trump-welcome-saudi-crown-prince-with-offer-fighter-jets-business-deals-2025-11-18/); [FactCheck.org](https://www.factcheck.org/2025/11/trump-at-odds-with-cia-assessment-on-khashoggi-killing/)
+- `2025-11-17-07`: [AP](https://apnews.com/article/arizona-exlawmaker-indicted-petition-signatures-61a2d926acec2423f964ed4febd1374f); [Arizona Attorney General](https://www.azag.gov/press-release/attorney-general-mayes-announces-conviction-former-legislator-austin-smith)
+- `2025-11-17-08`: [The New York Times](https://www.nytimes.com/2025/11/16/us/politics/dhs-agents-reassigned.html); [Reuters](https://www.reuters.com/world/us/thousands-agents-diverted-trump-immigration-crackdown-2025-03-22/)
+- `2025-11-16-01`: [PBS NewsHour](https://www.pbs.org/newshour/show/military-personnel-seek-legal-advice-on-whether-trump-ordered-missions-are-lawful)
+- `2025-11-16-02`: [The Hill](https://thehill.com/homenews/campaign/5609031-indiana-redistricting-trump-pressure/); [Axios](https://www.axios.com/2025/11/16/trump-indiana-republicans-redistricting-pressure)
+- `2025-11-16-03`: [Axios](https://www.axios.com/2025/11/14/trump-swiss-gifts-gold-rolex); [Reuters](https://www.reuters.com/business/swiss-lawmakers-seek-probe-into-whether-gifts-trump-may-have-breached-law-2025-11-27/)
+- `2025-11-16-04`: [The Washington Post](https://www.washingtonpost.com/politics/2025/11/20/trump-reporters-piggy/)
+- `2025-11-16-05`: [Reuters](https://www.reuters.com/world/us/trump-urges-us-house-republicans-vote-release-epstein-files-2025-11-17/); [CNN](https://www.cnn.com/2025/11/16/politics/epstein-files-petition-growing-gop-support)
+- `2025-11-15-01`: [People](https://people.com/donald-trump-no-idea-part-body-mri-scanned-wasnt-brain-11859184); [CNN](https://www.cnn.com/2025/12/01/politics/mri-results-trump)
+- `2025-11-15-02`: [Reuters](https://www.reuters.com/world/us/lawmaker-marjorie-taylor-greene-blames-trump-threats-against-her-after-their-2025-11-15/); [NBC News](https://www.nbcnews.com/politics/congress/rep-marjorie-taylor-greene-blasts-trump-vicious-unwarranted-attacks-re-rcna244351)
+- `2025-11-15-03`: [AP](https://apnews.com/article/trump-pardon-biden-justice-department-ed-martin-d525b1911534a40f70394fddf396acc1); [The Guardian](https://www.theguardian.com/us-news/2025/nov/15/trump-signatures-clemency-orders)
+- `2025-11-15-04`: [ProPublica](https://www.propublica.org/article/chicago-venezuela-immigration-ice-fbi-raids-no-criminal-charges); [ProPublica](https://www.propublica.org/article/chicago-immigration-raid-ice-dhs-fbi-federal-tort-claims)
+- `2025-11-15-05`: [AP](https://apnews.com/article/daniel-edwin-wilson-pardon-trump-capitol-riot-fdd10aaab22a8996a097704bea37b6ae); [Politico](https://www.politico.com/news/2025/11/15/trump-re-pardons-a-jan-6-defendant-to-erase-unrelated-gun-conviction-five-year-jail-term-00653425)
+- `2025-11-15-06`: [NPR](https://www.npr.org/2025/11/17/nx-s1-5610501/trump-seth-meyers-fired); [USA Today](https://www.usatoday.com/story/entertainment/tv/2025/11/17/trump-seth-meyers-fcc-chair-brendan-carr/87315926007/)
+- `2025-11-14-01`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-14-2025)
+- `2025-11-14-02`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-14-2025)
+- `2025-11-14-03`: [Reuters](https://www.reuters.com/world/us-drops-biden-plan-require-passenger-compensation-delayed-flights-2025-11-14/); [Federal Register](https://www.federalregister.gov/documents/2025/11/17/2025-20042/airline-passenger-rights-withdrawal)
+- `2025-11-14-04`: [USA Today](https://www.usatoday.com/story/news/politics/2025/11/14/trump-doj-investigate-democrats-epstein/87268910007/)
+- `2025-11-14-05`: [Politico](https://www.politico.com/news/2025/11/14/trump-usda-snap-participants-reapply-benefits-00651874); [Politico](https://www.politico.com/news/2025/11/20/trump-rollins-snap-benefits-reapplication-00661001)
+- `2025-11-14-06`: [Axios](https://www.axios.com/2025/11/14/epstein-files-emails-release-virginia-giuffre); [Rep. Kelly Morrison](https://morrison.house.gov/media/press-releases/icymi-us-rep-kelly-morrison-reads-letter-epstein-survivors-house-floor)
+- `2025-11-14-07`: [NBC News](https://www.nbcnews.com/politics/elections/indiana-senate-leader-says-arent-enough-gop-votes-trump-redistricting-rcna244025); [Indiana Senate Republicans](https://www.indianasenaterepublicans.com/statement-from-senate-president-pro-tem-rodric-bray-regarding-possibility-of-redrawing-indiana-s-congressional-maps)
+- `2025-11-14-08`: [Reuters](https://www.reuters.com/world/us/us-catholic-bishops-condemn-trump-administrations-immigration-enforcement-2025-11-14/); [USCCB](https://www.usccb.org/news/2025/us-bishops-issue-special-message-immigration-plenary-assembly-baltimore)
+- `2025-11-14-09`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-exchange-with-reporters-aboard-air-force-one-en-route-west-palm-beach-florida-2)
+- `2025-11-14-10`: [CNN](https://www.cnn.com/2025/11/14/politics/trump-rescinds-marjorie-taylor-greene-endorsement-breakup-epstein); [The New York Times](https://www.nytimes.com/2025/11/14/us/politics/trump-marjorie-taylor-greene-split.html)
+- `2025-11-14-11`: [CNN](https://www.cnn.com/2025/11/14/politics/trump-rescinds-marjorie-taylor-greene-endorsement-breakup-epstein)
+- `2025-11-13-01`: [AP](https://apnews.com/live/donald-trump-news-updates-11-12-2025); [NBC News](https://www.nbcnews.com/politics/trump-administration/live-blog/trump-government-shutdown-house-vote-aca-schlossberg-live-updates-rcna242798)
+- `2025-11-13-02`: [PolitiFact](https://politifact.com/article/2025/nov/19/trump-epstein-thanksgiving-first-presidential-term/); [Snopes](https://www.snopes.com/news/2025/11/17/trump-epstein-thanksgiving-2017/)
+- `2025-11-13-03`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/11/13/trump-epstein-statue-busboys-poets/); [USA Today](https://www.usatoday.com/story/news/politics/2025/11/13/trump-epstein-holding-hands-statue-emails/87250796007/)
+- `2025-11-13-04`: [The New York Times](https://www.nytimes.com/2025/11/13/us/politics/in-matt-gaetz-scandal-circumstances-left-girl-vulnerable-to-exploitation.html); [House Ethics Committee report](https://www.congress.gov/committee-report/118th-congress/house-report/943/1)
+- `2025-11-13-05`: [Politico](https://www.politico.com/news/2025/11/12/white-house-shutdown-october-jobs-report-bls-00648420); [Reuters](https://www.reuters.com/world/us-canceling-octobers-employment-report-after-shutdown-prevented-data-collection-2025-11-19/)
+- `2025-11-13-06`: [The Hill](https://thehill.com/policy/defense/5605091-joint-task-force-southern-spear/); [Axios](https://www.axios.com/2025/11/14/hegseth-southern-spear-venezuela-caribbean)
+- `2025-11-12-01`: [The Washington Post](https://www.washingtonpost.com/politics/2025/11/12/house-democrats-release-epstein-email-that-claimed-trump-spent-hours-with-victim/); [Reuters](https://www.reuters.com/world/us/house-democrats-release-epstein-papers-saying-trump-knew-about-girls-2025-11-12/); [ABC News](https://abcnews.com/US/virginia-giuffre-trump-jeffrey-epstein/story?id=127468657)
+- `2025-11-12-02`: [CNN](https://www.cnn.com/2025/11/11/politics/uk-suspends-caribbean-intelligence-sharing-us); [The Guardian](https://www.theguardian.com/uk-news/2025/nov/11/uk-suspends-intelligence-sharing-with-us-amid-airstikes-in-the-caribbean); [Reuters](https://www.reuters.com/world/uk/rubio-denies-reporting-that-uk-cut-intel-sharing-over-boat-strikes-2025-11-12/)
+- `2025-11-12-03`: [AP](https://apnews.com/article/britain-bbc-trump-panorama-resignations-5f1351093a493c637124d8ea758260b9); [BBC News](https://www.bbc.co.uk/news/articles/c874nw4g2zzo)
+- `2025-11-12-04`: [CNN](https://www.cnn.com/2025/11/12/us/doj-investigation-berkeley-turning-point-protests-hnk); [CBS News](https://www.cbsnews.com/news/doj-investigating-violent-riots-uc-berkeley-turning-point-usa-event/)
+- `2025-11-12-05`: [CBS News](https://www.cbsnews.com/news/lindsey-halligan-bar-complaint-comey-james-trump/); [Campaign for Accountability](https://campaignforaccountability.org/watchdog-files-bar-complaint-against-interim-us-attorney-lindsey-halligan/)
+- `2025-11-12-08`: [Politico](https://www.politico.com/newsletters/playbook-pm/2025/11/12/new-epstein-emails-roil-the-hill-00648102)
+- `2025-11-12-09`: [CNN](https://www.cnn.com/2025/11/12/politics/trump-administration-meeting-house-effort-epstein-document-release); [The Hill](https://thehill.com/homenews/house/5602400-trump-boebert-mace-epstein-petition/)
+- `2025-11-11-01`: [CNN](https://www.cnn.com/2025/11/10/politics/senate-vote-government-shutdown-funding); [The New York Times](https://www.nytimes.com/2025/11/11/us/politics/trump-veterans-day-speech-shutdown.html)
+- `2025-11-11-02`: [NPR](https://www.npr.org/2025/11/10/nx-s1-5604664/trump-air-traffic-controllers-forced-time-off-bonus); [Reuters](https://www.reuters.com/sustainability/sustainable-finance-reporting/airlines-cancel-more-than-1500-us-flights-monday-shutdown-persists-2025-11-10/)
+- `2025-11-11-03`: [AP](https://apnews.com/article/trump-tariff-dividends-election-supreme-court-21ee2da1ab7966fa6566b81bc91b11d4); [Politico](https://www.politico.com/news/2025/11/13/republicans-in-congress-lukewarm-to-the-idea-of-tariff-rebate-checks-00650747)
+- `2025-11-11-04`: [Reuters](https://www.reuters.com/business/finance/trump-says-50-year-mortgages-would-be-no-big-deal-2025-11-11/); [Politico](https://www.politico.com/news/2025/11/10/trumps-50-year-mortgage-plan-is-getting-panned-allies-blame-this-man-00645654)
+- `2025-11-11-05`: [The Hill](https://thehill.com/homenews/administration/5602804-trump-criticism-conservative-maga-wing/)
+- `2025-11-11-06`: [Reuters](https://www.reuters.com/world/middle-east/trump-meet-sharaa-white-house-capping-major-turnaround-syria-2025-11-10/); [ABC News](https://abcnews.com/International/al-qaeda-syrias-presidency-rise-ahmad-al-sharaa/story?id=121788656)
+- `2025-11-10-01`: [Reuters](https://www.reuters.com/legal/government/trump-pardons-allies-accused-seeking-overturn-his-2020-election-loss-2025-11-10/); [Federal Register](https://www.federalregister.gov/documents/full_text/html/2025/11/14/2025-19928.html)
+- `2025-11-10-02`: [CNN](https://www.cnn.com/2025/11/10/politics/ghislaine-maxwell-special-treatment-commutation-raskin-whistleblower); [House Judiciary Committee Democrats](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2025-11-09-raskin-to-trump-wh-re-maxwell.pdf)
+- `2025-11-10-03`: [NBC News](https://www.nbcnews.com/news/us-news/whistleblower-provided-house-democrats-ghislaine-maxwell-documents-spe-rcna244418); [The Hill](https://thehill.com/homenews/5597856-maxwell-prison-perks-whistleblower/)
+- `2025-11-10-05`: [CNN](https://www.cnn.com/2026/01/01/business/pasta-tariff-italy); [Reuters](https://www.reuters.com/business/italy-says-us-has-sharply-cut-proposed-pasta-tariffs-after-review-2026-01-01/)
+- `2025-11-10-06`: [The Atlantic](https://www.theatlantic.com/politics/2025/11/indiana-redistricting-republican-trump/685057/); [Axios](https://www.axios.com/2025/11/25/congress-retirements-mtg-threats-censures-trump)
+- `2025-11-10-07`: [AP](https://apnews.com/article/trump-taylor-greene-foreign-leaders-c1d46c3e25ceb3485c2979f61c04f238); [Reuters](https://www.reuters.com/world/us/trump-says-marjorie-taylor-greene-has-lost-her-way-by-criticizing-him-2025-11-10/)
+- `2025-11-10-08`: [Miami Herald](https://www.miamiherald.com/news/local/article312905288.html); [The Washington Post](https://www.washingtonpost.com/national-security/2025/11/17/trump-obama-jason-quiones-miami-prosecutor/)
+- `2025-11-10-09`: [ABC7 New York](https://abc7ny.com/live-updates/government-shutdown-updates-house-speaker-mike-johnson-commits-vote-senate-funding-deal/18139514/entry/18140103/)
+- `2025-11-10-10`: [The Oregonian](https://www.oregonlive.com/business/2025/11/feds-told-oregon-grocers-they-couldnt-offer-10-off-to-snap-recipients-so-they-got-creative.html); [The Hill](https://thehill.com/business/5587057-usda-snap-discounts-grocery-stores/)
+- `2025-11-09-01`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-9-2025); [NBC News](https://www.nbcnews.com/politics/trump-administration/trump-floats-giving-americans-cash-health-care-tariff-dividends-rcna242835)
+- `2025-11-09-02`: [PolitiFact](https://politifact.com/factchecks/2025/nov/10/donald-trump/is-obama-getting-royalties-from-obamacare-no-trump/); [The Guardian](https://www.theguardian.com/us-news/2025/nov/09/trump-obama-obamacare-royalties-claim)
+- `2025-11-09-03`: [The Guardian](https://www.theguardian.com/sport/2025/nov/09/donald-trump-commanders-nfl-game-fan-reaction); [USA Today](https://www.usatoday.com/story/news/politics/2025/11/10/trump-booed-commanders-nfl/87192454007/)
+- `2025-11-09-04`: [WISN](https://www.wisn.com/article/trump-administration-tells-wisconsin-to-undo-foodshare-payments/69298640); [WPR](https://www.wpr.org/news/evers-says-state-food-benefits-remain-available-amid-trump-appeal-usda-order)
+- `2025-11-09-05`: [The New York Times](https://www.nytimes.com/2025/11/09/us/politics/mark-wolf-federal-judge-resigns.html); [The Atlantic](https://www.theatlantic.com/ideas/2025/11/federal-judge-resignation-trump/684845/)
+- `2025-11-08-01`: [Reuters](https://www.reuters.com/business/finance/trump-urges-lawmakers-give-healthcare-money-directly-people-2025-11-08/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-8-2025)
+- `2025-11-08-02`: [ABC News](https://abcnews.com/Politics/after-breakfast-trump-thune-reiterates-filibuster-happening-despite/story?id=127222696); [Reuters](https://www.reuters.com/business/aerospace-defense/trump-calls-end-filibuster-longest-ever-shutdown-drags-2025-11-05/)
+- `2025-11-08-03`: [AP](https://apnews.com/article/trump-washington-commanders-stadium-name-nfl-d229beaf321af4fad2f5ae36b8227c34); [ESPN](https://www.espn.com/nfl/story/_/id/46892115)
+- `2025-11-08-04`: [AP](https://apnews.com/article/irs-direct-file-not-available-2026-04f2d0c31bec80b55d122a0e76e08c36); [U.S. Treasury](https://home.treasury.gov/system/files/131/Report-Replacement-of-Direct-File-2025.pdf)
+- `2025-11-08-05`: [Reuters](https://www.reuters.com/business/finance/trump-says-50-year-mortgages-would-be-no-big-deal-2025-11-11/); [Politico](https://www.politico.com/news/2025/11/10/trumps-50-year-mortgage-plan-is-getting-panned-allies-blame-this-man-00645654)
+- `2025-11-08-06`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-banquet-mar-a-lago-snap-funding-b2861556.html)
+- `2025-11-07-01`: [NPR](https://www.npr.org/2025/11/14/nx-s1-5608348/trump-economy-affordability); [Politico](https://www.politico.com/news/2025/11/06/trump-affordability-election-voters-00640823)
+- `2025-11-07-02`: [Axios](https://www.axios.com/2025/11/07/flights-cuts-shutdown-airports-list-faa); [FAA](https://www.faa.gov/newsroom/dot-faa-announce-temporary-10-reduction-flights-40-airports)
+- `2025-11-07-03`: [Politico](https://www.politico.com/news/2025/11/07/ketanji-brown-jackson-supreme-court-snap-benefits-ruling-00643639); [U.S. Court of Appeals for the First Circuit](https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/25-2089____ORDERP-01A.pdf)
+- `2025-11-07-04`: [KFF Health News](https://kffhealthnews.org/health-industry/visa-public-charge-health-conditions-trump-state-department/); [The Washington Post](https://www.washingtonpost.com/business/2025/11/13/obesity-visa-rules-trump-administration/)
+- `2025-11-07-05`: [NBC News](https://www.nbcnews.com/politics/immigration/mega-detention-centers-ice-considers-buying-large-warehouses-hold-immi-rcna242423); [The Washington Post](https://www.washingtonpost.com/business/2025/12/24/ice-immigrants-detention-warehouses-deportation-trump/)
+- `2025-11-07-06`: [AP](https://apnews.com/article/china-nypd-michael-mcmahon-trump-pardon-01d4479986dfc799a1809b6d773021be); [CNN](https://www.cnn.com/2025/11/07/politics/michael-mcmahon-trump-pardon)
+- `2025-11-07-07`: [Reuters](https://www.reuters.com/business/aerospace-defense/us-streamline-pentagons-weapons-acquisition-amid-global-threats-2025-11-07/); [U.S. Department of Defense](https://www.defense.gov/News/Speeches/Speech/Article/4359074/remarks-by-secretary-of-war-pete-hegseth-on-the-arsenal-of-freedom-as-delivered/)
+- `2025-11-07-08`: [The Guardian](https://www.theguardian.com/music/2025/nov/08/olivia-rodrigo-trump-video); [Rolling Stone](https://www.rollingstone.com/music/music-news/olivia-rodrigo-slams-ice-using-song-hateful-propaganda-1235462106/)
+- `2025-11-07-09`: [U.S. Supreme Court](https://www.supremecourt.gov/orders/courtorders/110725zr_pnk0.pdf); [CNN](https://www.cnn.com/2025/11/07/politics/trump-administration-supreme-court-snap-benefits)
+- `2025-11-06-01`: [Reuters](https://www.reuters.com/business/world-at-work/layoffs-us-october-surge-two-decade-high-challenger-data-shows-2025-11-06/); [Challenger, Gray & Christmas](https://www.challengergray.com/blog/october-challenger-report-153074-job-cuts-on-cost-cutting-ai/)
+- `2025-11-06-02`: [CNN](https://www.cnn.com/2025/11/06/politics/walmart-thanksgiving-trump-fact-check); [PolitiFact](https://politifact.com/factchecks/2025/nov/14/donald-trump/walmart-thanksgiving-grocery-prices-inflation/)
+- `2025-11-06-03`: [The Hill](https://thehill.com/homenews/house/5593211-johnson-obamacare-vote-shutdown/); [ABC7 New York](https://abc7ny.com/live-updates/government-shutdown-updates-house-speaker-mike-johnson-commits-vote-senate-funding-deal/18139514/entry/18140103/)
+- `2025-11-06-04`: [Reuters](https://www.reuters.com/world/washington-sandwich-thrower-cleared-assaulting-us-agent-2025-11-06/); [CNN](https://www.cnn.com/2025/11/06/politics/sean-dunn-dc-sandwich-thrower-verdict)
+- `2025-11-06-05`: [Reuters](https://www.reuters.com/legal/government/trump-administration-must-fully-fund-food-aid-benefits-by-friday-us-judge-rules-2025-11-06/); [AP](https://apnews.com/article/snap-benefit-november-shutdown-086c15b0818e0cafae85090b34f44ba3)
+- `2025-11-06-06`: [Reuters](https://www.reuters.com/business/united-airlines-cut-4-flights-friday-through-sunday-2025-11-06/); [AP](https://apnews.com/article/government-shutdown-reduced-flights-a082a6817d960101968a923f7dfd8ef0)
+- `2025-11-06-07`: [The Hill](https://thehill.com/homenews/administration/5594443-vance-pushes-back-snap/); [AP](https://apnews.com/article/trump-snap-food-stamps-court-8bdaf319f25ea0854abb3bbd494b7f90)
+- `2025-11-05-01`: [AP](https://apnews.com/article/mississippi-elections-supermajority-democrats-win-bfe250938eed79b252ce6f24c1d20dce); [Mississippi Free Press](https://www.mississippifreepress.org/mississippi-democrats-break-republican-senate-supermajority-flipping-3-legislative-seats/)
+- `2025-11-05-02`: [AP](https://apnews.com/article/trump-tariffs-supreme-court-bc89f3a1f5fd66e5b59f6e5330a5c0ca); [Reuters](https://www.reuters.com/world/us/supreme-court-weighs-legality-tariffs-major-test-trumps-power-2025-11-05/)
+- `2025-11-05-03`: [Fox News](https://www.foxnews.com/politics/trump-says-election-results-not-good-republicans-citing-2-possible-reasons); [CBS News](https://www.cbsnews.com/live-updates/election-day-2025-voting-results/)
+- `2025-11-05-04`: [AP](https://apnews.com/article/government-shutdown-airlines-faa-e39c423facec2b0dcc2544af48de0fa1); [Reuters](https://www.reuters.com/business/aerospace-defense/us-may-cut-air-traffic-10-by-friday-without-shutdown-deal-sources-say-2025-11-05/)
+- `2025-11-05-05`: [Chicago Sun-Times](https://chicago.suntimes.com/immigration/2025/11/05/daycare-teacher-taken-by-ice-north-side-immigration); [AP](https://apnews.com/article/immigration-customs-chicago-blitz-6172c2bc30cd485f5b572a821fa3bc10)
+- `2025-11-05-06`: [AP](https://apnews.com/article/trump-cost-of-living-affordability-message-republicans-22511695fd763ccdb6461f7d65fc7a06); [NPR](https://www.npr.org/2025/11/15/nx-s1-5608379/white-house-pivots-to-affordability-as-president-trump-confronts-voter-discontent)
+- `2025-11-04-01`: [New Jersey Monitor](https://newjerseymonitor.com/2025/11/07/new-jersey-governor-voter-turnout/); [AP](https://apnews.com/article/election-2025-results-takeaways-charts-e440e2b57f751acb5e173ab35aab1bc6)
+- `2025-11-04-02`: [Reuters](https://www.reuters.com/world/us/trump-calls-jewish-supporters-new-yorks-mamdani-stupid-2025-11-04/); [NBC News](https://www.nbcnews.com/politics/elections/election-day-2025-trump-mamdani-jewish-voters-rcna241921)
+- `2025-11-04-03`: [The Hill](https://thehill.com/homenews/state-watch/5596031-snap-benefits-trump-usda-shutdown-chaos/)
+- `2025-11-04-04`: [AP](https://apnews.com/article/government-shutdown-air-traffic-controllers-duffy-delays-9afedfa9e5000510c77465808404c830); [Reuters](https://www.reuters.com/world/us/us-warns-mass-chaos-may-need-close-some-airspace-if-government-shutdown-2025-11-04/)
+- `2025-11-04-05`: [The Guardian](https://www.theguardian.com/us-news/2025/oct/07/government-shutdown-federal-workers-pay); [ABC News](https://abcnews.com/Business/trump-deny-back-pay-furloughed-government-employees-experts/story?id=126323652)
+- `2025-11-04-06`: [AP](https://apnews.com/article/georgia-public-service-commission-democrats-republicans-election-13064b8409c924571c4ebb5d356c5e15); [Reuters](https://www.reuters.com/business/energy/georgia-voters-oust-gop-utility-commissioners-over-rising-electricity-rates-2025-11-05/)
+- `2025-11-04-07`: [CBS News](https://www.cbsnews.com/live-updates/election-day-2025-voting-results/)
+- `2025-11-03-01`: [NBC News](https://www.nbcnews.com/politics/national-security/trump-administration-planning-new-mission-mexico-cartels-current-forme-rcna241167)
+- `2025-11-03-02`: [CNN](https://www.cnn.com/2025/11/03/politics/cnn-poll-democrats-trump-midterms); [The Hill](https://thehill.com/homenews/administration/5586268-trump-approval-hits-record-low/)
+- `2025-11-03-03`: [The Hill](https://thehill.com/business/5587057-usda-snap-discounts-grocery-stores/); [Snopes](https://www.snopes.com/fact-check/usda-snap-discounts-shutdown/)
+- `2025-11-03-04`: [Reuters](https://www.reuters.com/world/us/trump-threatens-restrict-federal-funds-new-york-city-if-mamdani-wins-2025-11-03/); [The Guardian](https://www.theguardian.com/us-news/2025/nov/03/trump-mamdani-new-york-election-mayor-cuomo)
+- `2025-11-03-05`: [CNN](https://www.cnn.com/2025/10/23/politics/jack-smith-asks-to-testify-congress); [The Washington Post](https://www.washingtonpost.com/national-security/2025/11/06/justice-jack-smith-trump-investigations-congress-testify/)
+- `2025-11-02-01`: [Los Angeles Times](https://www.latimes.com/california/story/2025-11-02/lawyers-say-ice-shot-us-citizen-from-behind-as-he-stopped-to-warn-them-of-childre); [The New York Times](https://www.nytimes.com/2025/11/03/us/ontario-ice-agent-shooting.html)
+- `2025-11-02-02`: [The Washington Post](https://www.washingtonpost.com/politics/2025/10/30/trump-shutdown-blame-poll/); [ABC News](https://abcnews.com/Politics/americans-increasingly-concerned-government-shutdown-blame-republicans-trump/story?id=127019678)
+- `2025-11-02-03`: [AP](https://apnews.com/article/defense-department-pentagon-hegseth-congress-c15a2050aa95998f28e31a6b5c1d287a); [CNN](https://www.cnn.com/2025/10/22/politics/hegseth-limit-congress-communication)
+- `2025-11-02-04`: [WIRED](https://www.wired.com/story/ice-social-media-surveillance-24-7-contract/); [AP](https://apnews.com/article/donald-trump-donald-trump-es-u-s-immigration-and-customs-enforcement-peter-thiel-james-duff-lyall-a6e783a92e6d7fdca43365f0466b2b60)
+- `2025-11-02-05`: [AP](https://apnews.com/article/detroit-michigan-halloween-terror-plot-fbi-patel-d4758edbde0b18c19ca7b38f9e836904); [AP](https://apnews.com/article/michigan-arrests-terror-plot-f47736ddf21df6614f75fb932d6aeac4)
+- `2025-11-02-06`: [USA Today](https://www.usatoday.com/story/news/politics/2025/11/03/trump-cuomo-mamdani-nyc-mayor-60-minutes/87060692007/); [CBS News](https://www.cbsnews.com/news/trump-mamdani-cuomo-nyc-mayor-60-minutes-interview/)
+- `2025-11-02-07`: [CBS News](https://www.cbsnews.com/news/trump-binance-cryptocurrency-tycoon-he-pardoned-dont-know-who-he-is/); [BBC](https://www.bbc.com/news/articles/cn7ek63e5xyo)
+- `2025-11-01-01`: [The Hill](https://thehill.com/homenews/administration/5584255-vance-halloween-costume-meme/); [The Guardian](https://www.theguardian.com/us-news/2025/nov/01/jd-vance-usha-christianity)
+- `2025-11-01-02`: [ABC News](https://abcnews.com/Politics/trump-hosted-great-gatsby-halloween-party-hours-snap/story?id=127091016); [USA Today](https://www.usatoday.com/story/news/politics/2025/11/02/trump-gatsby-1920s-party/87052157007/)
+- `2025-11-01-03`: [KTLA](https://ktla.com/news/local-news/happy-halloween-dhs-responds-to-federal-agents-wearing-horror-toy-masks-in-l-a-county/)
+- `2025-11-01-04`: [WIRED](https://www.wired.com/story/ice-bounty-hunter-spy-program/); [ICE request for information (DocumentCloud)](https://s3.documentcloud.org/documents/26217479/november-2025-ice-skip-tracing-rfi.pdf)
+- `2025-11-01-05`: [CNN](https://www.cnn.com/2025/11/01/politics/trump-pentagon-nigeria-action); [BBC](https://www.bbc.com/news/articles/cev18jy21w7o)
+- `2025-11-01-06`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-november-1-2025); [Office of Sen. Ed Markey](https://www.markey.senate.gov/news/press-releases/senator-markey-slams-republicans-for-blocking-resolution-rebuking-trumps-suggestion-that-criticism-of-trump-is-illegal)
+- `2025-11-01-07`: [ProPublica](https://www.propublica.org/article/social-security-disability-eligibility-trump-red-states); [The Washington Post](https://www.washingtonpost.com/politics/2025/11/19/social-security-disability-benefits-age/)
+- `2025-11-01-08`: [CNN](https://www.cnn.com/2025/11/02/politics/justice-department-tells-congress-trump-doesnt-need-its-approval-for-military-strikes-on-alleged-drug-boats); [The Washington Post](https://www.washingtonpost.com/national-security/2025/11/01/trump-venezuela-war-drugs-law/)
+
+### Rewrites (before / after)
+- `2025-11-24-01`
+  - Before: Trump has spent the past few days amplifying QAnon calls for military tribunals. This is a contradiction to when MAGA was lecturing us on civility.
+  - After: Trump shared a series of QAnon-themed posts, including calls for military tribunals.
+- `2025-11-24-02`
+  - Before: Pentagon will be opening an investigation against Senator Mark Kelly for that video telling people that they can’t break the law.
+  - After: The Pentagon opened an investigation into Sen. Mark Kelly over a video in which he and other Democratic lawmakers told troops they can refuse illegal orders.
+- `2025-11-24-03`
+  - Before: Judge throws out the indictments of James Comey, and Letitia James.
+  - After: A judge dismissed the indictments of James Comey and Letitia James, ruling that prosecutor Lindsey Halligan was unlawfully appointed.
+- `2025-11-24-04`
+  - Before: Trump and his families net worth is currently tanking due to crypto taking. Much of his families wealth is tied in crypto.
+  - After: The Trump family's net worth fell by about $1 billion, to about $6.7 billion, largely because of the crypto market crash, according to Bloomberg.
+- `2025-11-24-05`
+  - Before: Senator Ruben Gallego of Arizona told Hegseth and Trump “fuck you and your investigation” in response to Trumps investigation.
+  - After: Sen. Ruben Gallego responded to the Pentagon's investigation of Mark Kelly with an expletive, telling Hegseth he would not be intimidated.
+- `2025-11-24-06`
+  - Before: Trump and Dr. Oz planned on releasing a healthcare plan today, but they walked that back with no plan. ACA subsidies are set to expire on 12/31/25.
+  - After: The White House planned to roll out a health care plan but delayed it after Republican pushback. The enhanced ACA subsidies were set to expire on December 31.
+- `2025-11-24-07`
+  - Before: Trump accidentally amplified an account that called for his impeachment by retweeting a an anti-Trump account.
+  - After: Trump shared a screenshot from an X account that calls for his impeachment.
+- `2025-11-24-08`
+  - Before: West Virginia Senator Jim Justice is facing a $5 million lawsuit for failing to pay taxes for the past 15 years.
+  - After: The federal government sued Sen. Jim Justice and his wife for about $5 million in unpaid taxes, and they agreed to pay.
+- `2025-11-23-01`
+  - Before: Rep. Don Bacon of Nebraska says that someone in Trump Admin should be fired regarding the 28 point peace plan.
+  - After: Rep. Don Bacon said envoy Steve Witkoff should be fired over his handling of the Ukraine peace plan.
+- `2025-11-23-02`
+  - Before: DOGE no longer exists after killing 600,000 people in Africa
+  - After: The head of the Office of Personnel Management said DOGE "doesn't exist" as a central entity anymore. Researchers estimate that the USAID cuts DOGE helped drive have led to hundreds of thousands of deaths.
+- `2025-11-23-03`
+  - Before: ICE has detained a United States teenager while on his lunch break at a high school. The teenager is a U.S. citizen.
+  - After: ICE detained a 17-year-old U.S. citizen in McMinnville, Oregon, during his high school lunch break. He was released that evening. DHS says he used his car to obstruct agents.
+- `2025-11-22-01`
+  - Before: Democrats are now receiving bomb threats to their homes after Trump called for their execution.
+  - After: Democratic lawmakers who appeared in the "illegal orders" video received bomb threats after Trump accused them of "seditious behavior, punishable by death."
+- `2025-11-22-02`
+  - Before: Eugene Vindman claims that he is being retaliated against by Trump and Hegseth regarding Trump and MBS.
+  - After: Rep. Eugene Vindman said a Pentagon request to investigate his past consulting work was retaliation for his push to release a transcript of a Trump call with Saudi Crown Prince Mohammed bin Salman.
+- `2025-11-22-03`
+  - Before: A “remove the regime” rally has gathered on Washington D.C. calling for the impeachment and removal of Trump.
+  - After: Thousands rallied in Washington, D.C., calling for Trump's impeachment and removal.
+- `2025-11-22-04`
+  - Before: Trump has fired JAG lawyers who have stated the strikes on the Caribbean are illegal.
+  - After: Reporting shows the Pentagon sidelined military lawyers, including firing top JAG officers, as it expanded strikes on alleged drug boats.
+- `2025-11-22-05`
+  - Before: It is being reported that the 28-point plan was basically a Russian wishlist.
+  - After: Senators said Secretary of State Marco Rubio told them the 28-point Ukraine peace plan was Russia's "wish list." The State Department called that account false. Reuters later reported that the plan drew on a Russian document.
+- `2025-11-22-06`
+  - Before: Thousands of MAGA accounts are being exposed as foreign made, when Twitter turned on a new feature to show where they’re made. Many are in Nigeria, Russia, and other places.
+  - After: A new X feature showing account locations revealed that some popular pro-Trump accounts are based abroad, including in Nigeria and Eastern Europe.
+- `2025-11-22-07`
+  - Before: Trump demands the imprisoning of the Dem lawmakers who told servicemembers to ignore ILLEGAL orders.
+  - After: Trump said the Democratic lawmakers who told troops they can refuse illegal orders should be jailed, and called their video "seditious behavior, punishable by death."
+- `2025-11-21-01`
+  - Before: According to the Guardian, the FBI spied on a Signal group chat of immigrant rights activists. They labeled them “anarchists” and was able to share it with law enforcement.
+  - After: Records reported by The Guardian show the FBI obtained messages from a Signal group chat of New York immigration court observers through a source in the chat.
+- `2025-11-21-02`
+  - Before: A federal judges ruled against Trump in many cases, including sending the National Guard to D.C., randomly shooting at Venezuelan boats, and illegal flights to El Salvador.
+  - After: A federal judge ruled that Trump's National Guard deployment in Washington, D.C., was unlawful.
+- `2025-11-21-03`
+  - Before: Trump is seting a Thursday deadline to set a deadline with Ukraine, even though the deal is terrible.
+  - After: Trump said he wanted Ukraine to accept the U.S. peace plan by Thanksgiving.
+- `2025-11-21-04`
+  - Before: Another woman is confirmed dead due to the abortion ban in Texas. Her name is Tierra Walker.
+  - After: ProPublica reported that Tierra Walker died of a high-risk pregnancy in Texas after doctors did not offer her an abortion.
+- `2025-11-21-05`
+  - Before: Mini Mike Johnson, after being embarrassed by discharge petition is now trying to change the rules on discharge petitions.
+  - After: Axios reported that Speaker Mike Johnson wanted to make discharge petitions harder after the Epstein files vote.
+- `2025-11-21-06`
+  - Before: Some Epstein survivors are receiving death threats
+  - After: Some Epstein survivors said they have received death threats.
+- `2025-11-21-08`
+  - Before: MTG announces resignation
+  - After: Rep. Marjorie Taylor Greene announced she will resign from Congress in January.
+- `2025-11-21-09`
+  - Before: SCOTUS pauses the decision for Texas Appeals court decision in the Texas gerrymander case.
+  - After: Justice Samuel Alito temporarily paused a lower court order that blocked Texas's new congressional map.
+- `2025-11-20-01`
+  - Before: Trump calls for the death penalty for Senators and Congressman veterans who served, after they made a video reminding Servicemembers it is their duty refuse ILLEGAL orders.
+  - After: Trump called six Democratic lawmakers with military or intelligence backgrounds "traitors" and said their video telling troops they can refuse illegal orders was "seditious behavior, punishable by death."
+- `2025-11-20-02`
+  - Before: Karoline Leavitt gaslights the public into explaining that Trump calling a reporter a “piggy” is actually thing because it denotes transparency.
+  - After: Karoline Leavitt defended Trump calling a reporter "piggy," saying it showed he is "frank and honest."
+- `2025-11-20-03`
+  - Before: Associated Press reports that the U.S. Border Patrol is monitoring people’s driving habits nationwide, detaining people with “suspicious” travel patterns.
+  - After: AP reported that Border Patrol monitors drivers nationwide with license plate readers, and that some Americans have been stopped over "suspicious" travel patterns.
+- `2025-11-20-04`
+  - Before: Paramount appears to be in talks to firing CNN hosts that Trump doesn’t like.
+  - After: Larry Ellison reportedly discussed with a White House official firing CNN anchors Trump dislikes if Paramount acquired Warner Bros. Discovery.
+- `2025-11-20-05`
+  - Before: Calls to nonpartisan legal counsel have significantly increased by military members who are worried about following illegal orders.
+  - After: A group that gives legal advice to service members said calls rose after the boat strikes began, including from troops worried about illegal orders.
+- `2025-11-20-06`
+  - Before: Mini Mike Johnson is dismissing Trump’s rhetoric about hanging of lawmakers saying that he was “redefining seditious conspiracy.”
+  - After: Speaker Mike Johnson said Trump was "defining the crime" of sedition in his posts, but said he did not believe the conduct was punishable by death.
+- `2025-11-20-07`
+  - Before: United States Coast Guard under Noem says they will no longer classify nooses and swastikas as hate symbols.
+  - After: The Coast Guard planned to stop classifying swastikas and nooses as hate symbols, calling them "potentially divisive," then reversed course after a backlash.
+- `2025-11-20-08`
+  - Before: The United States military accidentally invaded Mexico today cause international embarrassment.
+  - After: U.S. military contractors mistakenly placed "restricted area" signs on a beach in Mexico. Mexico's navy removed them.
+- `2025-11-20-09`
+  - Before: Trump Admin is not investigating itself with regards to prosecution of Letitia James.
+  - After: The Justice Department and FBI are reportedly reviewing how Ed Martin and Bill Pulte handled the mortgage fraud investigations of Letitia James and Adam Schiff.
+- `2025-11-20-10`
+  - Before: Senator Elisa Slotkin has stated that she received that her office has received hundreds of death threats since Trump tweeted what he treated about “sedition”.
+  - After: Sen. Elissa Slotkin said she has received a surge of death threats since Trump called the video "seditious."
+- `2025-11-19-01`
+  - Before: Mini Mike Johnson says he’s deeply upset that no amendments were offered when the Senate passed the bill.
+  - After: Speaker Mike Johnson objected to a Senate provision in the shutdown bill letting senators sue over seized phone records, and the House voted to repeal it.
+- `2025-11-19-02`
+  - Before: Trump says he will not sign any bill that extends ACA subsidies.
+  - After: Trump said he opposes extending the ACA subsidies and wants the money sent directly to people instead.
+- `2025-11-19-03`
+  - Before: Congressman Eugene Vindman says that there is a phone call between Trump and MBS, but can’t mention it because its likely classified.
+  - After: Rep. Eugene Vindman called for the release of a transcript of a 2019 call between Trump and Saudi Crown Prince Mohammed bin Salman about Jamal Khashoggi's murder.
+- `2025-11-19-04`
+  - Before: Acting U.S. Attorney Lindsay Halligan admits that the Grand Jury never reviewed the indictment, only the foreman did. This is not legal.
+  - After: The Justice Department acknowledged that the full grand jury never saw the final Comey indictment; only the foreperson and one other juror did.
+- `2025-11-19-05`
+  - Before: Trump Admin cancelling the October jobs report, and postponing the September jobs report.
+  - After: The Labor Department canceled the October jobs report because the shutdown prevented data collection, and delayed the September report.
+- `2025-11-19-06`
+  - Before: Trump family is actively enriching himself using crypto. He’s doing it by using Congress, and people outside of the United States.
+  - After: Reuters and House Judiciary Democrats have reported that the Trump family profits from crypto ventures funded in part by foreign investors.
+- `2025-11-19-07`
+  - Before: It is being reported that a top military lawyer has raised concerns about boat strikes in the Caribbean, calling them possibly illegal and war crimes.
+  - After: A top military lawyer reportedly raised concerns that the boat strikes may be illegal.
+- `2025-11-18-01`
+  - Before: Trump appointed judge blocked the gerrymandered maps from Texas this year, now they can’t use them.
+  - After: A federal panel blocked Texas's new congressional map, finding evidence of racial gerrymandering. The ruling was written by Judge Jeffrey Brown, a Trump appointee.
+- `2025-11-18-02`
+  - Before: House of Reps passed the Epstein Files Act 427-1
+  - After: The House passed the Epstein Files Transparency Act 427-1.
+- `2025-11-18-03`
+  - Before: Trump is calling for the revocation of ABC’s license because ABC news asked Trump about not releasing the Epstein files.
+  - After: After an ABC reporter asked about the Epstein files, Trump said ABC's broadcast licenses should be revoked.
+- `2025-11-18-04`
+  - Before: The Senate agrees with unanimous consent (a rare move) to pass the Epstein files.
+  - After: The Senate passed the Epstein files bill by unanimous consent.
+- `2025-11-17-01`
+  - Before: Kash Pate’s current girlfriend has an FBI Security deal.
+  - After: Kash Patel's girlfriend has been protected by an FBI security detail.
+- `2025-11-17-02`
+  - Before: Trump fires top DOJ ethics watchdog because Watchdog says that Kash Patel couldn’t accept a box of cigars and other gifts from Irish fighter Connor McGregor
+  - After: The Justice Department's top ethics official was fired. He later said his firing followed his objections to Pam Bondi's office keeping gifts, including cigars from Conor McGregor.
+- `2025-11-17-03`
+  - Before: Judge scolds Justice Department for “profound patterns of prosecutorial missteps”.
+  - After: A magistrate judge cited a "disturbing pattern of profound investigative missteps" in the Comey case and ordered grand jury materials turned over to Comey's defense.
+- `2025-11-17-04`
+  - Before: In an NPR article, the Justice Department officials, including Emil Bove, said that they should “just sink” drug boats
+  - After: NPR reported that Emil Bove, then a top Justice Department official, told prosecutors the U.S. would "just sink the boats" carrying drugs.
+- `2025-11-17-06`
+  - Before: Trump undermined the American intelligence community by telling the press that Crown Prince of Saudi Arabia MBS stating that he knew “nothing about the murder of Jamal Kashoggi”, which undermined American intelligence.
+  - After: Trump said Saudi Crown Prince Mohammed bin Salman "knew nothing" about Jamal Khashoggi's murder, contradicting a U.S. intelligence assessment that he approved the operation.
+- `2025-11-17-07`
+  - Before: Former Turning Point USA Director, and Arizona lawmaker, Austin Smith, pleaded guilty to election fraud.
+  - After: Former Arizona lawmaker and Turning Point Action official Austin Smith pleaded guilty to forging signatures on his reelection petitions.
+- `2025-11-17-08`
+  - Before: Reuters is reporting that Trump’s deportation frenzy is taking away resources from the Department of Homeland Security hunt for child predators.
+  - After: Reporting shows the deportation push has pulled Homeland Security agents away from other work, including child exploitation investigations.
+- `2025-11-16-01`
+  - Before: Military personnel are seeking out outside legal counsel to see if Trump’s orders to kill innocent people in the Caribbean is legal.
+  - After: Some military personnel are seeking outside legal advice on whether missions they are ordered to carry out, including the boat strikes, are lawful.
+- `2025-11-16-02`
+  - Before: Trump now for the primary of Indiana Republicans to gerrymander their state.
+  - After: Trump threatened to back primary challengers against Indiana Republicans who opposed redrawing the state's congressional map.
+- `2025-11-16-03`
+  - Before: Trump lowered tariffs on Switzerland after Switzerland sent a Rolex, and gold bar, and after, Trump lowered their tariff.
+  - After: Swiss business leaders gave Trump a Rolex clock and an engraved gold bar. Days later, the U.S. agreed to cut tariffs on Swiss goods from 39% to 15%.
+- `2025-11-16-04`
+  - Before: Trump flips out on reporters asking about Epstein.
+  - After: Trump told a reporter asking about the Epstein files, "Quiet, piggy."
+- `2025-11-16-05`
+  - Before: Trump says that Republiacns should vote release the Epstein files.
+  - After: Trump reversed course and said House Republicans should vote to release the Epstein files.
+- `2025-11-15-01`
+  - Before: Trump admits that he does not know what the MRI was done for when he went for his second physical.
+  - After: Trump said he had "no idea" what part of his body an MRI scanned during his physical.
+- `2025-11-15-02`
+  - Before: MTG states that she is receiving a lot of threats on her life.
+  - After: Marjorie Taylor Greene said she has received threats since Trump called her a "traitor," and blamed him for them.
+- `2025-11-15-03`
+  - Before: Associated Press that the Trump Admin replace identical signatures on Trumps pardon, after saying several times that Biden’s pardons were null due to use of an autopen.
+  - After: AP reported that the Justice Department quietly replaced identical Trump signatures on several pardons, after Trump had argued that Biden's autopen pardons were void. The department said one signature was mistakenly uploaded several times.
+- `2025-11-15-04`
+  - Before: Pro Publica announces no charges will be filed in a raid where children were ziptied in an apartment building “immigration” raid.
+  - After: ProPublica reported that no one arrested in a midnight raid on a Chicago apartment building, where witnesses said children were zip-tied, was charged with a crime.
+- `2025-11-15-05`
+  - Before: Trump gave a second pardon to an Oathkeeper on a weapons charge.
+  - After: Trump issued a second pardon to Oath Keepers member Dan Wilson, this time for unrelated firearms convictions.
+- `2025-11-15-06`
+  - Before: Trump demands that Seth Meyes be fired from late night. The FCC retweeted the message.
+  - After: Trump said NBC should fire Seth Meyers. FCC Chair Brendan Carr reposted the message.
+- `2025-11-14-01`
+  - Before: Trump once again tweets out that the Epstein files are a “hoax”.
+  - After: Trump again called the Epstein matter a "hoax" in posts on Truth Social.
+- `2025-11-14-02`
+  - Before: Trump asks Republicans to stop talking about Epstein
+  - After: Trump criticized Republicans pushing for the release of the Epstein files and urged them to focus on other issues.
+- `2025-11-14-03`
+  - Before: Trump withdraws a Biden era rules that requires airlines to pay passengers when a plane is delayed, and it is the airlines fault.
+  - After: The Transportation Department withdrew a Biden-era proposal that would have required airlines to compensate passengers for delays and cancellations they cause.
+- `2025-11-14-04`
+  - Before: Trump tweets order to Bondi to reopen investigations, but to Democrats only.
+  - After: Trump asked Attorney General Pam Bondi to investigate Democrats' ties to Epstein, and she agreed.
+- `2025-11-14-05`
+  - Before: Trump Admin forces SNAP recipients to reapply to “root out fraud.”
+  - After: Agriculture Secretary Brooke Rollins said SNAP recipients would have to reapply, citing fraud. The department later backed off the idea.
+- `2025-11-14-06`
+  - Before: Twenty-four Epstein survivors sent a letter to Mini Mike Johnson to vote yes on the Epstein Files Transparency Act
+  - After: Epstein survivors sent a letter urging Congress to pass the Epstein Files Transparency Act.
+- `2025-11-14-07`
+  - Before: Indiana announces they will not redistrict, aka, try to steal an election.
+  - After: Indiana's Senate leader said there were not enough Republican votes to redraw the state's congressional map.
+- `2025-11-14-08`
+  - Before: Catholic Bishops issue a rare rebuke on Trump
+  - After: U.S. Catholic bishops issued a rare statement condemning "indiscriminate mass deportation."
+- `2025-11-14-09`
+  - Before: Trump called himself the Chief Law Enforcer in the United States, despite that being the AG’s job. He also said he is not ruling out a pardon for Ghislaine Maxwell.
+  - After: Trump said he would not rule a pardon for Ghislaine Maxwell in or out.
+- `2025-11-14-10`
+  - Before: Trump withdraws endorsement from MTG
+  - After: Trump withdrew his endorsement of Rep. Marjorie Taylor Greene.
+- `2025-11-14-11`
+  - Before: Trump melts down in a text conversation with MTG, after she confronts him about Epstein.
+  - After: Marjorie Taylor Greene posted text messages she said she exchanged with Trump and his staff over the Epstein files, and said the dispute led to their split.
+- `2025-11-13-01`
+  - Before: As Trump was signing the government reopening bill, Trump refused to take questions on the Epstein files.
+  - After: After signing the bill to reopen the government, Trump did not answer reporters' questions about newly released Epstein emails.
+- `2025-11-13-02`
+  - Before: There is a rumor that Epstein spent time with Trump in 2017 for Thanksgiving, though claims have not been verified.
+  - After: Epstein emails led to rumors that Trump spent Thanksgiving 2017 with Epstein. Fact-checkers found no evidence that they met.
+- `2025-11-13-03`
+  - Before: Epstein/Trump friendship statue is back up in D.C.
+  - After: A satirical statue of Trump and Epstein holding hands reappeared in Washington, D.C., after more Epstein emails were released.
+- `2025-11-13-04`
+  - Before: The background of the girl who testified she had sex with Matt Gaetz was a 17 year old girl, who was homeless, working at a McDonalds, saving up for braces.
+  - After: The New York Times reported that the girl at the center of the Matt Gaetz investigation was 17, worked at McDonald's, lived partly in homeless shelters and was saving for braces. Gaetz denies wrongdoing.
+- `2025-11-13-05`
+  - Before: Trump Admin is saying the October jobs reports may never be released, blaming Democrats.
+  - After: The White House said the October jobs report may never be released, and blamed Democrats for the shutdown that disrupted data collection.
+- `2025-11-13-06`
+  - Before: Hegseth announces something called “Southern Sphere” that people are saying that people are saying are distracting from the Epstein files.
+  - After: Pete Hegseth announced "Operation Southern Spear," a military campaign against what he called narco-terrorists. Critics said the timing distracted from the Epstein emails.
+- `2025-11-12-01`
+  - Before: Newly obtained congressional messages from Jeffrey Epstein claimed Trump spent hours at Epstein's home with a victim, contradicting Trump's denials. A House petition to force the administration to release Epstein files gained a key signature, with Democrats accusing Trump of obstruction. Victims like Virginia Giuffre reiterated no direct abuse but confirmed Trump's presence, amplifying bipartisan demands for transparency.
+  - After: House Democrats released Epstein emails, including one claiming Trump "spent hours" at Epstein's house with a victim the White House identified as Virginia Giuffre. Giuffre had previously said she never saw Trump take part in abuse. The same day, the House petition to force release of the Epstein files reached the 218th signature.
+- `2025-11-12-02`
+  - Before: Allies criticized the administration's policy of sinking suspected drug vessels in the Eastern Pacific, killing at least six, as potentially illegal. The UK cited a "rupture" in military ties, while Trump defended it as essential for border security—drawing accusations of recklessness and war crimes from human rights groups.
+  - After: CNN reported that the U.K. paused some intelligence sharing with the U.S. on suspected drug boats over concerns about the lethal strikes. U.S. officials denied it.
+- `2025-11-12-03`
+  - Before: Trump demanded a retraction from the BBC for a documentary clip allegedly misrepresenting his January 6 speech, leading to executive resignations at the broadcaster. Legal experts dismissed the suit's viability under U.S. free speech laws, calling it an authoritarian media attack.
+  - After: After criticism of a BBC documentary's edit of his January 6 speech, top BBC executives resigned and Trump threatened a $1 billion lawsuit. The BBC apologized but refused to pay compensation.
+- `2025-11-12-04`
+  - Before: Attorney General Pam Bondi announced a terrorism task force investigation into Antifa violence, citing Trump's executive order labeling it a domestic threat. However, critics mocked it as "manufactured" fearmongering, with no clear Antifa "headquarters" or leaders identified—accusing the administration of using it to justify crackdowns on dissent.
+  - After: Attorney General Pam Bondi announced a terrorism task force investigation into protests at a Turning Point USA event at UC Berkeley, calling antifa "an existential threat."
+- `2025-11-12-05`
+  - Before: Trump's handpicked U.S. Attorney Lindsey Halligan faced bar complaints for politically motivated charges against James Comey and NY AG Letitia James, lacking evidence and tied to a leaked Trump message. Watchdogs accused her of eroding DOJ impartiality.
+  - After: A watchdog group filed bar complaints against prosecutor Lindsey Halligan over her charges against James Comey and Letitia James.
+- `2025-11-12-06`
+  - Before: Republicans rejected an amendment that would divert funds getting sent to Argentina, to pay for two months of healthcare subsidies, Republicans rejected this amendment. Republicans also rejected a provision that make sure taxpayers were never on the hook for the Epstein Ballroom, Republicans rejected this as well.
+  - After: Senate Republicans voted down a Democratic amendment that would have used Argentina aid funds to extend the ACA subsidies for two months. Republicans also reportedly rejected a provision to ensure taxpayers never pay for Trump's ballroom.
+- `2025-11-12-08`
+  - Before: Trump calls Epstein emails a “hoax” and Johnson calls it a “publicity stunt”.
+  - After: Trump called the newly released Epstein emails part of a "hoax," and Speaker Mike Johnson called their release "another publicity stunt."
+- `2025-11-12-09`
+  - Before: Trump calls an emergency meeting with the DOJ to stop the discharge petition. This includes Nancy Mace and Lauren Boebert, they are trying to get them to remove their name from the discharge petition
+  - After: Administration officials, including Pam Bondi and Kash Patel, met with Rep. Lauren Boebert in the Situation Room to discuss the Epstein discharge petition. Trump also reached out to Rep. Nancy Mace. Boebert kept her name on the petition.
+- `2025-11-11-01`
+  - Before: Senate passes a bipartisan bill to end Trump led shutdown, Trump claims victory.
+  - After: The Senate passed a bipartisan bill to end the government shutdown, and Trump called it a "very big victory."
+- `2025-11-11-02`
+  - Before: Trump wrote an insensitive tweet calling many Air Traffic Controllers who did not show up because they were not being paid “unpatriotic”. Offered a $10,000 bonus to those who did show up.
+  - After: Trump criticized air traffic controllers who missed work during the shutdown, when they were not being paid, and said their pay should be docked. He proposed $10,000 bonuses for those who kept working.
+- `2025-11-11-03`
+  - Before: Trump floated an idea of a $2,000 rebate for tariffs, even though such a bill has not gone through Congress.
+  - After: Trump floated $2,000 "tariff dividend" checks. Treasury Secretary Scott Bessent said the plan would need approval from Congress.
+- `2025-11-11-04`
+  - Before: Trump advances the horrible idea of offering people a 50 year mortgage
+  - After: Trump defended a proposal for 50-year mortgages, which critics, including some conservatives, said would keep buyers in debt for decades.
+- `2025-11-11-05`
+  - Before: Trump's administration welcomed a record number of Chinese students to U.S. colleges, prompting accusations from MAGA hardliners of prioritizing foreign labor over American jobs and national security. Critics linked it to broader H-1B visa expansions, calling it a betrayal of "America First" promises.
+  - After: Trump defended allowing up to 600,000 Chinese students to study in the U.S. and supported H-1B visas, drawing criticism from some of his supporters.
+- `2025-11-11-06`
+  - Before: Trump had a man at the Whitehouse with Ahmed Al-Sharaa, on Veteran’s Day, who is responsible for the deaths of many American soldiers.
+  - After: Trump hosted Syrian President Ahmed al-Sharaa at the White House around Veterans Day. Al-Sharaa once fought U.S. forces in Iraq with al-Qaeda.
+- `2025-11-10-01`
+  - Before: Trump pardoned over 70 close associates in relationships to their efforts to overturn the 2020 election.
+  - After: Trump pardoned 77 people involved in efforts to overturn the 2020 election, including Rudy Giuliani and Mark Meadows. The pardons cover federal offenses only and do not affect state cases.
+- `2025-11-10-02`
+  - Before: Reports say that Ghislaine Maxwell is being waited on hand in foot at the federal prison in Bryan, Texas, which is a minimum security prison.
+  - After: Rep. Jamie Raskin said a whistleblower told him Ghislaine Maxwell is getting special treatment at the minimum-security prison camp in Bryan, Texas.
+- `2025-11-10-03`
+  - Before: More reports are saying that Ghislaine is not only receiving preferential treatment, but also access to a service dog.
+  - After: The whistleblower, a former nurse at the prison, said Maxwell was allowed extra privileges, including time with a service dog in training.
+- `2025-11-10-05`
+  - Before: Italian made pasta may soon disappear from stores because of over 100% tariffs on pasta
+  - After: The U.S. proposed duties of more than 100% on some Italian pasta, raising fears it could disappear from stores.
+- `2025-11-10-06`
+  - Before: Republicans claim they can’t speak out against Trump out of fear of retaliation.
+  - After: Some Republicans, including Indiana lawmakers resisting Trump's redistricting push, said they fear threats and retaliation if they speak out.
+- `2025-11-10-07`
+  - Before: Trump just blasts MTG in the Oval Office.
+  - After: In the Oval Office, Trump said Rep. Marjorie Taylor Greene had "lost her way."
+- `2025-11-10-08`
+  - Before: Two prosecutors have resigned after people are being asked to work on a case that would prosecute Obama. It is causing chaos.
+  - After: Two federal prosecutors in Miami resigned rather than take part in a grand jury investigation targeting former Obama-era officials, including John Brennan.
+- `2025-11-10-09`
+  - Before: Mike Johnson has confirmed that he will not commit to ACA subsidies.
+  - After: Speaker Mike Johnson declined to promise a House vote on extending the ACA subsidies.
+- `2025-11-10-10`
+  - Before: Trump continues to bar grocery stores from giving discounts for SNAP recipients.
+  - After: The USDA continued to tell grocers they could not offer discounts only to SNAP recipients, citing its equal treatment rule.
+- `2025-11-09-01`
+  - Before: Trump when on another Truth Social rant this morning about the filibuster, Obamacare.
+  - After: Trump posted again urging Senate Republicans to end the filibuster and to send Obamacare subsidy money directly to people.
+- `2025-11-09-02`
+  - Before: Trump posted a story from a satirical news website saying that Obama received $2 million off of “royalties” from Obamacare.
+  - After: Trump shared a false claim, which began on a satirical website, that Obama received millions in "royalties" from Obamacare.
+- `2025-11-09-03`
+  - Before: Trump booed at Commanders arena in Maryland
+  - After: Many fans booed Trump at a Commanders game in Maryland, though some cheered.
+- `2025-11-09-04`
+  - Before: Wisconsin Governor Tony Evers refused to undo loading full snap benefits on SNAP cards.
+  - After: Wisconsin Gov. Tony Evers refused the USDA's demand that the state undo full SNAP payments it had issued under a court order.
+- `2025-11-09-05`
+  - Before: A Reagan appointed federal judge has stepped out from the bench so that he could speak out against Trump.
+  - After: Judge Mark Wolf, a Reagan appointee, resigned from the federal bench so he could speak out against Trump's "assault on the rule of law."
+- `2025-11-08-01`
+  - Before: Trump is still calling to terminate the filibuster and give money for healthcare directly to consumers.
+  - After: Trump again called for ending the filibuster and for sending health care money directly to consumers instead of insurers.
+- `2025-11-08-02`
+  - Before: Republicans in the House and Senate are ignoring Trump
+  - After: Senate Republican leaders rejected Trump's repeated calls to end the filibuster.
+- `2025-11-08-03`
+  - Before: Trump wants the Commanders to name their new football stadium after him
+  - After: Trump reportedly wants the Commanders' new stadium in Washington named after him.
+- `2025-11-08-04`
+  - Before: Trump gets rid of the IRS Direct system that low income Americans can use to file taxes for free.
+  - After: The IRS will not offer Direct File, its free tax-filing tool, in 2026.
+- `2025-11-08-05`
+  - Before: Trump is working on creating a 50 year mortgage
+  - After: The administration is working on a proposal for 50-year mortgages.
+- `2025-11-08-06`
+  - Before: For the second week in a row, Trump is attending another opulent party at Mar-a-Lago
+  - After: For the second weekend in a row, Trump hosted a lavish party at Mar-a-Lago during the shutdown, as SNAP benefits were delayed.
+- `2025-11-07-01`
+  - Before: Trump changes his mind on affordability despite saying it was yesterday.
+  - After: After the election, Trump said Republicans should talk more about affordability, then called the issue a Democratic "con job."
+- `2025-11-07-02`
+  - Before: Mass cancellations begin at major airports as Trump cuts 10% of air travel
+  - After: Airlines began canceling flights as the FAA ordered cuts of up to 10% at 40 major airports during the shutdown.
+- `2025-11-07-03`
+  - Before: Trump Admin files an emergency appeal to the 1st Circut Court to stop SNAP benefits from being paid.
+  - After: The administration asked the First Circuit to pause orders requiring full SNAP payments. The court denied the request, and the administration went to the Supreme Court.
+- `2025-11-07-04`
+  - Before: Trump Admin orders visa officers to deny people from coming into the country if they have things like obesity, sleep apnea, obesity, and diabetes.
+  - After: New State Department guidance tells visa officers to weigh health conditions such as obesity and diabetes when deciding whether applicants may become a public charge.
+- `2025-11-07-05`
+  - Before: ICE is working on buying Amazon Warehouse facilities to transform into prisons.
+  - After: ICE is considering buying large warehouses, similar to Amazon facilities, and converting them into detention centers.
+- `2025-11-07-06`
+  - Before: Trump pardons a man who was convicted of being a Chinese agent
+  - After: Trump pardoned Michael McMahon, a retired NYPD sergeant convicted of acting as an unregistered agent of China.
+- `2025-11-07-07`
+  - Before: Hegseth said that America is no longer building for a “war time” footing rather than a Defense footing.
+  - After: Pete Hegseth said the Pentagon would put weapons production on a "wartime footing."
+- `2025-11-07-08`
+  - Before: Olivia Rodrigo is publicly rebuking ICE and the Trump admin in a new propaganda video.
+  - After: Olivia Rodrigo objected to DHS using her song in an immigration video, calling it "racist, hateful propaganda."
+- `2025-11-07-09`
+  - Before: Supreme Court give an administrative stay to rule to stop SNAP payment.
+  - After: Justice Ketanji Brown Jackson issued a temporary administrative stay letting the administration hold back full SNAP payments while the appeals court considered the case.
+- `2025-11-06-01`
+  - Before: Job cuts in the month of October reached over 153,000 in the month of October, the worst level for October since 2003, and the worst layoffs since 2009.
+  - After: Announced U.S. job cuts reached 153,074 in October, the highest October total since 2003.
+- `2025-11-06-02`
+  - Before: Trump declared the Democratic affordability is “dead”. He cites the Wal-Mart study that about a Thanksgiving dinner is 25% cheaper than last year, but forgets to mention that Wal-Mart did not use the same metrics.
+  - After: Trump cited Walmart's Thanksgiving meal as 25% cheaper than last year. Fact-checkers noted this year's meal had fewer items.
+- `2025-11-06-03`
+  - Before: Speaker Johnson is no longer promising any vote on ACA subsidies.
+  - After: Speaker Mike Johnson would not promise a House vote on extending the ACA subsidies.
+- `2025-11-06-04`
+  - Before: Sean Dunn, the guy that threw a sandwich by a D.C. jury was found not guilty.
+  - After: A D.C. jury found Sean Dunn, who threw a sandwich at a federal agent, not guilty of assault.
+- `2025-11-06-05`
+  - Before: Federal judge says Trump Admin did not comply with regards to not paying SNAP benefits.
+  - After: A federal judge found the administration had not complied with his order on SNAP benefits and ordered full November payments by Friday.
+- `2025-11-06-06`
+  - Before: Airlines begin cancelling flights with Air Traffic Controllers calling off.
+  - After: Airlines began canceling flights under the FAA order as unpaid air traffic controllers called out.
+- `2025-11-06-07`
+  - Before: Trump/Vance Administration launches an attack of SNAP benefits as a whole, while Vance call it an “absurd ruling”.
+  - After: The administration fought the court order to fully fund SNAP benefits, and JD Vance called it an "absurd ruling."
+- `2025-11-05-01`
+  - Before: Democrats flip two state senate seats in deep red Mississippi, breaking the Republican super majority.
+  - After: Democrats flipped two state Senate seats in Mississippi, breaking the Republican supermajority.
+- `2025-11-05-02`
+  - Before: Supreme Court looks poised to overturn his emergency declaration to impose tariffs.
+  - After: Supreme Court justices appeared skeptical of Trump's use of emergency powers to impose tariffs.
+- `2025-11-05-03`
+  - Before: Trump behind the scenes admits that the outcome was terrible
+  - After: Trump told Republican senators the election results were "not good for Republicans," citing the shutdown and his absence from the ballot.
+- `2025-11-05-04`
+  - Before: Transportation Secretary says Trump will cut 10% of air travel at 40 major airports.
+  - After: Transportation Secretary Sean Duffy announced a 10% cut in flights at 40 major airports because of air traffic controller shortages during the shutdown.
+- `2025-11-05-05`
+  - Before: ICE Agents drag a teacher out of a daycare facility in front of children.
+  - After: Immigration agents dragged a teacher out of a Chicago daycare in front of children. A judge later ruled her arrest unlawful.
+- `2025-11-05-06`
+  - Before: Trump wants to rebrand in 2026 on affordability in the next election, showing panic.
+  - After: After the election losses, Trump shifted his message toward affordability ahead of the 2026 midterms.
+- `2025-11-04-01`
+  - Before: Democratic turnout surges on election day.
+  - After: Turnout surged on Election Day. New Jersey had its highest turnout for a governor's race in decades, and Democrats won both governorships.
+- `2025-11-04-02`
+  - Before: Trump lashes out against Jewish-Americans on Truth Social, calling them “stupid people”.
+  - After: Trump posted that any Jewish person who votes for Zohran Mamdani is "a stupid person."
+- `2025-11-04-03`
+  - Before: Trump is openly defying a court order saying “SNAP benefits will only be paid out when the government reopens.”
+  - After: Trump posted that SNAP benefits would be paid only when Democrats reopen the government, despite court orders requiring payments.
+- `2025-11-04-04`
+  - Before: Transportation Secretary Sean Duffy says they may have to close airspace if the government shutdown continues.
+  - After: Transportation Secretary Sean Duffy warned that parts of U.S. airspace might have to close if the shutdown continued.
+- `2025-11-04-05`
+  - Before: Trump sent a message telling furloughed workers they may not get paid despite be furloughed. It would be illegal.
+  - After: The White House said furloughed federal workers were not entitled to back pay, and Trump said it "depends who we're talking about." Legal experts said a 2019 law guarantees back pay.
+- `2025-11-04-06`
+  - Before: Democrats flip Public Commission service seats in Georgia
+  - After: Democrats flipped two seats on Georgia's Public Service Commission, defeating Republican incumbents.
+- `2025-11-04-07`
+  - Before: Trump says that GOP lost because Trump “WASN’T” on the ballot
+  - After: Trump said pollsters blamed Republican losses on the shutdown and on his not being on the ballot.
+- `2025-11-03-01`
+  - Before: Trump Admin is actively considering putting boots on the ground in Mexico.
+  - After: NBC News reported that the administration had begun planning a possible mission against cartels inside Mexico. No final decision had been made.
+- `2025-11-03-02`
+  - Before: Trump’s approval rating hits an all-time low, even when you factor in his first term.
+  - After: A CNN poll put Trump's approval rating at 37%, the lowest of his second term.
+- `2025-11-03-03`
+  - Before: Trump Admin is emailing grocery stores across the country reminding them they can’t give discounts
+  - After: The USDA told grocery stores they could not offer discounts only to SNAP recipients during the shutdown unless they had a waiver.
+- `2025-11-03-04`
+  - Before: Trump threatens to pull money from New York if Mamdani wins in a psychotic tweet storm
+  - After: Trump threatened to restrict federal funds to New York City if Zohran Mamdani won the mayoral race.
+- `2025-11-03-05`
+  - Before: Former Special Prosecutor Jack Smith wants to testify in front of Congress.
+  - After: Former special counsel Jack Smith asked to testify publicly before Congress.
+- `2025-11-02-01`
+  - Before: Los Angeles Times reports that a U.S. citizen was shot after warning officers about a nearby school bus stop. ICE claims he was from behind while fleeing; federal officials say he reversed his car toward the officers in a threatening manner.
+  - After: Lawyers say ICE agents shot U.S. citizen Carlos Jimenez from behind after he warned them about a nearby school bus stop. Federal officials say he drove toward the officers.
+- `2025-11-02-02`
+  - Before: A new IPSOS poll shows that more Republicans are being blamed for the shutdown than Democrats. This poll underpolled Democrats as well.
+  - After: A Washington Post-ABC News-Ipsos poll found 45% blamed Trump and Republicans for the shutdown, versus 33% who blamed Democrats.
+- `2025-11-02-03`
+  - Before: Hegseth has barred military leaders from discussing military operations with members of Congress.
+  - After: Hegseth ordered that Pentagon officials get prior approval before any contact with Congress.
+- `2025-11-02-04`
+  - Before: ICE has surveiled a massive plan to surveil both citizens and noncitizens.
+  - After: ICE sought contractors for a 24/7 social media surveillance team that would monitor public posts to generate enforcement leads.
+- `2025-11-02-05`
+  - Before: A Michigan defense lawyer is saying that the terrorist plot that Patel tweeted about never actually happened.
+  - After: A Michigan defense lawyer disputed Kash Patel's claim that the FBI foiled a Halloween terror plot. Federal prosecutors later charged two men in the alleged plot.
+- `2025-11-02-06`
+  - Before: Trump is claiming that he is better looking than Zohran Mamdani
+  - After: On 60 Minutes, Trump said he is "a much better-looking person" than Zohran Mamdani.
+- `2025-11-02-07`
+  - Before: Trump admits on CBS ‘60 Minutes’ that he doesn’t know who he pardoned when he pardoned the Binance guy.
+  - After: On 60 Minutes, Trump said of Binance founder Changpeng Zhao, whom he pardoned, "I don't know who he is."
+- `2025-11-01-01`
+  - Before: J.D. Vance is getting ridicule for dressing up as a meme of himself, and said that his wife should embrace Christianity.
+  - After: JD Vance drew attention for a Halloween costume imitating a meme of himself, days after saying he hoped his wife, Usha, would embrace Christianity.
+- `2025-11-01-02`
+  - Before: Trump hosts a Great Gatsby themed party at Mar-a-Lago a day before SNAP runs out.
+  - After: Trump hosted a Great Gatsby-themed party at Mar-a-Lago hours before SNAP funding lapsed.
+- `2025-11-01-03`
+  - Before: ICE officials wore Chucky masks and Momo masks wore on Halloween while conducting ICE raids. (This report has not been confirmed or denied, the DHS simply responded with “Happy Halloween).
+  - After: Community monitors reported people in Chucky and Momo masks leaving a DHS staging area in Los Angeles. DHS did not confirm they were agents and replied "Happy Halloween!"
+- `2025-11-01-04`
+  - Before: ICE is now considering hiring private bounty hunters, and giving them bonuses.
+  - After: ICE sought private contractors, with performance bonuses, to locate and track immigrants.
+- `2025-11-01-05`
+  - Before: Trump orders Hegseth to prepare for “action” in Nigeria, and that we may very well go into country “guns blazing”.
+  - After: Trump ordered the Pentagon to "prepare for possible action" in Nigeria, saying the U.S. might go in "guns-a-blazing." Nigeria rejected the threat.
+- `2025-11-01-06`
+  - Before: Trump declares Seth Meyers’ show “illegal” because it is so anti-Trump.
+  - After: Trump posted that Seth Meyers's "100% anti-Trump" show was "probably illegal."
+- `2025-11-01-07`
+  - Before: ProPublica is writing disability eligibility rules which would affect mostly Trump voters in red states.
+  - After: ProPublica reported that proposed Social Security disability rules would hit red states hardest. The administration later dropped the plan.
+- `2025-11-01-08`
+  - Before: Trump told Congress that he does not believe that Trump does not need Congressional approval to order strikes in Caribbean.
+  - After: The administration told Congress that Trump does not need its approval for strikes on alleged drug boats in the Caribbean.
