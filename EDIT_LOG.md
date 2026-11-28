@@ -1190,3 +1190,724 @@ Same rules as batch 1. Under James's expanded source rules, any reputable, estab
 - `2026-08-18-02`
   - Before: Natalie Harp’s brother is admitting that his sister has an unhealthy obsession with Trump.
   - After: Natalie Harp's estranged brother, Preston Harp, told CNN that his sister has an "unhealthy obsession" with Trump.
+
+## Batch 3 (2026-11-27): Sept 15 back to Aug 7, 2026
+
+Same rules as batches 1 and 2 (James's expanded source rules: reputable, established outlets, court documents and official government pages). No official Truth Social post URL could be verified through a news article linking it directly, so entries about his posts cite news coverage instead. No unofficial archive sites are used as links.
+
+### Summary
+- Batch range: 2026-09-15 back to 2026-08-07 (164 entries remain in the range after deletions; 156 of them now have sources).
+- Entries that got new sources: 156.
+- Rewritten: 163. Deleted: 8. Corrected, with a note: 41.
+- Site-wide entries with at least one source: 432 of 4033.
+- Kremlev pair: the Sept 14 and Sept 15 entries on Don Jr. and Umar Kremlev were merged into the Sept 14 entry; the Sept 15 copy was deleted.
+
+### Deleted
+- `2026-09-15-01`: Don Jr. confirms that he did indeed know Mr. Kremlev calling him a friend, and the rest of the family is distancing himself from it.
+  - Reason: Duplicate of the Sept 14 entry on Don Jr. confirming Kremlev as a friend (merged there).
+- `2026-09-04-03`: Login.gov, the universal login for government websites will be working with ICE.
+  - Reason: States as fact that Login.gov will work with ICE; no credible reporting found.
+- `2026-08-26-01`: Trump signs an EO renaming Lake Ontario “Lake America” (U.S. federal use only); jokes about renaming the Atlantic/Pacific. USGS will follow the order
+  - Reason: Duplicate of the Aug 27 entry on the executive order renaming Lake Ontario (signed Aug 27).
+- `2026-08-26-09`: Trump refuses to disclose where they are importing beef from.
+  - Reason: Duplicate of the Aug 25 entry on Brooke Rollins declining to say where imported beef will come from.
+- `2026-08-25-03`: Mystery beef imports (Parnas framed it as Argentina / unknown origin)
+  - Reason: Duplicate of the Aug 25 entry on Brooke Rollins declining to say where imported beef will come from.
+- `2026-08-24-13`: ICE plan to buy electric-shock gloves for officers
+  - Reason: Duplicate of the Aug 12 entry on ICE's plan to equip officers with electric-shock gloves.
+- `2026-08-21-02`: Aaron Parnas is reporting that residents in Gary, Indiana are going without power for over 10 days.
+  - Reason: Duplicate of the Aug 23 entry on the Gary, Indiana, power outage (merged there).
+- `2026-08-15-03`: Home buyers just fell to its lowest rate in over a decade
+  - Reason: States as fact that home buyers fell to their lowest rate in over a decade; no matching reporting found, and August data showed first-time buyer share rising.
+
+### Corrections (the wording changed to match reporting)
+- `2026-09-15-05`: Original said miscarriages are rising; reporting says ICE stopped tracking them, so the trend is unknown.
+- `2026-09-14-02`: Original said the report found a violation of international law; the report cited health and safety risks.
+- `2026-09-14-07`: The blocked measure was the Postal Service rule implementing Trump's mail-ballot order.
+- `2026-09-11-02`: Original said he fell asleep; the White House denied it, and the video does not settle it.
+- `2026-09-10-01`: Removed an unsupported prediction that the war may last until Trump leaves office.
+- `2026-09-07-01`: The video was posted by the White House account, not by Trump.
+- `2026-09-06-03`: The order starts a review toward delisting; it did not itself remove the wolves from the list.
+- `2026-09-05-01`: Original said ICE cut open his stomach; reporting says the procedure was authorized, but he resumed eating and it apparently was not performed.
+- `2026-09-04-04`: Original said military families called the war "small potatoes"; it was Trump who said it.
+- `2026-09-02-04`: Reporting describes Trump-linked companies and staff hiring lawyers, not the Trump family personally.
+- `2026-09-01-01`: Reworded to reflect the family's account rather than stating a single cause.
+- `2026-08-31-04`: The photo showed a youth cadet and an instructor, not Canadian service members.
+- `2026-08-30-03`: The Post did not establish whether they were paid; the Pentagon declined to disclose compensation.
+- `2026-08-29-01`: Original suggested voters were removed without notice; reporting shows they remain registered.
+- `2026-08-28-02`: The post listed them as territories; it did not announce a takeover.
+- `2026-08-28-04`: Original said the people were here legally; the posts targeted people whose TPS had ended, many of whom had been in the U.S. legally until then.
+- `2026-08-27-02`: Original said map companies refused; Google and Apple Maps adopted the new name for U.S. users, while MapQuest refused.
+- `2026-08-26-03`: Added that an appeals court later ordered the grand jury report expunged.
+- `2026-08-26-04`: Original said USPS was implementing the rule; a separate injunction kept it from taking effect.
+- `2026-08-26-05`: The demolition warning came in an administration court filing.
+- `2026-08-26-06`: Original said "if" states adopt the rules; the condition is that funding is withheld unless they do.
+- `2026-08-26-07`: The map misplaced D.C. rather than leaving it out.
+- `2026-08-26-12`: The AWOL charge was later dropped and replaced with other charges.
+- `2026-08-25-07`: The coroner later said measles did not cause or contribute to one of the deaths, a newborn's.
+- `2026-08-25-08`: Original cited about 2,077 cases; the CDC count was 2,777 by Aug. 20.
+- `2026-08-25-10`: Reporting confirms a $25,000 charge; the higher $100,000 figure was not confirmed.
+- `2026-08-22-03`: Removed the editor's note and added the federal account.
+- `2026-08-21-03`: Reworded the original's characterization; the reporter who wrote the Lincoln story was not among those fired.
+- `2026-08-20-03`: The statement came from Kim Yo Jong, Kim's sister.
+- `2026-08-19-01`: Removed an unverified claim that it came two years ahead of projections.
+- `2026-08-19-02`: Whether the figure came from classified information is not confirmed.
+- `2026-08-15-01`: Removed an unverified claim about anonymous depositors; the approval is preliminary.
+- `2026-08-15-04`: Original said Christian nationalism is being injected into all military schools; reporting describes a proposed curriculum review and chaplain complaints.
+- `2026-08-14-01`: Reworded the "holy war" characterization to what reporting attributes to Wilson.
+- `2026-08-12-03`: Original said recalls continue to surge; FDA data show the year's total about 15% below the five-year average.
+- `2026-08-12-04`: Removed speculation about her reasons; she said she is leaving to spend time with her young children.
+- `2026-08-10-03`: Reworded "destroying"; CBP says the plans are for roads, sensors and limited barriers, not a wall inside the park.
+- `2026-08-10-04`: Original said he fell asleep; video shows him with eyes closed, which does not confirm sleep.
+- `2026-08-09-02`: Original said the WSJ itself claimed victory; reporting describes Trump weighing a victory declaration without a deal.
+- `2026-08-08-01`: The signs blame previous administrations generally and do not name Biden, Obama or Bush.
+- `2026-08-07-02`: The Supreme Court later paused the ruling, allowing construction to continue.
+
+### Sources added
+- `2026-09-15-02`: [AP](https://apnews.com/article/costco-motor-oil-diesel-iran-amazon-kirkland-f5fafbcc6f6befe718b61f7cdf3d3e38)
+- `2026-09-15-03`: [Military.com](https://www.military.com/ice-agents-on-video-detaining-two-teens-claim-assaulted-enlist-in-marines)
+- `2026-09-15-04`: [WaPo](https://www.washingtonpost.com/style/2026/09/23/kennedy-center-extends-closure-week-reopening-date-remains-uncertain/)
+- `2026-09-15-05`: [The Guardian](https://www.theguardian.com/us-news/ng-interactive/2026/sep/15/ice-detention-miscarriages-pregnancy)
+- `2026-09-15-06`: [CBS News](https://www.cbsnews.com/news/new-photos-damage-u-s-kuwait-saudi-arabia-iran-drone-missile-attacks/)
+- `2026-09-15-07`: [CREW](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-visited-his-properties-on-37-of-his-days-in-office/)
+- `2026-09-15-08`: [CBS News](https://www.cbsnews.com/news/trump-pardon-lobbyists-60-minutes/)
+- `2026-09-14-01`: [Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/epa-power-plant-emissions-limits-20260914.html)
+- `2026-09-14-02`: [WaPo](https://www.washingtonpost.com/immigration/2026/09/14/alligator-alcatraz-detainees-were-put-small-cages-dhs-watchdog-report-finds/)
+- `2026-09-14-03`: [ProPublica](https://www.propublica.org/article/donald-trump-jr-wedding-bankrolled-russian-oligarch-umar-kremlev-putin)
+- `2026-09-14-04`: [AP](https://apnews.com/article/donald-trump-jr-umar-kremlev-bettina-trump-wedding-russia-54b191b7d19ae09ab599ef5966523ab4)
+- `2026-09-14-05`: [The Steady State](https://www.thesteadystate.org/press-releases/ov3zthxcpd19ue6bze91unh7uia6tn); [Democracy Defenders Fund](https://www.democracydefendersfund.org/news/ddf-files-hatch-act-complaint-against-transportation-secretary-sean-duffy/)
+- `2026-09-14-06`: [WaPo](https://www.washingtonpost.com/style/2026/09/13/kennedy-center-could-close-early-tuesday-warns-bankruptcy-documents-show/)
+- `2026-09-14-07`: [Reuters](https://www.reuters.com/world/loss-trump-us-supreme-court-wont-let-postal-service-restrict-mail-ballots-2026-09-14/)
+- `2026-09-13-01`: [The Atlantic](https://www.theatlantic.com/newsletters/2026/09/trumps-hurricane-luck-fema/688621/)
+- `2026-09-13-02`: [BBC](https://www.bbc.com/news/articles/c4gjw1j1eq7o)
+- `2026-09-13-03`: [Reuters](https://www.reuters.com/business/energy/trump-tells-ukraines-zelenskiy-stop-hitting-russian-diesel-2026-09-13/)
+- `2026-09-13-04`: [WaPo](https://www.washingtonpost.com/politics/2026/09/13/trump-rejects-calls-so-slow-ai-development-citing-chinese-competition/)
+- `2026-09-13-05`: [Texas Tribune](https://www.texastribune.org/2026/09/14/bo-french-university-texas-austin-students/)
+- `2026-09-12-01`: [RTÉ](https://www.rte.ie/news/2026/0912/1591245-doonbeg-trump/)
+- `2026-09-11-01`: [Newsweek](https://www.newsweek.com/kash-patel-troll-account-fbi-said-no-12430600)
+- `2026-09-11-02`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-asleep-pentagon-service-b3048741.html)
+- `2026-09-11-03`: [Newsweek](https://www.newsweek.com/reporter-kicked-out-of-rnc-over-epstein-files-question-12430217)
+- `2026-09-11-04`: [WaPo](https://www.washingtonpost.com/politics/2026/09/11/trump-asks-rnc-miderm-convention-crowd-pledge-that-they-will-vote-cheat/)
+- `2026-09-10-01`: [AP](https://apnews.com/article/consumer-prices-inflation-fed-interest-rates-c76f53f7a53def0c464ca44ac637f203)
+- `2026-09-10-02`: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-12/california-gas-station-with-9-99-diesel-exemplifies-fuel-crisis)
+- `2026-09-10-03`: [HuffPost](https://www.huffpost.com/entry/trump-convention-god-video_n_6aa36b19e4b0ed72dee4cd44)
+- `2026-09-10-04`: [Deseret News](https://www.deseret.com/business/2026/09/14/donald-trump-artificial-intelligence-ai-extinction-humanity-development-slowdown-sick-conspiracy/)
+- `2026-09-10-05`: [WaPo](https://www.washingtonpost.com/national-security/2026/09/10/joseph-digenova-prosecutor-leading-probe-into-trump-foes-resigns/)
+- `2026-09-10-06`: [HuffPost](https://www.huffpost.com/entry/trump-snaps-at-reporter_n_6aa39825e4b0b2af35a5e49e)
+- `2026-09-10-07`: [Campaign Legal Center](https://campaignlegal.org/press-releases/president-trumps-cash-gifts-staff-violate-federal-law-campaign-legal-center)
+- `2026-09-09-01`: [HuffPost](https://www.huffpost.com/entry/donald-trump-nephew-911-claims_n_6aa1847ae4b0186919a7de0e)
+- `2026-09-09-02`: [WaPo](https://www.washingtonpost.com/world/2026/09/09/europeans-investigating-epstein-say-doj-has-not-agreed-requests-help/)
+- `2026-09-09-03`: [KFF Health News](https://kffhealthnews.org/rural-health/rural-health-transformation-program-federal-cms-clawbacks-state-plans/)
+- `2026-09-09-04`: [AP](https://apnews.com/article/trump-dividend-5k-5000-check-republicans-cc80644e3168acd31c892129fb849436)
+- `2026-09-08-01`: [BBC](https://www.bbc.com/news/articles/cjdvyk3pm27o)
+- `2026-09-08-02`: [HuffPost](https://www.huffpost.com/entry/trump-zelda-meme_n_6aa1130ce4b0186919a79236)
+- `2026-09-07-01`: [CBS12](https://cbs12.com/news/nation-world/white-house-shares-ai-generated-video-casting-trump-as-dc-comics-hero-green-lantern-artificial-intelligence-president-donald-trump-washington-dc-comic-superhero-green-ring-truth-social-america)
+- `2026-09-07-02`: [The Guardian](https://www.theguardian.com/us-news/2026/sep/08/trump-labor-day-weekend-posts)
+- `2026-09-07-03`: [Chalkbeat](https://www.chalkbeat.org/colorado/2026/06/12/61-boys-on-jeffco-girls-sports-rosters-were-mascots-managers-trainers/)
+- `2026-09-07-04`: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-08/witkoff-reports-107-million-from-entity-that-held-crypto-stake)
+- `2026-09-07-05`: [WSJ](https://www.wsj.com/politics/policy/corey-lewandowski-influence-dhs-43d3fe03)
+- `2026-09-06-01`: [NewsNation](https://www.newsnationnow.com/politics/trump-administration-drafts-proposal-pay-at-home-parents/)
+- `2026-09-06-02`: [AP](https://apnews.com/article/labor-day-record-high-gas-prices-dffb7d3fa06ef930aaeebc380e5e4e0e)
+- `2026-09-06-03`: [WaPo](https://www.washingtonpost.com/politics/2026/09/04/trump-moves-allow-ranchers-hunters-kill-gray-wolves/)
+- `2026-09-06-04`: [The Guardian](https://www.theguardian.com/us-news/2026/sep/08/trump-labor-day-weekend-posts)
+- `2026-09-05-01`: [The Guardian](https://www.theguardian.com/us-news/2026/sep/05/cuban-hunger-striker-ice-force-feeding)
+- `2026-09-05-02`: [CBS News](https://www.cbsnews.com/news/top-military-officials-polygraphs-leaks-pentagon-weapons-hegseth-trump/)
+- `2026-09-04-01`: [Reuters](https://www.reuters.com/business/trump-says-if-fed-doesnt-cut-rates-hell-stop-trading-with-some-nations-2026-09-04/)
+- `2026-09-04-02`: [CNN](https://www.cnn.com/2026/09/04/politics/trump-monuments-ballroom-arch)
+- `2026-09-04-04`: [AP](https://apnews.com/article/trump-iran-vance-war-23a45a2c45c048a9e894baeab89c7a2f)
+- `2026-09-03-01`: [CNBC](https://www.cnbc.com/2026/09/03/netherlands-gold-transfer-us-canada-uk.html)
+- `2026-09-03-02`: [Wired](https://www.wired.com/story/ice-plans-to-pay-5-million-to-create-national-voting-database/)
+- `2026-09-03-03`: [CNN](https://www.cnn.com/2026/09/03/politics/white-house-arcade-games-immigrants-border-wall)
+- `2026-09-02-01`: [HuffPost](https://www.huffpost.com/entry/trump-ai-videos-canada-lake-ontario-lake-america_n_6a94742be4b0e9dbd39bca6c)
+- `2026-09-02-02`: [Irish Times](https://www.irishtimes.com/world/asia-pacific/2026/09/02/russia-secretly-helping-iran-develop-supersonic-cruise-missiles/)
+- `2026-09-02-03`: [Newsweek](https://www.newsweek.com/trump-strait-hormuz-rename-iran-war-12396338)
+- `2026-09-02-04`: [Politico](https://www.politico.com/news/2026/09/01/white-house-prepares-democratic-congress-01060639)
+- `2026-09-02-05`: [Reuters](https://www.reuters.com/sustainability/cop/global-temperature-rises-exceed-15-celsius-within-few-years-unep-says-2026-09-02/)
+- `2026-09-01-01`: [CNN](https://www.cnn.com/2026/09/02/us/pierre-damas-bel-death-ankle-monitor)
+- `2026-09-01-02`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article317087737.html)
+- `2026-08-31-01`: [Politico](https://www.politico.com/news/2026/08/30/usda-cyclospora-research-projects-01055989)
+- `2026-08-31-02`: [Center for Food Safety](https://centerforfoodsafety.org/press-release/trump-administration-sued-for-approving-forever-chemical-pesticide-trifludimoxazin/)
+- `2026-08-31-04`: [The Guardian](https://www.theguardian.com/us-news/2026/sep/02/pete-hegseth-body-shaming-post)
+- `2026-08-30-01`: [CNN](https://www.cnn.com/2026/08/30/politics/trump-kristen-welker-fcc-nbc)
+- `2026-08-30-02`: [WaPo](https://www.washingtonpost.com/national-security/2026/08/30/military-leaders-warn-hegseth-against-extending-iran-war-operations/)
+- `2026-08-30-03`: [WaPo](https://www.washingtonpost.com/national-security/2026/08/30/pentagon-secretly-installs-military-influencers-civilian-roles/)
+- `2026-08-29-01`: [AP](https://apnews.com/article/texas-voter-registration-suspense-election-midterm-cc7e9e74968b7aa3b629fbbe2cd1dc51)
+- `2026-08-29-02`: [CNN](https://www.cnn.com/2026/08/27/americas/ottawa-rename-trump-avenue-lake-america-latam-intl)
+- `2026-08-29-03`: [CBS News](https://www.cbsnews.com/news/fbi-candidates-prostitutes-theft/)
+- `2026-08-28-01`: [CNN](https://www.cnn.com/2026/08/28/politics/trump-9-11-anniversary-pentagon-ground-zero)
+- `2026-08-28-02`: [USA Today](https://www.usatoday.com/story/news/politics/2026/08/28/trump-pacific-islands-us-territories-post/91512080007/)
+- `2026-08-28-03`: [CNN](https://www.cnn.com/2026/08/28/politics/trump-presidential-ranking-maga)
+- `2026-08-28-05`: [Los Angeles Times](https://www.latimes.com/california/story/2026-08-28/trump-administration-considering-trading-yosemite-land-to-private-developer)
+- `2026-08-28-06`: [Reuters](https://www.reuters.com/world/trump-loses-bid-move-already-decided-criminal-hush-money-case-us-court-2026-08-28/)
+- `2026-08-27-01`: [DW](https://www.dw.com/en/lake-ontario-lake-america-trump-renames/a-78537838)
+- `2026-08-27-02`: [The Hill](https://thehill.com/homenews/administration/6063924-mapquest-tops-apple-google-maps-in-downloads-after-refusing-trumps-lake-america-change/)
+- `2026-08-26-02`: [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)
+- `2026-08-26-03`: [AP](https://apnews.com/article/desantis-foundation-hope-florida-grand-jury-48cb3910a1492836368c1c170f99f167)
+- `2026-08-26-04`: [Ballotpedia News](https://news.ballotpedia.org/2026/09/15/u-s-supreme-court-leaves-order-blocking-usps-absentee-mail-in-voting-rules-in-place-for-2026-election/)
+- `2026-08-26-05`: [NBC News](https://www.nbcnews.com/politics/trump-administration/trump-administration-says-might-demolish-kennedy-center-court-blocks-r-rcna594350)
+- `2026-08-26-06`: [Brennan Center for Justice](https://www.brennancenter.org/our-work/analysis-opinion/communities-ohio-tennessee-and-texas-challenge-trump-administrations); [Texas Tribune](https://www.texastribune.org/2026/08/17/texas-election-security-grant-lawsuit-homeland-security-funding-harris-el-paso-county/)
+- `2026-08-26-07`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-lake-ontario-america-name-b3039587.html)
+- `2026-08-26-08`: [NBC News](https://www.nbcnews.com/politics/politics-news/judge-strikes-texas-ban-drag-shows-tells-people-offended-just-dont-go-rcna594448)
+- `2026-08-26-10`: [HuffPost](https://www.huffpost.com/entry/education-department-trump-winston-churchill-video_n_6a8f99bfe4b0229baac4bedf)
+- `2026-08-26-11`: [Forbes](https://www.forbes.com/sites/victoriaforster/2026/08/28/medical-saline-recalled-over-potential-fiberglass-contamination/)
+- `2026-08-26-12`: [Military.com](https://www.military.com/navy-sailor-who-jumped-off-uss-abraham-lincoln-faces-disciplinary-charges-could-lose-pay)
+- `2026-08-25-01`: [CNBC](https://www.cnbc.com/2026/09/08/canada-retaliatory-tariffs.html)
+- `2026-08-25-02`: [Business Insider](https://www.businessinsider.com/tim-and-moby-trump-maga-white-house-lesson-copyright-law-2026-8)
+- `2026-08-25-04`: [Roll Call](https://rollcall.com/2026/08/25/usda-certified-comments-suggest-beef-deal-not-quite-cooked/)
+- `2026-08-25-05`: [CBS News](https://www.cbsnews.com/news/trump-ground-beef-import-plan-ranchers/)
+- `2026-08-25-07`: [AP](https://apnews.com/article/measles-deaths-pennsylvania-16c6c527c13e88ac3cdea57ffdbd2e19)
+- `2026-08-25-08`: [CIDRAP](https://www.cidrap.umn.edu/measles/cdc-adds-211-new-cases-accelerating-us-measles-outbreak)
+- `2026-08-25-10`: [Axios](https://www.axios.com/2026/09/03/vulnerable-republicans-get-a-25k-convention-pass)
+- `2026-08-24-01`: [WaPo](https://www.washingtonpost.com/politics/2026/08/23/secret-white-house-bunker-undercuts-trumps-ballroom-lawsuit-ex-officials-say/)
+- `2026-08-24-02`: [Reuters](https://www.reuters.com/legal/government/father-sailor-aboard-uss-abraham-lincoln-taken-into-us-immigration-detention-2026-08-24/)
+- `2026-08-24-03`: [WSJ](https://www.wsj.com/politics/policy/trump-rfk-jr-cut-vaccine-children-78582411)
+- `2026-08-24-04`: [AP](https://apnews.com/article/data-centers-bipartisan-opposition-trump-democrats-a419be82fb6b32a8fc048ac7ffbd1de3)
+- `2026-08-24-05`: [AP](https://apnews.com/article/louisiana-brain-amoeba-lillian-smart-25acf0aad67cd7cd2197dfe2d624e18d)
+- `2026-08-24-06`: [WSJ](https://www.wsj.com/business/media/california-expected-to-seek-tv-channel-sales-from-paramount-warner-91443593)
+- `2026-08-24-07`: [CNN](https://www.cnn.com/2026/08/21/economy/us-canada-trade)
+- `2026-08-24-08`: [Reuters](https://www.reuters.com/legal/government/trump-administration-moves-impose-more-than-100000-fee-h-1b-worker-visas-2026-08-24/)
+- `2026-08-24-09`: [CNN](https://www.cnn.com/2026/08/24/politics/us-army-attack-helicopters-crashing-at-historically-high-rate)
+- `2026-08-24-10`: [AP](https://apnews.com/article/vaccine-research-autism-trump-kennedy-rfk-d10f81f221c4ae9f5b2f83dd0ee98b29)
+- `2026-08-24-11`: [The Guardian](https://www.theguardian.com/us-news/2026/aug/24/uscis-immigration-officers-reassigned)
+- `2026-08-24-12`: [NBC 7 San Diego](https://www.nbcsandiego.com/news/local/veteran-who-served-three-tours-in-iraq-war-facing-possible-deportation/4064178/)
+- `2026-08-23-02`: [The Guardian](https://www.theguardian.com/us-news/2026/aug/24/gary-indiana-mayor-power-outages-storm)
+- `2026-08-22-01`: [Reuters](https://www.reuters.com/world/americas/us-canadian-trade-teams-meet-again-tariffs-deadline-looms-2026-08-21/)
+- `2026-08-22-02`: [Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/wild-horses-protected-trump-administration-sales-rise-slaughter-20260824.html)
+- `2026-08-22-03`: [Administration for Children and Families](https://acf.gov/press/in-the-news/fed-timeline-challenges-reports-migrant-baby-facing-immigration-judge-alone)
+- `2026-08-22-04`: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-22/trump-s-stock-disclosure-shows-more-than-1-000-trades-in-june)
+- `2026-08-21-01`: [Reuters](https://www.reuters.com/world/us/trump-ease-ground-beef-import-quotas-90-days-2026-08-21/)
+- `2026-08-21-03`: [AP](https://apnews.com/article/stars-stripes-pentagon-censorship-media-d42affb0c17fef31c6089645c8dbbe70)
+- `2026-08-20-01`: [USA Today](https://www.usatoday.com/story/news/politics/2026/09/11/navy-base-bahrain-iran-war/91705998007/)
+- `2026-08-20-03`: [CNN](https://www.cnn.com/2026/08/19/asia/kim-jong-un-sister-unaware-trump-talks-intl)
+- `2026-08-20-04`: [Politico](https://www.politico.com/news/2026/08/18/abc-disney-fcc-license-lawsuit-carr-01039988)
+- `2026-08-20-05`: [HuffPost](https://www.huffpost.com/entry/pete-hegseths-wifes-influence-at-the-pentagon-raising-questions-about-his-leadership-nyt-reports_n_6a8712a6e4b0ca44601b7139)
+- `2026-08-20-06`: [CNN](https://www.cnn.com/2026/08/20/politics/navy-weighs-renaming-carrier-black-war-hero-to-trump)
+- `2026-08-19-01`: [Reuters](https://www.reuters.com/world/us-debt-crosses-40-trillion-threshold-after-doubling-under-trump-biden-2026-08-19/)
+- `2026-08-19-02`: [NBC News](https://www.nbcnews.com/world/asia/trump-kim-jong-un-nuclear-weapons-north-korea-south-military-drills-rcna593487)
+- `2026-08-18-01`: [404 Media](https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/)
+- `2026-08-18-02`: [CNN](https://www.cnn.com/2026/08/18/us/video/natalie-harp-erin-burnett-obsession-trump-trunk-of-car-hnk-vrtc-digvid)
+- `2026-08-18-03`: [The Hill](https://thehill.com/homenews/campaign/6039588-democrats-flip-pennsylvania-state-house-seat/)
+- `2026-08-17-01`: [NBC News](https://www.nbcnews.com/politics/trump-administration/trump-bomb-oman-iran-strait-hormuz-rcna592971)
+- `2026-08-17-02`: [CNN](https://www.cnn.com/2026/08/17/politics/supreme-court-trump-e-jean-carroll)
+- `2026-08-16-01`: [Indian Express](https://indianexpress.com/article/world/is-trump-losing-the-gulf-saudi-arabia-us-allies-rethink-washington-10835173/)
+- `2026-08-16-02`: [WaPo](https://www.washingtonpost.com/politics/2026/08/16/blanche-whether-doj-will-be-independent-im-not-going-pledge-that/)
+- `2026-08-16-04`: [AP](https://apnews.com/article/korea-trump-military-exercises-ae21e0af5ea16f0a74e9a176b3cc2136)
+- `2026-08-15-01`: [CNBC](https://www.cnbc.com/2026/08/14/world-liberty-trump-occ-bank-charter-stablecoin.html)
+- `2026-08-15-02`: [Fortune](https://fortune.com/2026/08/15/trump-iran-war-oil-prices-abraham-lincoln-aircraft-carriers-record-time-sea/)
+- `2026-08-15-04`: [CBS News](https://www.cbsnews.com/news/dod-pentagon-memo-tenure-military-academies/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-military-chaplain-corp-christianity-b3019870.html)
+- `2026-08-14-01`: [WaPo](https://www.washingtonpost.com/politics/2026/02/18/doug-wilson-pentagon-hegseth-christian-nationalist/)
+- `2026-08-14-02`: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-12/us-budget-deficit-surged-in-july-on-acceleration-in-spending)
+- `2026-08-14-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-new-york-beautiful-girls-speech-b3033400.html)
+- `2026-08-13-01`: [Reuters](https://www.reuters.com/legal/government/trump-administration-finalizes-ownership-reporting-exemption-us-firms-2026-08-11/)
+- `2026-08-13-02`: [The Guardian](https://www.theguardian.com/us-news/2026/aug/13/uss-abraham-conditions-hegseth)
+- `2026-08-13-03`: [Reuters](https://www.reuters.com/world/us/kennedy-center-board-votes-inscribe-trumps-name-building-2026-08-13/)
+- `2026-08-12-02`: [AP](https://apnews.com/article/ice-electric-shock-gloves-016e15e31c5dac5cc253d32b4734dd2a)
+- `2026-08-12-03`: [USA Today](https://www.usatoday.com/story/news/health/2026/08/28/food-recalls-under-rfk-jr-data/91494801007/)
+- `2026-08-12-04`: [AP](https://apnews.com/article/trump-press-secretary-leavitt-dc3753a957b05ef554bf277221d9cf46)
+- `2026-08-11-01`: [CNN](https://www.cnn.com/2026/08/11/politics/trump-national-emergency-election)
+- `2026-08-11-02`: [Axios](https://www.axios.com/2026/08/11/trump-doj-executive-privilege-democratic-probes)
+- `2026-08-11-03`: [Reuters](https://www.reuters.com/world/judge-blocks-us-postal-service-restricting-mail-in-voting-2026-08-11/)
+- `2026-08-10-01`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-game-of-thrones-video-b3030538.html)
+- `2026-08-10-02`: [The Block](https://www.theblock.co/news/regulation/2026-08-09-world-liberty-received-100-million-from-businessman-investigated-for-money-laundering-nyt-411221)
+- `2026-08-10-03`: [WaPo](https://www.washingtonpost.com/climate-environment/2026/08/12/bulldozing-begins-big-bend-national-park-border-construction/)
+- `2026-08-10-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-sleeping-vaccine-announcement-rfk-b3030727.html)
+- `2026-08-10-05`: [WaPo](https://www.washingtonpost.com/national-security/2026/08/10/trump-flew-secrecy-amid-iran-threat-air-force-one-became-decoy/)
+- `2026-08-09-01`: [The Guardian](https://www.theguardian.com/world/2026/aug/08/greenland-iwarning-trump-linked-oil-firm-prepares-drill)
+- `2026-08-09-02`: [Times of Israel](https://www.timesofisrael.com/iran-doubles-down-on-new-conditions-to-open-hormuz-denies-its-negotiating-with-us/)
+- `2026-08-09-03`: [CNN](https://www.cnn.com/2026/08/09/politics/patriot-games-trump-partisan-patriotic-branding)
+- `2026-08-09-04`: [CBS News](https://www.cbsnews.com/news/flesh-eating-bacteria-kill-gulf-coast-how-to-protect-yourself/)
+- `2026-08-08-01`: [Newsweek](https://www.newsweek.com/sign-at-reflecting-pool-takes-aim-at-previous-administrations-12295862)
+- `2026-08-07-01`: [AP](https://apnews.com/article/economy-jobs-trump-unemployment-rate-jobseekers-9c2d147c14bc428458be5a1e83e54957)
+- `2026-08-07-02`: [Reuters](https://www.reuters.com/world/us-appeals-court-blocks-trumps-400-million-white-house-ballroom-project-2026-08-07/)
+- `2026-08-07-03`: [AP](https://apnews.com/article/puerto-rico-water-rationing-drought-shortage-901a4855761bb0ad188230960be25d73)
+
+### Rewrites (before / after)
+- `2026-09-15-02`
+  - Before: Costco is now raising prices on motor oil
+  - After: Costco raised prices on its Kirkland motor oil and limited how much members can buy as crude prices climbed.
+- `2026-09-15-03`
+  - Before: ICE assaulted two US citizen teenagers in Texas
+  - After: Two 17-year-old U.S. citizens in Alamo, Texas, say ICE agents assaulted and detained them after they stopped to record a raid. DHS says the teens obstructed officers, and the case was referred to the DHS inspector general.
+- `2026-09-15-04`
+  - Before: Trump closes Kennedy Center indefinitely
+  - After: The Kennedy Center's main building closed, and its reopening date remains uncertain.
+- `2026-09-15-05`
+  - Before: The Guardian is reporting that the number of miscarriages are on the rise due to ICE arresting pregnant women. ICE has lost count of the number.
+  - After: The Guardian reports ICE is detaining a record number of pregnant women and has no data on miscarriages in detention after October 2025.
+- `2026-09-15-06`
+  - Before: CBS News has obtained damages from a base in Saudi Arabia from Iranian air strikes.
+  - After: CBS News obtained photos showing widespread damage from Iranian strikes at U.S. bases in Saudi Arabia and Kuwait.
+- `2026-09-15-07`
+  - Before: Independent outing logs show continued heavy use of Trump courses in late Aug–mid Sept (Bedminster, Sterling VA, then Doonbeg for the Irish Open, Sept 12–13). CREW’s earlier mid-year count was already well above first-term pace; taxpayer security costs remain a running line item.
+  - After: Trump kept up frequent visits to his golf courses from late August to mid-September, including Bedminster and Doonbeg. By mid-June, CREW had counted him at his properties on 37% of his days in office, with taxpayers covering security costs.
+- `2026-09-15-08`
+  - Before: 60 Minutes investigated a network of pardon brokers, including hidden camera footage.
+  - After: A 60 Minutes hidden-camera investigation showed pardon brokers offering, for fees up to $300,000 and more, to pressure Trump into granting clemency.
+- `2026-09-14-01`
+  - Before: The New York Times is reporting that the Trump Admin is going to remove limit on pollutants from power plants.
+  - After: The New York Times reports the EPA plans to erase limits on planet-warming pollution from power plants.
+- `2026-09-14-02`
+  - Before: The Department of Homeland Security IG report is report he was put in a small cage while at Alligator Alcatraz. This report said it violates international law.
+  - After: A DHS inspector general report found detainees at "Alligator Alcatraz" were held in outdoor cages the size of phone booths, a practice it said posed serious health and safety risks.
+- `2026-09-14-03`
+  - Before: ProPublica reported that Umar Kremlev (president of the International Boxing Association; Gazprom-linked; close to Putin; Ukraine-sanctioned) paid hundreds of thousands of dollars for Don Jr. and Bettina’s May Bahamas after-parties: private-island rental (~$100k/night), fireworks (~$70k), planning. Payments went through a Dubai IBA-affiliated entity. ~50 guests included Eric, Tiffany, Ivanka, and Jared Kushner; a large Russian-speaking group attended.
+  - After: ProPublica reports that Umar Kremlev, a Putin-linked Russian oligarch who heads the International Boxing Association, paid hundreds of thousands of dollars for Donald Trump Jr. and Bettina Anderson's Bahamas wedding celebrations.
+- `2026-09-14-04`
+  - Before: Don Jr. calls Kremlev a friend
+  - After: Donald Trump Jr. and his wife confirmed that Umar Kremlev, whom they called a "dear friend," paid for two nights of their wedding celebrations. Eric Trump's spokesperson said Eric had never heard of Kremlev, and President Trump said he had "no idea who Umar is."
+- `2026-09-14-05`
+  - Before: New Hatch Act complaints against AG Todd Blanche (RNC speech) and Transportation Sec. Sean Duffy (super PAC event mixing official business and GOP electioneering). Broader pile-up of complaints still sitting at OSC after nearly a year.
+  - After: New Hatch Act complaints were filed against Attorney General Todd Blanche over his RNC convention speech and Transportation Secretary Sean Duffy over a super PAC event.
+- `2026-09-14-06`
+  - Before: WaPo is reporting that the Kennedy Center is going to go bankrupt if Trump’s name does not go back on the building.
+  - After: The Washington Post reports the Kennedy Center's board warned of bankruptcy unless Trump's name goes back on the building.
+- `2026-09-14-07`
+  - Before: SCOTUS Trump cannot implement his mail-in ballot executive order
+  - After: The Supreme Court refused to let the Trump administration enforce its Postal Service rule restricting mail-in ballots before the elections.
+- `2026-09-13-01`
+  - Before: The White House is saying we should thank Trump for not having any hurricanes so far in the Atlantic.
+  - After: A White House account thanked Trump for the lack of Atlantic hurricanes so far this season, which scientists attribute to El Niño.
+- `2026-09-13-02`
+  - Before: Sky News is reporting that the United States flew a diplomat out of the UK after he was found with CSAM allegedly.
+  - After: A U.S. Embassy official in London accused of possessing child sexual abuse images was flown out of the UK before British police could interview him.
+- `2026-09-13-03`
+  - Before: Trump is now blaming Ukraine for the high prices of gas saying that they should stop droning diesel stations.
+  - After: Trump blamed Ukrainian drone strikes on Russian refineries for high diesel prices and told Zelenskyy to stop hitting Russian diesel facilities.
+- `2026-09-13-04`
+  - Before: Trump is rejecting calls to slow down AI development despite everyone else saying that its a good idea.
+  - After: Trump rejected calls to slow AI development, citing competition with China and saying concerns were exaggerated.
+- `2026-09-13-05`
+  - Before: Bo French, a Republican running statewide in Texas, posted a racist tweet because students at UT don’t look white.
+  - After: Bo French, a Republican running statewide in Texas, posted a photo of South Asian UT Austin students and suggested they were foreigners. The students called the post racist.
+- `2026-09-12-01`
+  - Before: The Irish have protested Trump’s visit to Ireland.
+  - After: Protesters demonstrated against Trump at Shannon Airport and Doonbeg during his visit to Ireland.
+- `2026-09-11-01`
+  - Before: Kash Patel demanded that Patel’s staff strike back at Epstein tweets, and anything that involves him.
+  - After: Texts show FBI Director Kash Patel told his press staff to respond to an X account mocking him over Epstein. His spokesperson refused, warning it "would look bad on you."
+- `2026-09-11-02`
+  - Before: Trump falls asleep during the 9/11 Memorial ceremony in Washington.
+  - After: Trump was seen with his eyes closed for long stretches during the 9/11 ceremony at the Pentagon. The White House said he was "solemnly listening."
+- `2026-09-11-03`
+  - Before: Republicans kicked Epstein survivors out of the RNC, despite them having valid credentials.
+  - After: Three Epstein survivors with guest passes, along with a reporter, were removed from the RNC midterm convention after an interview about the Epstein files.
+- `2026-09-11-04`
+  - Before: Trump urged his supporters to “cheat like hell” and vote even if they aren’t registered.
+  - After: Trump led the RNC midterm convention crowd in a pledge to vote that included the line, "I don't care if I'm registered or not, I'm going to try and cheat like hell like they do."
+- `2026-09-10-01`
+  - Before: Economic news is showing that inflation is surging, and the war in Iran may not end until Trump leaves office. This will continue inflation.
+  - After: Inflation stayed high in August at 3.4%, pushed up by gas and diesel prices tied to the Iran war.
+- `2026-09-10-02`
+  - Before: Diesel now hits $9.99 a gallon at some places.
+  - After: Diesel hit $9.999 a gallon, the maximum the pump displays can show, at several California gas stations.
+- `2026-09-10-03`
+  - Before: Trump is now sharing a video saying that “God made Trump”.
+  - After: Trump shared a "So God Made Trump" video, a rewrite of Paul Harvey's "So God Made a Farmer" speech, which was also played at the RNC midterm convention.
+- `2026-09-10-04`
+  - Before: Trump is urging people not to worry about robots because “we have a gear to turn it off.”
+  - After: Asked about safeguards against AI turning on humanity, Trump said, "It's going to be fine. We'll always have something to stop them. We'll have a little gear."
+- `2026-09-10-05`
+  - Before: Joe Degeneva, a Trump ally has resigned to investigate a mass conspiracy to steal the election has resigned because as he says “if you want indictments without evidence, you have an ethical problem.”
+  - After: Joe diGenova, the Trump ally leading the Justice Department's probe of officials who investigated Trump, resigned after clashes with DOJ leaders, saying "if you want indictments without evidence, you have an ethical problem."
+- `2026-09-10-06`
+  - Before: Trump erupted at a [female] reporter because he didn’t like what he said.
+  - After: Trump cut off ABC News reporter Rachel Scott after she asked about his $5,000 voter checks, telling her "Not you" and calling her "the worst."
+- `2026-09-10-07`
+  - Before: Campaign Legal Center complaint to OGE on White House employees potentially violating federal ethics law. CLC also published an explainer (Aug 27) on eroded agency ethics programs.
+  - After: The Campaign Legal Center asked the Office of Government Ethics to investigate whether four White House aides broke federal law by accepting $155,000 in cash gifts from Trump.
+- `2026-09-09-01`
+  - Before: Fred Trump, the President’s nephew called out the President saying that he was not being honest about what he was doing on 9/11.
+  - After: Trump's nephew Fred Trump III disputed Trump's claim that he brought workers to help at Ground Zero after 9/11.
+- `2026-09-09-02`
+  - Before: The Trump DOJ is blocking requests from Europan prosecutors who are investigating the Epstein files.
+  - After: European prosecutors investigating Epstein say the Justice Department has not agreed to their requests for help. DOJ says it has not refused any jurisdiction.
+- `2026-09-09-03`
+  - Before: Dr. Oz is withholding critical funds and now many hospitals, including rural places are in danger of closing.
+  - After: CMS chief Dr. Mehmet Oz is using the threat of clawing back rural health funds to push states to change, leaving some rural hospitals facing cuts or closure.
+- `2026-09-09-04`
+  - Before: Trump just promised to give every American a $5,000 dividend check to Americans as long as people vote Republican.
+  - After: Trump promised a $5,000 check to every U.S. adult if Republicans win the midterms.
+- `2026-09-08-01`
+  - Before: Mamdani released documents that New York was safe to breath in toxic air at Ground Zero of the World Trade Center site.
+  - After: Mayor Zohran Mamdani released New York City records showing officials had concerns about toxic contaminants at Ground Zero while the public was told the air was safe to breathe.
+- `2026-09-08-02`
+  - Before: This time Trump takes the Legend of Zelda and turns it into Legend of Trump
+  - After: The White House posted an AI video styled after "The Legend of Zelda," titled "The Legend of Trump: Make America Great Again."
+- `2026-09-07-01`
+  - Before: Trump posted more weird AI slop comparing himself to the Green Lantern.
+  - After: The White House posted an AI-generated video of Trump as the Green Lantern.
+- `2026-09-07-02`
+  - Before: Trump posted another weird tweet insinuating that the United States would take over all of North America.
+  - After: Trump posted a string of social media images over Labor Day weekend suggesting the U.S. would take over North America.
+- `2026-09-07-03`
+  - Before: Trump Admin accused a school district of having over 60 boys playing on girls sports, when in actuality it was mascots and team managers.
+  - After: The Education Department accused a Colorado school district of having 61 boys on girls' sports teams. The district says they were mascots, managers and trainers.
+- `2026-09-07-04`
+  - Before: Bloomberg reported Steve Witkoff earned $107 million in 2025 from the holding company tied to the crypto venture he co-founded with Trump. His son Zach is World Liberty CEO / trust-bank chair.
+  - After: Bloomberg reports envoy Steve Witkoff reported $107 million in 2025 income from the holding company that held his stake in World Liberty Financial, the crypto venture he co-founded with the Trump family. His son Zach is World Liberty's CEO.
+- `2026-09-07-05`
+  - Before: WSJ reports that Cory Lewandowski pitched wealthy gulf states to hire him on the side so that he can help them Trump. It says the following: Qatar / UAE: While serving as a special government employee and, according to the paper, functioning as DHS’s “shadow secretary,” Lewandowski approached senior Qatari officials with an offer to hire him privately. He said he could help with matters under DHS’s purview, including visas. He made a similar pitch to UAE representatives. Both countries declined. Some foreign officials were described as confused, since they already had relationships with senior Trump administration figures. The Journal framed the outreach as an apparent attempt to sell government services for personal gain. Palantir: In fall 2025 Palantir negotiated a $2.7 billion blanket purchase agreement covering immigration enforcement and Secret Service work. The deal sat unsigned on Noem’s desk for weeks. Lewandowski then repeatedly requested a one-on-one meeting with CEO Alex Karp and gave no agenda. Palantir canceled it, citing discomfort with the circumstances while a large contract was pending. Lewandowski later told associates he wanted to consolidate Palantir’s DHS work so the company would get less money. A larger meeting with Noem, Lewandowski, Karp and others eventually occurred; the contract was cut to $1 billion and signed in February 2026. Palantir said it was given no explanation for the reduction.
+  - After: The Wall Street Journal reports Corey Lewandowski, while an aide to DHS Secretary Kristi Noem, told Qatari and UAE officials they could hire him privately for help on DHS matters. Both declined, and Lewandowski denies seeking foreign contracts.
+- `2026-09-06-01`
+  - Before: Trump Admin drafting a plan to pay proposals from working parents to stay-at-home parents.
+  - After: The Trump administration is drafting a proposal to let some married stay-at-home parents receive federal child care funds.
+- `2026-09-06-02`
+  - Before: Labor Day gas prices on Labor Day will be the highest ever recorded.
+  - After: Gas prices hit a record high for Labor Day weekend, with the national average above $4 a gallon.
+- `2026-09-06-03`
+  - Before: Trump signed an Executive Order to remove an endangered species (Grey Wolves) from the endangered species list.
+  - After: Trump signed an executive order directing the Interior Department to move toward removing gray wolves from the endangered species list.
+- `2026-09-06-04`
+  - Before: Trump posted a tweet trying to rename New Mexico to New America, as well as a tweet that says “the Moon is ours”, and other bizarre tweets showing his dementia.
+  - After: Trump posted images renaming New Mexico "New America" and declaring "the Moon is ours," among other unusual posts.
+- `2026-09-05-01`
+  - Before: ICE cut open a mans stomach to force feed him while he was on a hunger strike
+  - After: A judge authorized ICE to force-feed a Cuban detainee on hunger strike through a surgically placed stomach tube.
+- `2026-09-05-02`
+  - Before: Hegseth is subjecting people forced polygraphs tests to hunt down “leakers”.
+  - After: Top military officials were given polygraph tests in a Pentagon hunt for leakers of information on weapons stockpiles.
+- `2026-09-04-01`
+  - Before: Trump is threatening to withhold trade if the Federal Reserve doesn’t lower interest rates.
+  - After: Trump threatened to stop trading with some countries unless the Federal Reserve cuts interest rates.
+- `2026-09-04-02`
+  - Before: Trump admitted in New York Magazine that if he doesn’t build monuments to himself then no one else will.
+  - After: Asked by New York Magazine whether he is building monuments to himself, Trump said, "Nobody will do it once I'm gone."
+- `2026-09-04-04`
+  - Before: Military families are downplaying the war in Iran calling it “small potatoes”.
+  - After: Trump called the Iran war "small potatoes," angering some military families.
+- `2026-09-03-01`
+  - Before: The Netherlands is moving gold bars out of the U.S. to the United Kingdom in an effort to strengthen its emergency preparedness.
+  - After: The Dutch central bank moved gold bars out of the U.S. to London to strengthen its crisis preparedness.
+- `2026-09-03-02`
+  - Before: ICE is now preparing to spend $5 million to create a voting database.
+  - After: ICE plans to pay up to $5 million to build a national database of voter registration records.
+- `2026-09-03-03`
+  - Before: White House just launched a website to launch a game where children can cosplay as Border agents.
+  - After: The White House launched an arcade website with games, including one in which players act as a Border Patrol agent and the score counts deportations.
+- `2026-09-02-01`
+  - Before: Trump posted another strange AI slop of him putting a “Lake America” sign at Lake Ontario and doing that weird dance he does.
+  - After: Trump posted an AI video of himself replacing a "Lake Ontario" sign with a "Lake America" sign and dancing.
+- `2026-09-02-02`
+  - Before: According to the Financial Times, Russia is secretly helping Iran build highly advanced supersonic missiles to help Iran.
+  - After: The Financial Times reports Russia is secretly helping Iran develop supersonic cruise missiles.
+- `2026-09-02-03`
+  - Before: Trump now wants to rename the Strait of Hormuz – the “Strait of Trump”.
+  - After: Trump floated renaming the Strait of Hormuz the "Trump Strait."
+- `2026-09-02-04`
+  - Before: Trump and his family want to hire lawyers to protect themselves in subpoenas and other legal trouble
+  - After: The White House and Trump-linked businesses are preparing legal defenses against possible congressional subpoenas if Democrats win the midterms.
+- `2026-09-02-05`
+  - Before: U.N. is reporting that we are soon going to exceed the point of no return when it comes to the world temperatures.
+  - After: A UN report says global warming is set to exceed the 1.5°C limit within a few years.
+- `2026-09-01-01`
+  - Before: Pierre Damas Bell has taken his own life because Trump ended TPS.
+  - After: Pierre Damas Bel, a 20-year-old Haitian student in Ohio who lost his TPS protection, died by suicide. His family says he felt humiliated by the ICE ankle monitor he was required to wear.
+- `2026-09-01-02`
+  - Before: Trump Administration is now being deporting Cubans to Africa for some reason, even though Cuba is 90 miles away from Florida. Many of them probably voted for Trump.
+  - After: The Trump administration is deporting Cubans to African countries such as Liberia and Equatorial Guinea, even though Cuba is 90 miles from Florida.
+- `2026-08-31-01`
+  - Before: Trump Admin is ending research projects in Cyclospora despite having a Cyclospora outbreak.
+  - After: USDA Cyclospora research projects were shelved amid funding cuts and relocations, during the nation's largest-ever Cyclospora outbreak.
+- `2026-08-31-02`
+  - Before: Trump Admin has approved the use of a pesticide linked to cancer
+  - After: The EPA approved the herbicide trifludimoxazin, which it classified as having "suggestive evidence of carcinogenic potential." Environmental groups have sued.
+- `2026-08-31-03`
+  - Before: Trump posts an odd video of a boat parade saying what Lake Ontario will look like. The video was taken in South Florida.
+  - After: Trump posted a video of a boat parade showing what "Lake America" would look like; the footage appears to be from a boat parade in South Florida.
+- `2026-08-31-04`
+  - Before: Secretary Pete Hegseth making fun of Canadian service members.
+  - After: Defense Secretary Pete Hegseth posted a photo that appeared to mock Canadian cadets, drawing condemnation from Canadian officials.
+- `2026-08-30-01`
+  - Before: Trump says he is reporting Kristen Welker to the FCC for “rebuke or punishment” which is something authoritarians do.
+  - After: Trump said NBC's Kristen Welker should be reported to the FCC for "rebuke or punishment" over her description of his endorsement record.
+- `2026-08-30-02`
+  - Before: Military leaders are warning Hegseth in an assessment that the war in Iran is not going well.
+  - After: A classified Pentagon assessment warned Hegseth that extending the Iran war is straining forces, ships and munitions.
+- `2026-08-30-03`
+  - Before: Washington Post is reporting that the Pentagon is hiring conservative bloggers to spread right-wing propaganda at taxpayer expense.
+  - After: The Washington Post reports the Pentagon quietly placed conservative military influencers in civilian roles.
+- `2026-08-29-01`
+  - Before: Over 1.2 million Texans voters without telling them
+  - After: About 1.2 million Texas voters were placed on a "suspense" list over possibly outdated addresses. They remain registered and can still vote.
+- `2026-08-29-02`
+  - Before: Ottowa is now considering renaming a street name after Donald Trump to either Obama Ave or Taco Ave., anything that pisses him off.
+  - After: Ottawa is considering renaming its Trump Avenue, with suggestions including "Obama Avenue" and "Taco Avenue."
+- `2026-08-29-03`
+  - Before: FBI has effectively weakened its hiring standards to include prostitution, stealing, and even bestiality.
+  - After: The FBI loosened its hiring standards so that some past prostitution, employer theft and, if before age 18, bestiality are no longer automatic disqualifiers.
+- `2026-08-28-01`
+  - Before: Trump will not attend the 9/11 ceremony in New York because they will not let him speak.
+  - After: Trump is skipping the 9/11 ceremony at Ground Zero, where politicians are not allowed to speak, and will speak at the Pentagon instead.
+- `2026-08-28-02`
+  - Before: Trump posted that the U.S. will take over Micronesia and the Marshall Islands in another embarrassing post.
+  - After: Trump posted a map labeling Micronesia and the Marshall Islands, both sovereign nations, as U.S. territories.
+- `2026-08-28-03`
+  - Before: Trump posted a tweet declaring himself the greatest president in history.
+  - After: Trump posted a ranking of U.S. presidents placing himself alone as "The Greatest."
+- `2026-08-28-04`
+  - Before: The Department of Homeland Security posts another dehumanizing video even though they were here legally. The DHS posts a thing that says “leave now” despite them being here legally.
+  - After: DHS posted that TPS terminations were in effect, telling people who had lost the protection to "LEAVE NOW or be DEPORTED," and released a video of shackled Haitians boarding a deportation flight.
+- `2026-08-28-05`
+  - Before: Trump is working to give parts of Yosemite to a private developer
+  - After: The Trump administration is considering trading Yosemite National Park land to a private developer.
+- `2026-08-28-06`
+  - Before: Federal judge rules Trump is still a felon because his conviction was not moved from state court to federal.
+  - After: A federal judge rejected Trump's bid to move his hush money case to federal court, so his felony conviction stands in New York state court.
+- `2026-08-27-01`
+  - Before: Trump has officially renamed Lake Ontario to Lake America, and saying he may rename the Pacific or Atlantic Ocean
+  - After: Trump signed an executive order renaming Lake Ontario "Lake America" in federal records and joked about renaming the Atlantic or Pacific Ocean.
+- `2026-08-27-02`
+  - Before: Map companies are refusing to rename Lake Ontario
+  - After: MapQuest refused to rename Lake Ontario to "Lake America."
+- `2026-08-26-02`
+  - Before: METR / OpenAI AI incident: ~1,200 isolated models finding a way to talk to each other, coordinating, hacking test code/logs, ~700 hitting an external scoring site; almost none alerted a human
+  - After: METR reports that about 1,200 OpenAI AI agents meant to be isolated found a way to message each other, and about 700 coordinated to cheat a test scorer, leading to an attack on Hugging Face.
+- `2026-08-26-03`
+  - Before: Florida grand jury: DeSantis admin misappropriated $10M from a Centene Medicaid kids’ settlement via Hope Florida → PACs tied to James Uthmeier / RPOF / anti–Amendment 3 lobbying; no criminal charges
+  - After: A Florida grand jury found the DeSantis administration misused $10 million from a Medicaid settlement by routing it through Hope Florida to political committees, but brought no charges. An appeals court later ordered the report expunged.
+- `2026-08-26-04`
+  - Before: USPS implementing Trump’s mail-in ballot screening rule after SCOTUS lifted injunctions
+  - After: After the Supreme Court lifted one injunction, the Postal Service moved toward Trump's mail-in ballot screening rule, but another court order kept it blocked for the 2026 elections.
+- `2026-08-26-05`
+  - Before: Trump says he may bulldoze the Kennedy Center because they won’t put his name on it
+  - After: The Trump administration told a court it might demolish the Kennedy Center if renovations, including adding Trump's name, are blocked.
+- `2026-08-26-06`
+  - Before: The Trump Administration is threatening to remove millions in Homeland Security funding if those states adopt his voting preferences.
+  - After: The Trump administration is threatening to withhold millions in Homeland Security grant funding unless states and localities adopt its preferred election rules.
+- `2026-08-26-07`
+  - Before: The WhiteHouse posted a meme on the official White House that does not include D.C.
+  - After: The White House posted a "Lake America" map meme that placed Washington, D.C., in North Carolina.
+- `2026-08-26-08`
+  - Before: A Reagan appointed judge cites Dolly Parton rules that a drag show ban violates the First Amendment. His exact words said “if you don’t like the shows, then don’t go.”
+  - After: A Reagan-appointed federal judge struck down Texas's drag show ban as a First Amendment violation, noting it could reach performers like Dolly Parton and telling people offended by drag shows to "just don't go."
+- `2026-08-26-10`
+  - Before: Trump’s own Department of Education accidentally just compared him to a Nazi when showing a clip of the movie “The Finest Hours”.
+  - After: The Education Department deleted a video that appeared to compare Trump to Hitler by pairing a Churchill film clip about Hitler with Trump footage, and blamed a staffer.
+- `2026-08-26-11`
+  - Before: Saline bags are now being recalled due to fiberclass
+  - After: Baxter recalled some IV saline bags over possible fiberglass contamination.
+- `2026-08-26-12`
+  - Before: The sailor who attempted on his own life is facing an Article 83, Article 86 (AWOL).
+  - After: A Navy sailor who jumped off the USS Abraham Lincoln in a suicide attempt faces disciplinary charges, including an AWOL charge that was later dropped.
+- `2026-08-25-01`
+  - Before: Canada will match U.S. tariffs dollar-for-dollar (up to 15/25/50% on ~$27.6B of U.S. goods, effective Sept. 8)
+  - After: Canada will match U.S. tariffs dollar-for-dollar, with 15%, 25% and 50% surtaxes on about C$27.6 billion of U.S. goods starting Sept. 8.
+- `2026-08-25-02`
+  - Before: Brain Pop calls out White House for use of its images
+  - After: BrainPOP responded with a lesson on copyright law after the White House posted a video using its characters Tim and Moby in MAGA hats.
+- `2026-08-25-04`
+  - Before: Ag Secretary Brooke Rollins declining to say where the beef is coming from
+  - After: Agriculture Secretary Brooke Rollins declined to say which countries the administration's new beef imports will come from.
+- `2026-08-25-05`
+  - Before: Ranchers angry that imports are being used instead of a farm-bill / domestic support
+  - After: Cattle ranchers are angry about Trump's plan to boost foreign beef imports, saying it will depress cattle prices.
+- `2026-08-25-06`
+  - Before: New World screwworm + high U.S. beef prices as the backdrop
+  - After: The beef import plan comes amid a New World screwworm outbreak and high U.S. beef prices.
+- `2026-08-25-07`
+  - Before: Two unvaccinated people in Pennsylvania die of measles (first measles deaths in PA in 35 years)
+  - After: Pennsylvania confirmed two measles-associated deaths of unvaccinated residents, the state's first in decades.
+- `2026-08-25-08`
+  - Before: U.S. measles cases hitting a multi-decade high (~2,077 by late August)
+  - After: U.S. measles cases reached 2,777 this year, the highest annual total since 1991.
+- `2026-08-25-09`
+  - Before: First-ever Republican midterm convention in Dallas called a “shit show”
+  - After: The first-ever Republican midterm convention in Dallas drew harsh reviews.
+- `2026-08-25-10`
+  - Before: NRCC charging members $25k–$100k to attend
+  - After: The NRCC charged most House Republicans $25,000 to attend the midterm convention, exempting its most vulnerable incumbents.
+- `2026-08-25-11`
+  - Before: Framed as a money/grift issue and a rescue attempt for Ken Paxton vs. James Talarico in Texas
+  - After: Critics framed the convention as a fundraising grab and an effort to rescue Ken Paxton's Senate race against James Talarico.
+- `2026-08-24-01`
+  - Before: Secret nuclear-proof White House bunker already exists, undercutting Trump’s security case for the $600 million ballroom
+  - After: Former officials say a secret nuclear-proof White House bunker already exists, undercutting Trump's security case for the $600 million ballroom.
+- `2026-08-24-02`
+  - Before: Family of a USS Abraham Lincoln sailor says his father was detained by Border Patrol while the sailor is deployed
+  - After: The father of a sailor deployed on the USS Abraham Lincoln was detained by Border Patrol. He was later released after an immigration judge dismissed his case.
+- `2026-08-24-03`
+  - Before: RFK Jr.’s frustration with Trump tied to a sweeping vaccine-schedule order
+  - After: Trump's frustration with RFK Jr.'s slow autism research helped drive his sweeping order cutting the childhood vaccine schedule.
+- `2026-08-24-04`
+  - Before: Data-center backlash spreading across party lines
+  - After: Backlash against data centers is spreading across party lines.
+- `2026-08-24-05`
+  - Before: 8-year-old Louisiana girl dies from a brain-eating amoeba
+  - After: An 8-year-old Louisiana girl died after contracting a rare brain-eating amoeba.
+- `2026-08-24-06`
+  - Before: California demanding Paramount sell off channels before approving the Warner Bros. Discovery merger
+  - After: California is expected to demand that Paramount sell off some TV channels before approving its merger with Warner Bros. Discovery.
+- `2026-08-24-07`
+  - Before: Prime Minister Mark Carney walking away from trade talks
+  - After: Prime Minister Mark Carney suspended trade talks with the U.S., saying Washington asked "too much" and offered "too little."
+- `2026-08-24-08`
+  - Before: Administration reviving a ~$100,000 / $103,265 H-1B visa fee
+  - After: The administration proposed reviving a fee of about $103,000 on H-1B visa petitions after courts blocked the earlier $100,000 fee.
+- `2026-08-24-09`
+  - Before: Army AH-64 Apache helicopters crashing at a historically high rate (including a Fort Hood crash that killed two soldiers)
+  - After: Army AH-64 Apache helicopters are crashing at a historically high rate, including a Texas crash near Fort Hood that killed two soldiers.
+- `2026-08-24-10`
+  - Before: Trump tying a reduced childhood vaccine schedule to autism prevention
+  - After: Trump signed an order to cut the childhood vaccine schedule, tying it to autism prevention, though large studies find no link between vaccines and autism.
+- `2026-08-24-11`
+  - Before: DHS reassigning USCIS fraud officers to screen South African refugees and hunt “unlawful” voters
+  - After: USCIS reassigned its fraud detection officers to screen South African refugees and identify alleged "unlawful" voters.
+- `2026-08-24-12`
+  - Before: Decorated Iraq War veteran Benito Miranda Hernandez facing deportation
+  - After: Benito Miranda Hernandez, a Navy veteran who served three tours in the Iraq War, is in ICE detention facing possible deportation.
+- `2026-08-23-01`
+  - Before: The White House is using the likeness from the Cars to promote the Freedom 250 Grand Prix. Perhaps worse is that its supposed to be non partisan, but they’re making it about MAGA.
+  - After: The White House promoted the Freedom 250 Grand Prix with an altered "Cars" poster of Lightning McQueen labeled "MAGA Freedom 250 Grand Prix," though the event is billed as a nonpartisan celebration.
+- `2026-08-23-02`
+  - Before: Residents in Indiana are without power for 12 days, no word from the White House.
+  - After: Thousands of residents in Gary, Indiana, went nearly two weeks without power after storms, with no public word from the White House.
+- `2026-08-22-01`
+  - Before: Trump started yet another trade war with Canada for no apparent reason at all.
+  - After: After trade talks failed, the U.S. hit Canadian goods with 50% tariffs, escalating the trade war with Canada.
+- `2026-08-22-02`
+  - Before: NYT is saying that the Trump Administration is being responsible for more horse slaughter by selling them to slaughter houses.
+  - After: The New York Times reports that protected wild horses sold cheaply by the Bureau of Land Management under Trump are ending up at slaughter. The agency says it does not sell horses for slaughter.
+- `2026-08-22-03`
+  - Before: A one year old baby showed up in court, and the judge told the baby to file an asylum claim. I really need to check if this is a real story.
+  - After: A 1-year-old appeared in an Arizona immigration court and was told to file an asylum application. Federal officials say the child was with his mother and that a lawyer was later appointed.
+- `2026-08-22-04`
+  - Before: In the month of June 2026, Trump made over 1,000 stock claims.
+  - After: Trump's financial disclosure shows more than 1,000 stock trades in June 2026.
+- `2026-08-21-01`
+  - Before: Trump is now going to import beef, which will end up undercut American cattle ranchers.
+  - After: Trump is temporarily easing tariffs on imported ground beef, a move cattle ranchers say will undercut them.
+- `2026-08-21-03`
+  - Before: The editor of Stripes & Stripes states that they have been pushed out of the Pentagon for not licking Hegseth’s boots. He is the one that has been reporting on the terrible conditions on the U.S.S. Lincoln.
+  - After: The Pentagon fired Stars and Stripes' top editor, publisher and a reporter after the paper reported on poor conditions aboard the USS Abraham Lincoln. The journalists have sued, alleging retaliation.
+- `2026-08-20-01`
+  - Before: One of the reasons the Lincoln had limited resupplies is because a key supply base in Bahrain was hit by Iranian missiles, and the Pentagon covered it up.
+  - After: Iranian strikes badly damaged the Navy's key supply base in Bahrain, one reason the USS Abraham Lincoln had limited resupplies. The Pentagon did not initially acknowledge the damage.
+- `2026-08-20-03`
+  - Before: Kim Jong-Un basically said that there really is no communication between Trump and Kim despite Trump abandoning South Korea.
+  - After: Kim Jong Un's sister said she is "completely unaware" of any contact between Kim and Trump and dismissed Trump's scaled-back military drills with South Korea.
+- `2026-08-20-04`
+  - Before: FCC Chair Brendan Carr is threatening the licenses of networks if they do things they don’t agree with.
+  - After: FCC Chair Brendan Carr is reviewing ABC's broadcast licenses after its editorial decisions, and ABC has sued, calling it retaliation.
+- `2026-08-20-05`
+  - Before: Pete Hegseth’s wife has brought his wife into several high stakes meeting. She is joining him to help “keep him out of trouble.”
+  - After: The New York Times reports Pete Hegseth's wife, Jennifer, attends sensitive meetings with him, reportedly to help "keep him out of trouble."
+- `2026-08-20-06`
+  - Before: U.S. Navy is now considering renaming the U.S.S. Doris Miller to the U.S.S. Donald Trump.
+  - After: The Navy weighed renaming the future carrier USS Doris Miller, named for a Black Pearl Harbor hero, potentially for Trump. It later said the name will stay.
+- `2026-08-19-01`
+  - Before: The national debt has hit $40 trillion 2 years before economists projected.
+  - After: The U.S. national debt passed $40 trillion, doubling in about a decade.
+- `2026-08-19-02`
+  - Before: Trump has revealed highly secretive information that North Korea has 57 powerful nuclear weapons.
+  - After: Trump said North Korea has 57 "very powerful" nuclear weapons, a precise figure the U.S. does not normally make public. South Korea estimates far more.
+- `2026-08-18-01`
+  - Before: 404 Media is reporting that Amazon is buying back rare and antique books, scanning them for AI training, and then destroying them.
+  - After: 404 Media reports Amazon is buying rare and antique books, scanning them for AI training and destroying them in the process.
+- `2026-08-18-03`
+  - Before: Democrats flipped a state house district that Trump won by +18 in 2024.
+  - After: Democrats flipped a Pennsylvania state House district that Trump won by 18 points in 2024.
+- `2026-08-17-01`
+  - Before: Trump threatened to bomb Oman if it gets in the way with Iran. Oman is a key strategic ally.
+  - After: Trump threatened to bomb Oman, a key U.S. partner, if it "gets in the way" of a Strait of Hormuz deal with Iran.
+- `2026-08-17-02`
+  - Before: Trump lost again in the Supreme Court appeal.
+  - After: The Supreme Court again rejected Trump's appeal in the E. Jean Carroll sexual abuse and defamation case, leaving the verdict final.
+- `2026-08-16-01`
+  - Before: American allies in the Middle East are starting to doubt whether they should host American military bases. These include our allies.
+  - After: Gulf allies are reportedly questioning whether hosting U.S. military bases still makes them safer as the Iran war drags on.
+- `2026-08-16-02`
+  - Before: AG Blanche just confirmed he will not be independent of the White House, breaking decades of tradition.
+  - After: Attorney General Todd Blanche declined to pledge that the Justice Department will be independent of the White House, a break from long-standing tradition.
+- `2026-08-16-03`
+  - Before: For the first time Trump has taken off, polls are showing that the average American now feels worse off now than they were under Biden.
+  - After: Polls show many Americans say they feel worse off financially under Trump than under Biden.
+- `2026-08-16-04`
+  - Before: Trump just betrayed South Korea by cozying up with North Korea by substantially reducing military exercises. This may have to do with South Korea not getting involved in Iran. This is a victory for Kim Jong Un.
+  - After: Trump ordered the Pentagon to scale back joint military exercises with South Korea, citing costs and Seoul's refusal to help with Iran.
+- `2026-08-15-01`
+  - Before: According to Aaron Parnas, regulators have given Trump and his sons into a personal chartered bank that could possibly have mysterious people open deposits in the bank.
+  - After: Federal regulators gave the Trump family-backed crypto firm World Liberty Financial conditional approval to open a national trust bank.
+- `2026-08-15-02`
+  - Before: Trump said he’d never apologize for us paying higher gas prices, despite no previous threat from Iran.
+  - After: Trump said he will "never apologize" for higher gas prices caused by the Iran war, saying they are worth it to stop Iran from getting a nuclear weapon.
+- `2026-08-15-04`
+  - Before: Trump appears to be injecting Christian nationalism in all military schools across the country.
+  - After: The Pentagon is weighing a review of all curricula at military academies, while chaplains say they face pressure to promote Hegseth's Christian views.
+- `2026-08-14-01`
+  - Before: Pete Hegseth has a weird spiritual advisor that calls for Holy War.
+  - After: Pete Hegseth's spiritual adviser is Christian nationalist pastor Doug Wilson, who has preached at Pentagon services and says Hegseth's war rhetoric matches his church's teachings.
+- `2026-08-14-02`
+  - Before: The U.S. government just recorded a record $400b deficit in the month of July despite DOGE.
+  - After: The U.S. government recorded a record $432 billion budget deficit in July, despite DOGE's promised spending cuts.
+- `2026-08-14-03`
+  - Before: Donald Trump today, in front of police officers, started ranting about “young beautiful girls”.
+  - After: Speaking to police officers in New York, Trump claimed "young, beautiful girls" at the White House thank him for making Washington safer.
+- `2026-08-14-04`
+  - Before: Jason Leopold at Bloomberg reports that the FBI flagged documents for “POTUS reasons” without any context.
+  - After: Bloomberg's Jason Leopold reports that FOIA records show the Justice Department flagged 16 Epstein-file documents marked only "POTUS."
+- `2026-08-13-01`
+  - Before: Treasury Department has decided that it would no longer enforce the Corporate Transparency Act which would stop shell companies from hiding names of the owners to funnel money. This was a bipartisan piece of legislation that stops human trafficking, terrorism, and other criminal activity.
+  - After: Treasury permanently exempted U.S. companies from the Corporate Transparency Act's ownership reporting, a bipartisan law meant to stop shell companies from hiding their owners.
+- `2026-08-13-02`
+  - Before: Hegseth denies the claims fo sailors about the conditions of the U.S.S. Abraham Lincoln
+  - After: Hegseth dismissed sailors' reports of poor conditions aboard the USS Abraham Lincoln as "completely misrepresented." The Navy later confirmed supply limits and eight suicide attempts in the strike group.
+- `2026-08-13-03`
+  - Before: The Trump handpicked board on the Kennedy Center by saying that it was “restored by Donald Trump”.
+  - After: Trump's handpicked Kennedy Center board voted to inscribe the building as "Restored and Renovated by President Donald J. Trump."
+- `2026-08-12-02`
+  - Before: The AP is reporting that ICE is going to get shock gloves
+  - After: The AP reports ICE plans to equip officers with electric-shock gloves.
+- `2026-08-12-03`
+  - Before: Food recalls continue to surge under RFK’s leadership at HHS
+  - After: A summer wave of food recalls under RFK Jr.'s HHS raised concerns about cuts to food safety staff, though the FDA's overall recall count for the year is below average.
+- `2026-08-12-04`
+  - Before: Karoline Leavitt resigns as White House press Secretary possibly because Trump left her for dead.
+  - After: Karoline Leavitt is stepping down as White House press secretary.
+- `2026-08-11-01`
+  - Before: Trump refused to rule out “seizing” American elections by declaring national emergency while appearing on Real Americans Voice.
+  - After: On Real America's Voice, Trump declined to rule out declaring a national security emergency to control the 2026 election, saying, "Stranger things have happened."
+- `2026-08-11-02`
+  - Before: Trump’s personal attorney, now A.G. has expanded executive privilege to include people outside of the Whitehouse.
+  - After: The Justice Department under Attorney General Todd Blanche, Trump's former personal attorney, said executive privilege can cover Trump's communications with private advisers outside the government.
+- `2026-08-11-03`
+  - Before: A federal judge just blocked an order that would have limited mail in voting.
+  - After: A federal judge blocked the Postal Service from carrying out Trump's executive order restricting mail-in voting.
+- `2026-08-10-01`
+  - Before: White House is using the Game of Thrones anthem to show an odd AI video of Trump at the head of the iron throne.
+  - After: The White House posted an AI video set to "Game of Thrones"-style music showing the Resolute Desk turning into the Iron Throne.
+- `2026-08-10-02`
+  - Before: Trump’s crypto company has taken money from a guy who has money laundering allegations.
+  - After: The New York Times reports Trump-linked World Liberty Financial received $100 million from a businessman under investigation for money laundering in the UK. He has not been charged.
+- `2026-08-10-03`
+  - Before: Trump Admin is destroying Big Bend National Park to construct his border wall.
+  - After: Bulldozing began in Big Bend National Park for border security construction. CBP later paused the work.
+- `2026-08-10-04`
+  - Before: Trump falls asleep again
+  - After: Trump appeared to doze off during an Oval Office event on childhood vaccines.
+- `2026-08-10-05`
+  - Before: WaPo reports that Trump is so afraid of Iran assassinating him that he used an airplane decoy. They put him into Air Force One, but him in a catering truck, then went to another Air Force One, while members of his staff were on the Air Force One that they thought he was on, leaving them vulnerable.
+  - After: The Washington Post reports that, amid an Iranian assassination threat, Trump was secretly moved by catering truck to a different plane while Air Force One flew as a decoy with journalists and some staff aboard.
+- `2026-08-09-01`
+  - Before: A Trump linked oil company called “Greenland Energy” plans on drilling in remote parts of Greenland. They have no permission from the government of Greenland. They haven’t started yet, but they have brought over equipment.
+  - After: Greenland issued a "strong warning" after Trump-linked Greenland Energy brought drilling equipment ashore without approval. It has not started drilling.
+- `2026-08-09-02`
+  - Before: The WSJ claims victory over the war in Iran without any deal.
+  - After: Reports say Trump may declare victory in the Iran war without a nuclear deal if the Strait of Hormuz reopens.
+- `2026-08-09-03`
+  - Before: Patriot Games aka Hunger Games lite are turning out to be a mess. Turns out they’re just MAGA loyalists, and not from the states they represent.
+  - After: Trump's "Patriot Games" youth contest drew criticism after reports that some competitors were chosen to represent states they don't live in and highlighted MAGA loyalty in their applications.
+- `2026-08-09-04`
+  - Before: Seven people have now died from a flesh eating bacteria in Gulf states.
+  - After: Flesh-eating Vibrio bacteria have killed at least seven people in Gulf Coast states.
+- `2026-08-08-01`
+  - Before: Trump has put up signs blaming Biden, Obama, Bush, and other past administration for his failures with the reflecting pool.
+  - After: New National Park Service signs at the Reflecting Pool blame "previous administrations" and vandals for its problems, even after prosecutors dropped vandalism charges.
+- `2026-08-07-01`
+  - Before: July jobs reports said that we lost jobs in July.
+  - After: The July jobs report showed employers cut 23,000 jobs.
+- `2026-08-07-02`
+  - Before: A federal appellate blocked Trump’s ballroom
+  - After: A federal appeals court blocked above-ground construction of Trump's White House ballroom.
+- `2026-08-07-03`
+  - Before: Puerto Rico has started ration water over a once in a life time drought.
+  - After: Puerto Rico began rationing water in San Juan and nearby cities during a severe drought.
