@@ -5,6 +5,8 @@
   var state = {heading:'', tag:'', q:'', month:''};
   var headingBySlug = {}, tagBySlug = {};
   var $ = function(id){ return document.getElementById(id); };
+  // old tag slugs that still open a renamed tag (keeps earlier share links working)
+  var TAG_ALIASES = {'wtf-is-he-talking-about':'incoherent-remarks'};
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 
   function slug(s){ return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
@@ -23,6 +25,7 @@
       var k = kv.slice(0,i), v = decodeURIComponent(kv.slice(i+1).replace(/\+/g,' '));
       if(k in s) s[k] = v;
     });
+    if(s.tag){ s.tag = slug(s.tag); if(TAG_ALIASES[s.tag]) s.tag = TAG_ALIASES[s.tag]; }
     return s;
   }
   function writeHash(){
