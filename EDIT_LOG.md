@@ -14427,19 +14427,27 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
   - Before: In a fiery Fourth of July speech, Trump declares his hatred for Dems
   - After: In a speech in Des Moines on the eve of July Fourth, Trump said of Democrats, "I hate them," adding that he believed they "hate our country."
 
-## Batch 13 (2026-11-28): July 3, 2025 back to June 12, 2025
+## Batch 13 (2026-11-28): July 3, 2025 back to May 22, 2025
 
 Same rules as batches 1 to 12 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2025-07-03 back to 2025-06-12 (180 entries remain in the range after deletions; 177 of them now have sources).
-- Entries that got new sources: 177.
-- Rewritten: 180. Deleted: 1. Corrected, with a note: 100.
-- Site-wide entries with at least one source: 3131 of 3943.
+- Batch range: 2025-07-03 back to 2025-05-22 (338 entries remain in the range after deletions; 334 of them now have sources).
+- Entries that got new sources: 334.
+- Rewritten: 338. Deleted: 5. Corrected, with a note: 211.
+- Site-wide entries with at least one source: 3288 of 3939.
 
 ### Deleted
 - `2025-06-24-10`: Accord to intel community, the uranium was moved before the bombing, and the Iranian nuclear program wasn’t destroyed.
   - Reason: Duplicate of 2025-06-24-07 (same intelligence assessment).
+- `2025-06-11-03`: Foster kids of migrants are being removed from their homes by ICE.
+  - Reason: Duplicate of 2025-06-10-01 (same claim about foster children).
+- `2025-05-30-08`: Trump upset that no one told him about the TACO trend.
+  - Reason: Duplicate of 2025-05-28-06 (Trump's reaction to the "TACO" label).
+- `2025-05-29-03`: Qatar Air Force One deal was not finalized
+  - Reason: Duplicate of 2025-05-28-10 (Qatar plane deal not finalized).
+- `2025-05-29-04`: Trump gets mad at TACO, which is an acronym for “Trump Always Chickens Out”.
+  - Reason: Duplicate of 2025-05-28-06 (Trump's reaction to the "TACO" label).
 
 ### Corrections (the wording changed to match reporting)
 - `2025-07-03-01`: Rewritten neutrally.
@@ -14542,6 +14550,117 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-12-07`: Corrected: the statement came from DHS.
 - `2025-06-12-08`: Removed an unsupported characterization.
 - `2025-06-12-09`: Added DHS's response.
+- `2025-06-11-01`: Corrected: the panel advises the CDC.
+- `2025-06-11-02`: Corrected the details.
+- `2025-06-11-07`: Added the arrest.
+- `2025-06-11-09`: Corrected: the commander walked back the claim of detentions.
+- `2025-06-11-10`: Corrected the details.
+- `2025-06-10-01`: Corrected to match reporting.
+- `2025-06-10-02`: Corrected: the detention was by LAPD.
+- `2025-06-10-08`: Rewritten neutrally.
+- `2025-06-10-09`: Corrected: this was a plan, later paused.
+- `2025-06-10-10`: Rewritten neutrally.
+- `2025-06-10-11`: Rewritten neutrally.
+- `2025-06-09-02`: Added officials' explanation.
+- `2025-06-09-03`: Corrected the details.
+- `2025-06-09-05`: Added Homan's response.
+- `2025-06-09-06`: Corrected: this was a spoken remark.
+- `2025-06-09-07`: Attributed the claim.
+- `2025-06-09-09`: Removed unverified figures.
+- `2025-06-08-03`: Added the outcome.
+- `2025-06-07-01`: Corrected: this was a lawmaker's remark, not an official offer.
+- `2025-06-07-03`: Rewritten as an attributed report.
+- `2025-06-07-05`: Attributed the claim.
+- `2025-06-07-06`: Corrected the quotation.
+- `2025-06-07-07`: Attributed the claim; added the White House response.
+- `2025-06-07-08`: Corrected to match reporting.
+- `2025-06-07-09`: Removed a legal conclusion; courts split.
+- `2025-06-06-02`: Corrected the details.
+- `2025-06-06-04`: Added the association's response.
+- `2025-06-06-05`: Corrected: the charges are for smuggling.
+- `2025-06-06-07`: Attributed the claim.
+- `2025-06-06-08`: Corrected: he leads SEIU California.
+- `2025-06-05-01`: Corrected: the figure is weekly, not monthly.
+- `2025-06-05-02`: Removed unverified details.
+- `2025-06-05-04`: Rewritten neutrally.
+- `2025-06-05-06`: Corrected the details.
+- `2025-06-04-03`: Added the outcome.
+- `2025-06-04-04`: Corrected: the grant was halted by NIH; removed an exaggerated claim.
+- `2025-06-04-05`: Corrected; added the later stay.
+- `2025-06-04-06`: Attributed the AI claim to experts.
+- `2025-06-03-04`: Rewritten neutrally.
+- `2025-06-03-05`: Corrected the details.
+- `2025-06-02-01`: Removed an unsupported prediction.
+- `2025-06-02-02`: Attributed the claim; added the deportation.
+- `2025-06-02-03`: Removed an unsupported inference.
+- `2025-06-02-04`: Rewritten neutrally.
+- `2025-06-02-05`: Corrected: the firms were ones that settled with Trump.
+- `2025-06-02-06`: Added DHS's response.
+- `2025-06-02-08`: Corrected the details.
+- `2025-06-01-03`: Removed an unsupported characterization.
+- `2025-06-01-04`: Attributed the claim.
+- `2025-06-01-05`: Added the outcome.
+- `2025-05-31-01`: Corrected; added Palantir's response.
+- `2025-05-31-03`: Attributed the report.
+- `2025-05-31-04`: Added the court ruling.
+- `2025-05-31-05`: Attributed the report; added the denial.
+- `2025-05-31-06`: Corrected the details; added her release.
+- `2025-05-31-07`: Rewritten neutrally.
+- `2025-05-31-08`: Corrected the details.
+- `2025-05-31-09`: Corrected the details.
+- `2025-05-30-01`: Corrected: there was a preliminary Geneva agreement.
+- `2025-05-30-02`: Corrected the wording.
+- `2025-05-30-03`: Corrected: the ruling concerned parole.
+- `2025-05-30-04`: Corrected the context.
+- `2025-05-30-05`: Attributed the claim.
+- `2025-05-30-07`: Removed speculation.
+- `2025-05-30-09`: Corrected the context.
+- `2025-05-29-01`: Corrected the details.
+- `2025-05-29-02`: Added the stays.
+- `2025-05-29-05`: Corrected the wording.
+- `2025-05-29-06`: Removed an unverified claim.
+- `2025-05-29-07`: Corrected: the stay came from the Federal Circuit.
+- `2025-05-29-08`: Removed an unsupported conclusion.
+- `2025-05-29-09`: Corrected to match the ruling.
+- `2025-05-28-01`: Added the outcome.
+- `2025-05-28-02`: Corrected the details.
+- `2025-05-28-03`: Corrected the details.
+- `2025-05-28-04`: Corrected: the charges are in Romania.
+- `2025-05-28-06`: Rewritten neutrally.
+- `2025-05-28-07`: Rewritten neutrally.
+- `2025-05-28-08`: Corrected the scope.
+- `2025-05-28-09`: Rewritten neutrally.
+- `2025-05-28-11`: Rewritten neutrally.
+- `2025-05-28-12`: Corrected the wording.
+- `2025-05-27-01`: Corrected the figure.
+- `2025-05-27-02`: Corrected: the move covered remaining contracts.
+- `2025-05-27-03`: Removed unsupported characterizations.
+- `2025-05-27-04`: Corrected: the pause covered new interviews.
+- `2025-05-27-05`: Corrected the details.
+- `2025-05-27-06`: Corrected the convictions.
+- `2025-05-27-07`: Rewritten neutrally.
+- `2025-05-27-08`: Removed an unsupported claim.
+- `2025-05-26-01`: Corrected the details.
+- `2025-05-26-02`: Rewritten neutrally.
+- `2025-05-26-03`: Corrected the details.
+- `2025-05-26-04`: Corrected the state: Virginia, not West Virginia.
+- `2025-05-25-02`: Rewritten neutrally.
+- `2025-05-25-03`: Corrected the details.
+- `2025-05-25-04`: Corrected the details.
+- `2025-05-25-05`: Corrected the details.
+- `2025-05-25-06`: Added the later outcome.
+- `2025-05-24-01`: Rewritten neutrally.
+- `2025-05-24-02`: Rewritten neutrally.
+- `2025-05-24-03`: Rewritten neutrally.
+- `2025-05-23-01`: Corrected the details.
+- `2025-05-22-01`: Added figures from later disclosures.
+- `2025-05-22-02`: Added the court ruling.
+- `2025-05-22-03`: Corrected the details.
+- `2025-05-22-05`: Added the later stay.
+- `2025-05-22-06`: Corrected: he looked up the job, not Social Security itself.
+- `2025-05-22-08`: Corrected the details.
+- `2025-05-22-10`: Attributed to reporting.
+- `2025-05-22-11`: Corrected: the Court deadlocked rather than issuing a ruling on the merits.
 
 ### Sources added
 - `2025-07-03-01`: [AP](https://apnews.com/article/alligator-alcatraz-immigration-detainees-florida-56670910db4c88800d9df42ac3ce7f91); [Miami Herald](https://www.miamiherald.com/news/local/immigration/article309817040.html)
@@ -14721,6 +14840,163 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-12-10`: [AP](https://apnews.com/article/iran-explosions-israel-tehran-00234a06e5128a8aceb406b140297299)
 - `2025-06-12-11`: [Roll Call](https://rollcall.com/2025/06/12/judge-orders-trump-to-return-control-of-california-national-guard/)
 - `2025-06-12-12`: [AP](https://apnews.com/article/california-immigration-national-guard-newsom-trump-lawsuit-aedf8cdd95ee899c9559d5e54a2e4833); [Reuters](https://www.reuters.com/world/us/trump-can-keep-national-guard-deployed-los-angeles-now-appeals-court-rules-2025-06-13/)
+- `2025-06-11-01`: [NPR](https://www.npr.org/sections/shots-health-news/2025/06/09/nx-s1-5428533/rfk-jr-vaccine-advisory-committee-acip); [HHS](https://www.hhs.gov/press-room/hhs-restore-public-trust-vaccines-acip.html)
+- `2025-06-11-02`: [AP](https://apnews.com/article/trump-army-bases-confederate-names-69f63771d0e7ca859d42c485129d1228); [Stars and Stripes](https://www.stripes.com/branches/army/2025-06-10/trump-fort-bragg-base-names-army-parade-18080754.html)
+- `2025-06-11-04`: [NBC Chicago](https://www.nbcchicago.com/news/local/ice-to-activate-special-response-teams-in-5-cities-including-chicago-sources/3765982/); [FOX 5 DC](https://www.fox5dc.com/news/ice-deploy-tactical-units-northern-virginia-4-other-cities)
+- `2025-06-11-05`: [WLRN](https://www.wlrn.org/immigration/2025-06-13/florida-democrats-blast-dcf-turning-honduran-foster-child-to-ice); [Miami Herald](https://www.miamiherald.com/news/politics-government/state-politics/article308254995.html)
+- `2025-06-11-06`: [AP](https://apnews.com/article/immigration-protests-texas-national-guard-4f8ffc07788515c0d0e7ae40c7980565); [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-surges-texas-national-guard-dps-ahead-of-planned-anti-ice-protests)
+- `2025-06-11-07`: [The Philadelphia Inquirer](https://www.inquirer.com/crime/arrest-impersonation-police-robbery-zip-tie-victim-mayfair-20250618.html); [Philadelphia District Attorney's Office](https://phillyda.org/news/philadelphia-district-attorney-larry-krasner-gun-violence-task-force-announce-charges-against-defendant-who-posed-as-ice-agent-in-robbery/)
+- `2025-06-11-08`: [The Hill](https://thehill.com/policy/technology/5344158-trump-administration-ai-jfk-files/); [AP](https://apnews.com/article/gabbard-trump-ai-amazon-intelligence-beca4c4e25581e52de5343244e995e78)
+- `2025-06-11-09`: [Reuters](https://www.reuters.com/world/us/troops-los-angeles-can-temporarily-detain-individuals-no-arrest-authorities-2025-06-11/); [Axios](https://www.axios.com/2025/06/11/national-guard-la-protesters-dhs)
+- `2025-06-11-10`: [The New York Times](https://www.nytimes.com/2025/06/11/us/la-protests-ice-raids-church-arrest.html); [KTLA](https://ktla.com/news/local-news/ice-agents-make-arrest-at-los-angeles-area-church/)
+- `2025-06-10-01`: [Snopes](https://www.snopes.com/news/2025/06/20/ice-removing-foster-children/); [Miami Herald](https://www.miamiherald.com/news/politics-government/article309334350.html)
+- `2025-06-10-02`: [Deadline](https://deadline.com/2025/06/cnn-reporter-detained-crew-arrested-lapd-1236429180/); [The Hill](https://thehill.com/homenews/media/5341889-cnn-reporter-detained-during-protests/)
+- `2025-06-10-03`: [Axios](https://www.axios.com/2025/06/10/la-protests-johnson-newsom-tarred-feathered); [The Hill](https://thehill.com/homenews/house/5342176-mike-johnson-tar-feathers-gavin-newsom/)
+- `2025-06-10-04`: [PBS NewsHour](https://www.pbs.org/newshour/nation/watch-hegseth-says-troops-could-be-in-la-for-60-days-cost-134-million); [Politico](https://www.politico.com/news/2025/06/10/troops-deployed-to-la-will-cost-134m-pentagon-official-says-00396632)
+- `2025-06-10-05`: [Reuters](https://www.reuters.com/world/us/trump-says-well-see-if-insurrection-act-needed-amid-protests-los-angeles-2025-06-10/); [USA Today](https://www.usatoday.com/story/news/politics/2025/06/10/trump-weighs-invoking-insurrection-act/84133197007/)
+- `2025-06-10-06`: [Reuters](https://www.reuters.com/world/us/trump-warns-protests-army-parade-will-be-met-with-very-big-force-2025-06-10/); [NBC News](https://www.nbcnews.com/politics/white-house/trump-warns-military-parade-protesters-will-face-heavy-force-rcna212136)
+- `2025-06-10-07`: [Fox News](https://www.foxnews.com/media/newsom-tries-give-trump-biden-treatment-hes-not-all-there)
+- `2025-06-10-08`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-fort-bragg-north-carolina-1); [New York Post](https://nypost.com/2025/06/10/us-news/trump-tells-miranda-devine-la-riot-flag-burners-should-get-year-in-prison-and-newsom-could-be-charged-in-theory/)
+- `2025-06-10-09`: [Politico](https://www.politico.com/news/2025/06/10/trump-plans-migrants-guantanamo-bay-00396673); [Politico](https://www.politico.com/news/2025/06/12/trump-guantanamo-bay-transfers-pause-00402743)
+- `2025-06-10-10`: [The New York Times](https://www.nytimes.com/2025/06/10/us/newsom-speech-trump-la-protests.html); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/address-the-governor-california-democracy-crossroads)
+- `2025-06-10-11`: [AP](https://apnews.com/article/lamonica-mciver-assault-charge-alina-habba-immigration-7b6a5b0fc8079a9efd0606ab68e3f02d); [Reuters](https://www.reuters.com/world/us/us-lawmaker-mciver-indicted-3-counts-impeding-law-enforcement-us-attorney-says-2025-06-10/)
+- `2025-06-09-01`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-june-8-2025); [PolitiFact](https://politifact.com/article/2025/jun/12/trump-ban-masks-protesters-la-california-newsom/)
+- `2025-06-09-02`: [CNN](https://www.cnn.com/2025/06/08/politics/video/maxine-waters-detention-center-vrtc); [The Guardian](https://www.theguardian.com/us-news/2025/jun/09/democrats-california-new-york-detention-facilities)
+- `2025-06-09-03`: [Congress.gov](https://www.congress.gov/bill/119th-congress/senate-bill/1952); [Office of Sen. Marsha Blackburn](https://www.blackburn.senate.gov/2025/6/immigration/national%20security/blackburn-introduces-legislation-to-protect-federal-law-enforcement-officers-from-doxxing)
+- `2025-06-09-04`: [CNN](https://www.cnn.com/2025/06/04/politics/trump-travel-ban-proclamation); [The White House](https://www.whitehouse.gov/presidential-actions/2025/06/restricting-the-entry-of-foreign-nationals-to-protect-the-united-states-from-foreign-terrorists-and-other-national-security-and-public-safety-threats/)
+- `2025-06-09-05`: [Politico](https://www.politico.com/news/2025/06/09/donald-trump-on-arresting-gavin-newsom-id-do-it-00394530); [CBS News](http://www.cbsnews.com/news/homan-says-trump-administration-has-no-intention-to-arrest-newsom-after-trump-says-id-do-it/)
+- `2025-06-09-06`: [ABC News (Australia)](https://www.abc.net.au/news/2025-06-09/they-spit-we-hit-trump-threatens-consequences/105392766); [GovInfo](https://www.govinfo.gov/content/pkg/DCPD-202500673/html/DCPD-202500673.htm)
+- `2025-06-09-07`: [Axios](https://www.axios.com/2025/06/10/national-guard-troops-los-angeles-sleeping-floor-newsom-trump); [Military.com](https://www.military.com/daily-news/2025/06/11/guard-soldiers-deployed-trumps-la-crackdown-arent-getting-paid-yet.html)
+- `2025-06-09-08`: [NPR](https://www.npr.org/2025/06/09/g-s1-71640/trump-mobilizes-marines-for-duty-in-los-angeles)
+- `2025-06-09-09`: [AP](https://apnews.com/live/immigration-protests-los-angeles); [NPR](https://www.npr.org/2025/06/09/g-s1-71640/trump-mobilizes-marines-for-duty-in-los-angeles)
+- `2025-06-09-10`: [The Hill](https://thehill.com/homenews/state-watch/5341800-noem-la-a-city-of-criminals/)
+- `2025-06-08-01`: [The Hill](https://thehill.com/homenews/administration/5339013-trump-says-protesters-will-not-be-allowed-to-wear-masks/); [PolitiFact](https://politifact.com/article/2025/jun/12/trump-ban-masks-protesters-la-california-newsom/)
+- `2025-06-08-02`: [PolitiFact](https://politifact.com/article/2025/jun/09/national-guard-la-protests-timeline-newsom-trump/); [The Irish Times](https://www.irishtimes.com/world/us/2025/06/08/trump-orders-2000-national-guard-troops-to-la-amid-protests-over-immigration-crackdown/)
+- `2025-06-08-03`: [AP](https://apnews.com/article/abc-moran-suspended-trump-miller-haters-db3b0e127ed977e3bca4c207c4349526); [The New York Times](https://www.nytimes.com/2025/06/10/business/media/terry-moran-abc-news.html)
+- `2025-06-08-04`: [USA Today](https://www.usatoday.com/story/news/politics/2025/06/09/trump-air-force-one-stumble/84111744007/); [Snopes](https://www.snopes.com/fact-check/trump-falling-on-stairs-air-force-one/)
+- `2025-06-08-05`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-june-8-2025); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-la-protests-liberate-migrant-invasion-b2766104.html)
+- `2025-06-08-06`: [PBS NewsHour](https://www.pbs.org/newshour/politics/watch-trump-accuses-some-los-angeles-protesters-of-being-paid-insurrectionists); [CNN](https://www.cnn.com/2025/06/12/politics/trump-paid-protester-claim-analysis)
+- `2025-06-07-01`: [The Moscow Times](https://www.themoscowtimes.com/2025/06/06/russia-could-give-musk-political-asylum-amid-trump-feud-lawmaker-says-a89365); [The Kyiv Independent](https://kyivindependent.com/moscow-ready-to-grant-musk-asylum-if-necessary-amid-rift-with-trump-russian-official-says/)
+- `2025-06-07-02`: [ABC News](https://abcnews.com/Politics/musk-appears-delete-posts-claiming-trump-epstein-files/story?id=122609304); [Time](https://time.com/7291898/elon-musk-donald-trump-epstein-files-allegation-deleted-post/)
+- `2025-06-07-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-elon-musk-drug-addict-feud-b2766051.html)
+- `2025-06-07-04`: [NBC News](https://www.nbcnews.com/news/us-news/ice-raids-los-angeles-rcna211546); [KTLA](https://ktla.com/news/local-news/union-president-among-44-arrested-in-los-angeles-ice-raids/)
+- `2025-06-07-05`: [CBS News](https://www.cbsnews.com/news/immigrants-at-ice-check-ins-detained-and-held-in-basement-of-federal-building-in-los-angeles/); [The Guardian](https://www.theguardian.com/us-news/2025/jun/11/la-ice-raids-immigration-conditions)
+- `2025-06-07-06`: [Reuters](https://www.reuters.com/business/autos-transportation/trump-says-musk-will-face-very-serious-consequences-if-he-funds-democratic-2025-06-07/); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-elon-musk-consequences-funds-democratic-candidates-rcna211605)
+- `2025-06-07-07`: [The Washington Post](https://www.washingtonpost.com/politics/2025/06/07/trump-elon-musk-fight-behind-scenes/); [Axios](https://www.axios.com/2025/04/23/musk-bessent-trump-white-house-irs)
+- `2025-06-07-08`: [The Washington Post](https://www.washingtonpost.com/technology/2025/06/07/starlink-white-house-security-doge-musk/); [Reuters](https://www.reuters.com/business/autos-transportation/trump-said-he-would-not-drop-elon-musks-starlink-service-2025-06-09/)
+- `2025-06-07-09`: [AP](https://apnews.com/article/immigration-raids-los-angeles-2d1d5e2f638da600c4b34fe8bf8cf3aa); [Office of the Governor of California](https://www.gov.ca.gov/2025/06/07/100856/)
+- `2025-06-07-10`: [Los Angeles Times](https://www.latimes.com/california/story/2025-06-07/paramount-home-depot); [ABC7 Los Angeles](https://abc7.com/post/protesters-federal-agents-clash-ice-raid-paramount-watch-live/16688818/)
+- `2025-06-06-01`: [NBC News](https://www.nbcnews.com/news/us-news/ice-mistakenly-detain-us-marshal-rcna211599); [Arizona Daily Star](https://tucson.com/news/local/border/article_2573f016-3596-4f32-93f7-7e99b6459675.html)
+- `2025-06-06-02`: [The Hill](https://thehill.com/homenews/house/5337155-democrats-ask-bondi-for-epstein-files-after-musks-trump-allegation/); [House Oversight Committee Democrats](https://oversightdemocrats.house.gov/news/press-releases/trump-suppressing-epstein-files-task-force-ranking-member-garcia-and-acting)
+- `2025-06-06-03`: [The Hill](https://thehill.com/homenews/house/5337130-illinois-republican-mary-miller-sikh-muslim-prayer/); [CNN](https://www.cnn.com/2025/06/06/politics/congresswoman-post-house-prayer)
+- `2025-06-06-04`: [CNN](https://www.cnn.com/2025/06/06/health/miscarriage-criminal-charges); [West Virginia Public Broadcasting](https://wvpublic.org/story/health-science/miscarriages-cannot-lead-to-criminal-charges-w-va-prosecuting-attorneys-say/)
+- `2025-06-06-05`: [AP](https://apnews.com/article/abrego-garcia-justice-department-el-salvador-a547f3a228c92d4e69be799354037c7f); [Reuters](https://www.reuters.com/world/us/abrego-garcia-way-us-face-criminal-charges-abc-news-reports-2025-06-06/)
+- `2025-06-06-06`: [Reuters](https://www.reuters.com/world/us/us-supreme-court-allows-musks-doge-broad-access-social-security-data-2025-06-06/); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a1063%5F6j37.pdf)
+- `2025-06-06-07`: [ABC News](https://abcnews.com/US/mistakenly-deported-kilmar-abrego-garcia-back-us-face/story?id=121333122); [The Guardian](https://www.theguardian.com/us-news/live/2025/jun/06/donald-trump-elon-musk-feud-steve-bannon-jeffery-epstein-us-politics-live-news-updates?filterKeyEvents=false&page=with%3Ablock-68432a738f08edac2d869ce1)
+- `2025-06-06-08`: [KTLA](https://ktla.com/news/local-news/union-president-among-44-arrested-in-los-angeles-ice-raids/); [NBC News](https://www.nbcnews.com/news/us-news/ice-raids-los-angeles-rcna211546)
+- `2025-06-05-01`: [Reuters](https://www.reuters.com/world/us/us-weekly-jobless-claims-rise-second-straight-week-2025-06-05/); [U.S. Department of Labor](https://oui.doleta.gov/press/2025/060525.pdf)
+- `2025-06-05-02`: [ProPublica](https://www.propublica.org/article/trump-dhs-thomas-fugate-cp3-terrorism-prevention); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/terrorism-prevention-thomas-fugate-trump-b2774791.html)
+- `2025-06-05-03`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/trump-administration-scraps-biden-era-policy-emergency-abortions-2025-06-03/); [CMS](https://www.cms.gov/newsroom/press-releases/cms-statement-emergency-medical-treatment-labor-act-emtala)
+- `2025-06-05-04`: [Reuters](https://www.reuters.com/world/us/trump-blames-musks-criticism-decision-cut-ev-tax-credits-2025-06-05/)
+- `2025-06-05-05`: [Reuters](https://www.reuters.com/world/us/trump-suggests-terminating-musks-us-government-contracts-subsidies-2025-06-05/); [The New York Times](https://www.nytimes.com/2025/06/05/us/trump-musk-contracts-threat.html)
+- `2025-06-05-06`: [The New York Times](https://www.nytimes.com/2025/06/05/nyregion/trump-golf-club-bedminster-health-inspection.html); [Forbes](https://www.forbes.com/sites/zacheverson/2025/06/04/trump-health-inspection-violations-golf-club-bedminster/)
+- `2025-06-04-01`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/05/florida-weatherman-john-morales-funding-cuts-forecasts); [Miami New Times](https://www.miaminewtimes.com/news/florida-meteorologist-says-cuts-hurt-accurate-hurricane-prediction-23286647/)
+- `2025-06-04-02`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/04/immigration-officials-increased-detentions-collateral-arrests); [Texas Standard](https://texasstandard.org/stories/immigration-customs-enforcement-ice-directive-increase-arrests-trump/)
+- `2025-06-04-03`: [NPR](https://www.npr.org/2025/05/19/nx-s1-5387457/florida-community-rallies-around-immigrant-pastor-swept-up-in-crackdown); [ABC Action News (Tampa)](https://www.tampabay28.com/news/region-hillsborough/wimauma-pastor-deported-to-guatemala-leaving-church-and-family-reeling)
+- `2025-06-04-04`: [Harvard T.H. Chan School of Public Health](https://hsph.harvard.edu/news/the-questions-were-addressing-are-not-liberal-or-conservative-harvard-researchers-speak-out-on-funding-cuts/); [The Harvard Crimson](https://www.thecrimson.com/article/2025/9/17/researchers-waiting-grants/)
+- `2025-06-04-05`: [Reuters](https://www.reuters.com/world/americas/hundreds-venezuelans-deported-el-salvador-have-right-challenge-detention-judge-2025-06-04/); [U.S. District Court (D.D.C.)](https://www.courthousenews.com/wp-content/uploads/2025/06/boasberg-cecot-detainees-facitate-habeas-petions-opinion.pdf)
+- `2025-06-04-06`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/trump-administration-report-us-child-health-cited-nonexistent-studies-media-2025-05-30/); [The Washington Post](https://www.washingtonpost.com/health/2025/05/29/maha-rfk-jr-ai-garble/)
+- `2025-06-03-01`: [CNN](https://www.cnn.com/2025/06/03/politics/amy-coney-barrett-justice-trump); [ABC News](https://www-cdn.abcnews.com/Politics/trump-frustrated-justice-amy-coney-barrett-supreme-court/story?id=122468774)
+- `2025-06-03-02`: [Reuters](https://www.reuters.com/world/us/musk-calls-trumps-big-beautiful-bill-a-disgusting-abomination-2025-06-03/); [AP](https://apnews.com/article/elon-musk-trump-tax-spending-bill-abomination-157b8733b60c343a5f8e551ffc887bf3)
+- `2025-06-03-03`: [The Guardian](https://www.theguardian.com/us-news/2025/jun/03/marjorie-taylor-greene-trump-tax-bill); [The New York Times](https://www.nytimes.com/2025/06/03/us/politics/house-republicans-policy-bill-regrets.html)
+- `2025-06-03-04`: [AP](https://apnews.com/article/harvey-milk-navy-ship-renamed-pride-month-d6cda5df15ee5bc066092d54c591c6f2); [CBS News](https://www.cbsnews.com/news/navy-new-name-usns-harvey-milk-ships-named-for-civil-rights-leaders/)
+- `2025-06-03-05`: [The Hill](https://thehill.com/blogs/blog-briefing-room/energy-a-environment/5340680-bipartisan-lawmakers-target-trump-liheap-cuts/); [The Washington Post](https://www.washingtonpost.com/politics/2025/04/26/trump-liheap-cuts-heating-assistance/)
+- `2025-06-02-01`: [Reuters](https://www.reuters.com/world/china/china-rejects-trumps-accusation-that-it-breached-geneva-trade-deal-2025-06-02/); [AP](https://apnews.com/article/china-trade-us-student-visas-2ae671996444c9cd64d635d1b832a340)
+- `2025-06-02-02`: [Yahoo News](https://www.yahoo.com/news/articles/worcester-father-4-month-old-143106847.html)
+- `2025-06-02-03`: [The Wall Street Journal](https://www.wsj.com/us-news/protests-los-angeles-immigrants-trump-f5089877); [Reuters](https://www.reuters.com/world/us/ices-tactics-draw-criticism-it-triples-daily-arrest-targets-2025-06-10/)
+- `2025-06-02-04`: [Axios](https://www.axios.com/2025/06/02/iran-nuclear-deal-proposal-enrich-uranium)
+- `2025-06-02-05`: [The Wall Street Journal](https://www.wsj.com/us-news/law/law-firms-trump-deals-clients-71b3616d)
+- `2025-06-02-06`: [NBC News](https://www.nbcnews.com/politics/politics-news/dhs-says-fema-head-was-joking-said-wasnt-aware-hurricane-season-rcna210534); [Snopes](https://www.snopes.com/fact-check/david-richardson-hurricane-season/)
+- `2025-06-02-08`: [AP](https://apnews.com/article/immigration-miami-deportation-detention-ice-67a6c798b56ea4b42ee06afcc8c22428); [Human Rights Watch](https://www.hrw.org/news/2025/07/21/us-immigrants-abused-in-florida-detention-sites)
+- `2025-06-01-01`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-shares-unfounded-conspiracy-theory-claiming-biden-was-executed-2-rcna210244); [Snopes](https://www.snopes.com/fact-check/trump-biden-clone-post/)
+- `2025-06-01-02`: [Axios](https://www.axios.com/2025/06/01/ukraine-drone-strikes-russia); [The Kyiv Independent](https://kyivindependent.com/trump-reportedly-wasnt-informed-about-ukraines-planned-drone-strike-on-russian-bombers/)
+- `2025-06-01-03`: [WGN-TV](https://wgntv.com/news/pope-leo/tickets-for-chicago-celebration-for-pope-leo-now-on-sale/); [Reuters](https://www.reuters.com/world/us/pope-leo-chicago-makes-his-first-us-pitch-white-sox-park-2025-06-14/)
+- `2025-06-01-04`: [Arizona Daily Star](https://tucson.com/news/local/border/article_e949f7c5-d339-4546-804c-cbb3c970af38.html); [Tucson Electric Power](https://www.tep.com/statement-on-misrepresentations/)
+- `2025-06-01-05`: [AP](https://apnews.com/article/marcelo-gomes-ice-massachusetts-arrest-volleyball-1356302a723f6f5b0a95028754f7291e); [Reuters](https://www.reuters.com/world/us/massachusetts-high-school-student-should-be-released-us-immigration-judge-rules-2025-06-05/)
+- `2025-05-31-01`: [The New York Times](https://www.nytimes.com/2025/05/30/technology/trump-palantir-data-americans.html?amp=&unlocked_article_code=1.LU8.LfvE.hp4rNKkQFQkB); [Palantir](https://blog.palantir.com/correcting-the-record-responses-to-the-may-30-2025-new-york-times-article-on-palantir-55b60ae107da)
+- `2025-05-31-02`: [WIRED](https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/); [The Guardian](https://www.theguardian.com/us-news/2025/may/31/cbp-dna-collection-children-immigrants)
+- `2025-05-31-03`: [The Wall Street Journal](https://www.wsj.com/politics/policy/trump-elon-musk-relationship-64773ad1)
+- `2025-05-31-04`: [U.S. Department of Labor](https://www.dol.gov/newsroom/releases/osec/osec20250529); [U.S. District Court (D.D.C.)](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-01909/pdf/USCOURTS-dcd-1_25-cv-01909-0.pdf)
+- `2025-05-31-05`: [NBC News](https://www.nbcnews.com/politics/national-security/gabbard-considering-ways-revamp-trumps-intelligence-briefing-rcna209805); [Rolling Stone](https://www.rollingstone.com/politics/politics-news/trump-intelligence-briefings-tulsi-gabbard-revamp-report-1235352089/)
+- `2025-05-31-06`: [The New York Times](https://www.nytimes.com/2025/05/28/us/missouri-immigrant-trump.html); [St. Louis Public Radio](https://www.stlpr.org/law-order/2025-06-04/carol-mayorga-kennett-missouri-ice-released)
+- `2025-05-31-07`: [Newsweek](https://www.newsweek.com/joni-ernsts-sarcastic-apology-medicaid-sparks-fury-2079449); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/joni-ernst-iowa-town-hall-comments-b2761408.html)
+- `2025-05-31-08`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-pardons-drive-big-burgeoning-business-lobbyists-rcna209801); [Bloomberg](https://www.bloomberg.com/news/features/2025-05-06/trump-s-pardons-have-defendants-spending-1-million-to-get-cases-to-white-house)
+- `2025-05-31-09`: [The New York Times](https://www.nytimes.com/2025/05/31/nyregion/nadler-aide-handcuffed-federal-agents.html); [CNN](https://www.cnn.com/2025/06/01/us/rep-jerry-nadler-congressman)
+- `2025-05-30-01`: [Reuters](https://www.reuters.com/world/china/trump-says-china-has-totally-violated-agreement-with-us-tariffs-2025-05-30/); [AP](https://apnews.com/article/trump-china-tariffs-trade-war-xi-34e0fc90f720dfd0dd1e41336dd907d6)
+- `2025-05-30-02`: [Bloomberg](https://www.bloomberg.com/news/articles/2025-05-29/federal-job-seekers-will-be-quizzed-on-trump-s-executive-orders); [U.S. Office of Personnel Management](https://www.opm.gov/chcoc/transmittals/2025/Merit%20Hiring%20Plan%205-29-2025%20FINAL.pdf)
+- `2025-05-30-03`: [Reuters](https://www.reuters.com/world/us/us-supreme-court-lets-trump-revoke-parole-status-migrants-2025-05-30/); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a1079%5Fp86b.pdf)
+- `2025-05-30-04`: [CBS 2 Iowa](https://cbs2iowa.com/news/local/senator-ernst-apologizes-for-we-are-all-going-to-die-comment); [BBC](https://www.bbc.com/news/videos/czdy7j51517o)
+- `2025-05-30-05`: [Texas Public Radio](https://www.tpr.org/border-immigration/2025-05-30/ice-agents-arrest-migrants-at-san-antonio-immigration-court); [Newsweek](https://www.newsweek.com/dhs-children-zip-tied-ice-agents-2079893)
+- `2025-05-30-06`: [Reuters](https://www.reuters.com/world/us/trump-no-requests-pardon-sean-diddy-combs-will-look-facts-2025-05-30/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-white-house-senior-adviser-elon-r-musk)
+- `2025-05-30-07`: [The New York Times](https://www.nytimes.com/2025/05/30/us/elon-musk-drugs-children-trump.html); [The Guardian](https://www.theguardian.com/us-news/2025/may/30/elon-musk-trump-drug-use)
+- `2025-05-30-09`: [Forbes](https://www.forbes.com/sites/tylerroush/2025/05/30/trump-says-dont-feel-so-sorry-for-vicious-biden-after-cancer-diagnosis/); [Snopes](https://www.snopes.com/fact-check/trump-dont-feel-sorry-biden-cancer/)
+- `2025-05-29-01`: [Politico](https://www.politico.com/news/magazine/2025/05/30/trump-god-messiah-assassination-attempt-00362322)
+- `2025-05-29-02`: [Morgan Lewis](https://www.morganlewis.com/pubs/2025/06/courts-invalidate-presidents-ieepa-tariffs-but-stays-keep-duties-on-imports-for-now); [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/)
+- `2025-05-29-05`: [Reuters](https://www.reuters.com/world/us/harvard-urge-judge-extend-block-trumps-effort-bar-foreign-students-2025-05-29/); [The Harvard Crimson](https://www.thecrimson.com/article/2025/5/29/harvard-dhs-hearing/)
+- `2025-05-29-06`: [Tallahassee Democrat](https://www.tallahassee.com/story/news/2025/05/29/tallahassee-florida-ice-raid-illegal-immigration/83924632007/); [ICE](https://www.ice.gov/news/releases/ice-arrests-100-illegal-aliens-during-targeted-enforcement-operation-tallahassee)
+- `2025-05-29-07`: [U.S. Court of Appeals for the Federal Circuit](https://www.cafc.uscourts.gov/opinions-orders/25-1812.ORDER.5-29-2025_2522636.pdf); [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/)
+- `2025-05-29-08`: [NBC News](https://www.nbcnews.com/politics/justice-department/fbi-field-offices-ordered-shift-agents-immigration-crackdown-rcna206859); [CNN](https://www.cnn.com/2025/05/29/politics/white-house-immigration-arrests-law-enforcement-agencies)
+- `2025-05-29-09`: [Reuters](https://www.reuters.com/world/us/two-year-old-us-citizen-appears-have-been-deported-with-no-meaningful-process-2025-04-26/); [NBC News](https://www.nbcnews.com/news/us-news/2-year-old-us-citizen-apparently-deported-no-meaningful-process-judge-rcna203124)
+- `2025-05-29-10`: [AP](https://apnews.com/article/trump-threat-letter-charges-ramon-morales-reyes-f90472f31a2209741ebf3866d2f6cef2); [CNN](https://www.cnn.com/2025/05/29/politics/kristi-noem-migrant-arrested-threatening-trump)
+- `2025-05-28-01`: [Los Angeles Times](https://www.latimes.com/california/story/2025-05-27/deportation-trump-healthcare-immigration-humanitarian); [AP](https://apnews.com/article/mexican-girl-medical-care-humanitarian-parole-230d890c12da158d8a42ad916d66edd2)
+- `2025-05-28-02`: [Axios](https://www.axios.com/2025/05/28/immigration-ice-deportations-stephen-miller); [The Guardian](https://www.theguardian.com/us-news/2025/may/29/trump-ice-arrest-quota)
+- `2025-05-28-03`: [NBC News](https://www.nbcnews.com/politics/congress/republican-lawmaker-mike-flood-grilled-town-hall-rcna209363); [The Hill](https://thehill.com/homenews/house/5321756-nebraska-republican-mike-flood-trump-megabill-town-hall/)
+- `2025-05-28-04`: [The New York Times](https://www.nytimes.com/2025/02/27/world/europe/tate-brothers-romania-us.html); [AP](https://apnews.com/article/andrew-tate-tristan-back-desantis-trump-maga-76aeb91a9654aa99ad0ff354334bb149)
+- `2025-05-28-05`: [Politico](https://www.politico.com/news/2025/05/28/trump-whitmer-kidnapping-pardon-00372633); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-says-will-take-look-possible-pardons-men-convicted-plotting-kidn-rcna209512)
+- `2025-05-28-06`: [The Hill](https://thehill.com/business/5321877-trump-defends-trade-strategy-taco/); [Fox News](https://www.foxnews.com/media/trump-blasts-nasty-question-from-oval-office-reporter-whether-he-always-chickens-out-tariffs)
+- `2025-05-28-07`: [Reuters](https://www.reuters.com/business/us-ruling-that-trump-tariffs-are-unlawful-stirs-relief-uncertainty-2025-05-29/)
+- `2025-05-28-08`: [Reuters](https://www.reuters.com/world/us/rubio-says-us-will-start-revoking-visas-chinese-students-2025-05-28/); [The New York Times](https://www.nytimes.com/2025/05/28/us/politics/china-student-visas-revoke.html)
+- `2025-05-28-09`: [Reuters](https://www.reuters.com/world/us/elon-musk-leaving-trump-administration-white-house-official-confirms-2025-05-29/); [The Washington Post](https://www.washingtonpost.com/politics/2025/05/28/elon-musk-leaves-trump-government-doge/)
+- `2025-05-28-10`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/05/28/trump-qatar-air-force-one/); [CNN](https://www.cnn.com/2025/05/21/politics/pentagon-jet-qatar-trump)
+- `2025-05-28-11`: [WCVB](https://www.wcvb.com/article/ice-operation-nantucket-marthas-vineyard-40-arrested/64897917); [ICE](https://www.ice.gov/news/releases/ice-federal-partners-conduct-immigration-enforcement-operations-nantucket-marthas)
+- `2025-05-28-12`: [Reuters](https://www.reuters.com/world/us/fed-minutes-saw-rising-inflation-jobless-risks-may-meeting-2025-05-28/); [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomcminutes20250507.htm)
+- `2025-05-27-01`: [Rolling Stone](https://www.rollingstone.com/politics/politics-news/trump-david-sacks-medicaid-cut-republican-tax-bill-1235348167/); [AP](https://apnews.com/article/medicaid-cuts-trump-tax-cuts-bill-1e2b12a91a3d12ceb0420ce7053de58e)
+- `2025-05-27-02`: [Reuters](https://www.reuters.com/world/us/trump-administration-moves-cut-all-remaining-federal-contracts-with-harvard-2025-05-27/); [Axios](https://www.axios.com/2025/05/27/trump-cancels-harvard-grants-100-million-federal-agencies)
+- `2025-05-27-03`: [Reuters](https://www.reuters.com/world/europe/putin-is-playing-with-fire-trump-says-2025-05-27/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-may-27-2025)
+- `2025-05-27-04`: [AP](https://apnews.com/article/student-visa-social-media-d71aa33ff756c1383b362f69bf5b7a17); [Reuters](https://www.reuters.com/world/us/us-halts-new-student-visa-interviews-it-weighs-social-media-vetting-politico-2025-05-27/)
+- `2025-05-27-05`: [The New York Times](https://www.nytimes.com/2025/05/27/us/politics/trump-pardon-paul-walczak-tax-crimes.html); [The Hill](https://thehill.com/homenews/administration/5319932-trump-pardon-paul-walczak/)
+- `2025-05-27-06`: [AP](https://apnews.com/article/julie-chrisley-todd-trump-pardons-federal-prison-9c508547bf5f6d57ae20f38c6821cecd); [U.S. Department of Justice, Office of the Pardon Attorney](https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present)
+- `2025-05-27-07`: [The Denver Gazette](https://www.denvergazette.com/2025/05/27/trump-urges-canada-to-be-51st-state-to-avoid-61-billion-bill-for-golden-dome-d830f50f-2058-53b4-b13e-ce37ab5344c0/)
+- `2025-05-27-08`: [Axios](https://www.axios.com/2025/05/28/trump-pardons-chrisley-walczak-jenkins); [WBUR](https://www.wbur.org/hereandnow/2025/05/29/trump-pardons-ethics)
+- `2025-05-27-09`: [CBS News](https://www.cbsnews.com/news/elon-musk-disappointed-by-trump-big-beautiful-bill-doge/); [CNN](https://www.cnn.com/2025/05/27/politics/elon-musk-trump-spending-bill-doge)
+- `2025-05-26-01`: [The Hill](https://thehill.com/homenews/administration/5318571-trump-memorial-day-message-biden-administration/); [CNN](https://www.cnn.com/2025/05/26/politics/trump-memorial-day-political-opponents)
+- `2025-05-26-02`: [Axios](https://www.axios.com/2025/05/25/trump-tariffs-brands-increase-prices); [Reuters](https://www.reuters.com/business/retail-consumer/walmart-warns-higher-prices-withholds-second-quarter-profit-guidance-2025-05-15/); [Reuters](https://www.reuters.com/business/retail-consumer/barbie-parent-mattel-pulls-annual-forecasts-hike-prices-tariffs-raise-costs-2025-05-05/)
+- `2025-05-26-03`: [The Guardian](https://www.theguardian.com/us-news/2025/may/25/federal-judges-armed-security-doj-trump-attacks); [The New York Times](https://www.nytimes.com/2025/04/25/us/politics/trump-judges-marshals-threats.html)
+- `2025-05-26-04`: [Reuters](https://www.reuters.com/world/us/trump-pardons-former-sheriff-convicted-bribery-2025-05-26/); [CNN](https://www.cnn.com/2025/05/26/politics/trump-pardons-scott-jenkins-virginia-sheriff)
+- `2025-05-25-01`: [Reuters](https://www.reuters.com/world/us/ice-arrests-migrants-courthouses-opens-door-fast-track-deportations-2025-05-23/); [AP](https://apnews.com/article/immigration-courts-arrests-trump-ice-deportations-fa96435d4ec021cc8ff636b23d80d848)
+- `2025-05-25-02`: [CNBC](https://www.cnbc.com/2025/05/23/trump-meme-coin-dinner.html); [Fortune](https://fortune.com/crypto/2025/05/23/trump-memecoin-dinner-nicholas-pinto-bad-food/)
+- `2025-05-25-03`: [Congressional Research Service](https://www.congress.gov/crs-product/LSB11323); [Reuters](https://www.reuters.com/world/us/trumps-sweeping-tax-cut-bill-includes-provision-weaken-court-powers-2025-05-30/)
+- `2025-05-25-04`: [NBC News](https://www.nbcnews.com/politics/congress/ron-johnson-says-enough-opposition-senate-hold-trumps-spending-bill-rcna208973); [CNN](https://www.cnn.com/2025/05/25/politics/video/sotu-gop-senator-threatens-to-stall-spending-bill-over-debt-concerns)
+- `2025-05-25-05`: [The New York Times](https://www.nytimes.com/2025/05/23/us/trump-harvard-international-student-records.html); [AP](https://apnews.com/article/harvard-trump-foreign-student-457d07268fba9c1f6f7f32fe0424bc3b)
+- `2025-05-25-06`: [Politico](https://www.politico.com/news/magazine/2025/05/23/hes-a-pro-trump-rapper-and-a-cuban-dissident-the-trump-administration-is-deporting-him-anyway-00367085); [AP](https://apnews.com/article/cuba-immigration-trump-crackdown-7e74d79d39333081bc710c72efe6ad75)
+- `2025-05-25-07`: [The Kansas City Star](https://www.kansascity.com/news/local/article307165496.html); [KMBC](https://www.kmbc.com/article/hate-group-marches-through-downtown-kansas-city-missouri/64873823)
+- `2025-05-25-08`: [NBC News](https://www.nbcnews.com/world/ukraine/huge-russian-drone-missile-attack-ukraine-kills-rcna208948); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-may-25-2025)
+- `2025-05-24-01`: [USA Today](https://www.usatoday.com/story/news/politics/2025/05/25/trump-trophy-wives-west-point/83852583007/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/commencement-address-the-united-states-military-academy-west-point-new-york-6)
+- `2025-05-24-02`: [Reuters](https://www.reuters.com/business/media-telecom/trump-says-his-tariffs-apple-will-also-apply-samsung-2025-05-23/); [CNN](https://www.cnn.com/2025/05/23/economy/trump-threatens-tariff-apple)
+- `2025-05-24-03`: [TechCrunch](https://techcrunch.com/2025/05/23/marjorie-taylor-greene-picked-a-fight-with-grok/); [Newsweek](https://www.newsweek.com/marjorie-taylor-greene-grok-x-ai-fight-2076545)
+- `2025-05-23-01`: [The Guardian](https://www.theguardian.com/us-news/2025/may/24/us-citizen-detained-ice-real-id); [AL.com](https://www.al.com/news/2025/05/trump-administration-us-citizen-ice-detained-in-alabama-was-preventing-lawful-arrest.html)
+- `2025-05-22-01`: [CNN](https://www.cnn.com/2026/07/01/us/trump-financial-disclosure-mar-a-lago-doral-income-invs)
+- `2025-05-22-02`: [Reuters](https://www.reuters.com/world/us/trump-blocks-harvards-ability-enroll-international-students-nyt-reports-2025-05-22/); [Reuters](https://www.reuters.com/world/us/harvard-sues-trump-administration-blocking-enrollment-foreign-students-2025-05-23/); [U.S. Department of Homeland Security](https://www.dhs.gov/news/2025/05/22/harvard-university-loses-student-and-exchange-visitor-program-certification-pro)
+- `2025-05-22-03`: [Reuters](https://www.reuters.com/world/us/us-republican-budget-proposal-has-removal-gun-silencer-tax-its-sights-2025-05-14/); [Office of Sen. John Cornyn](https://www.cornyn.senate.gov/news/cornyn-statement-on-inclusion-of-deregulating-firearm-suppressors-in-houses-one-big-beautiful-bill-act/)
+- `2025-05-22-04`: [Washingtonian](https://washingtonian.com/2025/05/22/jeanine-pirro-wants-taxpayers-to-fund-her-bottled-water/)
+- `2025-05-22-05`: [Reuters](https://www.reuters.com/world/us/us-judge-blocks-trump-administration-plan-gut-education-department-2025-05-22/); [NPR](https://www.npr.org/2025/05/22/nx-s1-5407521/trump-education-department-layoffs-injunction)
+- `2025-05-22-06`: [ABC News](https://abcnews.com/US/new-head-social-security-hired-wall-street-tells/story?id=122075152); [Federal News Network](https://federalnewsnetwork.com/workforce/2025/05/social-security-commissioner-has-no-intent-to-rif-people-looks-to-ai-to-speed-up-work/)
+- `2025-05-22-07`: [AP](https://apnews.com/article/immigration-courts-arrests-trump-ice-deportations-fa96435d4ec021cc8ff636b23d80d848); [The New York Times](https://www.nytimes.com/2025/05/30/us/politics/ice-courthouse-arrests.html)
+- `2025-05-22-08`: [Reuters](https://www.reuters.com/world/us/trump-official-says-us-seeking-deport-eight-serious-criminals-declines-confirm-2025-05-21/); [NBC News](https://www.nbcnews.com/politics/immigration/trump-deportations-south-sudan-rcna208318)
+- `2025-05-22-09`: [The Washington Post](https://www.washingtonpost.com/politics/2025/05/22/trump-meme-coin-dinner/); [Axios](https://www.axios.com/2025/05/22/trump-meme-coin-dinner)
+- `2025-05-22-10`: [New York Post](https://nypost.com/2025/05/22/media/disneys-bob-iger-abc-news-told-the-view-hosts-to-tone-down-trump-criticism/); [The Telegraph](https://www.telegraph.co.uk/us/news/2025/05/23/disney-tells-the-view-hosts-to-tone-down-trump-attacks/)
+- `2025-05-22-11`: [Reuters](https://www.reuters.com/world/us/split-us-supreme-court-blocks-religious-charter-school-2025-05-22/); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24-394%5F9p6b.pdf)
+- `2025-05-22-12`: [CBS News](https://www.cbsnews.com/news/trump-accounts-for-newborns-1000-bill-cbs-explains/); [The New York Times](https://www.nytimes.com/2025/05/21/us/politics/bill-would-give-newborns-1000-in-trump-accounts.html)
 
 ### Rewrites (before / after)
 - `2025-07-03-01`
@@ -15263,3 +15539,477 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
 - `2025-06-12-12`
   - Before: 9th circuit stayed the previous order
   - After: The 9th Circuit temporarily stayed the order, leaving the Guard under federal control.
+- `2025-06-11-01`
+  - Before: RFK fires all 17 members of the FDA’s advisery panel
+  - After: Health Secretary Robert F. Kennedy Jr. removed all 17 members of the CDC's vaccine advisory committee.
+- `2025-06-11-02`
+  - Before: Trump to re-re name bases back to the names of Confederate generals
+  - After: Trump announced the Army would restore the former names of seven bases that had been named for Confederate officers. The Army assigned the names to other service members with the same surnames.
+- `2025-06-11-04`
+  - Before: ICE is preparing for major raids in New York, Philly, Northern Virginia, Chicago, Seattle
+  - After: ICE reportedly prepared tactical teams for possible deployment to New York, Chicago, Seattle, Philadelphia and Northern Virginia.
+- `2025-06-11-05`
+  - Before: Florida handed over a Honduran possible Labor trafficking victim, which violates state rule which prohibits kids from being handed over to ICE regardless of status. He was found living in a shed with no food or water.
+  - After: Florida's child welfare agency reported a 17-year-old Honduran foster child, a possible labor trafficking victim found living in a shed, to ICE. Critics said this violated a state rule.
+- `2025-06-11-06`
+  - Before: Gov. Abbott will deploy the National Guard in anticipation of the “No Kings” protest
+  - After: Texas Gov. Greg Abbott deployed the National Guard ahead of planned protests.
+- `2025-06-11-07`
+  - Before: Man in Mayfair, PA, pretended to be an ICE agent, and robbed the place, and tied up a female employee.
+  - After: A man posing as an ICE agent robbed a business in Philadelphia's Mayfair neighborhood and zip-tied a female employee. He was arrested and charged.
+- `2025-06-11-08`
+  - Before: DNI Tulsi Gabbard admitted fed the JFK files into AI to see whether or not certain documents should remin classified.
+  - After: DNI Tulsi Gabbard said intelligence officials used AI to review the JFK files and identify material that should remain classified.
+- `2025-06-11-09`
+  - Before: National Guard has detained in Los Angeles, and handed them over to law enforcement. Trump has not invoked to Insurrection Act.
+  - After: Troops in Los Angeles were authorized to temporarily detain people but not arrest them. Their commander later said Guard members had not detained civilians. Trump had not invoked the Insurrection Act.
+- `2025-06-11-10`
+  - Before: ICE targeted multiple churches in Downey, CA
+  - After: Masked federal agents detained a man in a church parking lot in Downey, California. The pastor said one pointed a rifle at her.
+- `2025-06-10-01`
+  - Before: ICE officials are now picking up foster children from their foster children if they are undocumented
+  - After: Social media posts claimed ICE was removing undocumented foster children from homes. Reporting documented a case in Florida in which the state reported a foster child to ICE.
+- `2025-06-10-02`
+  - Before: CNN reporters were detained while on the ground in Los Angeles
+  - After: Los Angeles police briefly detained CNN correspondent Jason Carroll and his crew while they covered protests.
+- `2025-06-10-03`
+  - Before: House Speaker Mike Johnson is calling for Governor Gavin Newsom to be tarred and feathered
+  - After: House Speaker Mike Johnson said Gov. Gavin Newsom "ought to be tarred and feathered."
+- `2025-06-10-04`
+  - Before: Secretary Hegseth confirmed that National Guard will be in Los Angeles for 60 days and will cost $134 millions.
+  - After: Defense Secretary Pete Hegseth said troops could remain in Los Angeles for 60 days, at an estimated cost of $134 million.
+- `2025-06-10-05`
+  - Before: Trump is not ruling out the Insurreciton Act when it comes to California.
+  - After: Asked about invoking the Insurrection Act in California, Trump said "we'll see."
+- `2025-06-10-06`
+  - Before: Trump is threatening any protestor who is threatening his military parade on June 14th.
+  - After: Trump warned that protesters at the June 14 military parade would be "met with very big force."
+- `2025-06-10-07`
+  - Before: Newsom calls into question Trump’s mental acuity
+  - After: Gov. Gavin Newsom questioned Trump's mental acuity, saying he was "not all there."
+- `2025-06-10-08`
+  - Before: Trump is going to start pushing for legislation punishable for one year for burning flags. Burning the American flag is protected speech.
+  - After: Trump said people who burn the American flag should go to jail for a year, and that his administration would seek to make that happen.
+- `2025-06-10-09`
+  - Before: Trump is beginning to deport thousands of migrants to Guantanamo Bay, including European migrants.
+  - After: The administration planned to send thousands of migrants, including Europeans, to Guantánamo Bay. The plan was reportedly paused days later.
+- `2025-06-10-10`
+  - Before: Gavin Newsom issues a stark warning to the country regarding Trump’s dictatorial wet dream.
+  - After: Gov. Gavin Newsom warned that democracy was "under assault" under Trump.
+- `2025-06-10-11`
+  - Before: New Jersey Congresswoman LaMonica McIver indicted over “forcibly impeding law enforcement” while performing oversight duties allowed in her Congressional role.
+  - After: Rep. LaMonica McIver of New Jersey was indicted on charges of assaulting and impeding federal officers during a confrontation at an ICE detention center where she was conducting oversight.
+- `2025-06-09-01`
+  - Before: Trump wants to arrest people who are wearing masks
+  - After: Trump posted "ARREST THE PEOPLE IN FACE MASKS, NOW!" about protesters in Los Angeles.
+- `2025-06-09-02`
+  - Before: Maxine Watters was denied entrance into a federal building, even though she has oversight powers.
+  - After: Rep. Maxine Waters was denied entry to a federal detention center in Los Angeles. Officials cited safety and security.
+- `2025-06-09-03`
+  - Before: A new bill introduced by Marsha Blackburn say that naming an ICE agent could be illegal.
+  - After: Sen. Marsha Blackburn introduced a bill that would make it a federal crime to publicly name a federal law enforcement officer with intent to obstruct an investigation or immigration operation.
+- `2025-06-09-04`
+  - Before: Donald Trump issues new travel ban on 12 countries.
+  - After: Trump's travel ban on 12 countries, with partial restrictions on seven more, took effect.
+- `2025-06-09-05`
+  - Before: Trump backs the arrest of California Governor Gavin Newsom
+  - After: Asked about Tom Homan arresting Gov. Gavin Newsom, Trump said, "I'd do it." Homan later said there was no intention to arrest him.
+- `2025-06-09-06`
+  - Before: Trump tweets “if they spit, we will hit.”
+  - After: Trump said of protesters, "They spit, we hit."
+- `2025-06-09-07`
+  - Before: National Guard troops has not given the National Guard any food, water, or adequate loding for their deployment.
+  - After: Gov. Gavin Newsom said National Guard troops deployed to Los Angeles lacked lodging and supplies.
+- `2025-06-09-08`
+  - Before: U.S. Marines have been mobilized
+  - After: U.S. Marines were mobilized for duty in Los Angeles.
+- `2025-06-09-09`
+  - Before: Trump wants to send 2,000 more National Guard troops, even though 1,700 are not being used, and many don’t have food, water, or lodging.
+  - After: Trump authorized 2,000 more National Guard troops for Los Angeles. Gov. Gavin Newsom said many of the troops already sent had not been deployed and lacked supplies.
+- `2025-06-09-10`
+  - Before: Kristi Noem says that Los Angeles is a “city of criminals”.
+  - After: Homeland Security Secretary Kristi Noem called Los Angeles a "city of criminals."
+- `2025-06-08-01`
+  - Before: Trump tweets that masks are no longer allowed at protests, has no authority to do so.
+  - After: Trump said protesters would not be allowed to wear masks. Legal experts said he lacked authority to impose a blanket ban.
+- `2025-06-08-02`
+  - Before: Trump praises National Guard for stopping the protests, when Mayor Bass stated that there was no National Guard that has arrived.
+  - After: Trump praised the National Guard for a "great job" in Los Angeles before the troops had arrived, as Mayor Karen Bass noted.
+- `2025-06-08-03`
+  - Before: ABC suspends a reporter Terry Moran after he attacks Stephen Miller in a tweet.
+  - After: ABC News suspended correspondent Terry Moran over a post calling Stephen Miller a "world-class hater." ABC later said he would not return.
+- `2025-06-08-04`
+  - Before: Trump trips walking up the stairs of Air Force One.
+  - After: Trump stumbled while climbing the stairs to Air Force One.
+- `2025-06-08-05`
+  - Before: Trump tweets that people should “liberate Los Angeles”?
+  - After: Trump directed officials to "liberate Los Angeles from the Migrant Invasion."
+- `2025-06-08-06`
+  - Before: Trump accuses protestors in Los Angeles to being “paid protestors”
+  - After: Trump accused some Los Angeles protesters of being "paid insurrectionists," without offering evidence.
+- `2025-06-07-01`
+  - Before: Russia offers Elon asylum
+  - After: A Russian lawmaker said Russia could grant Elon Musk asylum if needed. The Kremlin said it would not interfere.
+- `2025-06-07-02`
+  - Before: Elon deleted all of his tweets linking Trump to Epstein
+  - After: Elon Musk deleted posts claiming Trump was in the Epstein files.
+- `2025-06-07-03`
+  - Before: Trump is asking whether or not Musk’s outburst is due to drug use
+  - After: Trump reportedly called Elon Musk a "big-time drug addict" in private amid their feud.
+- `2025-06-07-04`
+  - Before: ICE launches military style raids in Los Angeles detaining 44 people.
+  - After: Immigration agents raided several Los Angeles sites and arrested 44 people.
+- `2025-06-07-05`
+  - Before: ICE officials are allegedly holding undocuments migrants in a basement without food or water. This is while they’re being checked in.
+  - After: Immigrants detained at ICE check-ins were held in the basement of a Los Angeles federal building, some overnight. Lawyers said they had little food or water.
+- `2025-06-07-06`
+  - Before: Trump says that Musk will face “extreme consequences” if Musk funds Democrats.
+  - After: Trump said Elon Musk would face "very serious consequences" if he funded Democratic candidates.
+- `2025-06-07-07`
+  - Before: Musk apparently has a physical altercation with Treasury Secretary Scott Bessent.
+  - After: The Washington Post reported that Elon Musk and Treasury Secretary Scott Bessent had a physical altercation in the West Wing. The White House described it as a disagreement.
+- `2025-06-07-08`
+  - Before: Starlink was installed at the Whitehouse, despite National Security objections making the Whitehouse vulnerable to foreign hackers.
+  - After: White House security staff warned that a Starlink terminal installed by DOGE posed a security risk. The Secret Service said it was not a breach.
+- `2025-06-07-09`
+  - Before: Trump sends 2,000 National Guard troops to Los Angeles, without invitation from Governor Gavin Newsom, and illegally federalizes them.
+  - After: Trump federalized 2,000 California National Guard troops over Gov. Gavin Newsom's objection. Courts later split on whether the move was lawful.
+- `2025-06-07-10`
+  - Before: ICE is using chemical irritant against protestors
+  - After: Federal agents used flash-bang grenades, pepper balls and tear gas on protesters in Paramount, California.
+- `2025-06-06-01`
+  - Before: ICE officials accidentally detained a U.S. Marshall because the Marshall matched a description of someone they were looking for.
+  - After: ICE agents briefly detained a deputy U.S. marshal in Tucson who matched the description of someone they were seeking.
+- `2025-06-06-02`
+  - Before: House Dems demand answers to release more information on the Epstein files.
+  - After: House Oversight Democrats asked the Justice Department and FBI whether Trump's alleged presence in the Epstein files was delaying their release.
+- `2025-06-06-03`
+  - Before: House Republican says that shes concerned a Muslim was leading prayer in the House. The person was leading the prayer was not Muslim, he was Sikh.
+  - After: Rep. Mary Miller called it "deeply troubling" that a non-Christian led the House prayer, misidentifying the Sikh guest chaplain as Muslim. She later deleted the post.
+- `2025-06-06-04`
+  - Before: West Virginia prosecutor now warns that a woman having a miscarriage could lead to a woman being prosecuted.
+  - After: A West Virginia prosecutor warned that a miscarriage could, in theory, lead to criminal charges. The state prosecutors' association said women cannot be charged for a miscarriage.
+- `2025-06-06-05`
+  - Before: Mistakenly deported Maryland dad, Kilmar Abregu-Garcia is being returned to the United States to face charges for trafficking.
+  - After: Kilmar Abrego Garcia, who was mistakenly deported to El Salvador, was returned to the U.S. to face migrant-smuggling charges.
+- `2025-06-06-06`
+  - Before: SCOTUS gives DOGE access to sensitive Social Security data.
+  - After: The Supreme Court allowed DOGE to access Social Security Administration records while litigation continues.
+- `2025-06-06-07`
+  - Before: Chief of Nashville’s criminal division of U.S. Attorney resigned because he believed that the Trump Admin was pursuing criminal charges were bogus, and a red herring.
+  - After: Ben Schrader, criminal chief at the U.S. Attorney's Office in Nashville, resigned. Sources said he believed the Abrego Garcia case was being pursued for political reasons.
+- `2025-06-06-08`
+  - Before: President of SEIU President David Huerta was detained at an ICE raid in California.
+  - After: SEIU California President David Huerta was arrested during an immigration raid in Los Angeles.
+- `2025-06-05-01`
+  - Before: 247,000 jobless claims were filed in the month of May
+  - After: Weekly initial jobless claims rose to 247,000 in the week ending May 31, the highest in about seven months.
+- `2025-06-05-02`
+  - Before: Trump taps a 22 year old kid, who is a former gardner and grocery store clerk to be a counter terrorism in DHS. He interned at the Heritage Foundation. He was not alive during 9/11.
+  - After: Thomas Fugate, a 22-year-old former Heritage Foundation intern with no security experience, was put in charge of DHS's terrorism prevention office.
+- `2025-06-05-03`
+  - Before: Trump revokes guidances to hospitals that find it necessary to give an abortion to women in cases of emergencies.
+  - After: The administration rescinded Biden-era guidance saying hospitals must provide emergency abortions when needed to stabilize a patient, even in states with bans.
+- `2025-06-05-04`
+  - Before: Trump and Musk’s break up begins
+  - After: Trump and Elon Musk's public feud escalated over the Republican spending bill.
+- `2025-06-05-05`
+  - Before: Trump threatens to cut all of Musk’s government contracts
+  - After: Trump suggested terminating Elon Musk's government contracts and subsidies.
+- `2025-06-05-06`
+  - Before: Trumps New Jersey Bedminster Club received 12 health code violations, and received a “C” rating.
+  - After: Trump's Bedminster golf club received a failing score in a May health inspection, with 18 violations cited. It passed a reinspection.
+- `2025-06-04-01`
+  - Before: Florida weathercaster admits he may not be able to accurately predict the weather due to DOGE cuts.
+  - After: Florida meteorologist John Morales warned viewers that federal weather service cuts could reduce forecast accuracy.
+- `2025-06-04-02`
+  - Before: ICE officials told to be “creative” with arrests, even without warrants.
+  - After: ICE leaders urged agents to increase arrests, including "collateral" arrests of people encountered without warrants, and to "turn the creative knob up to 11."
+- `2025-06-04-03`
+  - Before: Florida pastor from Guatemala being detained after being in the country for 26 years.
+  - After: Maurilio Ambrocio, a Guatemalan pastor who had lived in Florida for 26 years, was detained by ICE at an immigration appointment. He was later deported.
+- `2025-06-04-04`
+  - Before: A Harvard researcher who was on the verge on curing TB, her grant was revoked by DOGE
+  - After: Harvard tuberculosis researcher Sarah Fortune's large NIH grant was halted amid the administration's funding cuts to Harvard.
+- `2025-06-04-05`
+  - Before: Judge Boasberg rules that the Trump Administration must ensure all people in detention at CECOT facility in El Salvador, must get habeas corpus relief.
+  - After: Judge James Boasberg ruled that Venezuelans deported to El Salvador's CECOT prison must be given a chance to challenge their detention through habeas petitions. An appeals court later paused the order.
+- `2025-06-04-06`
+  - Before: RFK’s MAHA report contained a lot of citations that were fake, clearly done with ChatGPT
+  - After: The administration's MAHA report cited studies that do not exist. Experts said the errors bore signs of AI use.
+- `2025-06-03-01`
+  - Before: Trump is frustrated with Barrett, Kavanaugh, and Gorsuch, the three justices he appointed.
+  - After: Trump was reported to be frustrated with his Supreme Court appointees, especially Justice Amy Coney Barrett, as well as Justices Gorsuch and Kavanaugh.
+- `2025-06-03-02`
+  - Before: Musk slams every Republican who voted for the “Big Beautiful Budget”.
+  - After: Elon Musk called the Republican spending bill a "disgusting abomination" and criticized lawmakers who voted for it.
+- `2025-06-03-03`
+  - Before: MTG admits to not reading the “Big Beautiful Budget” bill.
+  - After: Rep. Marjorie Taylor Greene said she had not known the bill she voted for included a 10-year ban on state AI regulation and would have voted no.
+- `2025-06-03-04`
+  - Before: Secretary Pete Hegseth wants the U.S. Navy to strike the name of gay rights activist Harvey Milk, purposely doing it at the beginning of Pride Month. He may also change the name of The Harriet Tubman, Caesar Chavez, and any other ship to be considered DEI.
+  - After: Defense Secretary Pete Hegseth ordered the USNS Harvey Milk renamed during Pride Month. The Navy also considered renaming ships honoring Harriet Tubman, César Chávez and others.
+- `2025-06-03-05`
+  - Before: Trump Admin guts Low Income Energy Assistance program, which helps low income with assistance to pay their energy bill.
+  - After: The administration fired the federal staff who ran the Low Income Home Energy Assistance Program and proposed eliminating its funding.
+- `2025-06-02-01`
+  - Before: China accuses the Trump Administration of violating the trade deal. Could cause TikTok to suffer.
+  - After: China accused the U.S. of violating their trade truce and rejected Trump's claim that China had breached it.
+- `2025-06-02-02`
+  - Before: Brazilian man, father of a citizen, was detained by ICE after honking at an undercover van of ICE agents. And that ICE agents signed his name illegally on some form.
+  - After: A Brazilian father of an infant in Worcester, Massachusetts, was detained by ICE after honking at an unmarked vehicle and later deported. His attorney said agents signed a form in his name.
+- `2025-06-02-03`
+  - Before: Stephen Miller is furious that ICE is not ramping up its deportation efforts. Wants to check for people at Home Depot, 7/11, and other places many migrants could possibly be illegally. Insinuating he wants everyone to be deported, not just criminals.
+  - After: Stephen Miller pressed ICE officials over low arrest numbers and reportedly urged them to target places such as Home Depot and 7-Eleven stores where day laborers gather.
+- `2025-06-02-04`
+  - Before: Trump caves on Iran nuclear deal. The deal would allow Iran to enrich low-grade uranium.
+  - After: A U.S. nuclear proposal to Iran would reportedly allow limited low-level uranium enrichment for a period of time.
+- `2025-06-02-05`
+  - Before: At least 11 companies have dropped law firms representing companies doing business with the Trump Administration.
+  - After: Several major companies moved legal work away from law firms that had made deals with the Trump administration.
+- `2025-06-02-06`
+  - Before: FEMA head said he did not know the United States had a hurricane season.
+  - After: Acting FEMA head David Richardson told staff he was not aware the U.S. had a hurricane season. DHS said he was joking.
+- `2025-06-02-07`
+  - Before: Trump announces that the U.S. is stockpiling weapons at a higher rate.
+  - After: Trump said the U.S. was rebuilding its weapons stockpile at a higher rate than ever.
+- `2025-06-02-08`
+  - Before: The Krone Detention facility is running at overcapacity, with very little human rights records, including deaths.
+  - After: Abuse complaints mounted at the overcrowded Krome detention center in Miami, where two detainees died in 2025.
+- `2025-06-01-01`
+  - Before: Trump retweeted a post that Joe Biden does not exist, that he died in 2020, and was replaced by a drone.
+  - After: Trump reposted an unfounded claim that Joe Biden was executed in 2020 and replaced by clones and robots.
+- `2025-06-01-02`
+  - Before: Ukraine launched a major drone attack on Russia, targeting 4 strategic Air Force Bases. Ukraine did not inform Trump.
+  - After: Ukraine launched a major drone attack on bombers at four Russian air bases without notifying the Trump administration in advance.
+- `2025-06-01-03`
+  - Before: Pope allegedly trolls Trump by having a massive celebration in Chicago. Tickets sold out within 10 minutes.
+  - After: Tickets for Chicago's celebration of Pope Leo XIV sold out quickly.
+- `2025-06-01-04`
+  - Before: Tucson, Arizona allegedly are posing as electric employees undercover in order to catch migrants into this country.
+  - After: Tucson residents said immigration agents posed as electric utility workers while seeking a neighbor. The utility asked federal agents not to impersonate its workers.
+- `2025-06-01-05`
+  - Before: A Massachusetts high school honors student was detained by federal immigration authorities on his way to a volleyball game.
+  - After: ICE detained Marcelo Gomes da Silva, a Massachusetts high school student, on his way to volleyball practice. A judge granted him bond.
+- `2025-05-31-01`
+  - Before: Trump wants to create a massive database with the Thiel the company Panatear to create a master database on Americans in existing data.
+  - After: The New York Times reported the administration was expanding Palantir's software across agencies, which could make it easier to combine data on Americans. Palantir denied building a master database.
+- `2025-05-31-02`
+  - Before: U.S. government is collecting DNA from migrant children, and putting it in a national criminal database. These migrant children are not criminals.
+  - After: U.S. Customs and Border Protection collected DNA from more than 133,000 migrant children and teens and uploaded the profiles to the FBI's criminal database.
+- `2025-05-31-03`
+  - Before: Trump wonders if Elon Musk’s DOGE was all “bullshit”
+  - After: Trump reportedly asked advisers whether Elon Musk's promised $1 trillion in DOGE savings had been "all bullshit."
+- `2025-05-31-04`
+  - Before: Trump Admin shutting down 99 Job Corp facilities around the country.
+  - After: The Labor Department announced it would pause operations at all 99 contractor-run Job Corps centers. A federal court later blocked the shutdown.
+- `2025-05-31-05`
+  - Before: DNI Gabbard contemplates bringing in a Fox News to change the way they are doing presidential intelligence briefings, because Donald Trump is not reading.
+  - After: DNI Tulsi Gabbard was reportedly considering a video version of the President's Daily Brief styled like a TV news broadcast, possibly with a Fox News producer. Her office denied the report.
+- `2025-05-31-06`
+  - Before: Town of Kennett, MO, turns on Trump because she was detained by ICE. Carol, the waitress, is well-known in the town.
+  - After: Residents of Kennett, Missouri, a town that strongly supported Trump, rallied behind Carol Mayorga, a local waitress detained by ICE. She was later released.
+- `2025-05-31-07`
+  - Before: Joni Ernst films an apology video in a cemetery, mocking those many people worried about the cuts.
+  - After: Sen. Joni Ernst posted a sarcastic "apology" video, filmed in what appeared to be a cemetery, for saying "we are all going to die" in response to concerns about Medicaid cuts.
+- `2025-05-31-08`
+  - Before: Lobbying firms are making a lot of money because many who have been convicted of crimes are seeking pardons from Trump.
+  - After: Lobbying for presidential pardons became a growing, lucrative business, with some fees reportedly in the millions of dollars.
+- `2025-05-31-09`
+  - Before: Federal officials enter Congress Jerry Nadler’s office, and detain one of his staffers on suspicion they are “harboring” migrants, even though there were no migrants.
+  - After: Federal agents entered Rep. Jerry Nadler's Manhattan office, and one agent accused staff of "harboring rioters." A staffer was handcuffed and briefly detained, then released without charges.
+- `2025-05-30-01`
+  - Before: Trump said the deal with China is dead, even though there was no deal with China.
+  - After: Trump said China had "totally violated" its trade agreement with the U.S. China rejected the claim.
+- `2025-05-30-02`
+  - Before: New job applicants to the federal government will now be quizzed on what their favorite Trump policies are?
+  - After: A new federal hiring plan asked job applicants to write about how they would advance the president's executive orders, including which one was most meaningful to them.
+- `2025-05-30-03`
+  - Before: SCOTUS allows Trump Admin to end protected status for thousands of Cubans, Nicrauguans, Haitians, and other people.
+  - After: The Supreme Court allowed the administration to end humanitarian parole for about 530,000 people from Cuba, Haiti, Nicaragua and Venezuela.
+- `2025-05-30-04`
+  - Before: Joni Ernst says “we’re all going to die” when discussing people dying after being kicked of Medicare/Medicaid and other programs
+  - After: Sen. Joni Ernst responded "we are all going to die" when a constituent said Medicaid cuts would cause deaths.
+- `2025-05-30-05`
+  - Before: ICE agents are now zip tying young child in San Antonio, TX
+  - After: ICE agents arrested migrants at a San Antonio immigration court. Witnesses said children were restrained with zip ties.
+- `2025-05-30-06`
+  - Before: Trump did not rule out pardoning Diddy.
+  - After: Trump did not rule out pardoning Sean "Diddy" Combs, saying he would look at the facts.
+- `2025-05-30-07`
+  - Before: New York Times says that Elon Musk used heavy drug use during the Trump campaign, she could also mean he used them while employed with the federal government.
+  - After: The New York Times reported that Elon Musk's drug use, including ketamine, intensified while he campaigned for Trump in 2024.
+- `2025-05-30-09`
+  - Before: Trump calls Joe Biden “vicious” person when discussing his cancer diagnosis
+  - After: Trump called Joe Biden "vicious" and said people should not "feel so sorry" for him, days after Biden's cancer diagnosis was announced.
+- `2025-05-29-01`
+  - Before: Trump invokes God to talk about his “mission” for America
+  - After: Trump posted an image of himself captioned "HE'S ON A MISSION FROM GOD."
+- `2025-05-29-02`
+  - Before: Two federal court finds Trump “liberation day” tariffs to be unlawful
+  - After: Two federal courts, the Court of International Trade and the U.S. District Court in Washington, ruled that Trump's emergency tariffs were unlawful. Both rulings were stayed on appeal.
+- `2025-05-29-05`
+  - Before: Federal judge blocks Trump Admin decision from stopping Trump from enrolling international students.
+  - After: A federal judge blocked the administration's move to bar Harvard from enrolling international students.
+- `2025-05-29-06`
+  - Before: Massive ICE raids take place in Tallahassee, Florida. This includes people who were here legally. ICE agents were wearing paramilitary gear
+  - After: Federal and state agents detained more than 100 workers in an immigration raid at a Tallahassee construction site.
+- `2025-05-29-07`
+  - Before: D.C. Court of appeals temporarily reinstates Trumps “liberation day” tariffs.
+  - After: A federal appeals court temporarily reinstated Trump's emergency tariffs while it considers the appeal.
+- `2025-05-29-08`
+  - Before: Whitehouse is reassigning FBI Agents who are supposed to work on foreign things such as Russia, and China, to work on immigration issues. Whitehouse tells them not to document it. This endangers national security.
+  - After: FBI field offices were ordered to shift agents from other priorities, including counterintelligence, to immigration enforcement. Agents were reportedly told not to document the shift.
+- `2025-05-29-09`
+  - Before: Trump deports an 2 year old American citizens, and did not give parents to decide whether to keep her there.
+  - After: A 2-year-old U.S. citizen was deported to Honduras with her mother. A federal judge said it appeared to have been done "with no meaningful process."
+- `2025-05-29-10`
+  - Before: Secretary Noem said that they arrested a man who wrote a letter threatening Trump. Turns out, he never actually wrote the letter. He now faces deportation.
+  - After: Homeland Security Secretary Kristi Noem publicized the arrest of Ramon Morales Reyes over a letter threatening Trump. Prosecutors later charged another man with forging the letter to get him deported.
+- `2025-05-28-01`
+  - Before: A four year old Bakersfield, CA girl could die within days because she cannot get the help she needs. They are here lawfully on humanitarian grounds.
+  - After: A 4-year-old Bakersfield girl faced losing lifesaving medical care after the administration revoked her family's humanitarian parole. She was later granted parole for another year.
+- `2025-05-28-02`
+  - Before: ICE officials have been told to “supercharge” arrests. They want triple arrests of about 3,000 a day.
+  - After: Stephen Miller and Kristi Noem pressed ICE to raise arrests to 3,000 per day.
+- `2025-05-28-03`
+  - Before: Congressman Mike Flood admits he didn’t read the Big Beautiful Bill
+  - After: Rep. Mike Flood told a town hall he had not known the House bill he voted for limited judges' ability to enforce contempt orders.
+- `2025-05-28-04`
+  - Before: Andrew Tate has been indicted on human trafficking charges. Trump Administration allowed them to come back in the United States while they’re under indictment in Romania.
+  - After: Andrew and Tristan Tate, who face human trafficking charges in Romania, flew to Florida after Romanian authorities lifted a travel ban.
+- `2025-05-28-05`
+  - Before: Trump considering pardoning the man responsible the man who conspired to kidnap Michigan Governor Gretchen Whitmer.
+  - After: Trump said he would consider pardoning men convicted in the plot to kidnap Michigan Gov. Gretchen Whitmer.
+- `2025-05-28-06`
+  - Before: Trump rages at a reporter for the acronym TACO= Trump Always Chickens Out which is being bandied about on Wall Street
+  - After: Trump called a reporter's question about the "TACO" ("Trump Always Chickens Out") label used on Wall Street a "nasty question."
+- `2025-05-28-07`
+  - Before: Federal judge has struck down most Donald Trump’s tariffs, invalidating the tariffs. Thank God.
+  - After: The Court of International Trade ruled that most of Trump's tariffs, imposed under emergency powers, were unlawful.
+- `2025-05-28-08`
+  - Before: Marco Rubio says he will revoke the visas of Chinese students.
+  - After: Secretary of State Marco Rubio said the U.S. would "aggressively" revoke visas of Chinese students with Communist Party ties or in critical fields.
+- `2025-05-28-09`
+  - Before: Elon Musk quits DOGE, finally.
+  - After: Elon Musk announced he was leaving the Trump administration and DOGE.
+- `2025-05-28-10`
+  - Before: Qatar Air Force One deal not finalized despite claims
+  - After: The deal for Qatar's jet to be used as Air Force One had not been finalized, despite the Pentagon saying it had accepted the plane.
+- `2025-05-28-11`
+  - Before: ICE swarms Martha’s Vineyard
+  - After: ICE arrested about 40 people in an enforcement operation on Martha's Vineyard and Nantucket.
+- `2025-05-28-12`
+  - Before: Fed forecasts stagflation
+  - After: Federal Reserve minutes showed staff expected tariffs to raise inflation while weakening growth and employment, a stagflation-like outlook.
+- `2025-05-27-01`
+  - Before: Whitehouse advisor David Sachs admits that the Big Beautiful Bill contains over $800b in Medicaid cuts. Turns out there is
+  - After: White House adviser David Sacks said the Republican bill would cut about $880 billion from Medicaid.
+- `2025-05-27-02`
+  - Before: Trump to cancel ALL federal funding to Harvard
+  - After: The administration directed agencies to cancel or transfer its remaining federal contracts with Harvard, worth about $100 million.
+- `2025-05-27-03`
+  - Before: Trump says that Putin is “playing with fire”. Admits that he’s been helping Russia. Also, Putin is playing Trump as a puppet.
+  - After: Trump said Vladimir Putin was "playing with fire," adding that "if it weren't for me, lots of really bad things would have already happened to Russia."
+- `2025-05-27-04`
+  - Before: Trump Admin suspends ALL interviews for foreign students
+  - After: The State Department paused scheduling new student visa interviews while it prepared expanded social media vetting.
+- `2025-05-27-05`
+  - Before: Trump pardons a nursing home executive just weeks after his mother raised millions of dollars for Trump’s campaign
+  - After: Trump pardoned Paul Walczak, a former nursing home executive convicted of tax crimes, weeks after his mother attended a $1 million-per-person fundraiser for Trump.
+- `2025-05-27-06`
+  - Before: Trump pardons Todd & Julie Chrisley, who were convicted of tax crimes.
+  - After: Trump pardoned reality TV stars Todd and Julie Chrisley, who were convicted of bank fraud and tax evasion.
+- `2025-05-27-07`
+  - Before: Trump tweets that Canada is considering becoming 51st state, of course this is not true.
+  - After: Trump posted that Canada was "seriously considering" becoming the 51st state to get free "Golden Dome" missile defense. Canadian leaders have said the country is not for sale.
+- `2025-05-27-08`
+  - Before: Ethics officials are sounding the alarms over Trump’s controversial pardons after Trump is being paid for them.
+  - After: Ethics experts raised concerns that Trump's pardons favored political allies and donors.
+- `2025-05-27-09`
+  - Before: Musk blasts Trumps Big Beautiful Bill, saying it undermines DOGE.
+  - After: Elon Musk said he was "disappointed" by Trump's spending bill and that it "undermines" DOGE's work.
+- `2025-05-26-01`
+  - Before: Trump tweets about Memorial Day, without actually mentioning fallen soldiers, but illegal immigrants.
+  - After: Trump's Memorial Day post attacked political opponents and judges as "scum" and did not mention fallen service members.
+- `2025-05-26-02`
+  - Before: Wal Mart announces price increases due to tariffs. ADIDAS and Nike will also be raising prices. As well as toys, after he promised it wouldn’t.
+  - After: Walmart, Mattel, Nike and other companies announced or warned of price increases linked to tariffs.
+- `2025-05-26-03`
+  - Before: Federal judges are considering getting their own security because they do not trust the U.S. Marshalls.
+  - After: Federal judges discussed creating their own security force amid rising threats and concern that the administration could withdraw U.S. Marshals protection.
+- `2025-05-26-04`
+  - Before: Trump pardons a West Virginia corrupt sheriff who was selling badges for money.
+  - After: Trump pardoned former Culpeper County, Virginia, Sheriff Scott Jenkins, convicted of taking bribes in exchange for auxiliary deputy badges.
+- `2025-05-25-01`
+  - Before: ICE prosecutors are changing the ways in which deportations happen, that could expedite the removal process of migrants across the country
+  - After: ICE began having prosecutors move to dismiss immigration cases so officers could arrest migrants at courthouses and place them in fast-track removal.
+- `2025-05-25-02`
+  - Before: Pro-Trump influencers who tried to buy off the President with Trump’s meme coin did not get access to the president, and got “Wal Mart” steak.
+  - After: Some attendees at Trump's dinner for top memecoin holders said they had little access to the president and criticized the food.
+- `2025-05-25-03`
+  - Before: A small provision in the Big Beautiful Bill would make it hard for enforce contempt proceedings
+  - After: A provision in the House-passed spending bill would bar courts from enforcing contempt citations for injunctions issued without a bond.
+- `2025-05-25-04`
+  - Before: The Big Beautiful Bill does not have the Republican votes because they don’t have ENOUGH votes.
+  - After: Sen. Ron Johnson said enough Senate Republicans opposed the House-passed spending bill to hold it up without deeper cuts.
+- `2025-05-25-05`
+  - Before: Trump Admin demands that Harvard University wants names and countries of origins from international students.
+  - After: The administration demanded extensive records on Harvard's international students, including disciplinary records and protest footage.
+- `2025-05-25-06`
+  - Before: Trump is on the verge of deporting one of his biggest fans, rapper “El Funky”.
+  - After: Cuban rapper El Funky, a Trump supporter, faced possible deportation after his residency application was denied. His case was later reopened, and he obtained permanent residency in September 2025.
+- `2025-05-25-07`
+  - Before: Far-Right group “Patriot Front” marched through Kansas City
+  - After: About 100 to 150 masked members of the white nationalist group Patriot Front marched through downtown Kansas City.
+- `2025-05-25-08`
+  - Before: Trump tweets Putin is “crazy” and blames Biden and Zelenskyy for this war.
+  - After: Trump wrote that Putin had "gone absolutely CRAZY" after a major Russian attack on Ukraine, and called the conflict "Zelenskyy's, Putin's, and Biden's War."
+- `2025-05-24-01`
+  - Before: Donald Trump gives strange speech at West Point, talks about trophy wives and other weird things making it all about himself.
+  - After: Trump's West Point commencement speech included political remarks and an anecdote about "trophy wives."
+- `2025-05-24-02`
+  - Before: Trump threatens tariffs on just iPhones, and maybe Samsung, even though Samsung is a Korean company.
+  - After: Trump threatened a 25% tariff on iPhones made outside the U.S. and said it would also apply to Samsung and other smartphone makers.
+- `2025-05-24-03`
+  - Before: MTG feuds with bot over her Christian values
+  - After: Rep. Marjorie Taylor Greene argued on X with the AI chatbot Grok after it questioned how her actions aligned with her Christian values.
+- `2025-05-23-01`
+  - Before: ICE agents tackle and detain a U.S. citizen at a construction site who kept telling him that he’s a U.S. citizen
+  - After: Immigration agents tackled and detained U.S. citizen Leonardo Garcia Venegas at an Alabama construction site and dismissed his Real ID as fake before releasing him.
+- `2025-05-22-01`
+  - Before: Mar-a-Lago and Bedminster Clubs are taking in more money than ever.
+  - After: Trump's financial disclosures showed Mar-a-Lago revenue rose from about $50 million in 2024 to $77.5 million in 2025, and Bedminster revenue also rose.
+- `2025-05-22-02`
+  - Before: Trump pulls Trump’s ability for Harvard University to enroll international students.
+  - After: The administration revoked Harvard's certification to enroll international students. A federal judge temporarily blocked the move the next day.
+- `2025-05-22-03`
+  - Before: The so-called “Big Beautiful Bill” included softening regulations on silencers
+  - After: The House spending bill included eliminating the $200 federal tax on gun silencers.
+- `2025-05-22-04`
+  - Before: U.S. Attorney Jeanine Pirro wants taxpayers to fund her bottled water
+  - After: Interim U.S. Attorney Jeanine Pirro complained that her office's staff had to pay for bottled water and suggested taxpayers should fund it.
+- `2025-05-22-05`
+  - Before: Federal judge blocks the closing of the Department of Education
+  - After: A federal judge blocked the administration's mass layoffs and plan to dismantle the Education Department. The Supreme Court later stayed the order in July 2025.
+- `2025-05-22-06`
+  - Before: Donald Trump’s pick to head the Social Security Administration didn’t know what Social Security was, he had to Google it.
+  - After: Social Security Commissioner Frank Bisignano told staff that he had to Google what the commissioner's job was when he was offered it.
+- `2025-05-22-07`
+  - Before: ICE Agents are now working to remove migrants at their immigration hearing
+  - After: ICE agents began arresting migrants at immigration courthouses after their hearings.
+- `2025-05-22-08`
+  - Before: Some migrants are being sent to South Sudan reports say
+  - After: A federal judge ruled that the administration violated a court order by deporting migrants to South Sudan without adequate notice.
+- `2025-05-22-09`
+  - Before: Trump is hosting the top 220 investors in his meme coin, which the Whitehouse refuses to say who will be there.
+  - After: Trump hosted a dinner for the 220 largest holders of his memecoin. The White House declined to release the guest list.
+- `2025-05-22-10`
+  - Before: Disney and ABC told “The View” to tone down their political rhetoric.
+  - After: Disney CEO Bob Iger and ABC News leadership reportedly asked hosts of "The View" to tone down their political commentary.
+- `2025-05-22-11`
+  - Before: SCOTUS rules that Oklahoma cannot fund the nations first religious charter school in the state funded by taxpayers.
+  - After: A 4-4 Supreme Court left in place a ruling blocking Oklahoma from funding the nation's first religious charter school.
+- `2025-05-22-12`
+  - Before: “Big Beautiful Bill” will give $1,000 in something called a “Trump Trust Account” for newborns.
+  - After: The House spending bill would create "Trump Accounts" with a one-time $1,000 federal deposit for eligible newborns.
