@@ -5348,3 +5348,615 @@ Same rules as batches 1 to 5 (reputable, established outlets, court documents an
 - `2026-03-18-06`
   - Before: DoD is seeking $200b more to fight the Iran war.
   - After: The Pentagon is seeking about $200 billion in extra funding for the Iran war.
+
+## Batch 7 (2026-11-27): March 17 back to February 25, 2026
+
+Same rules as batches 1 to 6 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2026-03-17 back to 2026-02-25 (134 entries remain in the range after deletions; 125 of them now have sources).
+- Entries that got new sources: 125.
+- Rewritten: 126. Deleted: 3. Corrected, with a note: 85.
+- Site-wide entries with at least one source: 1265 of 3996.
+
+### Deleted
+- `2026-03-09-08`: The Trump Administration is considering putting troops on the ground in Iran.
+  - Reason: True
+- `2026-03-05-04`: Iran apparently painted its jets to make it look like real jets, and the military bombed it
+  - Reason: True
+- `2026-03-05-05`: Iran’s new Ayotollah vows to ‘shed blood’ in a televised speech
+  - Reason: True
+
+### Corrections (the wording changed to match reporting)
+- `2026-03-17-09`: Corrected: February's data did not show stagflation; inflation then jumped in March.
+- `2026-03-16-02`: Trump said White House doctors arranged treatment that improved Dunn's outlook.
+- `2026-03-16-05`: The State Department declined to comment on the memo.
+- `2026-03-16-06`: Corrected: the city cited infrastructure limits.
+- `2026-03-15-02`: Corrected: the markets showed roughly even odds. Removed the unsupported claim that Republicans are worried.
+- `2026-03-15-03`: Removed the speculation about Taiwan.
+- `2026-03-15-05`: Removed the unrelated NATO remark.
+- `2026-03-15-06`: Reuters and CNN reported that responsible Western outlets had debunked the video rather than spreading it.
+- `2026-03-14-02`: Corrected: the statement came from a lawmaker. Ukraine called it absurd.
+- `2026-03-14-03`: Reuters and the WSJ reported all five were damaged. Rewritten to describe what he posted.
+- `2026-03-14-04`: Corrected: the warning came from the FCC chair.
+- `2026-03-12-01`: Merged with 2026-03-05-05. The message was read by a state TV presenter, not delivered in a televised speech.
+- `2026-03-12-03`: Updated with the FBI's findings.
+- `2026-03-12-04`: ABC added an editor's note that the FBI alert described the tip as unverified. Removed the nickname.
+- `2026-03-12-05`: Corrected the death toll. The military said the crash was not caused by hostile or friendly fire.
+- `2026-03-11-02`: Corrected: the banking threat came from Iran, not Russia.
+- `2026-03-11-03`: The assessment did not find that the school was deliberately targeted.
+- `2026-03-11-04`: Corrected: the Post reported the quote secondhand. Lewandowski denies saying it.
+- `2026-03-10-01`: Officials reported finding no human remains.
+- `2026-03-10-04`: Corrected: the $93.4 billion is total spending for the month, not only on luxury items.
+- `2026-03-10-05`: Corrected the name of the board. She fills the seat held by her late husband, Charlie Kirk.
+- `2026-03-10-06`: The Pentagon later put the number at about 140 and said most injuries were minor.
+- `2026-03-10-07`: The U.S. struck Iranian mine-laying vessels near the strait.
+- `2026-03-10-09`: The Social Security inspector general is investigating. The former employee and the company deny the allegation.
+- `2026-03-10-10`: Removed editorial language.
+- `2026-03-10-11`: Reports attributed the threats partly to drug cartels.
+- `2026-03-09-02`: The alert said the message's contents were undetermined and it identified no specific threat.
+- `2026-03-09-04`: Corrected: the subpoena sought audit records. Maricopa County's recorder said his office had received no request for voter rolls.
+- `2026-03-09-05`: Corrected to match his remarks.
+- `2026-03-08-01`: Corrected: the devices were thrown during protests, and no one was injured.
+- `2026-03-08-03`: The UAE and Saudi Arabia later said their long-term investment plans would not change.
+- `2026-03-08-05`: Removed a personal insult.
+- `2026-03-08-06`: Corrected: the video shows the strike on the adjacent base.
+- `2026-03-07-01`: The White House said it was reviewing the report for accuracy. A similar report was issued on March 20.
+- `2026-03-07-04`: Corrected: this is one former detainee's account, and DHS called it false.
+- `2026-03-07-06`: Corrected: Fox said the clip was used by mistake.
+- `2026-03-06-01`: A health care strike and winter weather contributed to the losses.
+- `2026-03-06-02`: Removed the unsupported claim about Cuba.
+- `2026-03-06-04`: He later said this could mean Iran is no longer able to fight.
+- `2026-03-06-05`: Corrected to match the reporting.
+- `2026-03-06-07`: Corrected: the reporting describes a subpoena and Republican frustration, not a contempt vote.
+- `2026-03-06-08`: He had not made a decision.
+- `2026-03-05-02`: Rewritten neutrally.
+- `2026-03-05-03`: Removed the opinion about Mullin's qualifications.
+- `2026-03-05-06`: Corrected: the reporting describes warnings and condemnation from Russia, not threats of attack.
+- `2026-03-05-07`: Removed "not the first time" from this entry; related cases are listed separately.
+- `2026-03-05-09`: Corrected: the Times analysis said the U.S. was likely responsible; the death toll comes from Iranian officials.
+- `2026-03-05-10`: Corrected: the DOJ said the files had been mistakenly withheld. The allegation is unverified. Removed the claim that the FBI found her credible.
+- `2026-03-04-01`: Removed an unrelated editorial remark.
+- `2026-03-04-03`: Removed speculation about ground troops.
+- `2026-03-04-04`: Removed the nickname.
+- `2026-03-04-07`: Nuclear experts said the available evidence did not support the "two weeks" claim.
+- `2026-03-04-08`: Corrected: DOJ officials said the investigation had not formally closed.
+- `2026-03-03-01`: The State Department later arranged evacuation flights. Removed unrelated market details.
+- `2026-03-03-02`: Corrected the remarks about Pahlavi. Removed editorial language.
+- `2026-03-03-04`: Corrected: the State Department later arranged some evacuation flights.
+- `2026-03-03-05`: Later reporting said no decision had been made. Removed an unsourced claim about ground troops.
+- `2026-03-03-06`: Removed editorial language. See 2026-03-07-03 for the first joint strike.
+- `2026-03-02-03`: Corrected: the six deaths were service members killed in this strike.
+- `2026-03-02-04`: Removed editorial language.
+- `2026-03-02-05`: Corrected: no injuries were reported at the embassy.
+- `2026-03-02-06`: Corrected the attribution: the firings were reported by CBS News.
+- `2026-03-01-01`: The FBI later concluded the gunman acted alone, with no evidence of ties to a foreign terrorist group.
+- `2026-03-01-03`: The banner was later removed after backlash. Removed editorial language.
+- `2026-03-01-04`: Corrected: the reporting concerns unaccompanied minors in federal custody.
+- `2026-03-01-05`: Corrected: the reporting concerns the 2019 request. New Mexico reopened its own investigation in 2026.
+- `2026-03-01-06`: Damage was minimal and no one was hurt. Removed editorial language.
+- `2026-03-01-07`: Corrected: the acknowledgment came from Pentagon briefers, not Trump, who maintained Iran would have attacked first.
+- `2026-03-01-09`: Corrected: Kuwaiti forces fired the shots.
+- `2026-02-28-01`: Corrected: the strikes targeted Iran.
+- `2026-02-28-02`: Corrected: the strikes were joint U.S.-Israeli operations.
+- `2026-02-28-03`: Corrected: the scrutiny concerns his use of the government jet. Removed editorial language.
+- `2026-02-28-04`: Corrected: the policy let passengers keep shoes on.
+- `2026-02-28-05`: Corrected the quote: Graham said "noble cause."
+- `2026-02-28-06`: Corrected: the deaths were in the war with Iran, not Iraq. The toll later rose to six.
+- `2026-02-27-01`: Corrected the details to match the reporting.
+- `2026-02-27-02`: Anthropic said it would challenge the designation in court.
+- `2026-02-26-01`: Removed editorial language.
+- `2026-02-26-03`: Corrected: the draft was circulated by outside activists, and Trump later said he was not considering it.
+- `2026-02-26-04`: Removed an unverified detail about a bounty system.
+- `2026-02-26-05`: Corrected: one photo was removed and restored. The DOJ said it was re-uploaded with redactions.
+- `2026-02-26-06`: Removed editorial language.
+- `2026-02-25-01`: Removed a nickname.
+- `2026-02-25-03`: All three are U.S. citizens. Removed editorial language.
+- `2026-02-25-04`: Corrected: the DOJ said it was reviewing the omission. Trump denies wrongdoing.
+
+### Sources added
+- `2026-03-17-09`: [Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/cpi_03112026.htm); [Reuters](https://www.reuters.com/business/us-consumer-prices-increase-expected-february-2026-03-11/)
+- `2026-03-16-01`: [Reuters](https://www.reuters.com/business/aerospace-defense/us-allies-rebuff-trumps-request-support-strait-hormuz-2026-03-16/)
+- `2026-03-16-02`: [Roll Call](https://rollcall.com/2026/03/16/trump-rep-neal-dunn-medical-diagnosis/)
+- `2026-03-16-03`: [Dawn](https://www.dawn.com/news/1982824)
+- `2026-03-16-04`: [NBC News](https://www.nbcnews.com/politics/donald-trump/said-spoke-a-former-president-bombing-iran-four-denials-suggest-not-rcna263819)
+- `2026-03-16-05`: [Washington Blade](https://www.washingtonblade.com/2026/03/17/report-us-to-withhold-hiv-aid-to-zambia-unless-mineral-access-expanded/)
+- `2026-03-16-06`: [GPB](https://www.gpb.org/news/2026/03/17/social-circle-puts-ice-warehouse-plan-on-ice-water-meter-lock)
+- `2026-03-15-01`: [Senate Finance Committee](https://www.finance.senate.gov/ranking-members-news/wyden-garcia-investigate-kushner-raising-billions-from-middle-east-governments-while-negotiating-us-foreign-policy)
+- `2026-03-15-02`: [RealClearPolling](https://www.realclearpolling.com/stories/analysis/betting-markets-now-favor-democrats-to-win-senate-in-26)
+- `2026-03-15-03`: [Politico Europe](https://www.politico.eu/article/iran-abbas-araghchi-says-russia-and-china-providing-military-cooperation/)
+- `2026-03-15-04`: [The Guardian](https://www.theguardian.com/world/2026/mar/16/airman-killed-iran-war-cousin)
+- `2026-03-15-05`: [Snopes](https://www.snopes.com/fact-check/newt-gingrich-nukes-strait-hormuz/); [Newsweek](https://www.newsweek.com/newt-gingrich-nuclear-detonations-strait-of-hormuz-iran-war-11685261)
+- `2026-03-15-06`: [Reuters](https://www.reuters.com/business/media-telecom/trump-accuses-iran-using-ai-spread-disinformation-2026-03-16/)
+- `2026-03-14-01`: [CNN](https://www.cnn.com/2026/03/16/media/trump-carr-hegseth-fcc-media-iran-war)
+- `2026-03-14-02`: [Euronews](https://www.euronews.com/2026/03/14/iranian-lawmaker-says-ukraines-drone-support-makes-it-a-legitimate-war-target)
+- `2026-03-14-03`: [Reuters](https://www.reuters.com/world/trump-says-most-planes-targeted-attack-saudi-arabia-base-had-little-damage-2026-03-14/)
+- `2026-03-14-04`: [CBS News](https://www.cbsnews.com/news/fcc-brendan-carr-threat-news-networks-broadcast-license/)
+- `2026-03-14-05`: [Reuters](https://www.reuters.com/world/asia-pacific/trump-says-many-countries-will-send-warships-keep-strait-hormuz-open-2026-03-14/)
+- `2026-03-14-06`: [CNN](https://www.cnn.com/2026/03/13/politics/trump-fundraise-email-soldier)
+- `2026-03-12-01`: [Reuters](https://www.reuters.com/world/irans-supreme-leader-mojtaba-khamenei-says-strait-hormuz-should-remain-shut-2026-03-12/); [Reuters](https://www.reuters.com/technology/stryker-shares-fall-after-report-suspected-iran-linked-cyberattack-2026-03-11/); [AP](https://apnews.com/article/khamenei-iran-hormuz-gulf-us-5824da67a81265aa2d8186e69f1af42a)
+- `2026-03-12-02`: [Forbes](https://www.forbes.com/sites/conormurray/2026/03/12/white-house-uses-wii-sports-imagery-in-iran-war-video-after-usage-of-pokmon-sparked-rebuke/)
+- `2026-03-12-03`: [Reuters](https://www.reuters.com/world/middle-east/attack-michigan-synagogue-was-hezbollah-inspired-act-terrorism-fbi-says-2026-03-30/)
+- `2026-03-12-04`: [The Hill](https://thehill.com/homenews/administration/5780854-white-house-denies-iran-threat/)
+- `2026-03-12-05`: [U.S. Air Force](https://www.af.mil/News/Article-Display/Article/4434054/six-confirmed-deceased-in-loss-of-us-kc-135-over-iraq/)
+- `2026-03-11-01`: [The New York Times](https://www.nytimes.com/2026/03/10/us/politics/how-trump-miscalculated-iran-response.html)
+- `2026-03-11-02`: [CNN](https://www.cnn.com/2026/03/11/middleeast/russia-iran-advice-drone-tactics-intl); [Reuters](https://www.reuters.com/world/middle-east/iran-will-target-us-israeli-economic-banking-interests-region-state-media-2026-03-11/)
+- `2026-03-11-03`: [CBS News](https://www.cbsnews.com/news/us-iran-war-bombing-girls-school-assessment/)
+- `2026-03-11-04`: [New York Post](https://nypost.com/2026/03/11/us-news/why-kristi-noem-aide-corey-lewandowski-thought-he-could-do-whatever-the-fk-he-wanted-at-dhs/)
+- `2026-03-10-01`: [Reuters](https://www.reuters.com/world/us/new-mexico-investigators-search-epsteins-former-ranch-2026-03-10/)
+- `2026-03-10-02`: [Politico Europe](https://www.politico.eu/article/top-iranian-security-official-threatens-donald-trump-with-elimination/)
+- `2026-03-10-03`: [Axios](https://www.axios.com/2026/03/10/us-ukraine-anti-drone-offer)
+- `2026-03-10-04`: [CNN](https://www.cnn.com/2026/03/12/politics/use-it-or-lose-it-pentagon-spending-binge-set-record-in-final-days-of-fiscal-year)
+- `2026-03-10-05`: [USA Today](https://www.usatoday.com/story/news/politics/2026/03/10/trump-appoints-erika-kirk-air-force-academy-board-charlie/89081470007/)
+- `2026-03-10-06`: [Reuters](https://www.reuters.com/world/middle-east/many-150-us-troops-wounded-so-far-iran-war-sources-say-2026-03-10/)
+- `2026-03-10-07`: [CBS News](https://www.cbsnews.com/news/iran-mines-strait-of-hormuz/)
+- `2026-03-10-08`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-says-will-not-sign-bills-america-act-passes-rcna262336)
+- `2026-03-10-09`: [The Washington Post](https://www.washingtonpost.com/politics/2026/03/10/social-security-data-breach-doge-2/)
+- `2026-03-10-10`: [The Guardian](https://www.theguardian.com/us-news/2026/mar/11/titanic-statue-trump-epstein-national-mall)
+- `2026-03-10-11`: [The New York Times](https://www.nytimes.com/2026/03/10/us/politics/bondi-military-housing-threats.html)
+- `2026-03-09-01`: [Reuters](https://www.reuters.com/technology/trump-brothers-backed-aureus-merge-with-drone-maker-powerus-2026-03-09/)
+- `2026-03-09-02`: [ABC News](https://abcnews.com/US/iran-activating-sleeper-cells-alert/story?id=130897687)
+- `2026-03-09-03`: [NPR](https://www.npr.org/2026/03/09/g-s1-113033/tennessee-gop-rep-says-muslims-dont-belong-in-american-society)
+- `2026-03-09-04`: [Votebeat](https://www.votebeat.org/arizona/2026/03/11/kris-mayes-adrian-fontes-voter-rolls-fbi-dhs-doj-probe-2020-election/)
+- `2026-03-09-05`: [CBS News](https://www.cbsnews.com/news/trump-not-happy-iran-new-supreme-leader-mojtaba-khamenei/)
+- `2026-03-09-06`: [CBS News](https://www.cbsnews.com/news/trump-iran-cbs-news-the-war-is-very-complete-strait-hormuz/)
+- `2026-03-09-07`: [Dawn](https://www.dawn.com/news/1980373)
+- `2026-03-09-09`: [Time](https://time.com/article/2026/03/10/trump-threatens-iran-death-fire-fury-oil-blockage-strait-of-hormuz/)
+- `2026-03-08-01`: [U.S. Department of Justice](https://www.justice.gov/opa/pr/two-isis-supporters-charged-attempting-detonate-explosive-devices-during-protests-outside); [CNN](https://www.cnn.com/2026/03/07/us/gracie-mansion-protests-ignited-device)
+- `2026-03-08-02`: [AP](https://apnews.com/article/iran-war-us-military-soldier-died-40535c69cd3b8451e0926e808c3df43c)
+- `2026-03-08-03`: [Reuters](https://www.reuters.com/world/middle-east/gulf-states-could-review-investments-due-financial-strains-caused-by-iran-war-ft-2026-03-05/)
+- `2026-03-08-04`: [AP](https://apnews.com/article/oil-prices-crude-brent-iran-ecab41ec6a365e58282f4cfbab62a9ff)
+- `2026-03-08-05`: [Reuters](https://www.reuters.com/world/middle-east/iran-defies-trump-elevates-khameneis-son-mojtaba-successor-2026-03-08/)
+- `2026-03-08-06`: [The New York Times](https://www.nytimes.com/2026/03/08/world/middleeast/iran-minab-school-strike.html)
+- `2026-03-07-01`: [Reuters](https://www.reuters.com/world/us/white-house-halts-security-bulletin-warning-iran-related-threats-2026-03-07/)
+- `2026-03-07-02`: [The Guardian](https://www.theguardian.com/us-news/2026/mar/07/deaf-six-year-old-deported-colombia)
+- `2026-03-07-03`: [Reuters](https://www.reuters.com/world/americas/us-conducts-lethal-operations-ecuador-military-says-2026-03-06/)
+- `2026-03-07-04`: [AP](https://apnews.com/article/suicide-ice-detention-centers-b2d1cb0e4b579e0d89caabd00aa04e34)
+- `2026-03-07-05`: [The Wall Street Journal](https://www.wsj.com/politics/national-security/lindsey-graham-iran-war-netanyahu-call-598b1e85)
+- `2026-03-07-06`: [AP](https://apnews.com/article/baseball-cap-fox-news-trump-dover-dignified-transfer-29a8f2c1a4a6b2218d18daa2eb5109d9)
+- `2026-03-06-01`: [Bureau of Labor Statistics](https://www.bls.gov/opub/ted/2026/total-nonfarm-payroll-employment-down-by-92000-in-february-2026.htm); [AP](https://apnews.com/article/jobs-unemployment-economy-inflation-trump-tariffs-075a0d33e0794b7c93b9b8a7302dab98)
+- `2026-03-06-02`: [Reuters](https://www.reuters.com/world/middle-east/russia-is-providing-iran-intelligence-target-us-forces-washington-post-reports-2026-03-06/)
+- `2026-03-06-03`: [Reuters](https://www.reuters.com/world/middle-east/qatar-energy-minister-warns-war-will-force-gulf-stop-energy-exports-within-weeks-2026-03-06/)
+- `2026-03-06-04`: [Reuters](https://www.reuters.com/world/us/trump-says-there-will-be-no-deal-with-iran-except-unconditional-surrender-2026-03-06/)
+- `2026-03-06-05`: [The Defense Post](https://thedefensepost.com/2026/03/09/china-assistance-iran-us/)
+- `2026-03-06-06`: [The Washington Post](https://www.washingtonpost.com/national-security/2026/03/06/army-82nd-airborne-iran/)
+- `2026-03-06-07`: [Politico](https://www.politico.com/news/2026/03/06/pam-bondi-epstein-subpoena-00816820)
+- `2026-03-06-08`: [NBC News](https://www.nbcnews.com/politics/white-house/trump-privately-shown-serious-interest-us-ground-troops-iran-rcna262176)
+- `2026-03-05-01`: [Reuters](https://www.reuters.com/world/asia-pacific/missiles-drones-coming-iran-fell-airport-azerbaijan-source-says-2026-03-05/)
+- `2026-03-05-02`: [Politico](https://www.politico.com/news/2026/03/04/noem-lewandowski-relationship-tabloid-garbage-00813182)
+- `2026-03-05-03`: [AP](https://apnews.com/article/trump-homeland-security-noem-mullin-38c583b3cef97b4ef60d84b8f8b5961a)
+- `2026-03-05-06`: [Reuters](https://www.reuters.com/world/russia-says-us-attacked-iran-false-pretext-condemns-call-iranians-seize-power-2026-03-04/)
+- `2026-03-05-07`: [AP](https://apnews.com/article/capito-riot-trump-pardon-child-molestation-f2690d4574a30afdec82edac04c2f4b9)
+- `2026-03-05-08`: [Reuters](https://www.reuters.com/business/energy/trump-rising-gas-prices-during-iran-operation-if-they-rise-they-rise-2026-03-05/)
+- `2026-03-05-09`: [Al Jazeera](https://www.aljazeera.com/news/2026/3/12/who-bombed-the-iranian-girls-school-killing-more-than-170-what-we-know); [The New York Times](https://www.nytimes.com/2026/03/08/world/middleeast/iran-minab-school-strike.html)
+- `2026-03-05-10`: [Reuters](https://www.reuters.com/world/us/justice-department-releases-missing-fbi-interviews-epstein-files-with-woman-who-2026-03-06/)
+- `2026-03-05-11`: [NJ.com](https://www.nj.com/politics/2026/03/thats-disturbing-trumps-4-word-message-about-iranian-strikes-at-home-has-critics-stunned.html)
+- `2026-03-04-01`: [ABC News](https://abcnews.com/Politics/us-sinks-iranian-ship-torpedo-indian-ocean-1st/story?id=130752053)
+- `2026-03-04-02`: [The Hill](https://thehill.com/policy/defense/5766791-iran-drone-strike-kuwait/)
+- `2026-03-04-04`: [Reuters](https://www.reuters.com/world/europe/white-house-spain-has-agreed-cooperate-with-us-military-2026-03-04/)
+- `2026-03-04-05`: [Axios](https://www.axios.com/2026/03/04/house-oversight-subpoena-pam-bondi-epstein)
+- `2026-03-04-06`: [BBC](https://www.bbc.com/news/articles/cr5llg0e9g9o)
+- `2026-03-04-07`: [Scientific American](https://www.scientificamerican.com/article/iran-was-nowhere-close-to-a-nuclear-bomb-experts-say/)
+- `2026-03-04-08`: [NBC News](https://www.nbcnews.com/politics/trump-administration/doj-shelves-biden-autopen-probe-rcna261810); [CNN](https://www.cnn.com/2026/03/05/politics/justice-department-autopen-investigation-isnt-over-biden-trump)
+- `2026-03-03-01`: [The Times of Israel](https://www.timesofisrael.com/huckabee-advises-us-citizens-in-israel-to-evacuate-via-egypt-noting-limited-options/); [U.S. Embassy Jerusalem](https://il.usembassy.gov/security-alert-u-s-embassy-jerusalem-march-2-2026/)
+- `2026-03-03-02`: [Reuters](https://www.reuters.com/business/trump-says-us-will-cut-all-trade-with-spain-2026-03-03/); [AP](https://apnews.com/article/trump-iran-regime-change-merz-87bfc28fa0498dff198895bac31f75c7)
+- `2026-03-03-03`: [The Guardian](https://www.theguardian.com/world/2026/mar/03/us-israel-iran-war-christian-rhetoric)
+- `2026-03-03-04`: [Roll Call](https://rollcall.com/2026/03/03/lawmakers-concerns-grow-about-americans-left-stranded-in-mideast/)
+- `2026-03-03-05`: [CNN](https://www.cnn.com/2026/03/03/politics/cia-arming-kurds-iran); [Reuters](https://www.reuters.com/world/asia-pacific/us-kurds-discuss-potential-iran-military-operation-sources-say-2026-03-04/)
+- `2026-03-03-06`: [U.S. Southern Command](https://www.southcom.mil/News/PressReleases/Article/4420523/ecuadorian-and-us-military-forces-launch-operations-against-narco-terrorists/)
+- `2026-03-02-01`: [Time](https://time.com/7382186/iran-ground-troops-trump/)
+- `2026-03-02-02`: [Reuters](https://www.reuters.com/world/middle-east/iran-vows-attack-any-ship-trying-pass-through-strait-hormuz-2026-03-02/)
+- `2026-03-02-03`: [CNN](https://www.cnn.com/2026/03/02/politics/six-soldiers-killed-in-iranian-strike-kuwait); [The Wall Street Journal](https://www.wsj.com/world/middle-east/u-s-troops-killed-in-kuwait-had-no-warning-of-deadly-drone-attack-b0ef6bce)
+- `2026-03-02-04`: [Columbia Journalism Review](https://www.cjr.org/the-interview/art-mega-merger-diana-moss-nexstar-tegna-brendan-carr-fcc-antitrust.php)
+- `2026-03-02-05`: [Reuters](https://www.reuters.com/world/fire-us-embassy-complex-riyadh-after-blast-heard-sources-say-2026-03-03/); [Axios](https://www.axios.com/2026/03/03/iran-us-embassy-riyadh-saudi-arabia-drones)
+- `2026-03-02-06`: [CBS News](https://www.cbsnews.com/news/fbi-agents-patel-fired-counterintelligence-including-iran/)
+- `2026-03-01-01`: [Reuters](https://www.reuters.com/world/us/three-dead-14-injured-after-shooting-austin-texas-2026-03-01/); [AP](https://apnews.com/article/austin-texas-bar-shooting-efeae3d6ae809eea3c22a5d956f9212b)
+- `2026-03-01-02`: [Reuters](https://www.reuters.com/world/us/just-one-four-americans-support-us-strikes-iran-reutersipsos-poll-finds-2026-03-01/)
+- `2026-03-01-03`: [The Guardian](https://www.theguardian.com/us-news/2026/mar/02/us-department-of-education-charlie-kirk-banner)
+- `2026-03-01-04`: [The Guardian](https://www.theguardian.com/us-news/2026/mar/01/pregnant-immigrant-children-texas-abortion); [NPR](https://www.npr.org/2026/03/03/nx-s1-5712323/pregnant-migrant-girls-texas-shelter)
+- `2026-03-01-05`: [Albuquerque Journal](https://www.abqjournal.com/news/feds-asked-new-mexico-to-halt-its-epstein-probe/2990694)
+- `2026-03-01-06`: [The Guardian](https://www.theguardian.com/world/2026/mar/02/uk-airbase-raf-akrotiri-cyprus-suspected-drone-strike)
+- `2026-03-01-07`: [Reuters](https://www.reuters.com/world/us/pentagon-tells-congress-no-sign-that-iran-was-going-attack-us-first-sources-say-2026-03-02/)
+- `2026-03-01-08`: [AP](https://apnews.com/article/trump-iran-regime-change-merz-87bfc28fa0498dff198895bac31f75c7)
+- `2026-03-01-09`: [U.S. Central Command](https://www.centcom.mil/MEDIA/STATEMENTS/Statements-View/Article/4418568/three-us-f-15s-involved-in-friendly-fire-incident-in-kuwait-pilots-safe/); [AP](https://apnews.com/article/us-jets-downed-kuwait-friendly-fire-iran-f15-1151e092db4597e93e83c04f3b44bddc)
+- `2026-03-01-10`: [The Wall Street Journal](https://www.wsj.com/world/middle-east/u-s-races-to-accomplish-iran-mission-before-munitions-run-out-c014acbc)
+- `2026-02-28-01`: [NPR](https://www.npr.org/2026/02/28/nx-s1-5730203/iran-israel-trump-congress-strikes-reaction)
+- `2026-02-28-02`: [AP](https://apnews.com/article/iran-us-explosion-tehran-c2f11247d8a66e36929266f2c557a54c); [Reuters](https://www.reuters.com/world/middle-east/irans-supreme-leader-khamenei-killed-iranian-state-media-confirm-2026-03-01/)
+- `2026-02-28-03`: [NPR](https://www.npr.org/2026/02/25/nx-s1-5726395/fbi-director-kash-patel-faces-scrutiny-over-travel-on-government-jet)
+- `2026-02-28-04`: [CBS News](https://www.cbsnews.com/news/tsa-report-vulnerabilities-screenings-dhs/); [The Wall Street Journal](https://www.wsj.com/politics/national-security/kristi-noem-classified-report-shoes-airport-bae3bae0)
+- `2026-02-28-05`: [RealClearPolitics](https://www.realclearpolitics.com/video/2026/02/28/sen_lindsey_graham_the_mothership_of_terrorism_is_about_to_go_down.html)
+- `2026-02-28-06`: [Reuters](https://www.reuters.com/world/us-military-says-three-its-service-members-killed-iran-operation-2026-03-01/); [AP](https://apnews.com/article/iran-trump-us-military-troops-casualties-793c3ea29a399c9a405e70b14c548595)
+- `2026-02-27-01`: [The Washington Post](https://www.washingtonpost.com/immigration/2026/02/26/buffalo-refugee-border-patrol-death/)
+- `2026-02-27-02`: [Reuters](https://www.reuters.com/world/us/trump-says-he-is-directing-federal-agencies-cease-use-anthropic-technology-2026-02-27/); [AP](https://apnews.com/article/anthropic-pentagon-ai-hegseth-dario-amodei-b72d1894bc842d9acf026df3867bee8a)
+- `2026-02-26-01`: [France 24](https://www.france24.com/en/americas/20260226-hillary-clinton-to-deliver-closed-door-testimony-in-congressional-epstein-probe); [The Guardian](https://theguardian.com/us-news/2026/feb/27/hillary-clinton-deposition-testimony-jeffrey-epstein)
+- `2026-02-26-02`: [Axios](https://www.axios.com/2026/02/26/hillary-clinton-epstein-deposition-leaked-photo); [USA Today](https://www.usatoday.com/story/news/politics/2026/02/27/lauren-boebert-photo-leak-hillary-clinton-deposition/88897593007/)
+- `2026-02-26-03`: [The Washington Post](https://www.washingtonpost.com/politics/2026/02/26/trump-elections-executive-order-activists/); [PBS News](https://www.pbs.org/newshour/politics/trump-says-hes-not-mulling-a-draft-executive-order-to-seize-control-over-elections-heres-what-we-know)
+- `2026-02-26-04`: [Reuters](https://www.reuters.com/legal/government/kansas-sued-over-new-transgender-id-bathroom-law-2026-02-27/); [AP](https://apnews.com/article/transgender-drivers-licenses-kansas-lawsuit-b34d868d7fe93b2946f54c831307b935)
+- `2026-02-26-05`: [CNN](https://www.cnn.com/2026/02/27/politics/lutnick-epstein-island-photo-congress-testify); [CBS News](https://www.cbsnews.com/news/photo-of-howard-lutnick-on-epsteins-island-was-removed-from-justice-department-files/)
+- `2026-02-26-06`: [CBS News](https://www.cbsnews.com/news/pentagon-anthropic-dario-amodei-cbs-news-interview-exclusive/)
+- `2026-02-25-01`: [The Washington Post](https://www.washingtonpost.com/politics/2026/02/26/it-would-be-end-trump-presidency/)
+- `2026-02-25-02`: [NBC News](https://www.nbcnews.com/news/us-news/epstein-survivors-identities-appear-unredacted-files-released-doj-rcna257057)
+- `2026-02-25-03`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-state-of-the-union-ilhan-omar-rashida-tlaib-immigration-congress-rcna260667)
+- `2026-02-25-04`: [AP](https://apnews.com/article/epstein-justice-department-trump-793e47b09863f5a55e54040c891291d8); [The Washington Post](https://www.washingtonpost.com/national-security/2026/02/26/justice-department-epstein-trump-allegations/)
+- `2026-02-25-05`: [Wired](https://www.wired.com/story/a-white-house-staffer-appears-to-run-massive-pro-trump-meme-page/)
+- `2026-02-25-06`: [Reuters](https://www.reuters.com/world/us-administration-halting-some-medicaid-funding-minnesota-vance-says-2026-02-25/)
+
+### Rewrites (before / after)
+- `2026-03-17-09`
+  - Before: Inflation rose in February, leading to stagflation.
+  - After: Consumer prices rose 0.3% in February and 2.4% over the year, before the Iran war pushed oil prices higher.
+- `2026-03-16-01`
+  - Before: American allies are not responding to Trump’s request to send ships to the Strait of Hormuz
+  - After: Several U.S. allies, including Germany, Spain and Italy, rebuffed Trump's request to send ships to help reopen the Strait of Hormuz.
+- `2026-03-16-02`
+  - Before: Trump outed a terminal diagnosis of a Congressman that he had no business of outing.
+  - After: Trump publicly disclosed that Rep. Neal Dunn had received a "terminal" heart diagnosis, prompting Speaker Mike Johnson to say, "OK, that wasn't public."
+- `2026-03-16-03`
+  - Before: Trump said attacking Iran “avoided World War III.”
+  - After: Trump claimed that attacking Iran avoided a nuclear war that would have become World War III.
+- `2026-03-16-04`
+  - Before: Trump said he talked to a former President, and that former President, who he won’t mention, said that he wishes to attack Iran.
+  - After: Trump said an unnamed former president told him he wished he had attacked Iran. Aides to all four living former presidents said they had not discussed it with him.
+- `2026-03-16-05`
+  - Before: State Department is considering cutting critical HIV medication to the country of Zambia, unless Zambia give the U.S. critical access to precious metals.
+  - After: The New York Times reports that a State Department draft memo proposed withholding HIV aid to Zambia unless it gives U.S. companies more access to its minerals.
+- `2026-03-16-06`
+  - Before: The city of Social Circle, Georgia has shut off the water for the ICE facility they are trying to build due to their avoidance of answering questions regarding the facility.
+  - After: Social Circle, Georgia, locked the water meter at a warehouse ICE bought for a detention facility, saying ICE must first show the site won't exceed local water and sewer capacity.
+- `2026-03-15-01`
+  - Before: Jared Kushner is actively raising money for his fund while also working on behalf of the federal government.
+  - After: The New York Times reports that Jared Kushner is seeking billions for his firm, Affinity Partners, from Middle Eastern governments while serving as a U.S. envoy. Democrats in Congress opened an inquiry.
+- `2026-03-15-02`
+  - Before: The betting market Senate elections have flipped to favor Democrats, and Republicans are getting worried.
+  - After: Betting markets shifted to slightly favor Democrats to win control of the Senate in the 2026 midterms.
+- `2026-03-15-03`
+  - Before: Iran confirms that Russia and China are cooperating with the Iranians, which makes things more dangerous to circling Taiwain.
+  - After: Iran's foreign minister said Russia and China are providing Iran with military cooperation, without giving details.
+- `2026-03-15-04`
+  - Before: The family of one of the service members who died into Iran is calling out Trump for starting this war.
+  - After: Relatives of Tech. Sgt. Tyler Simmons, who was killed in a KC-135 crash during the Iran war, criticized the war as "uncalled for."
+- `2026-03-15-05`
+  - Before: Newt Gingrich took a parody article and suggested we nuke a location to make a new canal. All this is happening while the future of NATO is in doubt
+  - After: Newt Gingrich shared a passage from a satirical article proposing nuclear detonations to carve a canal around the Strait of Hormuz, without noting it was satire.
+- `2026-03-15-06`
+  - Before: Trump is now calling for media companies to be charged with treason
+  - After: Trump said outlets that spread an AI-generated fake video about the Iran war should face treason charges.
+- `2026-03-14-01`
+  - Before: Trump is upset over the negative press coverage in Iran
+  - After: Trump and his officials pressured news outlets over their coverage of the Iran war.
+- `2026-03-14-02`
+  - Before: Iran says Ukraine is now a legit target, as the war escalates
+  - After: An Iranian lawmaker who heads parliament's national security committee said Ukraine had become a "legitimate target" over alleged drone support to Israel.
+- `2026-03-14-03`
+  - Before: Trump tweeted boasted that he is dismantling the free media
+  - After: Trump called news reports that Iran struck five U.S. refueling planes in Saudi Arabia misleading "Fake News," saying most had little damage.
+- `2026-03-14-04`
+  - Before: Trump is now threatening to delicense media companies who don’t give “positive” coverage on Iran
+  - After: FCC Chair Brendan Carr warned that broadcasters airing "hoaxes and news distortions" could lose their licenses, after Trump criticized Iran war coverage.
+- `2026-03-14-05`
+  - Before: Trump is now encouraging people to send warships to the Strait of Hormuz
+  - After: Trump urged China, France, Japan, South Korea, the U.K. and others to send warships to keep the Strait of Hormuz open.
+- `2026-03-14-06`
+  - Before: Trump is continuing to be under fire for using dignified transfer photo ops as a fundraising opportunities.
+  - After: A Trump-linked PAC drew criticism for a fundraising email that used a photo of Trump at the dignified transfer of soldiers killed in the Iran war.
+- `2026-03-12-01`
+  - Before: NRW issues a statement to keep the Strait of Hormuz closed. Iranian hackers launch significant cyber attacks.
+  - After: In his first public message, read on state TV, Iran's new supreme leader, Mojtaba Khamenei, said the Strait of Hormuz should stay closed and vowed to avenge Iranians killed in the war. Separately, Iran-linked hackers claimed a destructive cyberattack on U.S. medical device maker Stryker.
+- `2026-03-12-02`
+  - Before: The White House posted a WII Sports rendering of the war in Iran, juxtaposing WII sports games on actual explosions on the official White House Twitter page.
+  - After: The White House posted a video on X splicing Wii Sports game clips with footage of U.S. strikes on Iran.
+- `2026-03-12-03`
+  - Before: The Michigan synagogue attack may have been a terror attack in response to the war in Iran or Lebanon.
+  - After: The FBI later called the March 12 attack on a Michigan synagogue a Hezbollah-inspired act of terrorism. Investigators said the attacker sought revenge after an Israeli strike in Lebanon killed his relatives.
+- `2026-03-12-04`
+  - Before: KKKaroline Leavitt is now saying that no threat to California ever existed. She did not respond to ABC News when ABC asked for comment.
+  - After: Karoline Leavitt said there was no Iranian threat to California and demanded ABC News retract its report on an FBI alert.
+- `2026-03-12-05`
+  - Before: A KC-135 went down over Iraq. Over 6 United States servicemembers have perished.
+  - After: A U.S. KC-135 refueling plane went down over Iraq, killing all six crew members.
+- `2026-03-11-01`
+  - Before: New York Times reporting says that the Trump Admin underestimated impact of Iran in fighting this war.
+  - After: The New York Times reports that Trump and his advisers underestimated Iran's response to the war, including its ability to close the Strait of Hormuz.
+- `2026-03-11-02`
+  - Before: It is being reported that Russia is helping Iranians with drones, and will soon target Israeli banks.
+  - After: A Western intelligence source told CNN that Russia is giving Iran advice on drone tactics for striking U.S. and Gulf targets. Separately, Iran said it would target U.S.- and Israeli-linked economic and banking interests in the region.
+- `2026-03-11-03`
+  - Before: CBS is now reporting that the U.S. bombing of the girls school was Americas fault.
+  - After: CBS News reports that a preliminary U.S. assessment found the United States was "likely" responsible for the strike on a girls' school in Minab, Iran.
+- `2026-03-11-04`
+  - Before: Corey Lewandowski told the New York Post saying “I can do whatever the fuck I want because DJT will pardon me.”
+  - After: The New York Post reports that Corey Lewandowski told colleagues, "I do whatever the f--- I want. DJT will pardon me."
+- `2026-03-10-01`
+  - Before: New Mexico investigators are now searching the New Mexico property have Jeffrey Epstein where it is alleged sexual assaults took place, and possibly even bodies are buried.
+  - After: New Mexico investigators searched Jeffrey Epstein's former Zorro Ranch as part of a reopened criminal investigation.
+- `2026-03-10-02`
+  - Before: Iran came out threatened Trump.
+  - After: Ali Larijani, Iran's top security official, warned Trump to "be careful not to get eliminated yourself."
+- `2026-03-10-03`
+  - Before: Ukraine offered to sell drones the technology to shoot down the Iranian drones, and they declined, how the U.S. asking for that help now.
+  - After: Axios reports that the U.S. dismissed Ukraine's 2025 offer of drone-interceptor technology to counter Iranian drones, and is now seeking Ukraine's help.
+- `2026-03-10-04`
+  - Before: It is being reported that Hegseth and the DoD spent $93 billion in 2025 on frivolous things like lobster, crab, and grand pianos
+  - After: The Pentagon spent a record $93.4 billion on contracts in September 2025 as the fiscal year ended. The purchases included millions of dollars of lobster and crab and a grand piano.
+- `2026-03-10-05`
+  - Before: Trump appointed Erika Kirk, who never served in the military, or knows anything about the military, to the Air Force Board.
+  - After: Trump appointed Erika Kirk, who has no military background, to the Air Force Academy Board of Visitors.
+- `2026-03-10-06`
+  - Before: Reuters announces that 150 service members have been injured in Iran, as well as 8 who have died.
+  - After: Reuters reports that as many as 150 U.S. troops were wounded in the first 10 days of the Iran war.
+- `2026-03-10-07`
+  - Before: U.S. intel says that Iran is preparing to mine the Strait of Hormuz
+  - After: U.S. officials said intelligence showed Iran was preparing to lay mines in the Strait of Hormuz.
+- `2026-03-10-08`
+  - Before: Trump is threatening not to sign any legislation until the SAVE Act is passed
+  - After: Trump said he would not sign any other bills until Congress passes the SAVE America Act.
+- `2026-03-10-09`
+  - Before: WaPO reports that a former DOGE employee has put sensitive social security numbers on a database and took it to his private employer.
+  - After: A whistleblower alleges that a former DOGE engineer took restricted Social Security databases on a thumb drive and planned to give them to his new private employer.
+- `2026-03-10-10`
+  - Before: There’s a hilarious statues of Trump and Epstein in the style of Jack & Rose from Titanic.
+  - After: An anonymous group installed a satirical statue on the National Mall depicting Trump and Epstein in the "Titanic" bow pose.
+- `2026-03-10-11`
+  - Before: Pam Bondi has moved into military housing after threats to her life due to her handling of everything.
+  - After: Pam Bondi reportedly moved into housing on a military base after law enforcement flagged threats against her.
+- `2026-03-09-01`
+  - Before: The president's sons, Eric and Don Jr. are going to merge their golf club company with a drone company… a drone company that will be procuring contracts with the Pentagon.
+  - After: A golf-course company backed by Eric Trump and Donald Trump Jr. agreed to merge with drone maker Powerus, which is seeking Pentagon contracts.
+- `2026-03-09-02`
+  - Before: ABC News is reporting intel that Iran may awaken sleeper cells across the world.
+  - After: ABC News reports that a federal alert warned Iran may be trying to activate sleeper cells abroad.
+- `2026-03-09-03`
+  - Before: Rep. Andy Ogles has stated that Muslims don’t belong in America.
+  - After: Rep. Andy Ogles posted that "Muslims don't belong in American society."
+- `2026-03-09-04`
+  - Before: The Trump Admin has subpoenaed and received Maricopa County, Arizona’s voter rolls.
+  - After: The FBI subpoenaed Arizona Senate records from the 2021 review of Maricopa County's 2020 election, and state officials warned the probe could be used to obtain voter rolls.
+- `2026-03-09-05`
+  - Before: Trump now calls new Ayotollah also a marked man.
+  - After: Trump said he was "not happy" with Iran's choice of Mojtaba Khamenei as supreme leader and warned that a leader without U.S. approval "is not going to last long."
+- `2026-03-09-06`
+  - Before: Trump is now saying, without evidence, that the war is pretty much complete. And he’s thinking of taking over the Strait of Hormuz.
+  - After: Trump told CBS News the war with Iran was "very complete, pretty much," and said he was considering taking over the Strait of Hormuz.
+- `2026-03-09-07`
+  - Before: Iran says that if any other country wants access to the Strait of Hormuz, all they have to do is to expel the Ambassadors of the U.S. & Israel.
+  - After: Iran's Revolutionary Guards said any Arab or European country that expels the U.S. and Israeli ambassadors could pass freely through the Strait of Hormuz.
+- `2026-03-09-09`
+  - Before: Trump is now threatening total “death, fire, and fury” against Iran.
+  - After: Trump warned that if Iran stops oil from flowing through the Strait of Hormuz, "Death, Fire, and Fury will reign upon them."
+- `2026-03-08-01`
+  - Before: The New York Police Department is confirming an IED has been placed outside of Gracie Mansion, the residence of the Mayor of New York City.
+  - After: Two men described as ISIS supporters were charged with trying to detonate homemade explosive devices during protests outside Gracie Mansion, the New York City mayor's residence.
+- `2026-03-08-02`
+  - Before: A seventh member has died in the war in Iran.
+  - After: Army Sgt. Benjamin Pennington became the seventh U.S. service member to die in the Iran war.
+- `2026-03-08-03`
+  - Before: Saudi Arabia, the UAE, Kuwait, and Qatar—considering reviews of their overseas investments, including those in the US, amid financial pressures from the ongoing US-Israeli conflict with Iran.
+  - After: The Financial Times reports that Gulf states, including Saudi Arabia, the UAE, Kuwait and Qatar, could review their overseas investments, including in the U.S., because of financial strain from the Iran war.
+- `2026-03-08-04`
+  - Before: Oil has shot up past $100 a barrel, and could go higher.
+  - After: Oil prices rose above $100 a barrel as the Iran war disrupted production and shipping.
+- `2026-03-08-05`
+  - Before: Iran’s new Supreme Leader, the son of the old Ayotollah, is even more a douchebag/hardliner than his dad.
+  - After: Iran named Mojtaba Khamenei, the hardline son of the late supreme leader, as its new supreme leader.
+- `2026-03-08-06`
+  - Before: The New York Times reports the video that hit the girls' school was indeed an American-made Tomahawk missile.
+  - After: The New York Times verified a video showing a U.S. Tomahawk missile striking the naval base next to the girls' school in Minab, Iran.
+- `2026-03-07-01`
+  - Before: According to the Daily Mail, the Whitehouse is blocking an intelligence report saying that there is heightened threats to Homeland Security due to the war in Iran.
+  - After: The White House halted the release of an FBI, DHS and counterterrorism center bulletin warning law enforcement of heightened Iran-related threats.
+- `2026-03-07-02`
+  - Before: ICE has deported a family from California, including a deaf child who was not able to take his cochlear implant.
+  - After: ICE deported a family from California to Colombia, including a 6-year-old deaf boy who was not given his hearing devices.
+- `2026-03-07-03`
+  - Before: Trump is now using military force in Ecuador, although with the cooperation of Ecuador.
+  - After: U.S. and Ecuadorian forces jointly struck a drug-trafficking camp in Ecuador near the Colombian border.
+- `2026-03-07-04`
+  - Before: According to the Associated Press, guards at Camp East Montana in Texas are placing bets over which people wil end up killing themselves.
+  - After: A former detainee at Camp East Montana in Texas said he overheard a guard describe a staff betting pool on which detainee would next die by suicide.
+- `2026-03-07-05`
+  - Before: According to the WSJ, Lindsay Graham coached Netanyahu on how to convince Trump to join him in attacking Iran.
+  - After: The Wall Street Journal reports that Sen. Lindsey Graham advised Israeli Prime Minister Benjamin Netanyahu on how to make the case to Trump for striking Iran.
+- `2026-03-07-06`
+  - Before: Fox News admits to lying to its viewers with regards to the dignified transfer of soldiers. They aired an older dignified transfer.
+  - After: Fox News apologized after airing old footage of Trump at an earlier dignified transfer as if it were from the March 7 ceremony.
+- `2026-03-06-01`
+  - Before: In February the U.S. economy lost 92,000 jobs, some of the worst numbers so far in his administration.
+  - After: The U.S. economy lost 92,000 jobs in February, and unemployment rose to 4.4%.
+- `2026-03-06-02`
+  - Before: According to WaPo, Russia is now sharing intelligence with Iran, and his focus will soon shift to Cuba.
+  - After: The Washington Post reports that Russia is giving Iran intelligence on the locations of U.S. forces in the Middle East.
+- `2026-03-06-03`
+  - Before: Qatar expects $150 barrels of oil
+  - After: Qatar's energy minister warned that oil could reach $150 a barrel within weeks if tankers cannot pass through the Strait of Hormuz.
+- `2026-03-06-04`
+  - Before: Trump states that there will be “no deal” with Iran unless they have an unconditional surrender.
+  - After: Trump said there would be no deal with Iran except "unconditional surrender."
+- `2026-03-06-05`
+  - Before: American Intel has stated that China may get involved in the war with Iran providing intelligence and parts.
+  - After: U.S. intelligence reportedly indicated that China was considering limited help for Iran, including financial aid and missile parts.
+- `2026-03-06-06`
+  - Before: Reports are showing that the DoD has cancelled a training exercise with the 82nd Airborne, possibly insinuating there will be boots on the ground soon in Iran.
+  - After: The Army pulled part of the 82nd Airborne's headquarters from a training exercise, fueling speculation about Middle East deployments.
+- `2026-03-06-07`
+  - Before: Many Republicans are considering joining Democrats in holding her in contempt with regard to the Epstein files.
+  - After: Pam Bondi faces growing criticism from congressional Republicans over the Epstein files, after five Republicans joined Democrats in voting to subpoena her.
+- `2026-03-06-08`
+  - Before: According to NBC, Trump is considering putting boots on the ground in Iran.
+  - After: NBC News reports that Trump has privately shown serious interest in sending a small contingent of U.S. ground troops into Iran.
+- `2026-03-05-01`
+  - Before: It is now being reported that drones have now hit the country of Azerbaijian
+  - After: Drones from Iran struck Azerbaijan's Nakhchivan region, injuring four people.
+- `2026-03-05-02`
+  - Before: In a masterful grilling, Kristi Noem was grilling with regards to her affair with Corey Lewandowski.
+  - After: At a House hearing, Kristi Noem was asked about her relationship with Corey Lewandowski and called the question "tabloid garbage."
+- `2026-03-05-03`
+  - Before: Trump fires Kristi Noem and replaces him with a far less qualified Markwayne Mullin.
+  - After: Trump fired Homeland Security Secretary Kristi Noem and nominated Sen. Markwayne Mullin to replace her.
+- `2026-03-05-06`
+  - Before: It appears that Trump’s attack on Iran has triggered threats of attack from Russia and other nations.
+  - After: Russia condemned the U.S. attack on Iran as based on a false pretext and warned that the strikes risked a wider regional war.
+- `2026-03-05-07`
+  - Before: A pardoned J6 rioter was sentenced to life in prison for molesting two girls, not the first time this has happened.
+  - After: Andrew Paul Johnson, a January 6 rioter pardoned by Trump, was sentenced to life in prison for molesting two children.
+- `2026-03-05-08`
+  - Before: Trump says he’s not concerned about rising gas prices.
+  - After: Trump told Reuters he was not concerned about rising gas prices during the Iran war, saying "if they rise, they rise."
+- `2026-03-05-09`
+  - Before: A New York Times investigation has confirmed that a U.S. strike was responsible that killed an all-girls school in Iran. It killed 170 people, many of them children.
+  - After: A New York Times analysis found that the girls' school in Minab, Iran, was likely hit during U.S. strikes on an adjacent naval base. Iranian officials said more than 170 people were killed, most of them children.
+- `2026-03-05-10`
+  - Before: The D.O.J. has published the three interviews of a young Jane Doe who was 13 when she claims that Trump assaulted her. They found it credible enough to where they interviewed her three times.
+  - After: The Justice Department released three previously withheld FBI interview summaries with a woman who alleged Trump assaulted her when she was a young teenager.
+- `2026-03-05-11`
+  - Before: Trump has acknowledged that Americans will receive retaliatory attacks on American soil, and brushed it off.
+  - After: Asked whether Americans should worry about Iranian retaliation at home, Trump said "I guess," adding, "When you go to war, some people will die."
+- `2026-03-04-01`
+  - Before: A U.S. warship torpedoed an Iranian warship in the Indian Ocean. This is the first ship to have been sunk by a torpedo since World War II. This, while American citizens are still stuck in the Middle East due to their government.
+  - After: A U.S. submarine sank an Iranian warship in the Indian Ocean with a torpedo, the first such U.S. sinking since World War II.
+- `2026-03-04-02`
+  - Before: Pete Hegseth lashes out at the media for covering the death of American citizens.
+  - After: Hegseth criticized the media for making the deaths of U.S. service members in the Iran war front-page news.
+- `2026-03-04-03`
+  - Before: Many Senators, such as Elizabeth Warren, are sounding the alarms telling people that its “worse than you think it is.” Basically, all but affirming there may be boots on the ground, without any exit strategy.
+  - After: After a classified briefing on Iran, Sen. Elizabeth Warren said, "It is so much worse than you thought," and that the administration had no plan.
+- `2026-03-04-04`
+  - Before: KKKaroline Leavitt said that Spain is willing to cooperate militarily with the United States. The Spanish foreign minister denied this lie.
+  - After: Karoline Leavitt said Spain had agreed to cooperate with the U.S. military, and Spain's foreign minister denied it.
+- `2026-03-04-05`
+  - Before: House Republicans just joined House Democrats in subpoenaing Pam Bondi regarding the Epstein files.
+  - After: Five House Republicans joined Democrats on the Oversight Committee in voting to subpoena Pam Bondi over the Epstein files.
+- `2026-03-04-06`
+  - Before: President Zelenskyy said that President Trump is now asking HIM to help repel drones.
+  - After: Zelensky said the U.S. asked Ukraine for help countering Iranian drones in the Middle East.
+- `2026-03-04-07`
+  - Before: With zero evidence or intelligence, Trump doubled down on his assertions that he struck Iran because they were “two weeks” away from achieving a WMD, despite his saying he obliterated their nuclear programs.
+  - After: Trump repeated his claim that Iran was "two weeks" from a nuclear weapon, though he had said in 2025 that U.S. strikes "obliterated" its nuclear program.
+- `2026-03-04-08`
+  - Before: The Trump Justice Department spent time and money investigating over overuse of the autopen, but they found no evidence of wrongdoing.
+  - After: NBC News reports that the Justice Department quietly shelved the investigation Trump demanded into Biden's use of the autopen after prosecutors found no viable legal case.
+- `2026-03-03-01`
+  - Before: The United States Embassy in Israel is not willing to help Americans in the Middle East, as oil spikes, and stocks tank.
+  - After: The U.S. Embassy in Israel told Americans it could not evacuate them or directly help them leave, and pointed them to limited overland routes into Egypt.
+- `2026-03-03-02`
+  - Before: Donald Trump says that he will cutting off all dealings with Spain because Spain won’t allow us to their military base to conduct operations against Iran, then issued more lies. He also threw the Shah under the bus.
+  - After: Trump threatened to cut off all U.S. trade with Spain after it refused to let U.S. forces use its bases for strikes on Iran. Asked about Reza Pahlavi, the son of Iran's last shah, he said he would prefer a leader from inside Iran.
+- `2026-03-03-03`
+  - Before: Military servicemembers are complaining that some of them are being told that they’ve been told that going to war with Iran was all about of “God’s divine plan.”
+  - After: A watchdog group says it received complaints from service members that commanders told them the Iran war was "all part of God's divine plan."
+- `2026-03-03-04`
+  - Before: According to Senator Mark Warner, there are thousands of Americans trapped abroad without any way to get them back home. They are now stuck.
+  - After: Sen. Mark Warner said thousands of Americans were stranded in the Middle East with no evacuation plan in place.
+- `2026-03-03-05`
+  - Before: CNN is now reporting that the CIA is arming Kurdish opposition forces in Iran for an uprising. Another report, according to Senators, is that they are looking to put boots on the ground.
+  - After: CNN reports that the CIA is working to arm Kurdish forces to spark an uprising in Iran.
+- `2026-03-03-06`
+  - Before: The United States has begun operations in Ecuador for some reason.
+  - After: U.S. and Ecuadorian forces launched joint military operations against what they called narco-terrorist groups in Ecuador.
+- `2026-03-02-01`
+  - Before: Trump will not rule out boots on the ground
+  - After: Trump said he would not rule out sending U.S. ground troops into Iran "if necessary."
+- `2026-03-02-02`
+  - Before: Iran reports it have closed the Strait of Hormuz
+  - After: Iran's Revolutionary Guards declared the Strait of Hormuz closed and vowed to attack any ship that tries to pass through.
+- `2026-03-02-03`
+  - Before: United States government has confirmed that so far 6 people have died. It is reported that in Kuwait there was no warning or sirens. The projectile got through missile defenses.
+  - After: Six U.S. service members were killed when an Iranian drone struck an operations center in Kuwait. Witnesses said no warning siren sounded before the strike.
+- `2026-03-02-04`
+  - Before: FCC Chairman’s plan to hurt local television is starting have negative backlash through the Streissan Effect.
+  - After: FCC Chair Brendan Carr's push to loosen limits on local TV ownership drew growing backlash from critics.
+- `2026-03-02-05`
+  - Before: The U.S. is preparing for major upticks in Iran, according to Reuters. A fire has broken out at the U.S. Embassy in Ryadh, as well as Americans are being urged to evacuate. Many of those airports are closed, and those that are open have limited operations.
+  - After: Drones struck the U.S. Embassy in Riyadh, causing a limited fire, and the State Department urged Americans to leave several Middle East countries. Many airports in the region were closed.
+- `2026-03-02-06`
+  - Before: According to Rachael Bade who spoke with Trump on the phone, about a dozen agents who specifically worked on intelligence issues on Iran were terminated from their jobs, even now that we’re at war with them.
+  - After: CBS News reports that FBI agents fired by Kash Patel worked in counterintelligence, including on cases involving Iran.
+- `2026-03-01-01`
+  - Before: FBI is investigation the Austin shooting as a possible act of terrorism
+  - After: The FBI investigated a deadly bar shooting in Austin as a possible act of terrorism.
+- `2026-03-01-02`
+  - Before: According to a poll, only ¼ American approve the war in Iran
+  - After: A Reuters/Ipsos poll found that only about one in four Americans approved of the U.S. strikes on Iran.
+- `2026-03-01-03`
+  - Before: The Trump Admin is hanging a large banner of Charlie Kirk on the Department of Education building for some reason.
+  - After: The Department of Education hung a large banner of Charlie Kirk on its Washington headquarters as part of an America 250 display.
+- `2026-03-01-04`
+  - Before: U.S> government is sending pregnant to Texas to avoid abortion services.
+  - After: The administration is sending pregnant unaccompanied migrant girls to a shelter in Texas, which critics say limits their access to abortion.
+- `2026-03-01-05`
+  - Before: It is reported that the Trump DOJ took over the Epstein New Mexico investigation
+  - After: Records show that federal prosecutors asked New Mexico in 2019 to halt its investigation of Epstein's Zorro Ranch, and the state complied.
+- `2026-03-01-06`
+  - Before: War has expended into Cyprus for some reason.
+  - After: A drone struck Britain's RAF Akrotiri base in Cyprus, spreading the conflict's reach.
+- `2026-03-01-07`
+  - Before: Trump admits that Iran was not planning to strike first
+  - After: Pentagon officials told Congress there was no sign Iran was going to attack the U.S. first, contradicting administration claims.
+- `2026-03-01-08`
+  - Before: Trump said the people who they wanted to lead Iran after the Ayotollah was killed have died
+  - After: Trump said most of the people the U.S. had in mind to lead Iran after the war had been killed in the strikes.
+- `2026-03-01-09`
+  - Before: Three U.S. fighter jets were shot down in a friendly fire incident
+  - After: Kuwaiti air defenses mistakenly shot down three U.S. F-15s in a friendly-fire incident. All six crew members ejected safely.
+- `2026-03-01-10`
+  - Before: U.S. officials are afraid this war will deplete the U.S. stockpile of weapons
+  - After: U.S. officials worry that a long war with Iran could deplete U.S. stockpiles of air-defense interceptors and other munitions.
+- `2026-02-28-01`
+  - Before: Without Congressional approval, Trump authorized strikes in the Middle East effectively starting a war
+  - After: Without congressional authorization, Trump launched U.S. strikes on Iran alongside Israel, starting a war.
+- `2026-02-28-02`
+  - Before: The U.S. military has killed the Ayotollah Khomenei
+  - After: Iran's supreme leader, Ayatollah Ali Khamenei, was killed in the U.S.-Israeli strikes.
+- `2026-02-28-03`
+  - Before: Pressure is mounting on Kash Patel due to his frivolous spending as Director of the FBI
+  - After: FBI Director Kash Patel faces growing scrutiny over his use of the FBI jet.
+- `2026-02-28-04`
+  - Before: A classified has found that Kristi Noem has put security at significant risk by having people not put their shoes off at the airport.
+  - After: A classified DHS inspector general report found that Kristi Noem's policy letting airline passengers keep their shoes on at security created a significant vulnerability.
+- `2026-02-28-05`
+  - Before: Senator Lindsey Graham said for those who did die in the Iranian War, their death would be a “noble death”.
+  - After: Sen. Lindsey Graham said U.S. troops who die in the Iran operation would have died for "a noble cause."
+- `2026-02-28-06`
+  - Before: Three servicemembers have died as a result of Trump’s war in Iraq
+  - After: The U.S. military said three service members were killed in the Iran operation, the war's first U.S. casualties.
+- `2026-02-27-01`
+  - Before: WaPo reports that Trump Admin lied about the 56 year old man who was dropped off at a closed Tim Horton’s during freezing cold wanter.
+  - After: The Washington Post reports that footage contradicts DHS's account of how Border Patrol dropped off Nurul Amin Shah Alam, a nearly blind refugee later found dead, at a Tim Hortons in freezing weather. The store was closed.
+- `2026-02-27-02`
+  - Before: Trump is ending a relationship with Anthropic and threatening them with civil and criminal penalties.
+  - After: Trump ordered federal agencies to stop using Anthropic's AI and warned of "major civil and criminal consequences" if the company did not help with the phase-out. The Pentagon designated Anthropic a supply-chain risk.
+- `2026-02-26-01`
+  - Before: Clinton torched Donald Trump during her deposition with the Epstein files. She calls for them to call for Trump under oath. She points out that Rubio gutted funding for human trafficking funding.
+  - After: In her House Oversight deposition in the Epstein probe, Hillary Clinton said the committee should have Trump testify under oath. She also criticized cuts to the State Department's anti-trafficking office under Secretary Marco Rubio.
+- `2026-02-26-02`
+  - Before: Lauren Boebert took an unauthorized photo of Hillary Clinton during the deposition.
+  - After: Rep. Lauren Boebert shared an unauthorized photo of Hillary Clinton from the closed-door deposition, which briefly paused the proceedings.
+- `2026-02-26-03`
+  - Before: WaPo reports that Trump is drafting an XO to expand Trump’s power over the elections.
+  - After: The Washington Post reports that pro-Trump activists are circulating a draft executive order that would declare a national emergency and expand Trump's power over elections.
+- `2026-02-26-04`
+  - Before: Kansas has begun revoking drivers licenses to trans people, and a bill propose a bounty hunter system that could sue someone if they are in a bathroom that doesn’t align with their sex at birth.
+  - After: A new Kansas law invalidates driver's licenses of transgender residents whose gender markers do not match their sex at birth and restricts their bathroom use. It was challenged in court.
+- `2026-02-26-05`
+  - Before: Commerce Secretary Howard Lutnick caught lying about going to Epstein Island, and many photos the Epstein site with Lutnick were deleted.
+  - After: Commerce Secretary Howard Lutnick acknowledged visiting Epstein's island in 2012, after saying he had cut ties with Epstein years earlier. A photo of Lutnick on the island was removed from the DOJ's Epstein files site and later restored.
+- `2026-02-26-06`
+  - Before: Pentagon upset that AI company Anthropic isn’t willing to kill people without human oversight.
+  - After: The Pentagon clashed with AI company Anthropic over its refusal to allow its AI to be used for fully autonomous weapons without human oversight or for mass domestic surveillance.
+- `2026-02-25-01`
+  - Before: Mini Mike Johnson warns the House Republicans that if he doesn’t win the House, it will be the end of Trump’s presidency.
+  - After: House Speaker Mike Johnson warned Republicans that losing the House in the midterms would be "the end of the Trump presidency in real effect."
+- `2026-02-25-02`
+  - Before: The DOJ uploaded documents that contained the name of an anonymous Jane Doe who has not come out as a survivor.
+  - After: The DOJ released Epstein documents that exposed the identities of survivors who had not come forward publicly.
+- `2026-02-25-03`
+  - Before: In an odd Truth Social post, Trump calls for the deportations of Ilhan Omar, Rashida Tlaib, and Robert DeNiro.
+  - After: In a Truth Social post, Trump said Reps. Ilhan Omar and Rashida Tlaib should be sent "back from where they came." He also targeted Robert De Niro.
+- `2026-02-25-04`
+  - Before: The DOJ is actively withholding a 302 form in relation to a sexual assault allegation against Trump.
+  - After: FBI interview records (302s) of a woman's uncorroborated allegation against Trump were missing from the Epstein files release. The DOJ said it was reviewing whether they had been wrongly withheld.
+- `2026-02-25-05`
+  - Before: Wired Magazine has revealed that a pro-MAGA Twitter account is being run by a Whitehouse staffer
+  - After: Wired reports that a White House staffer appears to run "Johnny MAGA," a large pro-Trump X account.
+- `2026-02-25-06`
+  - Before: The Trump Administration is temporarily halting some Medicaid payments to Minnesota
+  - After: The Trump administration is withholding some federal Medicaid payments to Minnesota, citing fraud concerns.
