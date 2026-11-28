@@ -12828,15 +12828,15 @@ Same rules as batches 1 to 10 (reputable, established outlets, court documents a
   - Before: Trump refers to himself as a “war hero”.
   - After: Calling Benjamin Netanyahu a "war hero," Trump added that he was one too, citing his order of the strikes on Iran.
 
-## Batch 12 (2026-11-28): August 19, 2025 back to July 25, 2025
+## Batch 12 (2026-11-28): August 19, 2025 back to July 4, 2025
 
 Same rules as batches 1 to 11 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2025-08-19 back to 2025-07-25 (164 entries remain in the range after deletions; 164 of them now have sources).
-- Entries that got new sources: 164.
-- Rewritten: 164. Deleted: 5. Corrected, with a note: 115.
-- Site-wide entries with at least one source: 2789 of 3950.
+- Batch range: 2025-08-19 back to 2025-07-04 (333 entries remain in the range after deletions; 329 of them now have sources).
+- Entries that got new sources: 329.
+- Rewritten: 333. Deleted: 11. Corrected, with a note: 231.
+- Site-wide entries with at least one source: 2954 of 3944.
 
 ### Deleted
 - `2025-08-19-06`: Donald Trump calls himself a “war hero”, he also calls Netanyahu a war hero.
@@ -12849,6 +12849,18 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
   - Reason: No credible reporting found that Fox News said Trump was steamrolled; Fox hosts such as Brian Kilmeade defended the summit.
 - `2025-08-11-05`: There have been several reports of improprieties and bribery when it comes to crypto and bribing Representatives on the “One Big Beautiful Bill Act”.
   - Reason: No credible reporting found of bribery of members of Congress over the One Big Beautiful Bill Act; coverage described crypto campaign spending and lobbying, not bribery.
+- `2025-07-23-08`: The newly unveiled video shows Epstein pleading the 5th when asked if Trump has ever socialized with Trump in the presence of females under the age of 18.
+  - Reason: Duplicate of 2025-07-24-02 (Epstein deposition video).
+- `2025-07-20-05`: 82 year old man, Luiz Leon, went to get a new Green Card. He was arrested, then his family told him that he was dead, but now we find out hes in a hospital in Guatemala.
+  - Reason: Contradicted by reporting: ICE and Guatemalan authorities had no record of Luis Leon's arrest or entry, and the hospital account was not corroborated (Philadelphia Inquirer, AP, Snopes).
+- `2025-07-19-02`: Tulsi Gabbard states that Obama and members of his administration should prosecuted for treason?
+  - Reason: Duplicate of 2025-07-20-04 (Gabbard on prosecuting Obama officials).
+- `2025-07-11-10`: UFW confirms a farm worker has died from the immigration raids
+  - Reason: Duplicate of 2025-07-13-01 (farmworker death after the Camarillo raid).
+- `2025-07-11-11`: Judge has ruled that ICE has been detaining people by their accent and how they look.
+  - Reason: Duplicate of 2025-07-12-04 (same Los Angeles court order on immigration stops).
+- `2025-07-06-06`: DOJ and FBI reveals that the Epstein list isn’t real.
+  - Reason: Duplicate of 2025-07-06-08 (DOJ and FBI memo finding no Epstein client list).
 
 ### Corrections (the wording changed to match reporting)
 - `2025-08-19-01`: Added his full remark.
@@ -12966,6 +12978,122 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
 - `2025-07-26-06`: Added later reporting on her role.
 - `2025-07-26-07`: Added his stated reason and the fact-check.
 - `2025-07-25-03`: Corrected the details.
+- `2025-07-24-01`: Rewritten neutrally.
+- `2025-07-24-03`: Rewritten neutrally.
+- `2025-07-24-05`: Corrected: the law had already passed.
+- `2025-07-24-06`: Rewritten neutrally.
+- `2025-07-23-01`: Rewritten neutrally.
+- `2025-07-23-02`: Attributed to Politico's sources.
+- `2025-07-23-04`: Corrected: a Florida federal judge.
+- `2025-07-23-05`: Rewritten neutrally; removed the speculation about motive.
+- `2025-07-23-06`: Rewritten neutrally.
+- `2025-07-23-09`: Rewritten neutrally.
+- `2025-07-22-01`: Corrected: Blanche made the contact.
+- `2025-07-22-02`: Corrected: Johnson said he was willing; no subpoena was issued.
+- `2025-07-22-03`: Corrected: he was a Vietnamese national held in Texas.
+- `2025-07-22-05`: Rewritten neutrally.
+- `2025-07-22-06`: Corrected: the detention lasted about 25 days.
+- `2025-07-22-08`: Corrected: Trump attributed the claim to Skydance, and it was not confirmed.
+- `2025-07-22-09`: Rewritten neutrally.
+- `2025-07-21-01`: Corrected: the "like dogs" account came from the Miami federal detention center.
+- `2025-07-21-02`: Removed the punching claim, which could not be verified.
+- `2025-07-21-03`: Corrected the details.
+- `2025-07-21-04`: Corrected: tariffs were one factor, not the sole cause.
+- `2025-07-21-07`: Attributed the quote; rewritten neutrally.
+- `2025-07-21-08`: Rewritten neutrally.
+- `2025-07-20-01`: Corrected: he confirmed the use of Medicaid data.
+- `2025-07-20-02`: Rewritten neutrally.
+- `2025-07-20-07`: Added the later release.
+- `2025-07-19-03`: Corrected: the number of members was not confirmed.
+- `2025-07-19-04`: Rewritten neutrally.
+- `2025-07-19-05`: Rewritten neutrally.
+- `2025-07-19-06`: Corrected: it applies to visa applicants, not all tourists.
+- `2025-07-18-02`: Rewritten neutrally.
+- `2025-07-18-03`: Corrected: the One Big Beautiful Bill Act did not end the subsidies; Congress did not extend them.
+- `2025-07-18-07`: Corrected: USDA ended the preferences, not a single program.
+- `2025-07-18-09`: Corrected: the destruction was planned; later reporting said it had not happened.
+- `2025-07-17-01`: Rewritten neutrally.
+- `2025-07-17-02`: Corrected the description of the finding.
+- `2025-07-17-03`: Attributed the estimate.
+- `2025-07-17-04`: Rewritten neutrally.
+- `2025-07-17-06`: Corrected: he was held briefly; the facility name was corrected.
+- `2025-07-17-08`: Corrected: the agreement was between CMS and DHS.
+- `2025-07-17-09`: Rewritten neutrally; added Trump's denial.
+- `2025-07-17-10`: Attributed the speculation; added the denials.
+- `2025-07-16-01`: Attributed to sources.
+- `2025-07-16-03`: Added his later statement.
+- `2025-07-16-04`: Rewritten neutrally.
+- `2025-07-16-05`: Corrected: the firing was not attributed to Bondi by name.
+- `2025-07-16-06`: Corrected the database name and the details.
+- `2025-07-16-07`: Corrected: the order cut non-essential services and suspended one site, not all materials.
+- `2025-07-16-08`: Rewritten neutrally.
+- `2025-07-15-01`: Corrected: the vote was on Epstein records, not a list of names.
+- `2025-07-15-02`: Corrected: the increase matched forecasts; tariffs were one factor.
+- `2025-07-15-03`: Added the stated reason and Schiff's denial.
+- `2025-07-15-04`: Corrected the details.
+- `2025-07-15-08`: Attributed to the lawyer.
+- `2025-07-14-01`: Rewritten neutrally; corrected the details of the threat.
+- `2025-07-14-02`: Corrected: five seats, not four.
+- `2025-07-14-03`: Added the other companies.
+- `2025-07-14-06`: Rewritten neutrally; added FIFA's statement.
+- `2025-07-14-08`: Corrected the scope of the policy.
+- `2025-07-13-01`: Added the details and DHS's statement.
+- `2025-07-13-02`: Rewritten neutrally; attributed the allegations.
+- `2025-07-13-03`: Rewritten neutrally.
+- `2025-07-13-04`: Corrected: more than a third.
+- `2025-07-13-05`: Corrected: it was the Club World Cup final.
+- `2025-07-13-06`: Added the other factors the company cited.
+- `2025-07-12-01`: Rewritten neutrally.
+- `2025-07-12-02`: Added his stated reasons.
+- `2025-07-12-04`: Corrected the legal standard; combined with the related entry.
+- `2025-07-12-05`: Attributed to the Democratic lawmakers.
+- `2025-07-12-06`: Corrected: the post defended his officials rather than attacking the FBI.
+- `2025-07-12-07`: Rewritten neutrally.
+- `2025-07-11-01`: Added the department's denial.
+- `2025-07-11-03`: Attributed as the publication's argument.
+- `2025-07-11-04`: Corrected the details; added ICE's denial.
+- `2025-07-11-05`: Rewritten neutrally; removed the legal conclusion, which courts were still weighing.
+- `2025-07-11-07`: Corrected: the analysis showed editing, not necessarily doctoring.
+- `2025-07-11-08`: Rewritten neutrally.
+- `2025-07-11-09`: Corrected: he was released after three days.
+- `2025-07-11-12`: Corrected the details.
+- `2025-07-10-01`: Attributed to ICE employees.
+- `2025-07-10-03`: Rewritten for clarity.
+- `2025-07-10-04`: Corrected the plan name and the details.
+- `2025-07-10-05`: Rewritten neutrally.
+- `2025-07-10-06`: Rewritten neutrally; added DHS's response.
+- `2025-07-10-07`: Rewritten for clarity.
+- `2025-07-10-08`: Corrected: reports described helicopters overhead, not one landing to resupply agents.
+- `2025-07-10-09`: Attributed to his attorney.
+- `2025-07-09-01`: Added the legal context.
+- `2025-07-09-02`: Corrected: the dispensation applied to parishioners, not priests.
+- `2025-07-09-03`: Attributed the allegation; added DHS's response.
+- `2025-07-09-04`: Corrected the details.
+- `2025-07-09-07`: Attributed the report; added Noem's denial.
+- `2025-07-09-08`: Added the details.
+- `2025-07-08-01`: Rewritten neutrally.
+- `2025-07-08-03`: Rewritten neutrally.
+- `2025-07-08-05`: Added that no evidence was offered.
+- `2025-07-08-06`: Attributed to detainees; added the officials' denial.
+- `2025-07-08-08`: Corrected: the account came from one detainee at the state-run facility.
+- `2025-07-08-09`: Attributed to sources.
+- `2025-07-07-01`: Rewritten as a statement.
+- `2025-07-07-04`: Added that he returned.
+- `2025-07-07-05`: Corrected the details.
+- `2025-07-07-08`: Corrected the scope of the change.
+- `2025-07-06-01`: Corrected: the link to DOGE cuts was not confirmed.
+- `2025-07-06-02`: Corrected: about 71%.
+- `2025-07-06-03`: Corrected to match his remarks.
+- `2025-07-06-04`: Corrected the details.
+- `2025-07-06-05`: Corrected to match his remarks.
+- `2025-07-05-03`: Added the details.
+- `2025-07-05-04`: Corrected the count.
+- `2025-07-05-05`: Attributed the claim; added officials' responses.
+- `2025-07-04-01`: Rewritten neutrally.
+- `2025-07-04-03`: Corrected the location; added DHS's response.
+- `2025-07-04-07`: Attributed the allegation.
+- `2025-07-04-08`: Rewritten for accuracy.
+- `2025-07-04-10`: Corrected the date and place; rewritten neutrally.
 
 ### Sources added
 - `2025-08-19-01`: [USA Today](https://www.usatoday.com/story/news/politics/2025/08/21/trump-heaven/85754921007/); [RealClearPolitics](https://www.realclearpolitics.com/video/2025/08/19/trump_i_want_to_try_to_get_to_heaven_if_possible_i_hear_im_not_doing_too_well_--_im_really_at_the_bottom_of_the_totem_pole.html)
@@ -13132,6 +13260,171 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
 - `2025-07-25-03`: [CBS News](https://www.cbsnews.com/news/kenny-laynez-arrest-you-have-no-rights-interview/); [Miami Herald](https://www.miamiherald.com/news/local/immigration/article311554316.html)
 - `2025-07-25-04`: [CBS News](https://www.cbsnews.com/news/to-former-prosecutors-everything-about-the-justice-dept-interview-with-ghislaine-maxwell-looked-unorthodox/); [NBC News](https://www.nbcnews.com/politics/justice-department/ghislaine-maxwell-justice-department-meetings-rcna221240)
 - `2025-07-25-05`: [BBC](https://www.bbc.com/news/articles/cvgvxgl5zxpo); [World Health Organization](https://www.who.int/news/item/29-07-2025-ipc-gaza-strip-food-insecurity-and-malnutrition-alert)
+- `2025-07-24-01`: [CNN](https://www.cnn.com/2025/07/23/politics/house-epstein-files-subpoena); [House Oversight Committee](https://oversight.house.gov/release/chairman-comer-subpoenas-bill-and-hillary-clinton-former-u-s-attorneys-general-and-fbi-directors-and-records-related-to-jeffrey-epstein/)
+- `2025-07-24-02`: [FOX 11 Los Angeles](https://www.foxla.com/video/1680276)
+- `2025-07-24-03`: [AP](https://apnews.com/article/trump-powell-pushback-renovation-costs-7ddf2d82ccf0129b28587dcc7cc3695b); [CNN](https://www.cnn.com/2025/07/24/business/powell-trump-feud)
+- `2025-07-24-04`: [NBC News](https://www.nbcnews.com/politics/politics-news/lawmakers-leave-washington-democrats-epstein-recess-politics-desk-rcna220944); [NJ.com](https://www.nj.com/politics/2025/07/trump-republican-slammed-after-revealing-motive-behind-epstein-strategy-shameless-disgraceful.html)
+- `2025-07-24-05`: [The Seattle Times](https://www.seattletimes.com/seattle-news/politics/trump-administration-intervenes-in-lawsuit-against-was-new-clergy-law/); [U.S. Department of Justice](https://www.justice.gov/crt/case/paul-d-etienne-v-robert-ferguson)
+- `2025-07-24-06`: [CNN](https://www.cnn.com/2025/07/24/media/fcc-skydance-paramount-merger-approved); [FCC](https://www.fcc.gov/document/fcc-approves-skydances-acquisition-paramount-cbs)
+- `2025-07-24-07`: [The New York Times](https://www.nytimes.com/2025/07/24/us/politics/epstein-files-trump-bondi-justice-department-fbi.html)
+- `2025-07-23-01`: [The Guardian](https://theguardian.com/us-news/2025/jul/23/neo-nazi-fight-club); [Global Project Against Hate and Extremism](https://globalextremism.org/post/active-club-chapters-growing-globally/)
+- `2025-07-23-02`: [Politico](https://www.politico.com/news/2025/07/23/potus-is-clearly-furious-white-house-is-frustrated-by-all-consuming-epstein-coverage-00469547); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-furious-victory-epstein-fallout-b2794682.html)
+- `2025-07-23-03`: [The Washington Post](https://www.washingtonpost.com/world/2025/07/23/ortiz-murder-venezuela-trump-prisoner-swap-bukele-el-salvador-spain/); [The New York Times](https://www.nytimes.com/2025/07/24/world/americas/trump-venezuela-convicted-murderer-swap.html)
+- `2025-07-23-04`: [NBC News](https://www.nbcnews.com/politics/justice-department/judge-denies-doj-request-unseal-jeffrey-epstein-grand-jury-transcripts-rcna220607); [Politico](https://www.politico.com/news/2025/07/23/jeffrey-esptein-grand-jury-doj-00471291)
+- `2025-07-23-05`: [FactCheck.org](https://www.factcheck.org/2025/07/gabbards-misleading-coup-claim/); [PolitiFact](https://politifact.com/factchecks/2025/jul/22/donald-trump/russia-investigation-coup-obama-russia-tulsi-gabba/)
+- `2025-07-23-06`: [Reuters](https://www.reuters.com/legal/government/wall-street-journal-reports-trump-is-epstein-files-white-house-calls-story-fake-2025-07-23/); [The Wall Street Journal](https://www.wsj.com/politics/justice-department-told-trump-name-in-epstein-files-727a8038)
+- `2025-07-23-07`: [CNN](https://www.cnn.com/2025/07/23/politics/house-epstein-files-subpoena); [House Oversight Committee Democrats](https://oversightdemocrats.house.gov/news/press-releases/ranking-members-robert-garcia-and-summer-lee-statement-after-forcing-house-gop)
+- `2025-07-23-09`: [The Guardian](https://www.theguardian.com/tv-and-radio/2025/jul/24/south-park-most-furious-episode-ever-the-jaw-dropping-satanic-takedown-of-donald-trump); [The New Yorker](https://www.newyorker.com/culture/the-lede/south-park-skewers-a-satire-proof-president)
+- `2025-07-22-01`: [Reuters](https://www.reuters.com/business/media-telecom/us-justice-dept-asks-epstein-associate-maxwell-speak-prosecutors-2025-07-22/); [CBS News](https://www.cbsnews.com/news/jeffrey-epstein-ghislaine-maxwell-todd-blanche-meeting/)
+- `2025-07-22-02`: [New York Post](https://nypost.com/2025/07/22/us-news/mike-johnson-willing-to-bring-obama-before-congress-over-trump-russia-investigation/); [Newsweek](https://www.newsweek.com/barrack-obama-subpoenaed-declassified-docsmike-johnson-2102296)
+- `2025-07-22-03`: [NBC News](https://www.nbcnews.com/news/us-news/investigation-underway-vietnamese-national-ice-custody-died-hospital-rcna220180); [ICE](https://www.ice.gov/news/releases/vietnamese-national-dies-ice-custody)
+- `2025-07-22-04`: [Fox News](https://www.foxnews.com/media/trump-declares-theres-strong-word-kimmel-fallon-next-late-night-chopping-block); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-july-22-2025)
+- `2025-07-22-05`: [AP](https://apnews.com/article/congress-jeffrey-epstein-trump-f2a03eca247268b14a9e38858338eded); [Reuters](https://www.reuters.com/world/us/epstein-files-fight-leads-us-house-republicans-start-summer-break-day-early-2025-07-22/)
+- `2025-07-22-06`: [Los Angeles Times](https://www.latimes.com/california/story/2025-07-22/ice-arrests-daca-recipient-at-california-car-wash); [KQED](https://www.kqed.org/news/12049515/daca-recipients-detention-highlights-concerns-for-immigrants-with-disabilities)
+- `2025-07-22-07`: [NBC News](https://www.nbcnews.com/politics/donald-trump/obama-pushes-back-trumps-outrageous-bizarre-treason-claim-rcna220393); [The Washington Post](https://www.washingtonpost.com/politics/2025/07/22/obama-response-trump-treason-claims/)
+- `2025-07-22-08`: [Variety](https://variety.com/2025/tv/news/trump-unconfirmed-claim-skydance-20-million-advertising-psas-paramount-deal-1236467234/); [The Guardian](https://www.theguardian.com/us-news/2025/jul/22/trump-cbs-settlement-stephen-colbert)
+- `2025-07-22-09`: [CNN](https://www.cnn.com/2025/07/22/politics/kfile-trump-epstein-photos-footage); [PetaPixel](https://petapixel.com/2025/07/23/photographer-checks-archive-and-discovers-unseen-images-of-jeffrey-epstein-at-donald-trump-wedding/)
+- `2025-07-22-10`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/23/afghanistan-war-translator-ice-connecticut); [WBUR](https://www.wbur.org/news/2025/07/22/afghan-interpreter-u-s-military-ice-arrest)
+- `2025-07-21-01`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/21/migrants-miami-ice-jail-abuses); [Reason](https://reason.com/2025/07/21/report-alleges-degrading-treatment-and-medical-neglect-at-south-florida-ice-detention-centers/)
+- `2025-07-21-02`: [WLRN](https://www.wlrn.org/immigration/2025-07-22/alligator-alcatraz-detainee-punishments); [NPR](https://www.npr.org/2025/07/26/nx-s1-5479105/an-ice-facility-in-the-everglades-is-under-scrutiny-for-the-treatment-of-detainees)
+- `2025-07-21-03`: [Politico](https://www.politico.com/news/2025/07/21/ice-new-york-city-enforcement-00465313); [CBS New York](https://www.cbsnews.com/newyork/news/tom-homan-new-york-city-sanctuary-laws-cbp-officer-shooting/)
+- `2025-07-21-04`: [NPR](https://www.npr.org/2025/07/21/nx-s1-5470131/us-coffee-prices-brazil-trump-tariffs); [AP](https://apnews.com/article/beef-prices-record-high-cattle-steak-cows-e9fc33bbaec6a76fb243e277bbbb7c0e)
+- `2025-07-21-05`: [AP](https://apnews.com/article/martin-luther-king-fbi-files-donald-trump-1a58c3f0c9ec8878e487434e0d372b81); [The King Center](https://thekingcenter.org/statement-from-dr-king-and-mlk-iii/)
+- `2025-07-21-06`: [CNN](https://www.cnn.com/2025/07/21/media/trump-bans-wsj-wall-street-journal-scotland-press-pool-epstein); [CBS News](https://www.cbsnews.com/news/white-house-removes-wall-street-journal-reporter-from-scotland-trip-over-epstein-story/)
+- `2025-07-21-08`: [ABC News](https://abcnews.com/Politics/mlks-daughter-implores-white-house-release-epstein-files/story?id=123953902); [USA Today](https://www.usatoday.com/story/news/politics/2025/07/22/epstein-files-mlk-donald-trump-assassination-fbi/85322317007/)
+- `2025-07-20-01`: [CBS News](https://www.cbsnews.com/news/ice-todd-lyons-interview-masks-medicaid/); [The Guardian](https://www.theguardian.com/us-news/2025/jul/20/ice-agents-masks)
+- `2025-07-20-02`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/10/journalist-mario-guevara-trump-protest); [Committee to Protect Journalists](https://cpj.org/2025/07/cpj-partners-call-on-us-to-free-imprisoned-journalist-mario-guevara/)
+- `2025-07-20-03`: [Reuters](https://www.reuters.com/sports/trump-threatens-washington-stadium-deal-unless-nfl-team-readopts-redskins-name-2025-07-20/)
+- `2025-07-20-04`: [FactCheck.org](https://www.factcheck.org/2025/07/gabbards-misleading-coup-claim/); [PolitiFact](https://politifact.com/factchecks/2025/jul/22/donald-trump/russia-investigation-coup-obama-russia-tulsi-gabba/)
+- `2025-07-20-06`: [CNN](https://www.cnn.com/2025/07/20/politics/washington-commanders-trump-stadium); [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/07/21/trump-commanders-name-rfk-stadium-deal-controversy/)
+- `2025-07-20-07`: [The New York Times](https://www.nytimes.com/2025/07/20/us/politics/epstein-employee-trump-investigation.html); [The Guardian](https://www.theguardian.com/us-news/2025/jul/21/jeffrey-epstein-maria-farmer-trump)
+- `2025-07-20-08`: [The New York Times](https://www.nytimes.com/2025/07/21/us/politics/trump-fake-video-obama-arrest.html); [Snopes](https://www.snopes.com/fact-check/trump-ai-video-obama/)
+- `2025-07-19-01`: [The Atlantic](https://www.theatlantic.com/national-security/archive/2025/07/james-clapper-cia-dog-trump/683575/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/james-clapper-k9-graduation-trump-b2791714.html)
+- `2025-07-19-03`: [The New York Times](https://www.nytimes.com/2025/07/16/us/trump-national-guard-california.html); [The Atlantic](https://www.theatlantic.com/politics/archive/2025/08/what-we-lose-misusing-national-guard/684070/)
+- `2025-07-19-04`: [Rolling Stone](https://www.rollingstone.com/politics/politics-features/mls-protests-fan-groups-boycott-team-silence-ice-raids-1235387537/); [Los Angeles Times](https://www.latimes.com/sports/soccer/galaxy/story/2025-07-05/galaxy-fans-protest-teams-silence-in-response-to-ice-raids)
+- `2025-07-19-05`: [The New York Times](https://www.nytimes.com/2025/07/20/us/politics/epstein-employee-trump-investigation.html); [CNN](https://www.cnn.com/2025/07/22/politics/kfile-trump-epstein-photos-footage)
+- `2025-07-19-06`: [CBS News](https://www.cbsnews.com/news/us-visa-integrity-fee-250-big-beautiful-bill-who-pays/); [The New York Times](https://www.nytimes.com/2025/07/22/travel/visa-integrity-fee-trump-big-beautiful-bill.html)
+- `2025-07-18-01`: [Reuters](https://www.reuters.com/world/us/trump-says-he-doesnt-draw-but-auctioned-sketches-suggest-otherwise-2025-07-19/); [The Washington Post](https://www.washingtonpost.com/politics/2025/07/18/trump-epstein-drawings/)
+- `2025-07-18-02`: [Reuters](https://www.reuters.com/world/us/trumps-new-alcatraz-prison-could-cost-2-billion-axios-reports-2025-07-18/); [KQED](https://www.kqed.org/news/12048367/can-trump-really-reopen-alcatraz-delegation-heads-to-island-to-make-case)
+- `2025-07-18-03`: [CNN](https://www.cnn.com/2025/07/18/politics/aca-insurance-premiums-increase-2026); [KFF](https://www.kff.org/health-costs/insurers-preliminary-rate-filings-anticipate-biggest-increases-in-aca-marketplace-plan-premiums-since-2018/)
+- `2025-07-18-04`: [AP](https://apnews.com/article/immigrant-arrested-montessori-preschool-beaverton-oregon-aee104fa12299efa4cc821683b4b6cf2); [CBS News](https://www.cbsnews.com/news/father-arrested-ice-dropping-off-child-preschool-oregon/)
+- `2025-07-18-05`: [Axios](https://www.axios.com/2025/07/18/epstein-documents-trump-fbi-senator); [Senate Judiciary Committee](https://www.judiciary.senate.gov/imo/media/doc/2025-07-18%20RJD%20Letter%20to%20AG%20Bondi%20re%20Epstein.pdf)
+- `2025-07-18-06`: [CNN](https://www.cnn.com/2025/07/16/politics/fact-check-trump-uncle-unabomber); [ABC News](https://abcnews.com/Politics/trump-claims-uncle-taught-unabomber-offers-evidence-support/story?id=123833782)
+- `2025-07-18-07`: [Reuters](https://www.reuters.com/legal/government/us-agriculture-agency-end-consideration-race-sex-many-farm-programs-2025-07-10/); [USDA](https://www.usda.gov/about-usda/news/press-releases/2025/07/10/secretary-rollins-terminates-bidens-racial-and-gender-discrimination-usda-programs)
+- `2025-07-18-08`: [Reuters](https://www.reuters.com/world/us/trump-sues-wall-street-journal-over-epstein-report-seeks-10-billion-2025-07-18/); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-sues-wall-street-journals-publisher-reporters-epstein-article-rcna219703)
+- `2025-07-18-09`: [The Washington Post](https://www.washingtonpost.com/world/2025/07/26/contraceptives-belgium-usaid-destroyed-trump/); [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/belgian-ministry-says-us-funded-contraceptives-still-storage-despite-reports-2025-09-12/)
+- `2025-07-17-01`: [CNN](https://www.cnn.com/2025/07/16/politics/trump-epstein-weaklings-supporters); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-disavows-supporters-pushing-jeffrey-epstein-bulls-dont-want-supp-rcna219078)
+- `2025-07-17-02`: [WIRED](https://www.wired.com/story/the-fbis-jeffrey-epstein-prison-video-had-nearly-3-minutes-cut-out/); [UC Berkeley School of Information](https://www.ischool.berkeley.edu/news/2025/hany-farid-and-wired-analyze-department-justices-released-epstein-video-find-anomalies)
+- `2025-07-17-03`: [CBS News](https://www.cbsnews.com/news/trumps-pardons-cost-victims-and-taxpayers-1-3-billion-house-judiciary-committee-democrats-review/); [CNN](https://www.cnn.com/2025/06/17/politics/trump-pardon-democratic-report)
+- `2025-07-17-04`: [AP](https://apnews.com/article/pbs-npr-budget-cuts-trump-republicans-b0044285659ab708e23eb2dc2f3eabfa); [NBC News](https://www.nbcnews.com/politics/congress/trumps-cuts-npr-pbs-foreign-aid-pass-congress-rcna219296)
+- `2025-07-17-05`: [The New York Times](https://www.nytimes.com/2025/07/17/business/epstein-banks-wyden-trump.html); [The Hill](https://thehill.com/homenews/5407262-epstein-financial-records-wyden-trump/)
+- `2025-07-17-06`: [Miami Herald](https://www.miamiherald.com/news/politics-government/state-politics/article310785240.html); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/alligator-alcatraz-teenager-criminal-history-detention-b2791927.html)
+- `2025-07-17-07`: [Axios](https://www.axios.com/2025/07/17/senate-gop-epstein-files-ruben-gallego-resolution); [The Hill](https://thehill.com/homenews/senate/5406742-senate-republican-democrat-resolution-epstein-files/)
+- `2025-07-17-08`: [AP](https://apnews.com/article/immigration-medicaid-trump-ice-ab9c2267ce596089410387bfcb40eeb7); [WIRED](https://www.wired.com/story/ice-access-medicaid-data/)
+- `2025-07-17-09`: [CNN](https://www.cnn.com/2025/07/17/politics/epstein-birthday-letter-trump); [Reuters](https://www.reuters.com/world/us/trumps-name-2003-birthday-letter-epstein-wall-street-journal-reports-2025-07-18/)
+- `2025-07-17-10`: [Reuters](https://www.reuters.com/lifestyle/cbs-cancels-stephen-colberts-late-night-show-calling-decision-financial-2025-07-18/); [The New York Times](https://www.nytimes.com/2025/07/18/us/politics/stephen-colbert-canceled-trump-lawmakers.html)
+- `2025-07-17-11`: [Reuters](https://www.reuters.com/world/us/trumps-name-2003-birthday-letter-epstein-wall-street-journal-reports-2025-07-18/); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-sues-wall-street-journals-publisher-reporters-epstein-article-rcna219703)
+- `2025-07-16-01`: [ABC News](https://abcnews.com/Politics/trumps-doj-contacted-states-voter-data-access-voting/story?id=123849902); [AP](https://apnews.com/article/justice-department-dominion-voting-equipment-missouri-0e607e7efdbc4348daab9e636eee70eb)
+- `2025-07-16-02`: [ProPublica](https://www.propublica.org/article/trump-irs-share-tax-records-ice-dhs-deportations); [PBS News](https://www.pbs.org/newshour/show/irs-to-share-personal-data-with-immigration-agents-to-aid-deportation-efforts)
+- `2025-07-16-03`: [ABC News](https://abcnews.com/Politics/trump-told-gop-lawmakers-fire-fed-chair-powell/story?id=123806097); [CNN](https://www.cnn.com/2025/07/16/politics/jerome-powell-donald-trump-firing)
+- `2025-07-16-05`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/07/16/maurene-comey-fired-epstein-diddy/); [Reuters](https://www.reuters.com/world/us/us-doj-fires-federal-prosecutor-maurene-comey-daughter-ex-fbi-head-james-comey-2025-07-17/)
+- `2025-07-16-06`: [WIRED](https://www.wired.com/story/cbp-dna-migrant-children-fbi-codis/); [The Guardian](https://www.theguardian.com/us-news/2025/may/31/cbp-dna-collection-children-immigrants)
+- `2025-07-16-07`: [USA Today](https://www.usatoday.com/story/news/politics/2025/07/14/english-official-language-trump-federal-services/85197006007/); [U.S. Department of Justice](https://www.justice.gov/ag/media/1407776)
+- `2025-07-16-08`: [VICE](https://www.vice.com/en/article/stephen-miller-torture-video-iraq/)
+- `2025-07-15-01`: [Axios](https://www.axios.com/2025/07/15/trump-epstein-khanna-doj-democrats-republicans); [House Rules Committee](https://rules.house.gov/content/vote-no-149-1)
+- `2025-07-15-02`: [Reuters](https://www.reuters.com/business/us-inflation-expected-rise-june-with-tariff-driven-price-hikes-2025-07-15/); [Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/cpi_07152025.htm)
+- `2025-07-15-03`: [Reuters](https://www.reuters.com/world/us/trump-says-democratic-rival-schiff-should-be-brought-justice-alleged-fraud-2025-07-15/); [The Washington Post](https://www.washingtonpost.com/business/2025/07/15/schiff-trump-mortgage-fraud/)
+- `2025-07-15-04`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/15/irish-tourist-ice-detention); [Extra.ie](https://extra.ie/2025/07/15/news/irish-father-ice-trump-visa)
+- `2025-07-15-05`: [AP](https://apnews.com/article/emergency-food-aid-usaid-hunger-aefb584b52cc43e43e5552986363c387); [Reuters](https://www.reuters.com/world/us/us-aid-workers-lobbied-weeks-save-food-stocks-destruction-after-trump-cuts-2025-07-16/)
+- `2025-07-15-06`: [PolitiFact](https://politifact.com/factchecks/2025/jul/18/donald-trump/epstein-files-werent-made-up-by-obama-and-biden-th/); [PBS News](https://www.pbs.org/newshour/politics/watch-asked-if-his-name-appears-in-epstein-files-trump-claims-comey-obama-and-biden-made-them-up)
+- `2025-07-15-07`: [Bloomberg](https://www.bloomberg.com/news/articles/2025-07-17/paxton-threatens-to-arrest-texas-democrats-if-they-flee-state); [CBS News](https://www.cbsnews.com/news/texas-democratic-legislators-flee-state-to-protest-gops-redistricting-plan/)
+- `2025-07-15-08`: [Forbes](https://www.forbes.com/sites/stuartanderson/2025/07/09/attorneys-say-they-cant-see-immigration-clients-at-alligator-alcatraz/); [National Foundation for American Policy](https://nfap.com/wp-content/uploads/2025/10/Analysis-of-Trump-Administration-Deportation-Policies.NFAP-Policy-Brief.2025.pdf)
+- `2025-07-14-01`: [Reuters](https://www.reuters.com/business/aerospace-defense/trump-send-patriot-missiles-ukraine-us-envoy-visits-kyiv-2025-07-14/); [CNBC](https://www.cnbc.com/2025/07/14/trump-trade-russia-ukraine.html)
+- `2025-07-14-02`: [Politico](https://www.politico.com/news/2025/07/15/trump-five-seat-pickup-redraw-texas-congressional-map-00454301); [The Texas Tribune](https://www.texastribune.org/2025/08/29/greg-abbott-signs-texas-congressional-map-redistricting/)
+- `2025-07-14-03`: [Reuters](https://www.reuters.com/business/autos-transportation/us-department-defense-awards-contracts-google-xai-2025-07-14/); [Chief Digital and Artificial Intelligence Office](https://www.ai.mil/Latest/News-Press/PR-View/Article/4242822/cdao-announces-partnerships-with-frontier-ai-companies-to-address-national-secu/)
+- `2025-07-14-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/alligator-alcatraz-other-states-stephen-miller-b2783616.html); [Fox News](https://www.foxnews.com/politics/red-states-consider-alligator-alcatraz-spinoffs-wh-urges-them-follow-desantis-lead-lots-bears)
+- `2025-07-14-05`: [AP](https://apnews.com/article/supreme-court-trump-education-layoffs-9370415531185092341b16a6bfea9344); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a1203%5Fnew%5F6j37.pdf)
+- `2025-07-14-06`: [The Guardian](https://www.theguardian.com/football/2025/jul/14/trump-says-club-world-cup-trophy-will-remain-in-oval-office-after-tournaments-end); [BBC Sport](https://www.bbc.com/sport/football/articles/cp3e20kk0l2o)
+- `2025-07-14-07`: [CBS News](https://www.cbsnews.com/news/justice-department-ethics-official-fired-joseph-tirrell/); [CNN](https://www.cnn.com/2025/07/14/politics/justice-department-ethics-official-fired)
+- `2025-07-14-08`: [The Washington Post](https://www.washingtonpost.com/immigration/2025/07/14/ice-trump-undocumented-immigrants-bond-hearings/); [Reuters](https://www.reuters.com/world/us/us-launches-new-bid-keep-migrants-detained-by-denying-hearings-memo-shows-2025-07-15/)
+- `2025-07-13-01`: [AP](https://apnews.com/article/jaime-alanis-immigrant-farmworker-death-raid-c3c6f60a087f5f9f1d2b053fcef35b57); [Reuters](https://www.reuters.com/legal/government/one-california-worker-dead-hundreds-arrested-after-cannabis-farm-raid-2025-07-11/)
+- `2025-07-13-02`: [The New York Times](https://www.nytimes.com/2025/07/01/us/politics/environmentalists-alligator-alcatraz-lawsuit-trump.html); [AP](https://apnews.com/article/alligator-alcatraz-immigration-detention-center-florida-records-07cb320aaccd2a1ce6f07b9b9bc3dd03)
+- `2025-07-13-03`: [Reuters](https://www.reuters.com/world/us/ice-may-deport-migrants-countries-other-than-their-own-with-just-six-hours-2025-07-13/); [The Washington Post](https://www.washingtonpost.com/immigration/2025/07/12/immigrants-deportations-trump-ice-memo/)
+- `2025-07-13-04`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article310541810.html); [PolitiFact](https://politifact.com/article/2025/jul/17/alligator-alcatraz-detain-immigration-florida/)
+- `2025-07-13-05`: [Reuters](https://www.reuters.com/sports/soccer/trump-pays-homage-soccer-greats-met-with-boos-cheers-club-world-cup-crowd-2025-07-13/); [The Guardian](https://www.theguardian.com/football/2025/jul/13/trump-club-world-cup-final-chelsea-psg)
+- `2025-07-13-06`: [AP](https://apnews.com/article/michigan-clock-maker-closing-tariffs-fc40d2a67c1db67aaebd2415554978fa); [Spectrum News](https://spectrumlocalnews.com/mi/michigan/news/2025/07/11/after-nearly-a-century--zeeland-s-howard-miller-to-shut-down)
+- `2025-07-12-01`: [Reuters](https://www.reuters.com/world/us/trump-threatens-revoke-rosie-odonnells-us-citizenship-2025-07-12/); [PolitiFact](https://politifact.com/article/2025/jul/14/trump-revoke-rosie-odonnell-citizen-denaturalize/)
+- `2025-07-12-02`: [Reuters](https://www.reuters.com/business/trump-announces-30-tariffs-eu-2025-07-12/); [BBC](https://www.bbc.com/news/articles/cyvj13d9ylpo)
+- `2025-07-12-03`: [Politico](https://www.politico.com/newsletters/national-security-daily/2025/07/11/rifs-come-to-roost-at-state-00448972); [AP](https://apnews.com/article/layoffs-diplomats-state-department-trump-rubio-bfdb86767b7bd5b6570819d404a7782e)
+- `2025-07-12-04`: [Los Angeles Times](https://www.latimes.com/california/story/2025-07-11/federal-judge-temporarily-halts-alleged-indiscriminate-immigration-stops); [AP](https://apnews.com/article/california-immigration-stops-arrests-b4d59afc4aa6be4944e67f773aa34096)
+- `2025-07-12-05`: [CNN](https://www.cnn.com/2025/07/12/us/alligator-alcatraz-lawmaker-tour-conditions); [WLRN](https://www.wlrn.org/immigration/2025-07-12/congressional-state-lawmakers-tour-alligator-alcatraz-see-men-in-cages-hear-pleas-of-libertad)
+- `2025-07-12-06`: [CNN](https://www.cnn.com/2025/07/12/politics/bondi-epstein-investigation-trump); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-july-12-2025)
+- `2025-07-12-07`: [Politico](https://www.politico.com/news/magazine/2025/07/14/maga-factions-epstein-fallout-reactions-00452358); [NBC News](https://www.nbcnews.com/politics/trump-administration/trump-faces-revolt-maga-base-epstein-files-rcna218385)
+- `2025-07-11-01`: [CBS News](https://www.cbsnews.com/news/justice-dept-whistleblower-erez-reuveni-emil-bove/); [AP](https://apnews.com/article/justice-department-emil-bove-judge-deportations-trump-3800859fc5035bfa7f091ebc97711fb8)
+- `2025-07-11-02`: [NBC News](https://www.nbcnews.com/politics/immigration/trumps-immigration-record-far-high-arrests-low-deportations-rcna217752)
+- `2025-07-11-03`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/07/trump-corruption-foreign-regimes/683487/)
+- `2025-07-11-04`: [ABC7 New York](https://abc7ny.com/post/nyc-youth-baseball-coach-says-ice-agents-approached-members-team-practicing-riverside-park-manhattan/17060854/); [The New Yorker](https://www.newyorker.com/magazine/2025/07/28/ice-agents-invade-a-manhattan-little-league-field)
+- `2025-07-11-06`: [Axios](https://www.axios.com/2025/07/11/epstein-files-dan-bongino-pam-bondi-trump); [CBS News](https://www.cbsnews.com/news/dan-bongino-fbi-stays-home-from-work-jeffrey-epstein-trump-doj-clash/)
+- `2025-07-11-07`: [WIRED](https://www.wired.com/story/metadata-shows-the-dojs-raw-jeffrey-epstein-prison-video-was-likely-modified/); [PetaPixel](https://petapixel.com/2025/07/14/metadata-reveals-epstein-security-video-was-edited-wired-finds/)
+- `2025-07-11-08`: [The Washington Post](https://www.washingtonpost.com/politics/2025/07/11/trump-fema-texas-floods/); [NBC News](https://www.nbcnews.com/politics/trump-administration/dhs-secretary-kristi-noem-trump-wants-fema-remade-not-dismantled-texas-rcna218507)
+- `2025-07-11-09`: [AP](https://apnews.com/article/us-army-veteran-immigration-raid-53cb22251a01599a0c4d1a8d5650d050); [Los Angeles Times](https://www.latimes.com/california/story/2025-07-16/army-vet-detained-for-three-days-after-immigration-raid-calls-for-investigation)
+- `2025-07-11-12`: [The New York Times](https://www.nytimes.com/2025/07/11/climate/fema-missed-calls-texas-floods.html); [NPR](https://text.npr.org/2025/08/12/nx-s1-5500118/exclusive-fema-didnt-sufficiently-staff-disaster-hotline-after-texas-floods)
+- `2025-07-10-01`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/07/trump-ice-morale-immigration/683477/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/ice-morale-trump-immigration-raids-b2786659.html)
+- `2025-07-10-02`: [Reuters](https://www.reuters.com/world/africa/trump-asks-liberian-president-where-he-learned-english-his-countrys-official-2025-07-09/); [CNN](https://www.cnn.com/2025/07/09/africa/trump-praises-liberian-president-latam-intl)
+- `2025-07-10-03`: [AP](https://apnews.com/article/birthright-citizenship-trump-immigration-new-hampshire-9d54d8b4a75e350b6a2fe41cb79c1c65); [Reuters](https://www.reuters.com/legal/government/judge-weigh-blocking-trump-birthright-citizenship-despite-supreme-court-ruling-2025-07-10/)
+- `2025-07-10-04`: [U.S. Department of Education](https://www.ed.gov/about/news/press-release/us-department-of-education-continues-improve-federal-student-loan-repayment-options-addresses-illegal-biden-administration-actions); [CNBC](https://www.cnbc.com/2025/08/01/student-loan-interest-free-save-forbearance-ends.html)
+- `2025-07-10-05`: [The Washington Post](https://www.washingtonpost.com/world/2025/07/11/nick-adams-trump-malaysia-ambassador/); [NBC News](https://www.nbcnews.com/politics/white-house/trump-nominates-self-described-alpha-male-influencer-nick-adams-ambass-rcna218024)
+- `2025-07-10-07`: [Newsweek](https://www.newsweek.com/ice-employee-quits-had-make-moral-decision-2097370); [The Atlantic](https://www.theatlantic.com/politics/archive/2025/07/trump-ice-morale-immigration/683477/)
+- `2025-07-10-08`: [The New York Times](https://www.nytimes.com/2025/07/11/us/ice-raid-california-cannabis-farm.html); [NPR](https://www.npr.org/2025/07/11/g-s1-77139/protesters-agents-clash-raid-southern-california-farm)
+- `2025-07-10-09`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article310337645.html); [WESH](https://www.wesh.com/article/daca-recipient-florida-at-alligator-alcatraz-attorney-says/65370143)
+- `2025-07-10-10`: [USA Today](https://www.usatoday.com/story/news/politics/2025/07/11/trump-superman-movie-poster/84606188007/); [Snopes](https://www.snopes.com/fact-check/white-house-trump-superman-post/)
+- `2025-07-09-01`: [ABC News](https://abcnews.com/Politics/trump-suggests-taking-new-york-city-washington/story?id=123581492); [CNN](https://www.cnn.com/2025/07/12/politics/president-control-cities-new-york-dc-los-angeles)
+- `2025-07-09-02`: [AP](https://apnews.com/article/immigration-enforcement-fears-catholics-california-mass-4561f5e2cb9795dad642b3223c807b2d); [Diocese of San Bernardino](https://www.sbdcatholics.org/decree-dispensing-from-the-obligation-to-attend-sunday-mass/)
+- `2025-07-09-03`: [WTTW](https://news.wttw.com/2025/07/09/officials-say-federal-agents-targeted-and-intimidated-chicago-s-puerto-rican-museum-ice); [CBS Chicago](https://www.cbsnews.com/chicago/news/humboldt-park-federal-agents-puerto-rican-museum/)
+- `2025-07-09-04`: [WVXU](https://www.wvxu.org/politics/2025-07-09/clifton-mosque-imam-detained-ice); [AP](https://apnews.com/article/cincinnati-ohio-ayman-soliman-immigration-fc76ada44164f7cca255a9c4a2064953)
+- `2025-07-09-05`: [The Washington Post](https://www.washingtonpost.com/politics/2025/07/09/texas-redistricting-legislature-congressional-map/); [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-special-session-agenda-)
+- `2025-07-09-06`: [AP](https://apnews.com/article/trump-tariffs-eu-trading-partners-letter-958bafd5f28d600eb0dd55fa8e942f64); [Reuters](https://www.reuters.com/world/americas/trump-says-us-will-charge-brazil-with-50-tariff-2025-07-09/)
+- `2025-07-09-07`: [CNN](https://www.cnn.com/2025/07/09/politics/fema-texas-flood-noem); [The Washington Post](https://www.washingtonpost.com/climate-environment/2025/07/10/fema-texas-flooding-dhs-search-rescue/)
+- `2025-07-09-08`: [NPR](https://www.npr.org/2025/07/26/nx-s1-5481304/nasa-employees-deferred-resignation-program); [Reuters](https://www.reuters.com/business/world-at-work/nasa-says-20-workforce-depart-space-agency-2025-07-26/)
+- `2025-07-08-01`: [CNN](https://www.cnn.com/2025/07/08/politics/agriculture-secretary-medicaid-no-amnesty); [Reuters](https://www.reuters.com/legal/government/us-farm-secretary-says-no-amnesty-farmworkers-deportation-2025-07-08/)
+- `2025-07-08-02`: [The Hill](https://thehill.com/immigration/5391142-homan-democrats-ice-change-law/); [The Telegraph](https://www.telegraph.co.uk/us/politics/2025/07/11/tom-homan-blames-democrats-nazi-rhetoric-ice-violence/)
+- `2025-07-08-03`: [NJ.com](https://www.nj.com/politics/2025/07/are-you-still-talking-about-epstein-trump-left-shocked-at-reporters-question-in-tense-exchange.html); [NDTV](https://www.ndtv.com/world-news/are-you-still-talking-about-jeffrey-epstein-us-president-donald-trump-lashes-out-at-reporter-8847017)
+- `2025-07-08-04`: [Reuters](https://www.reuters.com/world/us/trump-says-he-may-take-over-governance-washington-dc-2025-07-08/); [ABC News](https://abcnews.com/Politics/trump-suggests-taking-new-york-city-washington/story?id=123581492)
+- `2025-07-08-05`: [Lead Stories](https://leadstories.com/hoax-alert/2025/07/fact-check-elon-musk-did-post-on-x-bannon-is-named-in-epstein-files.html); [Newsweek](https://www.newsweek.com/steve-bannon-trump-epstein-files-maga-2097432)
+- `2025-07-08-06`: [AP](https://apnews.com/article/alligator-alcatraz-immigration-detainees-florida-cc2fb9e34e760a50e97f13fe59cbf075); [Miami Herald](https://www.miamiherald.com/news/local/immigration/article310130645.html)
+- `2025-07-08-07`: [Reuters](https://www.reuters.com/legal/litigation/us-supreme-court-lifts-order-that-blocked-trumps-mass-federal-layoffs-2025-07-08/); [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a1174%5Fh3ci.pdf)
+- `2025-07-08-08`: [CBS Miami](https://www.cbsnews.com/miami/news/alligator-alcatraz-detainees-allege-inhumane-conditions-at-immigration-detention-center/); [World Relief](https://worldrelief.org/world-relief-responds-to-allegations-of-inhumane-conditions-and-religious-freedom-violations-in-alligator-alcatraz/)
+- `2025-07-08-09`: [CNN](https://www.cnn.com/2025/07/08/politics/hegseth-did-not-inform-white-house-ukraine-weapons-pause); [AP](https://apnews.com/article/trump-ukraine-weapons-pentagon-15694071ddb6f7040273e9ef090e84c4)
+- `2025-07-07-01`: [Military.com](https://www.military.com/daily-news/2025/05/20/3-marine-corps-bases-post-immigration-agents-gates-crackdown-illegal-entries.html); [Marine Corps Base Camp Pendleton](https://www.pendleton.marines.mil/In-the-News/Press-Releases/Announcement/Article/4189991/marine-corps-base-camp-pendleton-bolsters-installation-protection/)
+- `2025-07-07-02`: [Reuters](https://www.reuters.com/business/environment/camp-mystic-says-27-campers-counselors-dead-texas-flooding-2025-07-07/); [CBS News](https://www.cbsnews.com/news/camp-mystic-campers-counselors-killed-texas-flooding/)
+- `2025-07-07-03`: [AP](https://apnews.com/article/trump-japan-south-korea-tariff-25-2c725e8f06367e20f9300c1081ea4ec0); [The Korea Times](https://www.koreatimes.co.kr/southkorea/politics/20250708/full-text-us-president-donald-trumps-tariff-letter-to-president-lee-jae-myung)
+- `2025-07-07-04`: [CNN](https://www.cnn.com/2025/07/07/politics/ted-cruz-greece-vacation-texas-floods); [The New York Times](https://www.nytimes.com/2025/07/08/us/ted-cruz-texas-floods-vacation-greece.html)
+- `2025-07-07-05`: [AP](https://apnews.com/article/what-happened-ice-raid-la-macarthur-park-cc04479ed94ed68d11acf807d97914e6); [The Guardian](https://www.theguardian.com/us-news/2025/jul/07/los-angeles-park-federal-officers-national-guard)
+- `2025-07-07-06`: [CNN](https://www.cnn.com/2025/07/07/politics/planned-parenthood-funding-lawsuit); [Reuters](https://www.reuters.com/legal/litigation/planned-parenthood-sues-trump-administration-over-planned-defunding-2025-07-07/)
+- `2025-07-07-07`: [Reuters](https://www.reuters.com/world/middle-east/netanyahu-nominates-trump-nobel-peace-prize-2025-07-07/); [AP](https://apnews.com/article/trump-iran-israel-netanyahu-gaza-ceasefire-30dba4ae46fbec44dbe977a547e612f4)
+- `2025-07-07-08`: [NPR](https://www.npr.org/2025/07/08/nx-s1-5460886/irs-now-says-pastors-can-endorse-political-candidates); [Reuters](https://www.reuters.com/legal/government/churches-can-endorse-political-candidates-congregations-irs-says-2025-07-08/)
+- `2025-07-06-01`: [The New York Times](https://www.nytimes.com/2025/07/05/us/politics/texas-floods-warnings-vacancies.html); [FactCheck.org](https://www.factcheck.org/2025/07/staffing-cuts-at-nws-and-the-tragic-flooding-in-texas/)
+- `2025-07-06-02`: [TRAC](https://tracreports.org/whatsnew/email.250718.html); [AP](https://apnews.com/article/fact-check-trump-immigration-crime-ice-criminal-dangerous-violent-99557d9d68642004193a9f4b7668162e)
+- `2025-07-06-03`: [Reuters](https://www.reuters.com/world/china/trump-says-tariff-letters-12-countries-signed-going-out-monday-2025-07-05/); [AP](https://apnews.com/article/trump-tariffs-deadline-bessent-negotiations-94f8f81ad7fe60748198c4f115f3671b)
+- `2025-07-06-04`: [USCIS](https://www.uscis.gov/newsroom/news-releases/uscis-deploys-common-sense-tools-to-verify-voters); [USCIS](https://www.uscis.gov/save/current-user-agencies/guidance/voter-registration-and-voter-list-maintenance-fact-sheet)
+- `2025-07-06-05`: [The New York Times](https://www.nytimes.com/live/2025/07/06/us/texas-floods); [Claims Journal](https://www.claimsjournal.com/news/national/2025/07/10/331698.htm)
+- `2025-07-06-07`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/06/elon-musk-america-party-scott-bessent); [BBC](https://www.bbc.com/news/articles/cy4n09lpz41o)
+- `2025-07-06-08`: [AP](https://apnews.com/article/jeffrey-epstein-justice-department-pam-bondi-03fbcd024f631440f7ed62b3c6927db3); [U.S. Department of Justice](https://www.justice.gov/opa/media/1407001)
+- `2025-07-05-01`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/05/far-right-mens-clubs-old-glory)
+- `2025-07-05-02`: [USCCB](https://www.usccb.org/news/2025/us-bishops-president-reacts-passage-one-big-beautiful-bill-act); [Snopes](https://www.snopes.com/fact-check/trump-budget-bill-us-catholic-bishops/)
+- `2025-07-05-03`: [Reuters](https://www.reuters.com/world/us/how-republican-spending-bill-super-charges-immigration-enforcement-2025-07-02/); [The New York Times](https://www.nytimes.com/2025/07/12/us/politics/ice-expansion-concerns.html)
+- `2025-07-05-04`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/07/annual-measles-cases-record); [Axios](https://www.axios.com/2025/07/07/measles-cases-high-eliminated-us)
+- `2025-07-05-05`: [The Financial Express](https://www.financialexpress.com/world-news/us-news/theres-no-deadline-white-house-insider-says-trump-tariffs-are-fake-and-a-theatrical-show/3904631/); [The Guardian](https://www.theguardian.com/us-news/2025/jul/13/trump-tariffs-eu-mexico-kevin-hassett)
+- `2025-07-04-01`: [AP](https://apnews.com/article/trump-sign-tax-cut-bill-july-4-3804df732e461a626fd8c2b43413c3f0); [Reuters](https://www.reuters.com/legal/government/trump-sign-major-tax-cut-spending-bill-into-law-friday-2025-07-04/)
+- `2025-07-04-02`: [Reuters](https://www.reuters.com/world/us/trump-planning-ufc-fight-white-house-us-250th-anniversary-2025-07-04/); [AP](https://apnews.com/article/trump-ufc-white-house-america-250-a9a819e6610a8390b5d1a794c276d03e)
+- `2025-07-04-03`: [Los Angeles Times](https://www.latimes.com/california/story/2025-07-03/video-captures-ice-agents-allegedly-peeing-on-school-grounds); [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/immigration-agents-urinating-pico-rivera-high-school-parking-lot/)
+- `2025-07-04-04`: [NBC News](https://www.nbcnews.com/politics/trump-administration/social-security-administration-sends-misleading-email-lauding-trumps-n-rcna216990); [Axios](https://www.axios.com/2025/07/07/social-security-email-big-beautiful-bill)
+- `2025-07-04-05`: [Newsweek](https://www.newsweek.com/ice-agents-salaries-benefits-recruitment-bonuses-big-beautiful-bill-2098015); [Federal News Network](https://federalnewsnetwork.com/budget/2025/07/dhs-prepares-for-unprecedented-spending-surge-under-big-beautiful-bill/)
+- `2025-07-04-06`: [NPR](https://www.npr.org/2025/06/30/nx-s1-5445398/denaturalization-trump-immigration-enforcement); [U.S. Department of Justice](https://www.justice.gov/civil/media/1404046/dl)
+- `2025-07-04-07`: [Los Angeles Times](https://www.latimes.com/california/story/2025-07-11/federal-judge-temporarily-halts-alleged-indiscriminate-immigration-stops); [AP](https://apnews.com/article/california-immigration-stops-arrests-b4d59afc4aa6be4944e67f773aa34096)
+- `2025-07-04-08`: [Snopes](https://www.snopes.com/fact-check/laura-loomer-alligator-post/); [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/laura-loomer-alcatraz-alligator-lives-matter-trump-b2782150.html)
+- `2025-07-04-09`: [Supermarket News](https://www.supermarketnews.com/meat/beef-egg-prices-remain-elevated-with-ground-beef-hitting-new-record-highs-in-july); [AP](https://apnews.com/article/beef-prices-record-high-cattle-steak-cows-e9fc33bbaec6a76fb243e277bbbb7c0e)
+- `2025-07-04-10`: [NBC News](https://www.nbcnews.com/video/trump-says-i-hate-them-about-democrats-in-iowa-remarks-242693189667); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-des-moines-iowa-9)
 
 ### Rewrites (before / after)
 - `2025-08-19-01`
@@ -13626,3 +13919,510 @@ Same rules as batches 1 to 11 (reputable, established outlets, court documents a
 - `2025-07-25-05`
   - Before: Gaza is about to enter a devastating famine.
   - After: U.N.-backed food security experts warned that the worst-case famine scenario was playing out in Gaza.
+- `2025-07-24-01`
+  - Before: Oversight Committee Chair agrees to subpoena Epstein files, make it bipartisan, and Trump is losing his grip over the GOP.
+  - After: After a House Oversight subcommittee voted for it, with several Republicans joining Democrats, Oversight Chair James Comer agreed to subpoena the Justice Department for the Epstein files.
+- `2025-07-24-02`
+  - Before: Newly unveiled video shows Jeffrey Epstein pleading the 5th when asked if he’s been in the presence of Trump, with kids under 18. Epstein pleaded the 5th.
+  - After: Video resurfaced of a 2010 deposition in which Jeffrey Epstein said he had socialized with Trump but invoked the Fifth Amendment when asked whether that happened in the presence of girls under 18.
+- `2025-07-24-03`
+  - Before: Donald Trump was schooled in front of Fed Chair Jerome Powell regarding Fed renovations. He claimed they were over budget, but it turned out that Trump didn’t know how to read a ledger.
+  - After: During a tour of the Federal Reserve renovation, Trump cited a $3.1 billion cost. Powell responded that the figure included a building renovated about five years earlier.
+- `2025-07-24-04`
+  - Before: Senator Markwayne Mullin admits he’s doing what he does to “give Trump cover.”
+  - After: Sen. Markwayne Mullin objected to a resolution seeking release of the Epstein files and said the Republican aim was to "give [Trump] cover."
+- `2025-07-24-05`
+  - Before: The Trump Administration is teaming up with the Catholic Church to fight a law that would require clergy to report child abuse, even if during confession.
+  - After: The Justice Department joined a Catholic Church lawsuit against a Washington law requiring clergy to report child abuse, including abuse disclosed in confession.
+- `2025-07-24-06`
+  - Before: FCC approved the Paramount-Skydance merger after giving Trump what he wanted.
+  - After: The FCC approved the Skydance–Paramount merger after Skydance pledged a CBS News ombudsman and an end to DEI programs. The approval came weeks after Paramount settled Trump's lawsuit for $16 million.
+- `2025-07-24-07`
+  - Before: The New York Times reports the DOJ has over 100,000 unreleased files.
+  - After: The New York Times reported that about 1,000 FBI personnel reviewed roughly 100,000 Epstein-related records, most of which were not released.
+- `2025-07-23-01`
+  - Before: Neofascist fight clubs have started to spread across the globe.
+  - After: Neo-Nazi "active clubs," fitness and fight groups that started in the U.S., have spread to dozens of countries.
+- `2025-07-23-02`
+  - Before: Trump is allegedly furious, and Trump is “paralyzed” about the coverage of the Epstein files.
+  - After: Politico reported, citing people close to the White House, that Trump was "clearly furious" about the Epstein coverage and that the White House was "sort of paralyzed" by it.
+- `2025-07-23-03`
+  - Before: One of the people we got back in a prisoner swap was once convicted of killing three people in Spain.
+  - After: One of the Americans returned in the Venezuela prisoner swap, Dahud Hanid Ortiz, had been convicted in Spain of killing three people in a Madrid law office in 2016.
+- `2025-07-23-04`
+  - Before: U.S. court judge denies DOJ’s request to release the Epstein grand jury transcripts.
+  - After: A federal judge in Florida denied the Justice Department's request to unseal grand jury transcripts from the Epstein investigations there, citing grand jury secrecy rules.
+- `2025-07-23-05`
+  - Before: Tulsi Gabbard announced that she’s referring Obama to the DOJ for “treason” and “interference” in the 2016 election. No such evidence exists; this is to distract the public from the Epstein files.
+  - After: Tulsi Gabbard referred Obama administration officials to the Justice Department, alleging a "treasonous conspiracy" over the 2016 Russia intelligence assessment. Fact-checkers said her claims were misleading and unsupported.
+- `2025-07-23-06`
+  - Before: It has been revealed that Trump’s name was in the Epstein files; Trump knew this back in May. Thus, Trump was caught lying to the public.
+  - After: The Wall Street Journal reported that Justice Department officials told Trump in May that his name appeared in the Epstein files, alongside many others. The White House called the report "fake news."
+- `2025-07-23-07`
+  - Before: A subcommittee in the House voted to subpoena the Epstein files. Several Republicans broke from MAGA in this vote.
+  - After: A House Oversight subcommittee voted 8–2 to subpoena the Justice Department for the Epstein files, with three Republicans joining Democrats.
+- `2025-07-23-09`
+  - Before: South Park scorched earth against Paramount and Donald Trump in a brilliant episode.
+  - After: South Park's season premiere satirized Trump and Paramount's $16 million settlement with him.
+- `2025-07-22-01`
+  - Before: Attorney General Pam Bondi has contacted Ghislaine Maxwell’s counsel to discuss what she knows about the Epstein files.
+  - After: At Attorney General Pam Bondi's direction, Deputy Attorney General Todd Blanche contacted Ghislaine Maxwell's lawyers to ask whether she would speak with prosecutors.
+- `2025-07-22-02`
+  - Before: Speaker Johnson is trying to compel President Obama to testify, but we’re not sure about what.
+  - After: Speaker Mike Johnson said he would be willing to bring former President Obama before Congress over the Trump-Russia investigation, following Tulsi Gabbard's release of documents.
+- `2025-07-22-03`
+  - Before: A 55-year-old citizen in Vietnam died in the custody of ICE. The cause of death is being investigated.
+  - After: Tien Xuan Phan, a 55-year-old Vietnamese national, died in ICE custody in Texas. The cause of death was under investigation.
+- `2025-07-22-04`
+  - Before: Trump wants to get Jimmy Kimmel and Jimmy Fallon fired as well.
+  - After: After CBS canceled Stephen Colbert's show, Trump posted that Jimmy Kimmel was "NEXT" and that Jimmy Fallon would follow.
+- `2025-07-22-05`
+  - Before: Mike Johnson decides to shut down and send the House into recess early so that they cannot vote on releasing the Epstein files, thus protecting pedophiles.
+  - After: Speaker Mike Johnson sent the House home a day early for its summer recess after a dispute over Epstein-file votes stalled the Rules Committee.
+- `2025-07-22-06`
+  - Before: A deaf and mute DACA recipient was held by ICE for over a month. He was here legally, with no criminal history. It took one month to get the bond.
+  - After: ICE detained Javier Diaz Santana, a deaf DACA recipient with no criminal record, for about 25 days before he was released on bond.
+- `2025-07-22-07`
+  - Before: Obama blasts Trump in a rare rebuke regarding treason allegations
+  - After: In a rare statement, Obama's office called Trump's treason accusations "bizarre," "ridiculous" and "a weak attempt at distraction."
+- `2025-07-22-08`
+  - Before: After Colbert was canceled, Trump announced that CBS News had agreed to provide Trump with $20 million in advertising.
+  - After: Days after CBS canceled Stephen Colbert's show, Trump claimed Skydance would give him $20 million or more in advertising or PSAs. The claim was unconfirmed, and Paramount said its settlement included no PSAs.
+- `2025-07-22-09`
+  - Before: CNN uncovered new photographs of a deeper relationship between Epstein and Trump
+  - After: CNN found previously unreported photos and video of Trump and Jeffrey Epstein together, including Epstein at Trump's 1993 wedding.
+- `2025-07-22-10`
+  - Before: Masked ICE agents detain another Afghan translator who helped our troops in Afghanistan. He was here legally.
+  - After: Masked ICE agents detained an Afghan interpreter who had worked with U.S. troops, after a routine green card appointment in Connecticut. He had entered the U.S. legally.
+- `2025-07-21-01`
+  - Before: A Human Rights Watch report reports that detainees were told to “eat like a dog.” There are a lot of other issues they are having that violate their human rights. This includes the Krome Detention Facility in Miami.
+  - After: A Human Rights Watch report alleged abuses at Florida immigration detention sites, including Krome. Detainees at the Federal Detention Center in Miami said they were made to eat "like dogs."
+- `2025-07-21-02`
+  - Before: Alligator Alcatraz report says that a man was sent outside in the hot sun, but he was forced to stay outside in the hot sun. Another was punched in the ribs.
+  - After: A detainee at "Alligator Alcatraz" said guards shackled him and left him in an outdoor "box" in the sun for hours without water.
+- `2025-07-21-03`
+  - Before: ICE says they will “flood the zone” in New York City after New York City blocked an office from being set up in New York.
+  - After: Border czar Tom Homan said ICE would "flood the zone" in New York City after the city blocked ICE from operating on Rikers Island.
+- `2025-07-21-04`
+  - Before: Costs for coffee and beef are soaring because of Trump’s tariffs.
+  - After: Coffee prices were expected to rise under Trump's planned 50% tariff on Brazil. Beef prices were at record highs, driven mainly by drought and herd shortages, with tariffs adding pressure.
+- `2025-07-21-05`
+  - Before: Trump releases hundreds of thousands of documents despite the objections of the King family.
+  - After: The Trump administration released more than 240,000 pages of FBI records on Martin Luther King Jr. despite objections from his family.
+- `2025-07-21-06`
+  - Before: Trump removed the Wall Street Journal from the press pool in retaliation for the story because the WSJ ran the Epstein story.
+  - After: The White House removed the Wall Street Journal from the press pool for Trump's Scotland trip, citing its Epstein story.
+- `2025-07-21-07`
+  - Before: In an investigative journal, Joey Scott said that a man was detained, but he had a judge's order that he was here legally, and he was told, “Judges' orders don’t matter, only the president.”
+  - After: A man detained by ICE at a Los Angeles check-in was told, according to his partner, that "judges' orders don't matter, only the president."
+- `2025-07-21-08`
+  - Before: MLK's daughter, Bernice King, trolls Trump.
+  - After: After the release of FBI files on her father, Bernice King posted, "Now, do the Epstein files."
+- `2025-07-20-01`
+  - Before: Ice Acting Director said he will allow ICE agents to continue to use masks, and also, confirmed that ICE is working with the federal government to target undocumented immigrants.
+  - After: Acting ICE Director Todd Lyons said he would continue to allow agents to wear masks, and confirmed ICE was using Medicaid data to locate immigrants.
+- `2025-07-20-02`
+  - Before: Atlanta journalist is facing deportation for doing his job, despite the fact that all charges against him has been dropped.
+  - After: Atlanta journalist Mario Guevara remained in ICE detention and faced deportation even after all criminal charges against him, filed while he covered a protest, were dropped.
+- `2025-07-20-03`
+  - Before: Trump is demanding that the Washington Commanders changes their name to the Washington Redskins.
+  - After: Trump demanded that the Washington Commanders change their name back to the Redskins.
+- `2025-07-20-04`
+  - Before: DNI Tulsi Gabbard is talking about prosecuting Barack Obama to possibly prosecute Barack Obama. The claims of treason has not been backed up by evidence.
+  - After: Director of National Intelligence Tulsi Gabbard said Obama administration officials should be prosecuted over the 2016 Russia intelligence assessment. Fact-checkers found her treason claims unsupported.
+- `2025-07-20-06`
+  - Before: Trump is now threatening to put a restriction, and prevent a move to another area of D.C. if they don’t change their name to the Redskins.
+  - After: Trump threatened to restrict the Commanders' deal for a new stadium in D.C. unless the team readopted the Redskins name. His ability to block the deal is limited.
+- `2025-07-20-07`
+  - Before: New York Times reports Maria Farmer reported to the FBI about some uncomfortable situation with Donald Trump and Epstein.
+  - After: The New York Times reported that Epstein accuser Maria Farmer said she urged the FBI in 1996 and 2006 to look into Epstein's associates, including Trump. A 1996 FBI complaint released later did not mention Trump.
+- `2025-07-20-08`
+  - Before: Trump posted an image of Obama in an orange jumpsuit, and an AI video of him being arrested.
+  - After: Trump reposted an AI-generated video showing Obama being arrested in the Oval Office and then in an orange jumpsuit in a cell.
+- `2025-07-19-01`
+  - Before: Former Director of National Intelligence James Clapper sponsored a bomb sniffing dog, and the Trump Administration blocked Clapper from the attending the dogs graduation.
+  - After: Former Director of National Intelligence James Clapper was barred from attending the CIA graduation of a bomb-detection dog he sponsored, after Trump revoked his security clearance.
+- `2025-07-19-03`
+  - Before: Six California National Guardsmen are speaking out against their deployment to Los Angeles.
+  - After: California National Guard members questioned the purpose of their deployment to Los Angeles, describing low morale and concern about supporting immigration enforcement.
+- `2025-07-19-04`
+  - Before: MLS teams are facing revolt from soccer fans for not speaking out against ICE raids.
+  - After: MLS supporter groups protested and boycotted matches over their clubs' silence on ICE raids.
+- `2025-07-19-05`
+  - Before: According to NYT, Trumps relationship with Epstein was a lot closer than was let on.
+  - After: The New York Times reported on Trump's relationship with Epstein, which accounts suggested was closer than Trump had acknowledged.
+- `2025-07-19-06`
+  - Before: Tourists who visit the US will to pay a $250 “visa integrity fee”.
+  - After: The One Big Beautiful Bill Act created a $250 "visa integrity fee" for visitors who need a U.S. visa. Visa Waiver Program travelers are exempt.
+- `2025-07-18-01`
+  - Before: Trump claims that he doesn’t draw pictures, and people have come out with pictures that Trump has drawn.
+  - After: Denying the Epstein birthday letter report, Trump said he does not draw pictures. Drawings he had donated to charity auctions in the past then resurfaced.
+- `2025-07-18-02`
+  - Before: Trump states that he wants to reopen Alcatraz Prison in San Fracisco despite high costs to operate.
+  - After: Trump's plan to reopen Alcatraz as a prison could cost about $2 billion, according to reports.
+- `2025-07-18-03`
+  - Before: Health Insurance are expected to skyrocket if people are getting it through the ACA. The OBBBA have done away with the subsidies.
+  - After: ACA marketplace premiums were expected to see their biggest increase since 2018, partly because enhanced subsidies were set to expire at the end of 2025.
+- `2025-07-18-04`
+  - Before: ICE detains a father who dropping off their child at preschool.
+  - After: ICE detained a father outside his child's preschool in Beaverton, Oregon, after he dropped the child off.
+- `2025-07-18-05`
+  - Before: Senator Durbin states that FBI officials were told to flag anything that referenced Donald Trump in their search of the files.
+  - After: Sen. Dick Durbin said FBI personnel reviewing the Epstein files were told to flag any records that mentioned Trump.
+- `2025-07-18-06`
+  - Before: Donald Trump tells a lie about his uncle being Ted Kazynski’s student at MIT. Kazynski went to Harvard.
+  - After: Trump claimed his uncle, an MIT professor, had taught Ted Kaczynski. Kaczynski attended Harvard and the University of Michigan, not MIT.
+- `2025-07-18-07`
+  - Before: Department of Agriculture ends a 35 year old program giving help to minority farmers.
+  - After: The Agriculture Department stopped giving race- and sex-based "socially disadvantaged" preferences in many farm programs, aid that had helped minority farmers.
+- `2025-07-18-08`
+  - Before: Trump seeks $10b worth of damages against the Wall Street Journal
+  - After: Trump sued the Wall Street Journal and Rupert Murdoch for at least $10 billion over its report on his alleged birthday letter to Epstein.
+- `2025-07-18-09`
+  - Before: Trump Admin destroy contraception intended for women in Africa where they need them.
+  - After: The Trump administration planned to destroy about $9.7 million in USAID-funded contraceptives meant for women in Africa. Belgian officials later said the supplies were still in storage.
+- `2025-07-17-01`
+  - Before: Trump goes on a profanity laced tirade against supporters saying that he doesn’t want their support. He appears to be losing it.
+  - After: Trump called supporters who believed what he called the Epstein "hoax" "weaklings" and said, "I don't want their support anymore."
+- `2025-07-17-02`
+  - Before: New report by Wired reports that there was actually a 3 full minute gap on the Bureau of Prisons camera on Epstein’s door at the Manhattan Prison.
+  - After: A WIRED analysis found that the Justice Department's "raw" video from outside Epstein's cell was assembled from clips and that nearly three minutes had been trimmed from one of them.
+- `2025-07-17-03`
+  - Before: It’s been estimated that Trumps pardons have cost taxpayers over $1b, not to mention the fact that the victims who are pardoned are no longer required to pay restitution.
+  - After: House Judiciary Committee Democrats estimated that Trump's pardons could erase about $1.3 billion in restitution, fines and forfeitures, much of it owed to victims.
+- `2025-07-17-04`
+  - Before: Congressional Republicans defunded NPR and PBS, as well as USAID and other vital programs.
+  - After: Congressional Republicans passed a $9 billion rescissions package that cut $1.1 billion for public broadcasting, which funds NPR and PBS, and about $8 billion in foreign aid.
+- `2025-07-17-05`
+  - Before: Senatory Ron Wyden exposes that Trump Administration has thousands of bank transfer with regards to Epistein that the Justice Department is not releasing.
+  - After: Sen. Ron Wyden said Treasury records included bank reports flagging more than $1.5 billion in Epstein-related transactions, and he pushed for their release.
+- `2025-07-17-06`
+  - Before: A 15 year old child, named Alexis, was sent to Alligator Auschwitz despite the fact that the facility is not meant for minors, and the child has no criminal record.
+  - After: A 15-year-old boy with no criminal record was briefly held at "Alligator Alcatraz," an adult facility, before being moved to a shelter for children.
+- `2025-07-17-07`
+  - Before: Senate Republicans block a resolution to release the Epstein files.
+  - After: Senate Republicans blocked a resolution demanding the release of the Epstein files.
+- `2025-07-17-08`
+  - Before: Medicaid made a deal with ICE to be able to have them examine the personal information of people on Medicaid.
+  - After: Under a new agreement, the administration gave ICE access to personal data on Medicaid enrollees, including addresses. A federal judge later blocked the access for enrollees in 20 states.
+- `2025-07-17-09`
+  - Before: Wall Street Journal publishes a bombshell report regarding Trump’s long time connection with Epstein. It says that Trump wrote a letter with an outline of a naked woman.
+  - After: The Wall Street Journal reported that a 2003 birthday album for Epstein included a letter bearing Trump's name, framed by a drawing of a naked woman. Trump denied writing it.
+- `2025-07-17-10`
+  - Before: CBS cancels late show with Steven Colbert, quite possibly due to pressure to get the Skydance merger approved.
+  - After: CBS canceled "The Late Show with Stephen Colbert," calling it a financial decision. Lawmakers questioned whether it was linked to the pending Skydance merger; Paramount and Skydance denied any link.
+- `2025-07-17-11`
+  - Before: Trump states he will sue the WSJ with regards to the bombshell report they’ve published.
+  - After: Trump said he would sue the Wall Street Journal over its Epstein birthday letter report.
+- `2025-07-16-01`
+  - Before: Apparently the Justice Department wants to inspect voting machines
+  - After: The Justice Department contacted states seeking voter data and access to voting machines, according to sources.
+- `2025-07-16-02`
+  - Before: IRS is building a computer program that is can build a database for ICE
+  - After: The IRS was building a system to share taxpayer records with ICE to help locate immigrants. A federal appeals court later halted the disclosures.
+- `2025-07-16-03`
+  - Before: Trump apparently in on the verge of firing Fed Chair Jerome Powell
+  - After: Trump told Republican lawmakers he would likely fire Fed Chair Jerome Powell soon, then publicly said it was "highly unlikely."
+- `2025-07-16-04`
+  - Before: Trump surprised Powell was appointed as Chair of the Fed, when it was Trump who appointed him.
+  - After: Trump said he was "surprised" when Jerome Powell was appointed Fed chair. Trump himself nominated Powell for the job in 2017.
+- `2025-07-16-05`
+  - Before: Pam Bondi fires Maureen Comey, who led the prosecution of Epstein, Ghislaine Maxwell, and Diddy.
+  - After: The Justice Department fired Maurene Comey, a federal prosecutor who worked on the Sean Combs case and the Epstein and Maxwell cases. No reason was given.
+- `2025-07-16-06`
+  - Before: DHS collected DNA from migrant children and uploaded it into the DNA database COTIS.
+  - After: Customs and Border Protection, part of DHS, collected DNA from more than 133,000 migrant children and teens from 2020 to 2024 and submitted the profiles to the FBI's CODIS criminal database.
+- `2025-07-16-07`
+  - Before: Pam Bondi has ordered the government to stop all online materials to help those with limited English proficiency.
+  - After: Attorney General Pam Bondi directed federal agencies to cut non-essential services in languages other than English, and the Justice Department suspended its language-access website, LEP.gov.
+- `2025-07-16-08`
+  - Before: Video of a 17 year old Stephen Miller is on video celebrating torture in Iraq
+  - After: A resurfaced 2003 high school video showed a teenage Stephen Miller joking that "torture is a celebration of life" in reference to Saddam Hussein's regime. The White House called it a comedy sketch.
+- `2025-07-15-01`
+  - Before: Republicans voted to block the release the names on the Epistein list
+  - After: Republicans on the House Rules Committee voted down a Democratic amendment to require the release of the Epstein files.
+- `2025-07-15-02`
+  - Before: Inflation rose higher than expected due to tariffs
+  - After: Annual inflation rose to 2.7% in June from 2.4% in May, as prices for some tariff-affected goods began to climb.
+- `2025-07-15-03`
+  - Before: Trump is now calling for the prosecution of Adam Schiff for somer reason
+  - After: Trump said Sen. Adam Schiff should be "brought to justice" over alleged mortgage fraud after a federal housing official referred the matter to the Justice Department. Schiff denied wrongdoing.
+- `2025-07-15-04`
+  - Before: An Irish tourist was leasing out beds to ICE detention, and the tourist said it was less than human.
+  - After: An Irish tourist held by ICE for months after overstaying his visit by three days said detainees were treated as "less than human."
+- `2025-07-15-05`
+  - Before: Trump Admin orders to incinerate nearly 500 metric tons of emergency food.
+  - After: The Trump administration destroyed nearly 500 metric tons of emergency food aid that expired in a warehouse after USAID cuts.
+- `2025-07-15-06`
+  - Before: Trump makes up claims that the Epstein file was made up by Obama, Biden, and Comey.
+  - After: Trump claimed the Epstein files were "made up" by James Comey, Barack Obama and Joe Biden. Fact-checkers found that false: the investigations took place under the Bush administration and Trump's first term.
+- `2025-07-15-07`
+  - Before: Texas Attorney General Ken Paxton threatens to arrest Democrats in order to break qurom.
+  - After: Texas Attorney General Ken Paxton threatened to arrest Democratic lawmakers who left the state to break quorum during the redistricting session.
+- `2025-07-15-08`
+  - Before: A lawyer is saying that she was told the Florida Highway Patrol is stopping someone who “look Hispanic.”
+  - After: An immigration lawyer said a Florida Highway Patrol officer called Border Patrol on her client because he "looked Hispanic" and had a Hispanic name.
+- `2025-07-14-01`
+  - Before: Taco will be place 100% tariff on Russia if they don’t agree to a ceasefire. Trump is desperate.
+  - After: Trump threatened secondary tariffs of about 100% on countries buying Russian exports if Russia did not agree to a Ukraine peace deal within 50 days.
+- `2025-07-14-02`
+  - Before: Trump wants Texas to gerrymander their districts so that they can gain 4 seats
+  - After: Trump urged Texas Republicans to redraw the state's congressional map to gain five Republican seats.
+- `2025-07-14-03`
+  - Before: DoD is entering into a $200 million contract with Grok.
+  - After: The Defense Department awarded contracts worth up to $200 million each to xAI, maker of Grok, and to Anthropic, Google and OpenAI.
+- `2025-07-14-04`
+  - Before: Stephen Miller is urging all red states to build their own alligator alcatraz
+  - After: Stephen Miller urged Republican-led states to build their own detention centers modeled on Florida's "Alligator Alcatraz."
+- `2025-07-14-05`
+  - Before: SCOTUS cleared the way for Trump to dismantle the Department of Education
+  - After: The Supreme Court allowed the Trump administration to resume mass layoffs at the Education Department as part of its plan to dismantle the agency.
+- `2025-07-14-06`
+  - Before: Trump tried to keep the FIFA World Cup for himself. WTF?
+  - After: Trump said a Club World Cup trophy would stay in the Oval Office after the tournament. FIFA said the original remained at its headquarters and that the Oval Office trophy was a separate version.
+- `2025-07-14-07`
+  - Before: Pam Bondi fired the top ethics advisor at the Department of Justice
+  - After: Attorney General Pam Bondi fired Joseph Tirrell, the Justice Department's top ethics official, without giving a reason.
+- `2025-07-14-08`
+  - Before: ICE will not longer allow undocumented migrants to have bond
+  - After: ICE declared that immigrants who entered the U.S. without inspection are ineligible for bond hearings, a policy covering millions of people.
+- `2025-07-13-01`
+  - Before: First death comes from ICE raids
+  - After: Farmworker Jaime Alanís died after falling from a greenhouse roof during an immigration raid at a Camarillo, California, farm. DHS said he was not being pursued.
+- `2025-07-13-02`
+  - Before: DeSantis, blessed by Trump, are trying to skirt laws in order to make Alligator Auschwitz as cruel as possible
+  - After: Environmental groups sued, alleging Florida used Gov. Ron DeSantis's emergency powers to build "Alligator Alcatraz" with Trump administration backing while bypassing required environmental reviews.
+- `2025-07-13-03`
+  - Before: ICE preparing to turbocharge deportations to third party countries, without guarantees of human rights, and given 6 hours notice.
+  - After: An ICE memo said migrants could be deported to third countries with as little as six hours' notice, or with no notice if the State Department accepted diplomatic assurances.
+- `2025-07-13-04`
+  - Before: Reported that nearly ⅓ of those sent to Alligator Auschwitz do not have criminal convictions or criminal charges
+  - After: A Miami Herald and Tampa Bay Times review found that more than a third of those held at "Alligator Alcatraz" had no criminal convictions or pending charges.
+- `2025-07-13-05`
+  - Before: Trump booed at the FIFA World Cup championship
+  - After: Trump was met with boos and some cheers at the FIFA Club World Cup final.
+- `2025-07-13-06`
+  - Before: Michigan clock company that has been open for more than 90 years is going out of company because of the tariffs.
+  - After: Howard Miller, a nearly century-old Michigan clock maker, announced it would close, citing tariffs along with weak housing demand and other factors.
+- `2025-07-12-01`
+  - Before: Trump threatens to revoke Rosie O’Donnell citizenship for some reason. Note: Trump can’t do this.
+  - After: Trump said he was considering revoking Rosie O'Donnell's citizenship. As a U.S.-born citizen, she cannot legally be stripped of it.
+- `2025-07-12-02`
+  - Before: For no apparent reason, Trump will raise tariffs by 30% on Mexico and the European Union.
+  - After: Trump announced 30% tariffs on goods from Mexico and the European Union starting Aug. 1, citing trade barriers with the EU and fentanyl with Mexico.
+- `2025-07-12-03`
+  - Before: After 1,300 State Department lost their job, someone posted “resist fascism” message at Foggy Bottom.
+  - After: As the State Department laid off more than 1,300 staff, anonymous signs appeared at its Foggy Bottom headquarters urging employees to "resist fascism."
+- `2025-07-12-04`
+  - Before: Federal judge rules that ICE cannot continue to arrest people without probably cause. They are taking detainees to a place called B18, which is a basement in a federal building, without giving them access to adequate council, or survival necessities.
+  - After: A federal judge barred immigration agents in Los Angeles from stopping people without reasonable suspicion, including based on race, language, location or job, and ordered that detainees at the B-18 facility be given access to lawyers.
+- `2025-07-12-05`
+  - Before: Several Florida Congressmembers toured Alligator Auschwitz, and all report the facility has horrid human rights abuses.
+  - After: Florida Democratic lawmakers who toured "Alligator Alcatraz" said they saw detainees packed into cages and poor food and sanitation.
+- `2025-07-12-06`
+  - Before: Trump is attacking his own FBI on Truth Social
+  - After: Trump posted on Truth Social defending Attorney General Pam Bondi over the Epstein case, saying "selfish people" were trying to hurt his administration and urging the FBI to move on to other priorities.
+- `2025-07-12-07`
+  - Before: MAGA on the verge of civil war over Epstein files
+  - After: The handling of the Epstein files split Trump's supporters, with some influencers calling for Bondi's firing.
+- `2025-07-11-01`
+  - Before: Erez Reuveni, a former Justice Department lawyer, has blown the whistle on the Trump administration, accusing it of disregarding court orders and due process in deportation cases. He claims DOJ leadership, particularly nominee Emil Bove, encouraged ignoring judges to advance the administration’s immigration agenda.
+  - After: Former Justice Department lawyer Erez Reuveni filed a whistleblower complaint alleging that department leaders, including judicial nominee Emil Bove, encouraged disregarding court orders in deportation cases. The department denied the account.
+- `2025-07-11-02`
+  - Before: NBC reports despite record apprehensions, deportations remain low
+  - After: NBC News reported that despite record immigration arrests, deportations remained well below the pace the administration had promised.
+- `2025-07-11-03`
+  - Before: According to ‘The Atlantic’, Trumps corruption has far outpaced any other president in history.
+  - After: An article in The Atlantic argued that the scale of Trump's self-dealing in office exceeds that of any past presidential scandal.
+- `2025-07-11-04`
+  - Before: Ice agents allegedly approached a group of young men of color were attending a hitting academy and ask them about their legal status, even though they were all American citizens.
+  - After: A New York youth baseball coach said ICE agents questioned his players, all U.S. citizens, about their status after a practice in Riverside Park. ICE denied conducting enforcement there.
+- `2025-07-11-05`
+  - Before: Tom Hohman, Trump’s border czar, said based on “totality of circumstances” that ICE agents can detain someone based on appearance alone. ICE cannot detain someone based on physical appearance because that is racial profiling.
+  - After: Border czar Tom Homan said immigration agents need only reasonable suspicion to briefly detain someone, based on the "totality of circumstances," which he said could include physical appearance, location and occupation.
+- `2025-07-11-06`
+  - Before: Drama in the Department of Justice where AG Pam Bondi argued with FBI Deputy Director Dan Bongino regarding the Epstein files.
+  - After: Attorney General Pam Bondi and FBI Deputy Director Dan Bongino reportedly clashed at the White House over the handling of the Epstein files, and Bongino was said to be considering resigning.
+- `2025-07-11-07`
+  - Before: Wired Magazine reports that that metadata shows that the Epstein surveillance video was likely edited or doctored.
+  - After: WIRED reported that metadata showed the Justice Department's "raw" Epstein prison video was likely modified, having been assembled from clips in editing software.
+- `2025-07-11-08`
+  - Before: Trump Admin quietly rescinds plans to abolish FEMA due to public backlash
+  - After: After the Texas floods, the Trump administration moved away from abolishing FEMA, saying it would instead remake the agency.
+- `2025-07-11-09`
+  - Before: Disabled U.S. veteran who is a U.S. citizen was detained by ICE while working as a security guard of a raided farm. They have been unable to locate him.
+  - After: George Retes, a disabled Army veteran and U.S. citizen working as a security guard, was detained during the Camarillo farm raid and held for three days without charges before being released.
+- `2025-07-11-12`
+  - Before: New York Times reports that FEMA did not answer ⅔ of calls from residents of Texas due to the fact that Secretary Noem did not renew contracts of companies and many of those who were at the call centers lost their jobs because of her actions.
+  - After: FEMA failed to answer thousands of calls from Texas flood survivors after its call-center contracts lapsed and were not renewed for several days under a Noem spending-approval rule.
+- `2025-07-10-01`
+  - Before: Morale at an all time low at ICE
+  - After: Current and former ICE employees described morale as unusually low amid pressure to meet daily arrest targets.
+- `2025-07-10-02`
+  - Before: Trump tells the Liberian president “you speak such good English”, when the national language of Liberia is English.
+  - After: Trump praised Liberian President Joseph Boakai's "good English" and asked where he learned it. English is Liberia's official language.
+- `2025-07-10-03`
+  - Before: Federal judge blocks Trump’s executive order that Trump cannot deny citizenship to newborn babies born from his unconstitutional order
+  - After: A federal judge in New Hampshire certified a nationwide class and blocked Trump's executive order denying citizenship to some babies born in the U.S.
+- `2025-07-10-04`
+  - Before: Trump rolls back SAFE plan making student loan borrowers have to pay back interest on their loans.
+  - After: The Education Department said interest would resume Aug. 1 on loans of borrowers in the SAVE repayment plan.
+- `2025-07-10-05`
+  - Before: Trump chooses Nick Adams an inexperienced internet troll as Ambassador to Malaysia.
+  - After: Trump nominated Nick Adams, a self-described "alpha male" influencer with no diplomatic experience, as ambassador to Malaysia.
+- `2025-07-10-06`
+  - Before: Cops probed Trump’s 22 year old terror chief who was investigated four years ago regarding a love triangle gone wrong.
+  - After: Reports said police in Cedar Park, Texas, looked into messages that Thomas Fugate, now the 22-year-old head of a DHS counterterrorism office, sent to a teenager in 2020. No charges were reported, and DHS disputed that there was a formal investigation.
+- `2025-07-10-07`
+  - Before: ICE attorney resigns in protest regarding mass deportations. Adam Boyd believes that it is no longer about protecting Americans, and more who can achieve stats for deportations.
+  - After: ICE attorney Adam Boyd resigned, saying the agency had shifted from protecting the country to a contest over how many deportations could be reported.
+- `2025-07-10-08`
+  - Before: Massive ICE raid in Ventura County where ICE landed a helicopter on a farm to resupply agents.
+  - After: Federal agents carried out a large immigration raid at a Ventura County cannabis farm, with helicopters flying low over the fields as protesters clashed with agents.
+- `2025-07-10-09`
+  - Before: ICE sent DACA recipient to Alligator Alcatraz despite only a record of driving on a suspended license and no criminal record.
+  - After: ICE sent a DACA recipient to "Alligator Alcatraz" after he missed a court date over driving with a suspended license. His attorney said he had no criminal record.
+- `2025-07-10-10`
+  - Before: Whitehouse Official account compares Trump to Superman
+  - After: The official White House account posted an image depicting Trump as Superman.
+- `2025-07-09-01`
+  - Before: Trump is floating the idea of the federal government taking over New York
+  - After: Trump suggested the federal government could "run" New York City if Zohran Mamdani became mayor. Experts said he has no legal authority to do so.
+- `2025-07-09-02`
+  - Before: Catholic church is authorizing Priests in San Bernardino Diocese to not attend mass due to immigration issues.
+  - After: The Catholic bishop of San Bernardino excused Catholics who fear immigration enforcement from the obligation to attend Sunday Mass.
+- `2025-07-09-03`
+  - Before: ICE tried to intimidate the Puerto Rican facility in Chicago, which is racial profiling
+  - After: Chicago officials said Homeland Security agents targeted and intimidated the National Museum of Puerto Rican Arts & Culture by gathering in its parking lot. DHS said the agents were holding a briefing before an unrelated operation.
+- `2025-07-09-04`
+  - Before: ICE detains a children's hospital chaplain for Cincinatti Muslim chaplain, when he had legal status.
+  - After: ICE detained Ayman Soliman, a former Muslim chaplain at Cincinnati Children's Hospital, at an asylum check-in. He was released in September after his asylum status was reinstated.
+- `2025-07-09-05`
+  - Before: Greg Abbott makes an announcement that would allow gerrymandering for Congressional seats
+  - After: Texas Gov. Greg Abbott added congressional redistricting to the agenda of a special legislative session.
+- `2025-07-09-06`
+  - Before: Trump wants to impose a 50% tariff on Brazil because he doesn’t like the fact that Jair Bolsonaro is being prosecuted.
+  - After: Trump announced a 50% tariff on Brazilian goods, citing what he called a "witch hunt" prosecution of former President Jair Bolsonaro.
+- `2025-07-09-07`
+  - Before: It is being found that Secretary Noem didn’t send search and rescue efforts for 72 hours
+  - After: CNN reported that Homeland Security Secretary Kristi Noem did not authorize FEMA search and rescue teams for more than 72 hours after the Texas floods began. Noem denied there was a delay.
+- `2025-07-09-08`
+  - Before: NASA is gutting staff and funding
+  - After: Nearly 4,000 NASA employees, about 20% of its workforce, agreed to leave through the deferred resignation program, as the administration proposed deep cuts to NASA's budget.
+- `2025-07-08-01`
+  - Before: Agriculture Secretary Brooke Rollins that they will offer no amnest for farm workers, despite farmers unable to find American farm workers.
+  - After: Agriculture Secretary Brooke Rollins said there would be "no amnesty" for migrant farmworkers and suggested adults on Medicaid could replace them. Farmers said that was unrealistic.
+- `2025-07-08-02`
+  - Before: Tom Hohman, Trump’s border czar, demands to stop comparing ICE to Nazis
+  - After: Border czar Tom Homan demanded that Democrats stop comparing ICE to Nazis, saying the rhetoric encouraged attacks on officers.
+- `2025-07-08-03`
+  - Before: Trump freaks out at reporter who talked about Epstein
+  - After: At a Cabinet meeting, Trump cut off a reporter's question about Epstein, asking, "Are you still talking about Jeffrey Epstein?"
+- `2025-07-08-04`
+  - Before: Trump is considering the federal government taking over Washington, D.C.
+  - After: Trump said he was considering a federal takeover of the government of Washington, D.C.
+- `2025-07-08-05`
+  - Before: Musk says Steve Bannon is the in Epstein files
+  - After: Elon Musk posted that Steve Bannon "is in the Epstein files," without offering evidence.
+- `2025-07-08-06`
+  - Before: Major human rights violations are being reported at Alligator Alcatraz including no water to take a shower, they aren’t being fed but once a day with worms in the food, and the lights are on 24 hours a day.
+  - After: Detainees at "Alligator Alcatraz" described worms in their food, meals once a day, lights on around the clock and little access to showers. Officials denied the accounts.
+- `2025-07-08-07`
+  - Before: SCOTUS allows Trump to reduce workforce
+  - After: The Supreme Court allowed the Trump administration to move ahead with plans for mass federal layoffs and agency reorganizations while legal challenges continue.
+- `2025-07-08-08`
+  - Before: ICE officials have taken Bibles away
+  - After: A detainee at "Alligator Alcatraz" said staff confiscated his Bible and told him there was "no right to religion" there. Florida officials called the reported conditions false.
+- `2025-07-08-09`
+  - Before: Secretary Hegseth paused certain aid to Ukraine, and apparently this caused strife in the Whitehouse because Trump did not authorize it.
+  - After: Defense Secretary Pete Hegseth authorized a pause on some weapons shipments to Ukraine without first informing the White House, according to sources. Trump then ordered the shipments resumed.
+- `2025-07-07-01`
+  - Before: ICE is working with the Marine Corp to stop unauthorized people entering military bases?
+  - After: ICE agents were posted at the gates of three Marine Corps bases under a pilot program to screen visitors and deter unauthorized entry.
+- `2025-07-07-02`
+  - Before: Confirmed 27 dead at Camp Mystic who died from the floods
+  - After: Camp Mystic confirmed that 27 campers and counselors died in the Texas floods.
+- `2025-07-07-03`
+  - Before: Donald Trump sent letters to Japan and South Korea that there will be a 25% tariffs.
+  - After: Trump sent letters to Japan and South Korea announcing 25% tariffs on their goods starting Aug. 1.
+- `2025-07-07-04`
+  - Before: Ted Cruz was vacationing in Europe during the Texas floods
+  - After: Sen. Ted Cruz was on a family vacation in Greece when the Texas floods hit and returned two days later.
+- `2025-07-07-05`
+  - Before: ICE is stepping up enforcement in Macarthur Park
+  - After: Federal immigration agents on horseback and in armored vehicles, backed by National Guard troops, swept through MacArthur Park in Los Angeles in what local officials called a show of force.
+- `2025-07-07-06`
+  - Before: Judge blocks parts of the BBB that defunds Planned Parenthood
+  - After: A federal judge temporarily blocked the provision of the One Big Beautiful Bill Act that cut Medicaid funding to Planned Parenthood.
+- `2025-07-07-07`
+  - Before: Netanyahu nominates Trump for a Nobel Peace Prize
+  - After: Israeli Prime Minister Benjamin Netanyahu nominated Trump for the Nobel Peace Prize.
+- `2025-07-07-08`
+  - Before: IRS is stating they will not enforcement Johnson Amendment which bars churches from endorsing candidates.
+  - After: In a court filing, the IRS said churches can endorse political candidates to their congregations without losing their tax-exempt status, a significant change to how it applies the Johnson Amendment.
+- `2025-07-06-01`
+  - Before: Confirmation that the NWS office in San Angelo which oversaw parts that were flooded had missing employees because of DOGE.
+  - After: Key positions were vacant at the National Weather Service office in San Angelo, which covered part of the flooded area, after staff departures this year. Whether the vacancies affected warnings was disputed.
+- `2025-07-06-02`
+  - Before: Report: More than half of those detained in ICE facilities, 50% have no convictions
+  - After: About 71% of people held in ICE detention had no criminal conviction, according to TRAC data.
+- `2025-07-06-03`
+  - Before: Trump admits that a number of countries did not call about tariffs.
+  - After: Trump said letters setting tariff rates would go to about a dozen countries that had not reached trade deals with the U.S.
+- `2025-07-06-04`
+  - Before: Trump building a database to track citizenship status, the first of its kind.
+  - After: The administration overhauled the SAVE system into a nationwide tool for checking citizenship status, linking Social Security and DHS records for voter verification.
+- `2025-07-06-05`
+  - Before: Trump doesn’t rule out phasing out FEMA, blames Biden.
+  - After: Asked about phasing out FEMA during the Texas flood response, Trump said it could be discussed later. He called the flooding a "Biden setup" while saying he would not blame Biden.
+- `2025-07-06-07`
+  - Before: Donald Trump rails against Elon latest post
+  - After: Trump said Elon Musk had gone "off the rails" and called his new political party "ridiculous."
+- `2025-07-06-08`
+  - Before: DOJ reports that Epstein does not have a client list, and did not blackmail anyone.
+  - After: The Justice Department and FBI said their review found no Epstein "client list" and no credible evidence that he blackmailed prominent people.
+- `2025-07-05-01`
+  - Before: U.K. Guardian reports on the “old Glory” club which is a new hate group.
+  - After: The Guardian reported on the Old Glory Club, a far-right men's club network spreading across the U.S. that promotes racist and antisemitic views.
+- `2025-07-05-02`
+  - Before: Catholic Bishops come out against the OBBBA for the massive cuts to the poor
+  - After: U.S. Catholic bishops criticized the One Big Beautiful Bill Act, saying its Medicaid and SNAP cuts would harm the poor.
+- `2025-07-05-03`
+  - Before: ICE prepares to turbo charge deportations
+  - After: The One Big Beautiful Bill Act gave ICE about $75 billion, which the administration planned to use to sharply increase arrests, detention and deportations.
+- `2025-07-05-04`
+  - Before: Measles case surges in America to 1,277 new cases
+  - After: U.S. measles cases reached 1,267 for the year, the highest annual total since 1992.
+- `2025-07-05-05`
+  - Before: Whitehouse insider claims that all tariff policies are fake
+  - After: A White House insider was quoted as calling the tariff deadlines "fake" and a "theatrical show." Other officials said the tariffs were real unless deals improved.
+- `2025-07-04-01`
+  - Before: Taco signs the “Big Ugly Bill”
+  - After: Trump signed the One Big Beautiful Bill Act into law at a July Fourth ceremony at the White House.
+- `2025-07-04-02`
+  - Before: Trump announces the UFC will host a fight on the 250th anniversary of America. This will happen at the Whitehouse.
+  - After: Trump announced plans for a UFC fight at the White House as part of the celebrations for the country's 250th anniversary.
+- `2025-07-04-03`
+  - Before: ICE agents caught urinating at a playground at a High School.
+  - After: A school district released video that it said showed immigration agents urinating in a high school parking lot near a preschool playground in Pico Rivera, California. DHS said it was investigating.
+- `2025-07-04-04`
+  - Before: SSA sent out an email celebrating tax relief for seniors. This is not provision that cuts taxes on social security in the bill.
+  - After: The Social Security Administration sent an email praising the new law for ending taxes on Social Security for most seniors. The law did not do that; it added a temporary deduction for people 65 and older.
+- `2025-07-04-05`
+  - Before: ICE & CPB are set to get major bonuses
+  - After: The One Big Beautiful Bill Act funded large bonuses for ICE and Border Patrol agents, including signing and retention bonuses.
+- `2025-07-04-06`
+  - Before: Trump Admin sent a memo directing the DOJ to focus on possible denaturalization of naturalized citizens
+  - After: A Justice Department memo directed the Civil Division to "prioritize and maximally pursue" cases to revoke the citizenship of naturalized citizens.
+- `2025-07-04-07`
+  - Before: ICE is racially profiling Latinos in order to be meet arrest quota.
+  - After: A lawsuit alleged that immigration agents in Los Angeles were racially profiling Latinos to meet arrest targets. A federal judge later barred stops based on factors such as race alone.
+- `2025-07-04-08`
+  - Before: Trump confidant Laura Loomer tweets that Alligators near “Alligator Alcatraz” needs to bed 65 million people. There are 65 million Hispanics in the U.S.
+  - After: Laura Loomer posted that alligators near "Alligator Alcatraz" were "guaranteed at least 65 million meals." Critics noted that about 65 million Hispanic people live in the U.S.
+- `2025-07-04-09`
+  - Before: The cost of beef hits a record high
+  - After: The average retail price of ground beef reached a record high.
+- `2025-07-04-10`
+  - Before: In a fiery Fourth of July speech, Trump declares his hatred for Dems
+  - After: In a speech in Des Moines on the eve of July Fourth, Trump said of Democrats, "I hate them," adding that he believed they "hate our country."
