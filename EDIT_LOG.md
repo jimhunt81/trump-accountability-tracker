@@ -12827,3 +12827,802 @@ Same rules as batches 1 to 10 (reputable, established outlets, court documents a
 - `2025-08-20-13`
   - Before: Trump refers to himself as a “war hero”.
   - After: Calling Benjamin Netanyahu a "war hero," Trump added that he was one too, citing his order of the strikes on Iran.
+
+## Batch 12 (2026-11-28): August 19, 2025 back to July 25, 2025
+
+Same rules as batches 1 to 11 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2025-08-19 back to 2025-07-25 (164 entries remain in the range after deletions; 164 of them now have sources).
+- Entries that got new sources: 164.
+- Rewritten: 164. Deleted: 5. Corrected, with a note: 115.
+- Site-wide entries with at least one source: 2789 of 3950.
+
+### Deleted
+- `2025-08-19-06`: Donald Trump calls himself a “war hero”, he also calls Netanyahu a war hero.
+  - Reason: Duplicate of 2025-08-20-13 (Trump calls himself a war hero).
+- `2025-08-17-06`: Trump announces he will sign an executive order getting rid of mail in ballot, despite its unconstitutionality.
+  - Reason: Duplicate of 2025-08-18-01 (Trump's announced order to end mail-in ballots).
+- `2025-08-15-02`: J.D. Vance was rejected while trying to eat at a restaurant while on vacation in England. The staff refused to show up to work if Vance showed up.
+  - Reason: Not confirmed by credible reporting: the claim came from a gossip newsletter, Snopes found no further evidence, and Vance's team said the family simply chose another venue.
+- `2025-08-15-09`: Fox News that Trump was steamrolled by Putin.
+  - Reason: No credible reporting found that Fox News said Trump was steamrolled; Fox hosts such as Brian Kilmeade defended the summit.
+- `2025-08-11-05`: There have been several reports of improprieties and bribery when it comes to crypto and bribing Representatives on the “One Big Beautiful Bill Act”.
+  - Reason: No credible reporting found of bribery of members of Congress over the One Big Beautiful Bill Act; coverage described crypto campaign spending and lobbying, not bribery.
+
+### Corrections (the wording changed to match reporting)
+- `2025-08-19-01`: Added his full remark.
+- `2025-08-19-04`: Corrected: the White House did not rule it out, but Trump did not propose an invasion.
+- `2025-08-19-05`: Corrected: the law covered government devices; it was not shown to have been violated.
+- `2025-08-18-01`: Attributed the claim.
+- `2025-08-18-02`: Rewritten neutrally.
+- `2025-08-18-03`: Added the outcome.
+- `2025-08-18-04`: Added context.
+- `2025-08-18-05`: Corrected the quote.
+- `2025-08-18-06`: Rewritten neutrally.
+- `2025-08-18-07`: Added the outcome.
+- `2025-08-17-01`: Rewritten neutrally.
+- `2025-08-17-02`: Corrected the description of Loomer's posts.
+- `2025-08-17-04`: Corrected: the concern was federal intervention.
+- `2025-08-17-05`: Rewritten neutrally.
+- `2025-08-16-01`: Rewritten neutrally.
+- `2025-08-15-01`: Added the outcome.
+- `2025-08-15-03`: Updated: the protests took place.
+- `2025-08-15-05`: Added DHS's response.
+- `2025-08-15-06`: Corrected the figures.
+- `2025-08-15-08`: Rewritten neutrally.
+- `2025-08-15-10`: Clarified the order.
+- `2025-08-15-11`: Rewritten neutrally; attributed the criticism.
+- `2025-08-15-12`: Rewritten neutrally; added the trustees' projection.
+- `2025-08-15-13`: Added what the ratings measured.
+- `2025-08-14-01`: Corrected: the checkpoint was run by police and federal agents, not the National Guard.
+- `2025-08-14-02`: Corrected: the figure was the producer price index, not the CPI.
+- `2025-08-14-05`: Rewritten neutrally; attributed the criticism.
+- `2025-08-14-06`: Corrected the details and added the outcome.
+- `2025-08-13-01`: Rewritten neutrally.
+- `2025-08-13-02`: Corrected the garbled wording.
+- `2025-08-13-05`: Corrected the garbled wording.
+- `2025-08-12-02`: Corrected: the overall rate was 2.7%; core inflation was 3.1%.
+- `2025-08-12-03`: Removed unsupported commentary; added the outcome.
+- `2025-08-12-04`: Rewritten neutrally.
+- `2025-08-12-07`: Corrected: the boy with cancer was 4.
+- `2025-08-11-01`: Attributed the figure.
+- `2025-08-11-02`: Corrected: the family barricaded themselves inside.
+- `2025-08-11-03`: Attributed the claim.
+- `2025-08-11-04`: Added the police takeover.
+- `2025-08-11-06`: Clarified the details.
+- `2025-08-11-07`: Corrected: the request came from Kim Davis; added the outcome.
+- `2025-08-10-02`: Clarified which talks the entry refers to.
+- `2025-08-10-04`: Removed commentary.
+- `2025-08-10-05`: Rewritten neutrally.
+- `2025-08-10-07`: Corrected the spelling of his name.
+- `2025-08-09-01`: Corrected: the reported amount was millions, not billions.
+- `2025-08-09-03`: Corrected: removed the unsupported claim that Long refused to share data with DHS.
+- `2025-08-09-04`: Rewritten neutrally.
+- `2025-08-09-05`: Clarified: the video was a CNN report; added the Pentagon's response.
+- `2025-08-09-06`: Clarified the judge's appointment and the administration's role.
+- `2025-08-08-02`: Corrected the garbled wording.
+- `2025-08-08-03`: Rewritten neutrally; corrected his role.
+- `2025-08-08-04`: Added her name.
+- `2025-08-08-05`: Rewritten neutrally.
+- `2025-08-07-01`: Added context.
+- `2025-08-07-02`: Clarified the details.
+- `2025-08-07-03`: Rewritten neutrally.
+- `2025-08-07-05`: Rewritten neutrally.
+- `2025-08-07-06`: Added the details of the order.
+- `2025-08-07-08`: Corrected: the law did not change the age of consent; added Adams's denial.
+- `2025-08-06-01`: Rewritten neutrally.
+- `2025-08-06-02`: Corrected: it was a bomb threat.
+- `2025-08-06-03`: Added Penske's response.
+- `2025-08-06-04`: Corrected the description; attributed the claim about motive.
+- `2025-08-06-05`: Corrected: the request came from his security detail.
+- `2025-08-06-06`: Attributed the claim.
+- `2025-08-05-02`: Rewritten neutrally.
+- `2025-08-05-03`: Removed speculation; added the outcome.
+- `2025-08-05-05`: Attributed the legal claim.
+- `2025-08-04-01`: Rewritten neutrally.
+- `2025-08-04-04`: Added the limits of the warrants.
+- `2025-08-04-07`: Corrected: she ordered a grand jury probe, not indictments.
+- `2025-08-03-01`: Rewritten neutrally.
+- `2025-08-02-01`: Corrected: the policy allows waivers.
+- `2025-08-02-02`: Rewritten neutrally; added DHS's denial.
+- `2025-08-02-03`: Corrected: the requests came from the Justice Department.
+- `2025-08-02-05`: Added the response.
+- `2025-08-02-06`: Clarified the source of the memo.
+- `2025-08-01-01`: Added the details and effective date.
+- `2025-08-01-02`: Added the revisions.
+- `2025-08-01-03`: Added the stated reason.
+- `2025-08-01-04`: Rewritten neutrally; attributed the abuse allegation.
+- `2025-08-01-06`: Corrected: he did not say they were sent off Russia's coast.
+- `2025-08-01-07`: Rewritten neutrally; attributed the criticism.
+- `2025-08-01-08`: Added that there was no evidence.
+- `2025-07-31-01`: Corrected the garbled wording.
+- `2025-07-31-03`: Rewritten neutrally.
+- `2025-07-31-06`: Added the Smithsonian's response and the outcome.
+- `2025-07-31-07`: Added how it would be funded.
+- `2025-07-30-01`: Added who issued the watchlist.
+- `2025-07-30-02`: Attributed the criticism.
+- `2025-07-30-03`: Rewritten neutrally.
+- `2025-07-30-04`: Corrected the unclear wording.
+- `2025-07-29-01`: Rewritten for clarity.
+- `2025-07-29-02`: Corrected: the complaint cited his reported comments, not his rulings.
+- `2025-07-29-03`: Removed the unverified quote and claim about charging judges and politicians.
+- `2025-07-29-04`: Added the follow-up.
+- `2025-07-29-05`: Added the outcome.
+- `2025-07-28-01`: Clarified the group's plans.
+- `2025-07-28-02`: Rewritten neutrally.
+- `2025-07-28-03`: Corrected the garbled wording.
+- `2025-07-28-04`: Added the outcome.
+- `2025-07-28-06`: Rewritten neutrally.
+- `2025-07-28-07`: Corrected the details; removed the unverified TikTok claim.
+- `2025-07-27-01`: Corrected: he named ABC and NBC, not CBS.
+- `2025-07-27-02`: Added the fact-check.
+- `2025-07-27-03`: Corrected: it is not confirmed that all the money went to the jet.
+- `2025-07-27-05`: Corrected: the decline was not an all-time low.
+- `2025-07-27-06`: Rewritten neutrally.
+- `2025-07-26-01`: Attributed the account to the woman.
+- `2025-07-26-04`: Corrected: the role is an ombudsman reporting to Paramount.
+- `2025-07-26-05`: Corrected the details.
+- `2025-07-26-06`: Added later reporting on her role.
+- `2025-07-26-07`: Added his stated reason and the fact-check.
+- `2025-07-25-03`: Corrected the details.
+
+### Sources added
+- `2025-08-19-01`: [USA Today](https://www.usatoday.com/story/news/politics/2025/08/21/trump-heaven/85754921007/); [RealClearPolitics](https://www.realclearpolitics.com/video/2025/08/19/trump_i_want_to_try_to_get_to_heaven_if_possible_i_hear_im_not_doing_too_well_--_im_really_at_the_bottom_of_the_totem_pole.html)
+- `2025-08-19-02`: [Axios](https://www.axios.com/2025/08/19/trump-immigration-citizenship-good-moral-character); [USCIS](https://www.uscis.gov/sites/default/files/document/policy-alerts/08.15.2025-Restoring_a_Good_Moral_Character_Evaluation_Standard_for_Aliens_Applying_for_Naturalization-Policy_Memorandum_FINAL.pdf)
+- `2025-08-19-03`: [CNN](https://www.cnn.com/2025/08/19/politics/trump-slavery-museum-smithsonian); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-smithsonian-how-bad-slavery-was-review-museums-rcna225964)
+- `2025-08-19-04`: [Miami Herald](https://www.miamiherald.com/news/nation-world/world/americas/venezuela/article311852074.html)
+- `2025-08-19-05`: [CNN](https://www.cnn.com/2025/08/19/politics/white-house-tiktok-account); [Politico](https://www.politico.com/news/2026/08/11/trump-administration-employees-can-use-tiktok-again-01033160)
+- `2025-08-18-01`: [NPR](https://www.npr.org/2025/08/18/nx-s1-5506137/trump-announces-on-truth-social-that-hell-ban-mail-in-voting-and-voting-machines); [Reuters](https://www.reuters.com/world/us/trump-vows-end-use-mail-in-ballots-ahead-2026-midterm-election-2025-08-18/)
+- `2025-08-18-02`: [Reuters](https://www.reuters.com/legal/government/newsmax-settles-dominion-defamation-case-67-million-says-it-couldnt-get-fair-2025-08-18/); [U.S. Securities and Exchange Commission](https://www.sec.gov/Archives/edgar/data/2026478/000121390025077611/ea025361001-8k_newsmax.htm)
+- `2025-08-18-03`: [AP](https://apnews.com/article/oklahoma-teacher-test-ideology-california-new-york-1d08d0ef4e6e3dc71d8537601d8455e9); [News 9](https://www.news9.com/oklahoma-city-education/oklahoma-education-america-first-test)
+- `2025-08-18-04`: [People](https://people.com/trump-jokes-no-more-elections-if-united-states-at-war-11792856); [AP](https://apnews.com/live/donald-trump-news-updates-8-18-2025)
+- `2025-08-18-05`: [AP](https://apnews.com/article/trump-macron-hot-mic-putin-russia-e483d2c38ae431f23e57bb6253a81244); [The Hill](https://thehill.com/homenews/administration/5459004-donald-trump-emmanuel-macron-vladimir-putin-ukraine-peace-deal/)
+- `2025-08-18-06`: [The Texas Tribune](https://www.texastribune.org/2025/08/19/nicole-collier-texas-house-dps-escort-redistricting-quorum/); [NBC News](https://www.nbcnews.com/politics/politics-news/texas-democratic-legislator-stay-state-capitol-refusing-law-enforcemen-rcna225730)
+- `2025-08-18-07`: [CNN](https://www.cnn.com/2025/08/13/politics/man-sandwich-dc-felony-charged); [AP](https://apnews.com/article/sandwich-throwing-trial-justice-department-a2776c568a1ea4b8ce5b6af606669b63)
+- `2025-08-17-01`: [AP](https://apnews.com/article/national-guard-washington-west-virginia-trump-crime-3aa338b80442e12559273ff5e526edc3); [CNN](https://www.cnn.com/2025/08/16/politics/west-virginia-national-guard-being-sent-to-dc)
+- `2025-08-17-02`: [AP](https://apnews.com/article/state-department-gaza-visas-halted-laura-loomer-da6299b9ecffe35f45dac99b14f06f59); [BBC](https://www.bbc.com/news/articles/cwy1prn125do)
+- `2025-08-17-03`: [Reuters](https://www.reuters.com/world/us/trump-crime-crackdown-deploys-troops-washingtons-safest-sites-2025-08-23/); [Axios](https://www.axios.com/local/washington-dc/2025/08/26/national-guard-becomes-d-c-tourists-newest-photo-op)
+- `2025-08-17-04`: [NPR](https://www.npr.org/2025/08/14/nx-s1-5501273/trump-dc-takeover-cities-mayors-police-national-guard); [The Guardian](https://theguardian.com/us-news/2025/aug/17/democratic-cities-trump-la-dc)
+- `2025-08-17-05`: [The Washington Post](https://www.washingtonpost.com/world/2025/08/16/ukraine-washington-zelensky-russia-trump/); [Reuters](https://www.reuters.com/world/europe/trump-tells-zelenskiy-that-putin-wants-more-ukraine-urges-kyiv-make-deal-2025-08-16/)
+- `2025-08-16-01`: [Reuters](https://www.reuters.com/world/europe/putin-wins-ukraine-concessions-alaska-did-not-get-all-he-wanted-2025-08-16/); [AP](https://apnews.com/article/trump-putin-alaska-summit-ceasefire-reversal-1c9c559b21bafb3d9247fe6ba4c13aba)
+- `2025-08-16-02`: [NBC News](https://www.nbcnews.com/politics/politics-news/west-virginia-governor-deploys-national-guard-dc-trump-police-takeover-rcna225386); [NBC News](https://www.nbcnews.com/politics/politics-news/national-guard-troops-dc-begin-carrying-firearms-rcna226890)
+- `2025-08-16-03`: [NPR](https://www.npr.org/2025/08/16/nx-s1-5504196/trump-putin-summit-documents-left-behind); [USA Today](https://www.usatoday.com/story/news/politics/2025/08/17/documents-trump-putin-alaska-summit-printer/85698749007/)
+- `2025-08-15-01`: [AP](https://apnews.com/article/washington-trump-homeless-national-guard-police-a0d326fcd3731c564c2c566893385674); [CNN](https://www.cnn.com/2025/08/14/politics/pam-bondi-dc-sanctuary-city-policies-emergency-police-commissioner)
+- `2025-08-15-03`: [Alaska Beacon](https://alaskabeacon.com/2025/08/15/protests-along-with-some-support-greet-trump-putin-summit-in-alaska/); [Anchorage Daily News](https://www.adn.com/alaska-news/anchorage/2025/08/14/pro-ukraine-rally-draws-hundreds-of-alaskans-ahead-of-trump-putin-meeting/)
+- `2025-08-15-04`: [Office of the D.C. Attorney General](https://oag.dc.gov/release/dc-attorney-general-schwalb-sues-stop-federal); [AP](https://apnews.com/article/washington-dc-trump-federal-police-takeover-lawsuit-eacd387053520c9e3640c2f91924deeb)
+- `2025-08-15-05`: [The Washington Post](https://www.washingtonpost.com/politics/2025/08/15/kristi-noem-is-living-free-charge-coast-guard-commandants-home/); [The Hill](https://thehill.com/homenews/administration/5455189-noem-rent-free-coast-guard/)
+- `2025-08-15-06`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/08/20/ice-vehicle-wraps-contract-dc/); [Rolling Stone](https://www.rollingstone.com/politics/politics-news/trump-ice-spent-tricked-out-trucks-hype-video-social-media-1235408281/)
+- `2025-08-15-07`: [AP](https://apnews.com/article/trump-putin-summit-alaska-russia-ukraine-a7b167f17a3e06fbce2f583c93f8bae1); [Reuters](https://www.reuters.com/business/media-telecom/takeaways-warm-words-contrast-with-cold-reality-no-deal-trump-putin-summit-2025-08-16/)
+- `2025-08-15-08`: [The Irish Times](https://www.irishtimes.com/world/europe/2025/10/17/how-putins-history-lecture-in-alaska-nudged-trump-closer-to-ukraine/); [AP](https://apnews.com/article/trump-putin-summit-ukraine-war-takeaways-b9ff04c4143c6ac228e196ddaf6dd6d3)
+- `2025-08-15-10`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/08/14/trump-dc-immigration-enforcement-police/); [Axios](https://www.axios.com/2025/08/15/trump-dc-bondi-sanctuary-policies-immigration)
+- `2025-08-15-11`: [Atlanta Black Star](https://atlantablackstar.com/2025/08/16/trumps-white-house-post-flaunting-mug-shots-backfires/); [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/08/24/videos-trump-dc-crackdown-public/)
+- `2025-08-15-12`: [CNN](https://www.cnn.com/2025/08/14/business/social-security-trump); [Social Security Administration](https://www.ssa.gov/news/en/press/releases/2025-06-18.html)
+- `2025-08-15-13`: [Axios](https://www.axios.com/2025/08/15/white-house-rating-big-beautiful-bill); [Bloomberg](https://www.bloomberg.com/news/articles/2025-08-15/trump-aides-create-loyalty-list-ranking-corporations-by-support)
+- `2025-08-15-14`: [Statistics Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/250923/dq250923a-eng.htm); [CTV News](https://www.ctvnews.ca/canada/article/in-a-rare-reversal-of-trends-more-americans-visit-canada-by-car-than-vice-versa/)
+- `2025-08-15-15`: [Reuters](https://www.reuters.com/science/trump-orders-easing-commercial-spaceflight-rules-boon-musks-spacex-2025-08-13/); [The White House](https://www.whitehouse.gov/presidential-actions/2025/08/enabling-competition-in-the-commercial-space-industry/)
+- `2025-08-14-01`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/08/14/dc-checkpoint-homeland-security-trump/); [CNN](https://www.cnn.com/2025/08/13/politics/national-guard-washington-dc-police)
+- `2025-08-14-02`: [AP](https://apnews.com/article/producer-prices-inflation-trump-tariffs-economy-0f6613cc6f9e1b76939fdcf2c9ad8d03); [Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/ppi_08142025.htm)
+- `2025-08-14-03`: [ABC News](https://abcnews.com/Politics/trump-set-expectations-meeting-putin/story?id=124621041); [The Hill](https://thehill.com/homenews/administration/5450791-trump-putin-alaska-summit/)
+- `2025-08-14-04`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-ramps-campaign-nobel-peace-prize-ahead-putin-meeting-rcna224554); [Reuters](https://www.reuters.com/world/asia-pacific/trump-told-norwegian-minister-he-wants-nobel-prize-newspaper-says-2025-08-14/)
+- `2025-08-14-05`: [Los Angeles Times](https://www.latimes.com/california/story/2025-08-14/border-patrol-conducts-immigration-operation-outside-gov-newsom-event); [The Washington Post](https://www.washingtonpost.com/politics/2025/08/14/california-redistricting-immigration-action/)
+- `2025-08-14-06`: [CMS](https://www.cms.gov/newsroom/fact-sheets/2025-marketplace-integrity-and-affordability-final-rule); [CMS](https://www.cms.gov/files/document/columbus-kennedy-impacts.pdf)
+- `2025-08-13-01`: [Reuters](https://www.reuters.com/world/us/us-scales-back-human-rights-report-softens-criticism-some-trump-partner-nations-2025-08-12/); [CBS News](https://www.cbsnews.com/news/human-rights-reports-2024-el-salvador-u-k-germany/)
+- `2025-08-13-02`: [Los Angeles Times](https://www.latimes.com/california/story/2025-08-26/family-of-student-arrested-outside-arlete-high-allege-racial-profiling-trump-administration); [NBC Los Angeles](https://www.nbclosangeles.com/news/local/he-doesnt-feel-safe-family-speaks-out-after-arleta-boy-with-disability-was-mistakenly-detained-by-federal-agents/3763920/)
+- `2025-08-13-03`: [CNBC](https://www.cnbc.com/2025/08/13/trump-russia-hack-putin-pacer-courts.html); [Reuters](https://www.reuters.com/technology/russia-is-suspected-be-behind-hack-us-federal-court-filing-system-new-york-times-2025-08-12/)
+- `2025-08-13-04`: [Reuters](https://www.reuters.com/world/us/trump-wants-extend-federal-control-over-washington-police-2025-08-13/); [Politico](https://www.politico.com/news/2025/08/13/trump-dc-police-congress-00507359)
+- `2025-08-13-05`: [The Texas Tribune](https://www.texastribune.org/2025/08/13/texas-democrats-illinois-arrest-warrants-reject-extradite/); [CNN](https://www.cnn.com/2025/08/13/politics/ken-paxton-illinois-texas-democrats)
+- `2025-08-12-01`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/08/12/national-guard-civil-unrest/); [The Guardian](https://www.theguardian.com/us-news/2025/aug/12/trump-national-guard-pentagon)
+- `2025-08-12-02`: [AP](https://apnews.com/article/inflation-consumer-prices-jerome-powell-fed-interest-rates-7956da9c097730929b12c269f8c08399); [Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/cpi_08122025.htm)
+- `2025-08-12-03`: [CNN](https://www.cnn.com/2025/08/12/economy/antoni-bls-mulls-suspending-jobs-report); [Reuters](https://www.reuters.com/world/us/white-house-withdraws-antonis-nomination-next-head-bureau-labor-statistics-cnn-2025-09-30/)
+- `2025-08-12-04`: [AP](https://apnews.com/article/smithsonian-review-250th-anniversary-2e26f9555bb8d51c7c0f92edede1c866); [The White House](https://www.whitehouse.gov/briefings-statements/2025/08/letter-to-the-smithsonian-internal-review-of-smithsonian-exhibitions-and-materials/)
+- `2025-08-12-05`: [The Texas Tribune](https://www.texastribune.org/2025/08/12/attorney-general-ken-paxton-beto-orourke-texas/); [AP](https://apnews.com/article/trump-redistricting-gerrymandering-texas-democrats-cc0ae7f8e41528fd25a3cb11d86008f2)
+- `2025-08-12-06`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-dc-homeless-people-places-stay-jail-shelters-rcna224527); [The Hill](https://thehill.com/homenews/administration/5449262-white-house-dc-homeless/)
+- `2025-08-12-07`: [NBC News](https://www.nbcnews.com/news/us-news/ice-deport-us-citizen-kids-stage-4-cancer-honduras-rcna224501); [The Guardian](https://www.theguardian.com/us-news/2025/aug/14/ice-lawsuit-louisiana-immigration-deportation)
+- `2025-08-11-01`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/marjorie-taylor-greene-palantir-stock-b2804920.html); [U.S. House financial disclosure](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029138.pdf)
+- `2025-08-11-02`: [CNN](https://www.cnn.com/2025/08/09/us/roberto-reyes-immigrant-outran-ice); [KVCR News](https://www.kvcrnews.org/local-news/2025-08-05/footage-shows-fontana-man-flee-as-immigration-agents-try-to-force-entry)
+- `2025-08-11-03`: [NBC News](https://www.nbcnews.com/news/us-news/immigration-court-order-ice-targeting-people-race-not-enforced-why-rcna227792); [Los Angeles Times](https://www.latimes.com/california/story/2025-08-01/appeals-court-keeps-freeze-on-socal-ice-patrols)
+- `2025-08-11-04`: [Reuters](https://www.reuters.com/world/us/trump-seizes-control-washington-dc-police-deploys-national-guard-2025-08-11/); [The White House](https://www.whitehouse.gov/presidential-actions/2025/08/restoring-law-and-order-in-the-district-of-columbia/)
+- `2025-08-11-06`: [AP](https://apnews.com/article/border-military-trump-national-defense-area-89f046e09809fe5b5071c6b9e1f48da9); [U.S. Northern Command](https://www.northcom.mil/Newsroom/Press-Releases/Article/4264261/usnorthcom-now-operating-in-yuma-national-defense-area/)
+- `2025-08-11-07`: [The Hill](https://thehill.com/homenews/lgbtq/5419154-kentucky-county-clerk-kim-davis-supreme-court-same-sex-marriage-equality-obergefell/); [SCOTUSblog](https://www.scotusblog.com/2025/11/supreme-court-declines-to-hear-case-on-constitutionality-of-same-sex-marriage/)
+- `2025-08-10-01`: [CNN](https://www.cnn.com/2025/08/08/politics/letitia-james-trump-justice-department-investigation); [Reuters](https://www.reuters.com/legal/government/justice-dept-probes-new-york-ag-james-it-escalates-scrutiny-of-trump-targets-2025-08-08/)
+- `2025-08-10-02`: [Global News](https://globalnews.ca/news/11328209/volodymyr-zelenskyy-dismisses-alaska-summit-excludes-ukraine/); [Reuters](https://www.reuters.com/world/europe/trump-putin-meet-discuss-ukraine-peace-deal-alaska-2025-08-09/)
+- `2025-08-10-03`: [The New York Times](https://www.nytimes.com/2025/08/02/us/politics/donor-list-suggests-scale-of-trumps-pay-for-access-operation.html); [Axios](https://www.axios.com/2025/08/01/trump-crypto-donors-maga-super-pac)
+- `2025-08-10-04`: [Reuters](https://www.reuters.com/world/us/trump-vows-evict-homeless-washington-official-says-national-guard-may-be-2025-08-10/); [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-dc-homeless-people-places-stay-jail-shelters-rcna224527)
+- `2025-08-10-05`: [Reuters](https://www.reuters.com/world/us/trump-vows-evict-homeless-washington-official-says-national-guard-may-be-2025-08-10/); [AP](https://apnews.com/article/trump-washington-crime-national-guard-homelessness-655bc22834223c7dc93115bbcb2b215c)
+- `2025-08-10-06`: [CNN](https://www.cnn.com/2025/08/10/politics/trump-moves-obama-bush-portraits-to-hidden-stairwell); [USA Today](https://www.usatoday.com/story/news/politics/2025/08/11/trump-white-house-moves-obama-portrait/85612604007/)
+- `2025-08-10-07`: [NPR](https://www.npr.org/2025/08/07/nx-s1-5493197/doj-trump-jan-6-defendant-jared-wise-capitol-riot); [The Guardian](https://www.theguardian.com/us-news/2025/jul/02/january-6-rioter-justice-department-jared-l-wise)
+- `2025-08-09-01`: [The Washington Post](https://www.washingtonpost.com/climate-environment/2025/08/08/dhs-fema-north-carolina-helene-recovery-funds/); [WRAL](https://www.wral.com/archive/22123842/)
+- `2025-08-09-02`: [CNN](https://www.cnn.com/2025/08/20/politics/video/white-house-merch-oval-office-vrtc); [USA Today](https://www.usatoday.com/story/news/politics/2025/08/19/trump-2028-4-more-years-hat-meeting-zelenskyy/85722540007/)
+- `2025-08-09-03`: [Reuters](https://www.reuters.com/world/us/trump-fires-irs-commissioner-bessent-named-acting-head-2025-08-08/); [The Washington Post](https://www.washingtonpost.com/business/2025/08/08/billy-long-irs-commissioner-bessent/)
+- `2025-08-09-04`: [Los Angeles Times](https://www.latimes.com/california/story/2025-08-08/trump-seeking-1-billion-fine-from-ucla-over-antisemitism-allegations); [AP](https://apnews.com/article/trump-administration-ucla-ec848b4bee5c184f29dba9d7181904a1)
+- `2025-08-09-05`: [AP](https://apnews.com/article/women-hegseth-defense-secretary-religion-d962f472910fb47a0c66cd37b01f550d); [Reuters](https://www.reuters.com/world/us/hegseth-supports-womens-right-vote-pentagon-says-despite-his-having-reposted-2025-08-14/)
+- `2025-08-09-06`: [AP](https://apnews.com/article/cfpb-medical-debt-credit-reports-41f212ee6b89f9902deb267d75ab8443); [Reuters](https://www.reuters.com/legal/litigation/us-judge-grants-trump-admin-request-scrap-biden-era-medical-debt-rule-2025-07-11/)
+- `2025-08-08-01`: [Houston Public Media](https://www.houstonpublicmedia.org/articles/news/politics/immigration/2025/08/08/528312/owner-of-houston-area-trump-burger-restaurant-arrested-by-ice-this-summer/); [USA Today](https://www.usatoday.com/story/news/politics/2025/08/07/texas-trump-burger-owner-deported-rumor-explained/85521632007/)
+- `2025-08-08-02`: [The Hill](https://thehill.com/homenews/administration/5442985-donald-trump-pentagon-military-force-drug-cartels/); [El País](https://english.elpais.com/international/2025-08-08/trump-orders-us-army-to-combat-foreign-drug-cartels.html)
+- `2025-08-08-03`: [AP](https://apnews.com/article/dean-cain-ice-honorary-officer-f8f3971a56884bff6f362a1201ee6784); [CBS News](https://www.cbsnews.com/news/dean-cain-ice-superman/)
+- `2025-08-08-04`: [KVIA](https://kvia.com/your-voice-your-vote/texas-politics/2025/08/08/state-rep-claudia-ordaz-claims-dps-officers-looked-for-her-at-a-relatives-house-says-she-was-excused-from-chamber-for-health-reason/); [CBS Austin](https://cbsaustin.com/news/local/texas-lawmaker-says-dps-harassed-family-amid-health-related-absence)
+- `2025-08-08-05`: [NPR](https://www.npr.org/2025/08/08/nx-s1-5347716/trump-putin-meeting); [Reuters](https://www.reuters.com/world/europe/trump-putin-meet-discuss-ukraine-peace-deal-alaska-2025-08-09/)
+- `2025-08-07-01`: [AP](https://apnews.com/article/trump-census-immigration-illegal-165fe1c52cfc930521bc7e65d4b1ff41); [NPR](https://www.npr.org/2025/08/12/nx-s1-5500526/can-the-president-order-a-new-census-trump-congress)
+- `2025-08-07-02`: [Reuters](https://www.reuters.com/legal/government/senator-cornyn-says-fbi-will-help-track-down-texas-democrats-who-fled-over-2025-08-07/); [The Washington Post](https://www.washingtonpost.com/national-security/2025/08/09/texas-redistricting-senator-cornyn-fbi/)
+- `2025-08-07-03`: [Reuters](https://www.reuters.com/world/us/trump-vows-evict-homeless-washington-official-says-national-guard-may-be-2025-08-10/); [AP](https://apnews.com/article/trump-washington-crime-national-guard-homelessness-655bc22834223c7dc93115bbcb2b215c)
+- `2025-08-07-04`: [The Washington Post](https://www.washingtonpost.com/climate-environment/2025/08/06/fema-ice-mass-deportations-dhs/); [Reuters](https://www.reuters.com/world/us/trump-administration-shifts-fema-staff-ice-during-hurricane-season-2025-08-06/)
+- `2025-08-07-05`: [Tallahassee Democrat](https://www.tallahassee.com/story/news/local/state/2025/08/07/trump-census-desantis-perez-congressional-redistricting/85559116007/); [WLRN](https://www.wlrn.org/government-politics/2025-08-07/florida-house-speaker-daniel-perez-calls-for-state-lawmakers-to-explore-congressional-redistricting)
+- `2025-08-07-06`: [AP](https://apnews.com/article/florida-detention-alligator-alcatraz-08aac166ad5fa5dfbd33a00f6be2b979); [NPR](https://www.npr.org/2025/08/07/nx-s1-5495636/judge-halts-construction-alligator-alcatraz-florida)
+- `2025-08-07-07`: [Reuters](https://www.reuters.com/legal/government/us-air-force-denies-early-retirement-group-transgender-service-members-2025-08-07/); [AP](https://apnews.com/article/air-force-transgender-no-early-retirement-e6a4da806f2cc2bdc05f49438cbd26fd)
+- `2025-08-07-08`: [The Salt Lake Tribune](https://www.sltrib.com/news/politics/2025/08/02/utah-senate-pres-stuart-adams/); [Snopes](https://www.snopes.com/news/2025/08/14/stuart-adams-utah-consent-law/)
+- `2025-08-07-09`: [CNN](https://www.cnn.com/2025/08/07/climate/wright-national-climate-assessments-updating); [Los Angeles Times](https://www.latimes.com/environment/story/2025-08-07/trumps-energy-secretary-says-administration-may-tamper-with-past-national-climate-reports)
+- `2025-08-06-01`: [AP](https://apnews.com/article/washington-dc-crime-assault-doge-05aaaeb09d106ca1af673b46e89d60e1); [CBS News](https://www.cbsnews.com/news/ex-doge-staffer-edward-coristine-injured-in-attempted-carjacking-trump-federal-takeover-of-d-c/)
+- `2025-08-06-02`: [NBC News](https://www.nbcnews.com/politics/elections/texas-state-lawmakers-illinois-evacuated-hotel-threat-rcna223402); [City of St. Charles](https://www.stcharlesil.gov/News-Events/St.-Charles-Police-investigating-bomb-threat-at-Q-Center)
+- `2025-08-06-03`: [AP](https://apnews.com/article/immigration-raids-los-angeles-trojan-horse-penske-1b86bc5f2ff716b89f4aba3320a96979); [Los Angeles Times](https://www.latimes.com/california/story/2025-08-06/more-raids-home-depot-in-macarthur-park-raided)
+- `2025-08-06-04`: [NBC News](https://www.nbcnews.com/politics/politics-news/tulsi-gabbard-declassified-documents-objections-cia-sources-say-rcna223548); [House Intelligence Committee Democrats](https://democrats-intelligence.house.gov/news/documentsingle.aspx?DocumentID=1403)
+- `2025-08-06-05`: [AP](https://apnews.com/article/vp-vance-boating-ohio-river-level-raised-de4c773cfffd6cac0b82e96787fea951); [The Guardian](https://www.theguardian.com/us-news/2025/aug/06/jd-vance-ohio-lake-water-levels)
+- `2025-08-06-06`: [AP](https://apnews.com/article/kennedy-vaccines-mrna-pfizer-moderna-1fb5b9436f2957075064c18a6cbbe3c9); [U.S. Department of Health and Human Services](https://www.hhs.gov/press-room/hhs-winds-down-mrna-development-under-barda.html)
+- `2025-08-05-01`: [Politico](https://www.politico.com/news/2025/08/05/trump-texas-redistricting-00493624); [Reuters](https://www.reuters.com/world/us/trump-defends-push-texas-redistricting-2025-08-05/)
+- `2025-08-05-02`: [AP](https://apnews.com/article/trump-white-house-roof-west-wing-oval-b1e14afeea900df7858e7fd41e1578d0); [ABC News](https://abcnews.com/Politics/trump-ways-spend-money-white-house-roof/story?id=124385658)
+- `2025-08-05-03`: [Office of the Texas Attorney General](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-files-historic-lawsuit-against-democrat-runaways-scotx-secure-order); [Supreme Court of Texas](https://www.txcourts.gov/media/1462729/250674_0687.pdf)
+- `2025-08-05-04`: [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/08/05/trump-doge-worker-washington-dc-crime/); [The New York Times](https://www.nytimes.com/2025/08/05/us/politics/trump-doge-member-assaulted.html)
+- `2025-08-05-05`: [The Hill](https://thehill.com/homenews/administration/5437547-trump-fbi-texas-democrats/); [TIME](https://time.com/7307814/texas-democrats-redistricting-quorum-fbi-locate-arrest-abbott-paxton-trump/)
+- `2025-08-04-01`: [AP](https://apnews.com/article/trump-jobs-firing-f00e9bf96d0110519be9bf4f3ec89195); [Los Angeles Times](https://www.latimes.com/business/story/2025-08-04/trump-sydney-sweeney-ad-american-eagle-stock)
+- `2025-08-04-02`: [CNN](https://www.cnn.com/2025/08/04/middleeast/israel-gaza-war-expansion-intl); [Reuters](https://www.reuters.com/world/middle-east/israels-netanyahu-convene-cabinet-gaza-war-goals-2025-08-04/)
+- `2025-08-04-03`: [Reuters](https://www.reuters.com/world/us/us-could-require-up-15000-bonds-some-tourist-visas-under-pilot-program-2025-08-04/); [Federal Register](https://www.federalregister.gov/documents/2025/08/05/2025-14826/visas-visa-bond-pilot-program)
+- `2025-08-04-04`: [The Texas Tribune](https://www.texastribune.org/2025/08/04/texas-democrats-house-warrants-arrest-quorum-break/); [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-orders-texas-department-of-public-safety-to-arrest-delinquent-house-democrats)
+- `2025-08-04-05`: [CNN](https://www.cnn.com/2025/08/05/politics/moon-nuclear-reactor-us-nasa); [NASA](https://www.nasa.gov/wp-content/uploads/2025/08/nasa-fsp-directive-aug42.pdf)
+- `2025-08-04-06`: [Snopes](https://www.snopes.com/fact-check/lawrence-taylor-trump-nfl/); [The Journal News](https://www.lohud.com/story/news/local/rockland/2025/08/01/lawrence-taylor-on-trump-youth-fitness-panel-once-in-rockland-county-ny-sex-trafficking-case/85474443007/)
+- `2025-08-04-07`: [CNN](https://www.cnn.com/2025/08/04/politics/justice-department-russia-grand-jury); [Reuters](https://www.reuters.com/legal/government/us-doj-open-grand-jury-investigate-obama-officials-source-says-2025-08-04/)
+- `2025-08-03-01`: [AP](https://apnews.com/article/de-minimis-tariffs-small-business-d4df6f00651eb33ea5d97fad5d7273d6); [The White House](https://www.whitehouse.gov/presidential-actions/2025/07/suspending-duty-free-de-minimis-treatment-for-all-countries/)
+- `2025-08-03-02`: [AP](https://apnews.com/article/jeanine-pirro-attorney-trump-senate-confirmation-5a2c7c087e67fde1f8ac8ae4aa25d4e1); [U.S. Senate](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00492.htm)
+- `2025-08-03-03`: [The Guardian](https://www.theguardian.com/us-news/2025/aug/02/trump-sean-diddy-combs-pardon); [The Hill](https://thehill.com/homenews/administration/5433444-donald-trump-pardons-ghislaine-maxwell-george-santos-sean-combs-newsmax/)
+- `2025-08-03-04`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/white-house-backs-away-ivf-coverage-mandate-despite-trumps-campaign-pledge-2025-08-03/); [The Washington Post](https://www.washingtonpost.com/business/2025/08/03/trump-administration-ivf-care/)
+- `2025-08-02-01`: [NBC News](https://www.nbcnews.com/news/us-news/texas-federal-prison-camp-bryan-ghislaine-maxwell-was-moved-steps-secu-rcna223464); [House Judiciary Committee Democrats](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2025-08-12.raskin-nadler-lofgren-et-al-to-bondi-doj-marshall-bop-re-maxwell.pdf)
+- `2025-08-02-02`: [NBC News](https://www.nbcnews.com/news/latino/alligator-alcatraz-hunger-strike-detainees-protest-conditions-rcna222554); [U.S. Department of Homeland Security](https://www.dhs.gov/news/2025/08/14/dhs-debunks-alligator-alcatraz-hoaxes)
+- `2025-08-02-03`: [AP](https://apnews.com/article/justice-department-election-officials-voting-trump-a04b1522bed0cb6bbc286e25b139701f); [Stateline](https://stateline.org/2025/09/18/some-republican-states-resist-doj-demand-for-private-voter-data/)
+- `2025-08-02-04`: [NBC News](https://www.nbcnews.com/news/us-news/ice-recruitment-dean-cain-signing-bonus-noem-immigration-rcna223463); [U.S. Department of Homeland Security](https://www.dhs.gov/news/2025/07/29/dhs-launches-defend-homeland-nationwide-recruit-patriots-join-ice-law-enforcement)
+- `2025-08-02-05`: [Reuters](https://www.reuters.com/world/us/federal-agency-opens-probe-into-former-trump-prosecutor-jack-smith-2025-08-02/); [AP](https://apnews.com/article/jack-smith-trump-special-counsel-815b6ff3a19130933a92fd922b52df5a)
+- `2025-08-02-06`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/memo-leak-pete-hegseth-military-deportations-b2800978.html); [Defense One](https://www.defenseone.com/policy/2025/08/military-support-law-enforcement-supposed-be-temporary-dod-making-it-core-mission/407803/)
+- `2025-08-02-07`: [The Washington Post](https://www.washingtonpost.com/entertainment/art/2025/08/02/trump-impeachment-smithsonian-restore/); [The Washington Post](https://www.washingtonpost.com/entertainment/art/2025/08/08/trump-impeachment-exhibit/)
+- `2025-08-01-01`: [The White House](https://www.whitehouse.gov/presidential-actions/2025/07/further-modifying-the-reciprocal-tariff-rates/); [Congressional Research Service](https://www.congress.gov/crs-product/R48549)
+- `2025-08-01-02`: [CNN](https://www.cnn.com/2025/08/01/economy/us-jobs-report-july); [Bureau of Labor Statistics](https://www.bls.gov/news.release/archives/empsit_08012025.htm)
+- `2025-08-01-03`: [Bloomberg](https://www.bloomberg.com/news/articles/2025-08-01/fbi-redacted-president-donald-trump-s-name-in-the-epstein-files); [Newsweek](https://www.newsweek.com/donald-trump-name-redacted-epstein-files-public-figures-2107647)
+- `2025-08-01-04`: [Reuters](https://www.reuters.com/business/media-telecom/venezuelan-makeup-artist-returns-home-describes-torture-during-el-salvador-2025-07-23/); [CNN](https://www.cnn.com/2025/05/28/americas/romero-venezuela-deported-us-salvador-intl-latam)
+- `2025-08-01-05`: [NBC News](https://www.nbcnews.com/news/us-news/texas-federal-prison-camp-bryan-ghislaine-maxwell-was-moved-steps-secu-rcna223464); [Axios](https://www.axios.com/2025/08/01/virginia-giuffre-ghislaine-maxwell-prison-camp-epstein)
+- `2025-08-01-06`: [Reuters](https://www.reuters.com/world/trump-orders-nuclear-submarines-moved-after-russian-provocative-statements-2025-08-02/); [NBC News](https://www.nbcnews.com/politics/white-house/trump-deploying-two-nuclear-subs-provocative-statements-russia-rcna222520)
+- `2025-08-01-07`: [AP](https://apnews.com/article/trump-jobs-firing-f00e9bf96d0110519be9bf4f3ec89195); [The Hill](https://thehill.com/homenews/administration/5435327-economists-alarm-trump-fires-statistician/)
+- `2025-08-01-08`: [AP](https://apnews.com/article/trump-jobs-firing-f00e9bf96d0110519be9bf4f3ec89195); [FactCheck.org](https://www.factcheck.org/2025/08/no-evidence-for-trumps-claims-of-rigged-or-phony-job-numbers/)
+- `2025-07-31-01`: [The Guardian](https://www.theguardian.com/us-news/2025/jul/31/georgia-detainee-double-amputee-solitary-confinement); [FrontPage Africa](https://frontpageafricaonline.com/liberian-born-amputee-sent-to-solitary-after-protesting-flooded-cell-set-to-appear-before-immigration-judge-in-u-s/)
+- `2025-07-31-02`: [ProPublica](https://projects.propublica.org/trump-ice-smashed-windows-deportation-arrests/); [FOX 5 Atlanta](https://www.fox5atlanta.com/news/ice-officers-seen-smashing-car-windows-detaining-4-men-brookhaven)
+- `2025-07-31-03`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karoline-leavitt-33); [France 24](https://www.france24.com/en/live-news/20250803-peace-offering-donald-trump-s-nobel-obsession)
+- `2025-07-31-04`: [Sky News](https://news.sky.com/story/scotland-approves-worlds-biggest-offshore-windfarm-project-days-after-donald-trump-pressured-first-minister-to-scrap-renewables-13404743); [BBC](https://www.bbc.co.uk/news/articles/c74dxm1jzp8o)
+- `2025-07-31-05`: [Reuters](https://www.reuters.com/business/procter-gamble-hikes-us-prices-blunt-tariff-hit-ceo-transition-looms-2025-07-29/); [CNN](https://www.cnn.com/2025/07/29/business/tide-charmin-price-increases)
+- `2025-07-31-06`: [The Washington Post](https://www.washingtonpost.com/entertainment/2025/07/31/trump-impeachment-smithsonian/); [AP](https://apnews.com/article/smithsonian-trump-impeachment-exhibit-45146a72e712132359ed2170e01236cd)
+- `2025-07-31-07`: [Reuters](https://www.reuters.com/world/us/trump-start-building-200-million-white-house-ballroom-september-2025-07-31/); [The White House](https://www.whitehouse.gov/briefings-statements/2025/07/the-white-house-announces-white-house-ballroom-construction-to-begin/)
+- `2025-07-30-01`: [The Guardian](https://www.theguardian.com/us-news/2025/mar/09/watchlist-decline-civic-freedoms-civicus); [CIVICUS Monitor](https://monitor.civicus.org/watchlist-march-2025/USA/)
+- `2025-07-30-02`: [AP](https://apnews.com/article/emil-bove-confirmation-whistleblowers-trump-republicans-democrats-71f92822cb2e8d57387748c2451fa724); [U.S. Senate](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00448.htm)
+- `2025-07-30-03`: [The Texas Tribune](https://www.texastribune.org/2025/07/30/texas-redistricting-congressional-maps-house-republicans/); [AP](https://apnews.com/article/texas-republicans-democrats-redistricting-72f02ef1eeb04240cc8431e8f962fa10)
+- `2025-07-30-04`: [U.S. Department of Homeland Security](https://www.dhs.gov/news/2025/07/29/dhs-launches-defend-homeland-nationwide-recruit-patriots-join-ice-law-enforcement); [Bloomberg](https://www.bloomberg.com/news/articles/2025-08-07/trump-dangles-50-000-bonuses-debt-relief-in-ice-staffing-push)
+- `2025-07-30-05`: [AP](https://apnews.com/article/trump-brazil-tariffs-bolsonaro-lula-trade-imbalance-de4cf0669b00a76149e8f39f200af502); [The White House](https://www.whitehouse.gov/presidential-actions/2025/07/addressing-threats-to-the-us/)
+- `2025-07-29-01`: [The Hill](https://thehill.com/policy/healthcare/5508812-monarez-testifies-kennedy-pressure/); [CBS News](https://www.cbsnews.com/news/internal-emails-rfk-jr-cdc-bernie-sanders/)
+- `2025-07-29-02`: [Reuters](https://www.reuters.com/legal/government/trump-administration-files-misconduct-complaint-against-prominent-judge-boasberg-2025-07-28/); [Politico](https://www.politico.com/news/2025/07/28/james-boasberg-justice-department-complaint-00480938)
+- `2025-07-29-03`: [Los Angeles Times](https://www.latimes.com/california/story/2025-07-25/essayli-strongly-backs-trump-agenda-will-he-be-permanent-us-attorney); [Los Angeles Times](https://www.latimes.com/california/story/2025-07-23/protester-charges-essayli)
+- `2025-07-29-04`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article311504616.html); [CBS Miami](https://www.cbsnews.com/miami/news/hurricane-plan-for-floridas-alligator-alcatraz-heavily-redacted-raising-concerns/)
+- `2025-07-29-05`: [Reuters](https://www.reuters.com/legal/litigation/us-funded-contraceptives-poor-nations-be-burned-france-sources-say-2025-07-24/); [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/belgian-ministry-says-us-funded-contraceptives-still-storage-despite-reports-2025-09-12/)
+- `2025-07-28-01`: [KCUR](https://www.kcur.org/news/2025-07-31/return-to-the-land-springfield-missouri-arkansas-whites-only); [KY3](https://www.ky3.com/2025/08/06/white-only-community-said-it-is-not-moving-springfield-looking-missouri-expansion-options/)
+- `2025-07-28-02`: [Reuters](https://www.reuters.com/world/us/trump-says-he-turned-down-invitation-epsteins-island-2025-07-28/); [The New York Times](https://www.nytimes.com/2025/07/28/us/politics/trump-epstein-files-island.html)
+- `2025-07-28-03`: [Reuters](https://www.reuters.com/legal/government/us-judge-blocks-trump-backed-medicaid-cuts-planned-parenthood-2025-07-28/); [CNN](https://www.cnn.com/2025/07/28/politics/planned-parenthood-judge-funding-ban)
+- `2025-07-28-04`: [Reuters](https://www.reuters.com/legal/litigation/trump-asks-swift-deposition-murdoch-epstein-defamation-case-2025-07-28/); [AP](https://apnews.com/article/trump-murdoch-wall-street-journal-lawsuit-deposition-3d9dbabe52a5d54e0ab7bf57265a39f4)
+- `2025-07-28-05`: [Reuters](https://www.reuters.com/legal/litigation/us-allow-federal-workers-promote-religion-workplaces-2025-07-28/); [U.S. Office of Personnel Management](https://www.opm.gov/chcoc/latest-memos/protecting-religious-expression-in-the-federal-workplace.pdf)
+- `2025-07-28-06`: [The Washington Post](https://www.washingtonpost.com/world/2025/07/27/scotland-donald-trump-protests-golf/); [The National](https://www.thenational.scot/news/25347806.protesters-march-donald-trump-near-aberdeenshire-golf-course/)
+- `2025-07-28-07`: [The New York Times](https://www.nytimes.com/2025/07/30/world/asia/trump-taiwan-china.html); [Reuters](https://www.reuters.com/world/china/taiwans-lai-set-push-back-us-stopover-us-china-trade-talks-continue-sources-say-2025-07-28/)
+- `2025-07-27-01`: [Reuters](https://www.reuters.com/business/trump-again-pushes-us-agency-revoke-nbc-abc-station-licenses-2025-08-25/); [TV Insider](https://www.tvinsider.com/1205568/donald-trump-abc-nbc-political-pawns-democratic-party/)
+- `2025-07-27-02`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/08/01/ghf-trump-gaza-aid-millions/); [Rev](https://www.rev.com/transcripts/trump-takes-questions-in-surprise-meeting-in-scotland)
+- `2025-07-27-03`: [The New York Times](https://www.nytimes.com/2025/07/27/us/politics/air-force-one-trump-cost.html?referringSource=articleShare&smid=nytcore-ios-share&unlocked_article_code=1.Z08.nF9b.PiedEprH7A10); [Defense One](https://www.defenseone.com/defense-systems/2025/06/air-force-using-sentinel-money-retrofit-qatar-jet/406384/)
+- `2025-07-27-04`: [AP](https://apnews.com/article/explainer-trump-travel-ban-world-cup-olympics-d9929b9c6316c17c597fcd67691404e1); [Los Angeles Times](https://www.latimes.com/sports/soccer/story/2025-06-11/world-cup-2026-one-year-away-fans)
+- `2025-07-27-05`: [CBC News](https://www.cbc.ca/news/world/las-vegas-tourism-canadian-slump-1.7607707); [The Guardian](https://www.theguardian.com/us-news/2025/aug/11/las-vegas-tourism-decline-trump-immigration)
+- `2025-07-27-06`: [Snopes](https://www.snopes.com/fact-check/video-trump-cheating-at-golf/); [USA Today](https://www.usatoday.com/story/news/politics/2025/07/28/trump-golf-cheating-accusations-scotland/85402663007/)
+- `2025-07-26-01`: [The Tennessean](https://www.tennessean.com/story/news/health/2025/07/23/tennessee-medical-ethics-defense-act-denied-prenatal-care-unmarried-woman/85308870007/); [TIME](https://time.com/7306009/tennessee-prenatal-care-medical-ethics-defense-act/)
+- `2025-07-26-02`: [The Press and Journal](https://www.pressandjournal.co.uk/fp/news/6815331/hundreds-gather-for-aberdeen-trump-visit-protest/); [The Scotsman](https://www.scotsman.com/news/donald-trump-scotland-protest-edinburgh-5243531)
+- `2025-07-26-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-meme-obama-oj-simpson-bronco-b2796673.html); [Lead Stories](https://leadstories.com/hoax-alert/2025/07/fact-check-trump-posted-meme-of-chasing-obama-in-white-bronco.html)
+- `2025-07-26-04`: [Variety](https://variety.com/2025/tv/news/skydance-promises-fcc-eliminate-dei-paramount-cbs-news-ombudsman-1236467977/); [Snopes](https://www.snopes.com/fact-check/cbs-fcc-bias-monitor-trump/)
+- `2025-07-26-05`: [Belly of the Beast](https://www.bellyofthebeastcuba.com/news/cuban-girls-softball-team-benched-by-travel-ban); [CiberCuba](https://en.cibercuba.com/noticias/2025-07-14-u1-e208933-s27061-nid307022-negativa-visas-eeuu-entrenadores-cubanos-desata)
+- `2025-07-26-06`: [NBC News](https://www.nbcnews.com/politics/national-security/gabbard-white-house-lying-intel-russian-interference-2016-ex-cia-offic-rcna220870); [CNN](https://www.cnn.com/2025/07/26/politics/retired-cia-official-rebuts-gabbards-claims)
+- `2025-07-26-07`: [CNN](https://www.cnn.com/2025/07/27/politics/trump-beyonce-prosecute-fact-check); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-july-26-2025)
+- `2025-07-26-08`: [NPR](https://www.npr.org/2025/07/24/nx-s1-5479139/trump-homelessness-executive-order-civil-commitment-camping); [The White House](https://www.whitehouse.gov/presidential-actions/2025/07/ending-crime-and-disorder-on-americas-streets/)
+- `2025-07-25-01`: [AP](https://apnews.com/article/south-park-trump-492c0bf68acbe3d18682891301242ef6); [BBC](https://www.bbc.com/news/articles/cz7l7g21e0yo)
+- `2025-07-25-02`: [Entertainment Weekly](https://ew.com/fcc-chair-brendan-carr-consequences-the-view-joy-behar-donald-trump-11778835); [Politico](https://www.politico.com/news/2025/09/18/fcc-brendan-carr-the-view-00572178)
+- `2025-07-25-03`: [CBS News](https://www.cbsnews.com/news/kenny-laynez-arrest-you-have-no-rights-interview/); [Miami Herald](https://www.miamiherald.com/news/local/immigration/article311554316.html)
+- `2025-07-25-04`: [CBS News](https://www.cbsnews.com/news/to-former-prosecutors-everything-about-the-justice-dept-interview-with-ghislaine-maxwell-looked-unorthodox/); [NBC News](https://www.nbcnews.com/politics/justice-department/ghislaine-maxwell-justice-department-meetings-rcna221240)
+- `2025-07-25-05`: [BBC](https://www.bbc.com/news/articles/cvgvxgl5zxpo); [World Health Organization](https://www.who.int/news/item/29-07-2025-ipc-gaza-strip-food-insecurity-and-malnutrition-alert)
+
+### Rewrites (before / after)
+- `2025-08-19-01`
+  - Before: Donald Trump says that he wants to end the Russian invasion of Ukraine because he wants to get into Heaven.
+  - After: Trump said ending the war in Ukraine could help him get to heaven: "I want to try and get to heaven if possible. I'm hearing I'm not doing well."
+- `2025-08-19-02`
+  - Before: Memo shows that immigrants have to show that they’re giving positive attributes to society for those seeking U.S. citizenship, just not committing crimes is no longer acceptable.
+  - After: A USCIS memo told officers reviewing citizenship applications to weigh applicants' "positive attributes and contributions," not just the absence of wrongdoing.
+- `2025-08-19-03`
+  - Before: Trump starts to target museum for being too “woke” because we discuss the bad part of slavery.
+  - After: Trump said Smithsonian museums focused too much on "how bad Slavery was" and ordered his attorneys to review them.
+- `2025-08-19-04`
+  - Before: Trump floats the idea of invading Venezuela.
+  - After: Asked whether Trump was considering ground operations in Venezuela, the White House said he was prepared to use "every element of American power" to stop drugs, as U.S. warships moved toward the region.
+- `2025-08-19-05`
+  - Before: Whitehouse is announcing a TikTok account which violates its own laws against a prohibition of TikTok on government devices.
+  - After: The White House launched a TikTok account at a time when federal law barred TikTok from government devices.
+- `2025-08-18-01`
+  - Before: Trumps Executive Orders on voting may disenfranchise people who cannot go to the polls
+  - After: Trump said he would sign an order to end mail-in ballots and voting machines. Experts said he lacks the authority to set state election rules, and critics said the move could disenfranchise voters who cannot get to the polls.
+- `2025-08-18-02`
+  - Before: Newsmax is forced to pay a $67 million for the “Big Lie”
+  - After: Newsmax agreed to pay $67 million to settle Dominion Voting Systems' defamation lawsuit over its coverage of false 2020 election fraud claims.
+- `2025-08-18-03`
+  - Before: Oklahoma is going to start “vetting” prospective teachers with an America First test
+  - After: Oklahoma said teachers moving from California and New York would have to pass a PragerU-developed "America First" test. The state later dropped the requirement.
+- `2025-08-18-04`
+  - Before: Trump jokes about going to war in order to avoid an election in 2028.
+  - After: When Volodymyr Zelensky said Ukraine could hold elections after the war, Trump joked that if the U.S. were at war in three and a half years, there would be "no more elections."
+- `2025-08-18-05`
+  - Before: Trump caught on a hot mic situation where he tells a NATO leader that Putin wants to make a Putin specifically for Trump.
+  - After: Trump was caught on a hot mic telling French President Emmanuel Macron that he thought Vladimir Putin "wants to make a deal for me."
+- `2025-08-18-06`
+  - Before: Texas Democrat gets locked in the statehouse because Nicole Collier wouldn’t sign a permission slip to have an law enforcement official escor her around.
+  - After: Texas state Rep. Nicole Collier spent the night in the House chamber after refusing to sign a form agreeing to a state police escort.
+- `2025-08-18-07`
+  - Before: The D.C. man who threw a Subway sandwich at a cop has 20 federal agents to come to his house and arrest him.
+  - After: About 20 federal agents went to the home of the D.C. man accused of throwing a sandwich at a federal officer to arrest him on a felony charge. He was later found not guilty.
+- `2025-08-17-01`
+  - Before: More state governors capitulate to Trump to send National Guards to D.C. to hang out and stuff.
+  - After: More Republican governors, including those of West Virginia, South Carolina and Ohio, agreed to send National Guard troops to Washington.
+- `2025-08-17-02`
+  - Before: United States has stopped issuing visas from Gaza for children who need medical care. This comes after Laura Loomer calls them “jihadi chants.”
+  - After: The State Department halted visitor visas for people from Gaza, including those used for children's medical treatment, after Laura Loomer criticized the arrivals online.
+- `2025-08-17-03`
+  - Before: Reports are showing that the National Guard is “bored” and taking pictures with tourists.
+  - After: National Guard troops posted at some of Washington's safest sites had little to do, and one told Reuters, "It's boring." Many posed for photos with tourists.
+- `2025-08-17-04`
+  - Before: Democrat cities may start to brace of a Republican takeover.
+  - After: Democratic mayors in several cities prepared for possible federal deployments after Trump's takeover of Washington's police.
+- `2025-08-17-05`
+  - Before: Trump is putting pressure on Ukraine to end the war. Forgetting about the part that Russia was the one that invaded Ukraine.
+  - After: After meeting Vladimir Putin, Trump dropped his demand for a ceasefire and urged Ukraine to make a deal, telling Zelensky that Putin wanted the Donbas region.
+- `2025-08-16-01`
+  - Before: Trump sides with Vladimir Putin on the “peace plan” with Russian that does not favor Ukraine
+  - After: After the Alaska summit, Trump adopted Vladimir Putin's preference for a comprehensive peace deal instead of an immediate ceasefire, a position Ukraine and European allies opposed.
+- `2025-08-16-02`
+  - Before: National Guard may soon start to carry weapons while deployed in D.C.
+  - After: Officials said some National Guard troops deployed in Washington would begin carrying firearms.
+- `2025-08-16-03`
+  - Before: State Department officials left papers at a business center at an Alaskan hotel with details about the summit.
+  - After: State Department documents with details of the Trump-Putin summit, including schedules and officials' phone numbers, were left on a public printer at an Anchorage hotel.
+- `2025-08-15-01`
+  - Before: Attorney General Pam Bond stripped power from the Commissioner of the D.C. police.
+  - After: Attorney General Pam Bondi named DEA head Terry Cole "emergency police commissioner" of Washington. After D.C. sued, the order was revised and Police Chief Pamela Smith kept command.
+- `2025-08-15-03`
+  - Before: Mass protests are being planned with Putin’s visit.
+  - After: Pro-Ukraine protests drew crowds in Anchorage during Vladimir Putin's visit for the summit with Trump.
+- `2025-08-15-04`
+  - Before: D.C. Attorney General has sued the federal government over the government takeover of D.C.
+  - After: D.C. Attorney General Brian Schwalb sued to stop the federal takeover of the city's police department.
+- `2025-08-15-05`
+  - Before: Homeland Security Secretary Kristi Noem is receiving a rare arrangement where she is able to live in the home of the Coast Guard Commandant. They state that this is because of threats she’s received.
+  - After: Kristi Noem moved into a military home normally used by the Coast Guard commandant, citing threats against her. DHS later said she paid fair market rent.
+- `2025-08-15-06`
+  - Before: The Trump Administration spent $500k to buy new trucks for ICE. To wrap them in gold, and then film those videos.
+  - After: ICE spent about $500,000 on trucks and more than $200,000 on gold-accented wraps for them, which were featured in a recruitment video.
+- `2025-08-15-07`
+  - Before: Trump was unable to security a deal with Putin.
+  - After: Trump's summit with Vladimir Putin in Alaska ended without a deal to end the war in Ukraine.
+- `2025-08-15-08`
+  - Before: Luncheon between Trump and Putin has been cancelled, Trump to return to D.C. It was an abysmal failure.
+  - After: A planned working lunch between the U.S. and Russian delegations was canceled, and Trump returned to Washington after the summit ended without a deal.
+- `2025-08-15-10`
+  - Before: Bondi says that orders full cooperation with immigration authorities.
+  - After: Attorney General Pam Bondi ordered D.C. police to cooperate with federal immigration enforcement, overriding the city's sanctuary policies.
+- `2025-08-15-11`
+  - Before: Official Whitehouse Twitter page now posting people’s mugshots, as well as posinting racially changed tweets.
+  - After: The White House's X account posted mugshots of people arrested in its D.C. crackdown, most of them Black men. Critics called the posts racist.
+- `2025-08-15-12`
+  - Before: Trump takes credit for “saving” Social Security as it barrels into insolvency.
+  - After: On Social Security's 90th anniversary, Trump said he was strengthening the program. Its trustees project the combined trust funds will run out in 2034.
+- `2025-08-15-13`
+  - Before: Whitehouse hands down loyalty ratings to hundreds of companies
+  - After: The White House rated hundreds of companies on how strongly they supported its "One Big Beautiful Bill."
+- `2025-08-15-14`
+  - Before: U.S. visitors to Canada now outnumber Canadian visitor the U.S. in a rare reversal
+  - After: In a rare reversal, trips by U.S. residents to Canada outnumbered Canadian trips to the U.S. in July 2025.
+- `2025-08-15-15`
+  - Before: Trump rolls back environmental regulations on rockets.
+  - After: Trump signed an executive order directing the Transportation Department to ease or speed environmental reviews for commercial rocket launches.
+- `2025-08-14-01`
+  - Before: D.C. National Guard sets up a police check-point for no reason
+  - After: D.C. police and federal immigration agents set up a traffic checkpoint on 14th Street, which drew protesters.
+- `2025-08-14-02`
+  - Before: CPI information comes in at the biggest increase since March of 2022
+  - After: Wholesale prices jumped in July, with the producer price index posting its biggest monthly increase since March 2022.
+- `2025-08-14-03`
+  - Before: Trump is throwing cold water on the idea that he could an immediately ceasefire.
+  - After: Before meeting Vladimir Putin, Trump lowered expectations, saying he did not expect an immediate ceasefire.
+- `2025-08-14-04`
+  - Before: Trump is actively campaigning for a Nobel Peace Price
+  - After: Trump stepped up his public push for the Nobel Peace Prize, and a Norwegian newspaper reported that he raised it in a call with Norway's finance minister.
+- `2025-08-14-05`
+  - Before: Trump Administration sent Border Patrol to intimidate Gavin Newsom’s press conference announcing new maps.
+  - After: Dozens of armed Border Patrol agents gathered outside the venue where Gov. Gavin Newsom unveiled California's redistricting plan. Democrats called it intimidation.
+- `2025-08-14-06`
+  - Before: Trump Administration proposes and new plan that proposes junk fees that can force people on $0 premium healthcare plan.
+  - After: A federal health insurance marketplace rule would have charged people automatically re-enrolled in $0-premium plans $5 a month until they confirmed eligibility. A court later blocked it.
+- `2025-08-13-01`
+  - Before: Trump Administration has re-written a global human rights report to soften criticism of countries such as El Salvador and Israel, who are committing human rights violations. While going after our allies like Germany and the U.K.
+  - After: The State Department's rewritten human rights report softened criticism of countries including El Salvador and Israel, while adding criticism of European allies such as Germany and the U.K.
+- `2025-08-13-02`
+  - Before: An LA Times reports that a student with special needs and handcuffed a 15-year-old boy.
+  - After: Federal agents handcuffed a 15-year-old student with disabilities outside Arleta High School in Los Angeles in a case of mistaken identity. His family later filed a claim alleging racial profiling.
+- `2025-08-13-03`
+  - Before: Trump downplayed a hacked the Federal Courts.
+  - After: Trump downplayed a suspected Russian hack of the federal courts' filing system.
+- `2025-08-13-04`
+  - Before: Trump now saying he wants long-term control of the Metro D.C. Police Department.
+  - After: Trump said he wanted long-term federal control of Washington's police department, beyond the 30-day limit in law.
+- `2025-08-13-05`
+  - Before: An Illinois judge struck down Texas Attorney General Ken Paxton that invalidated in civil warrants from Texas into Illinois.
+  - After: An Illinois judge rejected Texas Attorney General Ken Paxton's request to enforce Texas civil arrest warrants against House Democrats staying in Illinois.
+- `2025-08-12-01`
+  - Before: The Pentagon considers a “military reaction force” of military national guard members that can be deployed as soon as possible in case riots break out.
+  - After: A Pentagon plan would create a "quick reaction force" of 600 National Guard troops on standby to deploy quickly in case of civil unrest.
+- `2025-08-12-02`
+  - Before: Inflation has risen above 3%. Tariffs are starting to impact the U.S. economy
+  - After: Annual inflation held at 2.7% in July, while core inflation rose to 3.1%. Prices of some tariff-affected goods rose.
+- `2025-08-12-03`
+  - Before: Trump’s pick to lead the Bureau of Labor Statistics may want to pause job numbers, instead, post quarterly job reports. The only reason people don’t have confidence in them is because Trump said they were rigged.
+  - After: E.J. Antoni, Trump's pick to lead the Bureau of Labor Statistics, floated suspending the monthly jobs report in favor of quarterly data, then appeared to back off. His nomination was later withdrawn.
+- `2025-08-12-04`
+  - Before: Trump wants to vet the Smithsonian Museum to vet Trump’s person vision of American history.
+  - After: The White House ordered a review of Smithsonian museum exhibits to align them with Trump's views on American history.
+- `2025-08-12-05`
+  - Before: Texas Attorney General Ken Paxton wants to jail Beto O’Rourke for fundraising for the Texas Democrats who fled to Illinois to break quorum.
+  - After: Texas Attorney General Ken Paxton asked a judge to jail Beto O'Rourke for raising money for Texas Democrats who left the state to break quorum.
+- `2025-08-12-06`
+  - Before: Trump Admin is threatening jail time to homeless people.
+  - After: The White House said homeless people in Washington who refused shelter or services could face fines or jail.
+- `2025-08-12-07`
+  - Before: Lawsuit against the Trump Administration says that they deported a 7 year old with kidney cancer.
+  - After: A lawsuit says ICE deported three U.S. citizen children to Honduras with their mothers, including a 4-year-old with stage 4 kidney cancer.
+- `2025-08-11-01`
+  - Before: Marjorie Taylor Greene has profited 142% since investing in Palantir in April.
+  - After: The Independent reported that Rep. Marjorie Taylor Greene's Palantir shares, bought in April, had risen about 142%.
+- `2025-08-11-02`
+  - Before: ICE has been barricading the home of a Nicraguan immigrant after he outran ICE in Fontana, CA.
+  - After: A Nicaraguan immigrant in Fontana, California, barricaded himself and his family at home for days after outrunning ICE agents.
+- `2025-08-11-03`
+  - Before: ICE is in violation of a court in California regarding halting raids based on race.
+  - After: Civil rights groups said immigration agents in Los Angeles were violating a court order barring stops based on race, language, location or occupation.
+- `2025-08-11-04`
+  - Before: Trump has announced he will have D.C. National Guard troops in D.C.
+  - After: Trump put Washington's police under federal control and deployed the D.C. National Guard.
+- `2025-08-11-06`
+  - Before: Trump is creating military zones where he’s expanding military bases
+  - After: The administration expanded military-controlled "National Defense Areas" along the U.S.-Mexico border by extending nearby military bases.
+- `2025-08-11-07`
+  - Before: The United States has been asked to reconsider the Obergefell decision
+  - After: Former Kentucky clerk Kim Davis asked the Supreme Court to overturn Obergefell v. Hodges, the ruling that legalized same-sex marriage. The court declined to hear the case in November.
+- `2025-08-10-01`
+  - Before: The Justice Department is targeting New York Attorney General Letitia James Critics claim that this is an attempt to intimidate his adversaries.
+  - After: The Justice Department opened an investigation into New York Attorney General Letitia James, who won a civil fraud case against Trump. Critics called it an attempt to intimidate his adversaries.
+- `2025-08-10-02`
+  - Before: Critics of the Trump Administration are questioning the transparency of the talks.
+  - After: Critics, including Volodymyr Zelensky, questioned the planned Trump-Putin summit in Alaska, which did not include Ukraine.
+- `2025-08-10-03`
+  - Before: A New York Times report detailed a disclosure showing that corporations and individuals, particularly in the crypto industry, made significant donations while seeking favor from the Trump administration. This has been described as a potential “pay-for-access” operation, raising questions about influence peddling
+  - After: A New York Times report on a pro-Trump super PAC's donor disclosure found large donations from companies and people, particularly in crypto, who were seeking favor from the administration. The Times described it as a "pay-for-access operation."
+- `2025-08-10-04`
+  - Before: Trump posts on Truth Social that homeless people need to “move out immediately” and that there will be no more “Mr. Nice Guy.” Effectively a billionaire blaming homeless people for being homeless.
+  - After: Trump posted that homeless people in Washington had to "move out, IMMEDIATELY," and that there would be no more "Mr. Nice Guy."
+- `2025-08-10-05`
+  - Before: Speculation on Trump sending 1,000 National Guard troops to D.C. for crime that doesn’t exist.
+  - After: Reports said Trump was considering sending National Guard troops to Washington to fight crime, though police data showed violent crime had fallen.
+- `2025-08-10-06`
+  - Before: Trump moved Obama and Bush’s portrait to a stairwell, a place where people cannot see it.
+  - After: The portraits of Barack Obama and George W. Bush were moved from public areas of the White House to a staircase that visitors cannot see.
+- `2025-08-10-07`
+  - Before: Trump Admin hired a man to the Justice Department, Jared Weiss, who was involved in January 6th. On J6, Weiss was yelling “kill law enforcement” on January 6th.
+  - After: The Justice Department hired Jared Wise, a former January 6 defendant charged with urging rioters to "kill" police, to its Weaponization Working Group.
+- `2025-08-09-01`
+  - Before: WaPO reports that Secretary Noem and DHS are holding up billions of dollars of funds from Hurricane Helene disaster relief.
+  - After: The Washington Post reported that DHS was delaying more than $100 million in approved Hurricane Helene recovery funds for North Carolina.
+- `2025-08-09-02`
+  - Before: Trump has a wall of merch at the Whitehouse (a federal building) with Trump merch, and much of is Trump 2028 merch.
+  - After: A room near the Oval Office was stocked with Trump merchandise, including "Trump 2028" hats.
+- `2025-08-09-03`
+  - Before: Trump fires IRS Commissioner who refused to hand over critical data to the Department of Homeland Security regarding undocumented immigrants.
+  - After: Trump removed IRS Commissioner Billy Long less than two months after his confirmation and named him ambassador to Iceland.
+- `2025-08-09-04`
+  - Before: Trump attempts to extort U.C.L.A. in a $1 billion over so-called anti-Semitic activities. Gavin Newsom calls it extortion.
+  - After: The administration sought a $1 billion settlement from UCLA over antisemitism allegations to restore frozen research funding. Gov. Gavin Newsom called it extortion.
+- `2025-08-09-05`
+  - Before: Defense Secretary Pete Hegseth retweets a video from a Christian Nationalist Church called CREC, focusing on the churches pastor Doug Wilson, who open advocates for the repeal of the 19th Amendment granting women the right to vote.
+  - After: Defense Secretary Pete Hegseth reposted a video about pastor Doug Wilson's church network that included pastors saying they would repeal women's right to vote. The Pentagon later said Hegseth supports women's suffrage.
+- `2025-08-09-06`
+  - Before: Judge Sean Jordan, a Trump Administration judge, strikes down a rule that prohibited debt collection agency companies from reporting medical debt to credit reporting agencies.
+  - After: Judge Sean Jordan, a Trump appointee, struck down a rule that would have barred medical debt from credit reports. The administration had asked the court to vacate it.
+- `2025-08-08-01`
+  - Before: Owner of Trump Burger in Houston area, Texas, is facing deportation.
+  - After: The owner of a Trump Burger restaurant in the Houston area faced possible deportation after ICE arrested him for allegedly overstaying a visa.
+- `2025-08-08-02`
+  - Before: New York Times secretly signed a Pentagon directive to allow the military use force against Latin American cartels, despite cartel work being considered law enforcement activity.
+  - After: The New York Times reported that Trump secretly signed a directive authorizing military force against some Latin American drug cartels, which had generally been treated as a law enforcement matter.
+- `2025-08-08-03`
+  - Before: MAGA chode Dean Cain joins ICE
+  - After: Actor Dean Cain said he would become an honorary ICE officer.
+- `2025-08-08-04`
+  - Before: Texas law enforcement visited the relative of a Texas lawmaker to look for the lawmaker. The lawmaker in question has a health issue and was in the hospital when she heard in the news.
+  - After: Texas state Rep. Claudia Ordaz said state troopers looked for her at a relative's home while she was at a hospital, though she had been excused for a health reason.
+- `2025-08-08-05`
+  - Before: Trump will have a summit with Putin in Alaska. He previously said that he would not meet with Putin until an agreement is reached. Putin is also an international war criminal.
+  - After: Trump announced he would meet Vladimir Putin in Alaska. Russia's president faces an International Criminal Court arrest warrant.
+- `2025-08-07-01`
+  - Before: Trump demands the Census be redone because of undocumented immigrants.
+  - After: Trump said he had ordered a new census that would exclude people in the country illegally. Experts said Congress controls the census.
+- `2025-08-07-02`
+  - Before: Kash Patel states that the FBI will start looking for Dems in Illinois - who are Texas lawmakers.
+  - After: At Sen. John Cornyn's request, FBI Director Kash Patel agreed to help Texas find Democratic lawmakers who had left the state to break quorum.
+- `2025-08-07-03`
+  - Before: Trump threats to send National Guard into Washington D.C. for no apparent reason.
+  - After: Trump threatened to send the National Guard into Washington, citing crime, though police data showed violent crime had fallen.
+- `2025-08-07-04`
+  - Before: Trump is involuntarily reassigning FEMA employees to ICE.
+  - After: Dozens of FEMA staffers were involuntarily reassigned to support ICE during hurricane season.
+- `2025-08-07-05`
+  - Before: Florida Republicans are gearing up to gerrymander Florida, which is already gerrymandered.
+  - After: Florida Republicans began exploring mid-decade congressional redistricting.
+- `2025-08-07-06`
+  - Before: Judge halts construction of Alligator Alcatraz
+  - After: A federal judge ordered a 14-day halt to new construction at the "Alligator Alcatraz" detention center while detentions continued.
+- `2025-08-07-07`
+  - Before: The United States Air Force is denying early retirement benefits to transgender people being forced out the military.
+  - After: The Air Force denied early retirement to transgender service members with 15 to 18 years of service who were being forced out of the military.
+- `2025-08-07-08`
+  - Before: A MAGA Utah Republican Senator changed the states consent laws after his relative was charged statutory rape.
+  - After: The Salt Lake Tribune reported that Utah Senate President Stuart Adams pushed a law change creating a lesser charge for some sex cases involving teenagers after a relative was charged with child rape. Adams denied acting for his family.
+- `2025-08-07-09`
+  - Before: Energy Secretary Chris Wright says that the Energy Department will come out with “updated reports” on climate change which is setting off alarm bells.
+  - After: Energy Secretary Chris Wright suggested the administration would update previously published National Climate Assessments, alarming scientists.
+- `2025-08-06-01`
+  - Before: The infamous “Big Balls” from DOGE fame got his ass beat, and that’s why Trump wants to federalize D.C.
+  - After: After former DOGE staffer Edward Coristine, known as "Big Balls," was assaulted in an attempted carjacking, Trump threatened to federalize Washington.
+- `2025-08-06-02`
+  - Before: Texas Dems staying in Illinois had to evacuate a hotel due to an IED threat.
+  - After: Texas Democrats staying in Illinois were evacuated from their hotel after a bomb threat. No device was found.
+- `2025-08-06-03`
+  - Before: DHS agents arrived in Penske trucks at a Home Depot in L.A.
+  - After: Federal agents hid in a Penske rental truck before raiding a Home Depot in Los Angeles. Penske said it had not authorized the use.
+- `2025-08-06-04`
+  - Before: Tulsi Gabbard overrode a highly classified document against the wishes of senior CIA officials, in order to throw the scent off of Trump and Epstein.
+  - After: Tulsi Gabbard declassified sensitive documents over the objections of senior CIA officials. Critics said the releases were meant to distract from the Epstein controversy.
+- `2025-08-06-05`
+  - Before: J.D. Vance’s team had the Army Corp of Engineers raise the waters of an Ohio river in order to create ideal kayaking accommodations.
+  - After: The Army Corps of Engineers raised water levels on an Ohio river at the Secret Service's request for J.D. Vance's family kayaking trip.
+- `2025-08-06-06`
+  - Before: RFK cancels at least $500 million in mRNA research. MRNA technology saved millions of people’s lives during the pandemic.
+  - After: Robert F. Kennedy Jr. canceled about $500 million in federal funding for mRNA vaccine development. Scientists credit mRNA vaccines with saving millions of lives during the pandemic.
+- `2025-08-05-01`
+  - Before: Trump says that Republicans are “entitled” to 5 more seats in Texas, and supports what happening.
+  - After: Trump said Republicans were "entitled" to five more House seats in Texas and backed the state's redistricting push.
+- `2025-08-05-02`
+  - Before: Trump said that he wants to put nukes on the roof in a bizarre roof troll.
+  - After: Walking on the White House roof, Trump joked to reporters that he was building "nuclear missiles."
+- `2025-08-05-03`
+  - Before: Attorney General Ken Paxton says that he will seek to vacate seats. It’s probably not legal.
+  - After: Texas Attorney General Ken Paxton asked the Texas Supreme Court to declare the seats of 13 Democrats who broke quorum vacant. The court denied the petitions in May 2026.
+- `2025-08-05-04`
+  - Before: Trump threatens a federal takeover of Washington D.C.
+  - After: Trump threatened a federal takeover of Washington after a former DOGE worker was assaulted.
+- `2025-08-05-05`
+  - Before: Trump says that the FBI may have to arrest Texas arrest. The FBI has no authority to do so.
+  - After: Trump said the FBI "may have to" help bring back Texas Democrats who left the state. Legal experts said the FBI could not enforce Texas's civil warrants.
+- `2025-08-04-01`
+  - Before: Trump rages about jobs report in a rage tweet calling it “rigged” and then promotes Sydnet Sweeny
+  - After: Trump called a weak jobs report "rigged" and fired the commissioner of the Bureau of Labor Statistics. He also praised an American Eagle ad starring Sydney Sweeney.
+- `2025-08-04-02`
+  - Before: Netanyahu wants to completely occupy Gaza.
+  - After: Benjamin Netanyahu said he planned to push for the full occupation of Gaza.
+- `2025-08-04-03`
+  - Before: State Department may require people from countries who have high overstay rate to pay a $15,000 bond.
+  - After: The State Department launched a pilot that could require visitors from some countries with high overstay rates to post bonds of up to $15,000.
+- `2025-08-04-04`
+  - Before: Texas House Republicans vote to issue arrest warrants for Texas Democrats. Abbott orders their arrest.
+  - After: Texas House Republicans voted to issue civil arrest warrants for Democrats who left the state, and Gov. Greg Abbott ordered state police to arrest them. The warrants applied only within Texas.
+- `2025-08-04-05`
+  - Before: U.S. announces they want to build a nuclear reactor on the moon
+  - After: NASA's acting administrator, Sean Duffy, directed the agency to speed up plans to put a nuclear reactor on the moon by 2030.
+- `2025-08-04-06`
+  - Before: Trump has Lawrence Taylor, a registered sex offender, to the Whitehouse and on the presidential fitness council.
+  - After: Trump named former NFL player Lawrence Taylor, a registered sex offender, to the President's Council on Sports, Fitness and Nutrition.
+- `2025-08-04-07`
+  - Before: Pam Bondi orders a federal investigators to indict Obama Administration officials.
+  - After: Attorney General Pam Bondi ordered prosecutors to open a grand jury investigation into Obama administration officials over the Russia investigation.
+- `2025-08-03-01`
+  - Before: Trump ended a global loophole from companies like Shein and Temu will make prices skyrocket.
+  - After: Trump ended the duty-free "de minimis" exemption for low-value packages worldwide, which was expected to raise prices on goods from sellers like Shein and Temu.
+- `2025-08-03-02`
+  - Before: U.S. Senate confirms Janine Pirro as U.S. Attorney for D.C.
+  - After: The Senate confirmed former Fox News host Jeanine Pirro as U.S. attorney for Washington, D.C.
+- `2025-08-03-03`
+  - Before: Trump says that Diddy’s past comments towards Trump makes it more difficult for Diddy to pardon.
+  - After: Trump said Sean "Diddy" Combs's past hostile comments about him made a pardon "more difficult."
+- `2025-08-03-04`
+  - Before: Trump says that he will NOT plan to have health insurers cover IVF
+  - After: The White House said it had no plan to require health insurers to cover IVF, despite Trump's campaign pledge.
+- `2025-08-02-01`
+  - Before: Ghislaine Maxwell was ineligible to be transferred to a low-level security prison in Bryan, Texas, due to her status as a registered sex offender. She was transferred anyway.
+  - After: Ghislaine Maxwell was moved to a minimum-security prison camp in Bryan, Texas, though Bureau of Prisons policy generally bars sex offenders from such camps without a waiver.
+- `2025-08-02-02`
+  - Before: Illegal immigrants on a hunger strike at Alligator Alcatraz
+  - After: Detainees at "Alligator Alcatraz" were reported to be on a hunger strike to protest conditions. DHS denied it.
+- `2025-08-02-03`
+  - Before: Apparently the Republican party is trying to get copy to voter information for 2026.
+  - After: The Justice Department demanded voter registration data from many states, raising alarm among some election officials.
+- `2025-08-02-04`
+  - Before: ICE offering a $50k bonus, saying that ICE are the “heros” of community.
+  - After: ICE offered signing bonuses of up to $50,000 in a recruitment push.
+- `2025-08-02-05`
+  - Before: Trump Admin is investigating Jack Smith for Hatch Act violations
+  - After: The Office of Special Counsel opened an investigation into whether former special counsel Jack Smith violated the Hatch Act. His lawyers called the probe meritless.
+- `2025-08-02-06`
+  - Before: Trump Admin memeo says that Trump could possibly use the military to ramp up deportations
+  - After: A leaked DHS memo called for military personnel to help with immigration enforcement nationwide "for years to come."
+- `2025-08-02-07`
+  - Before: Smithsonian will add Trumps impeachments back to the impeachment exhibit
+  - After: The Smithsonian said it would restore references to Trump's two impeachments to its exhibit on presidential impeachments.
+- `2025-08-01-01`
+  - Before: Tariffs go into place.
+  - After: Trump set new country-specific tariff rates of 10% to 41% for dozens of trading partners, taking effect August 7.
+- `2025-08-01-02`
+  - Before: Jobs report only added 73,000 jobs in July, in addition unemployment rose to 4.2%
+  - After: The economy added only 73,000 jobs in July, unemployment rose to 4.2%, and earlier months were revised sharply lower.
+- `2025-08-01-03`
+  - Before: It is reported that FBI officials have redacted Donald Trump’s name from the Epstein files.
+  - After: Bloomberg reported that FBI officials redacted Trump's name, along with those of other high-profile people, in Epstein files, citing privacy because he was a private citizen at the time of the original investigation.
+- `2025-08-01-04`
+  - Before: United States sent an innocent man to CECOT where he was sexually assaulted. Andrys Hernandez-Romero at CECOT. Romero entered the United States legally.
+  - After: The U.S. sent Andry Hernández Romero, a Venezuelan makeup artist who came for an asylum appointment, to El Salvador's CECOT prison. After his release he said he was tortured and sexually abused there.
+- `2025-08-01-05`
+  - Before: Ghislaine Maxwell was moved from Tallahassee, Florida to Bryan, Texas. This is more of a minimum security prisons.
+  - After: Ghislaine Maxwell was moved from a prison in Tallahassee, Florida, to a minimum-security prison camp in Bryan, Texas.
+- `2025-08-01-06`
+  - Before: Trump orders nuclear submarines to go off the coast of Russia. This is done in response to inflammatory statements from the Russian government.
+  - After: Trump said he ordered two nuclear submarines repositioned after what he called "highly provocative" statements by former Russian President Dmitry Medvedev.
+- `2025-08-01-07`
+  - Before: Donald Trump fired the head of the Bureau of Labor Statistics in an authoritarian move.
+  - After: Trump fired the head of the Bureau of Labor Statistics after a weak jobs report. Economists warned the move threatened the credibility of U.S. data.
+- `2025-08-01-08`
+  - Before: Trump says that the jobs numbers were “rigged” against him.
+  - After: Trump claimed without evidence that the jobs numbers were "rigged" against him.
+- `2025-07-31-01`
+  - Before: ICE detention facility in Georgia put an undocumented migrant from Liberia because he refused to enter a cell because a leak would have destroyed his prosthetic legs. He can’t get his legs wet.
+  - After: A Liberian-born double amputee at an ICE detention center in Georgia was put in solitary after refusing to enter a flooded cell area he said could damage his prosthetic legs.
+- `2025-07-31-02`
+  - Before: ICE is now breaking windows of vehicles to drag people out of vehicles. There are over 50 of them.
+  - After: ProPublica documented nearly 50 cases in 2025 of immigration officers smashing car windows to make arrests.
+- `2025-07-31-03`
+  - Before: Whitehouse is demanding a Nobel Peace Prize.
+  - After: White House press secretary Karoline Leavitt said it was "well past time" Trump received the Nobel Peace Prize.
+- `2025-07-31-04`
+  - Before: Scotland approves a new wind farm just days after Trump rails against the windmill farm.
+  - After: Scotland approved a major offshore wind farm days after Trump criticized wind power during his visit.
+- `2025-07-31-05`
+  - Before: Proctor & Gamble will be raising prices on things due to tariffs
+  - After: Procter & Gamble said it would raise prices on about a quarter of its U.S. products, partly because of tariffs.
+- `2025-07-31-06`
+  - Before: Trump’s impeachments have been removed from the Smithsonian have been removed from the exhibit on American history.
+  - After: The Smithsonian removed references to Trump's impeachments from an exhibit on the American presidency. It denied that the White House asked for the change and later restored them.
+- `2025-07-31-07`
+  - Before: Trump looks to build a massive ballroom that will cost about $200m to replace the East Wing.
+  - After: The White House announced plans for a $200 million ballroom on the site of the East Wing, funded by Trump and private donors.
+- `2025-07-30-01`
+  - Before: The United States has been put on a watch list following sustained attacks on civil freedom.
+  - After: The civil society group CIVICUS added the United States to its watchlist of countries with declining civic freedoms.
+- `2025-07-30-02`
+  - Before: Senate confirmed Emil Bove, he’s been called one of the worst judicial nominees in American history.
+  - After: The Senate confirmed Trump's former lawyer Emil Bove to a federal appeals court 50-49, despite whistleblower complaints. Critics called him one of the worst judicial nominees in history.
+- `2025-07-30-03`
+  - Before: Texas Republicans release their plan to gerrymander Texas, allowing for a possible change in Congress.
+  - After: Texas Republicans released a proposed congressional map designed to gain five Republican seats.
+- `2025-07-30-04`
+  - Before: ICE launches a recruitment program that includes student loan forgiveness, and bonus’, however not for regular people.
+  - After: ICE launched a recruitment campaign offering signing bonuses and student loan repayment to new officers.
+- `2025-07-30-05`
+  - Before: Trump imposes 50% tariffs on Brazil after Brazil refuses to drop charges against Jair Bolsanaro.
+  - After: Trump imposed 50% tariffs on many Brazilian goods, citing the prosecution of former President Jair Bolsonaro.
+- `2025-07-29-01`
+  - Before: A man by the name of Stuart Burns has quietly been appointed to the senior adviser to the CDC director. Burns holds no medical background. He led efforts to install new members of the Advisory Committee on Immunization Practices. His political experience includes that of being a legislative aide. He now holds a senior role at the CDC.
+  - After: Stuart Burns, a political appointee without a medical or scientific background, became a senior adviser in the CDC director's office and helped shape the agenda of the vaccine advisory committee whose members Robert F. Kennedy Jr. replaced.
+- `2025-07-29-02`
+  - Before: Bondi asks for Federal Judge James Boasberg to be investigated based on his rulings against Trump.
+  - After: The Justice Department filed a misconduct complaint against Judge James Boasberg over comments he reportedly made at a judicial conference about the administration.
+- `2025-07-29-03`
+  - Before: U.S. Attorney from Los Angeles has instructed their staff to criminally charge politicians, judges, and others who block the “Trump Agenda”. Bill Essayli said to fuck the service manual.
+  - After: The Los Angeles Times reported that acting U.S. Attorney Bill Essayli upended his office by pushing the Trump agenda, including charging people accused of impeding immigration enforcement.
+- `2025-07-29-04`
+  - Before: Reports: Alligator Alcatraz is reported to have no hurricane plan.
+  - After: Florida acknowledged it had no completed hurricane plan for the "Alligator Alcatraz" detention center. It later released a heavily redacted draft.
+- `2025-07-29-05`
+  - Before: The Trump Administration is about to incinerate over $9 million worth of contraceptives, despite humanitarian organizations including the Untied States Population Fund attempted to purchase the stockpile.
+  - After: The administration planned to destroy about $9.7 million in contraceptives bought for USAID, though the U.N. Population Fund had offered to buy them. As of September, the supplies were still in storage in Belgium.
+- `2025-07-28-01`
+  - Before: A “whites-only” group is trying to expand into Missouri
+  - After: The whites-only group Return to the Land said it was looking at options in Missouri, though its leader said it was not moving to Springfield.
+- `2025-07-28-02`
+  - Before: Trump said he never had the “privilege” of visiting Epstein’s Pedophile Island
+  - After: Trump said he had turned down an invitation to Jeffrey Epstein's island and "never had the privilege" of going.
+- `2025-07-28-03`
+  - Before: Federal judge blocks effort to block GOP efforts to defund Planned Parenthood.
+  - After: A federal judge blocked a Republican law cutting Medicaid funding to Planned Parenthood.
+- `2025-07-28-04`
+  - Before: Trump is trying to expedite a deposition against a 94-year-old Rupert Murdoch
+  - After: In his defamation suit over a Wall Street Journal Epstein story, Trump sought a fast deposition of 94-year-old Rupert Murdoch, citing his age and health. The deposition was later postponed.
+- `2025-07-28-05`
+  - Before: Trump Administration has given the green-light to recruit co-workers to join their religion
+  - After: A federal personnel memo said government employees may try to persuade coworkers that their religion is correct, as long as it is not harassment.
+- `2025-07-28-06`
+  - Before: Trump was being protested in Scotland by people trying to drown voice with bagpipes
+  - After: Protesters in Scotland, some with bagpipes, demonstrated against Trump's visit.
+- `2025-07-28-07`
+  - Before: Trump Administration as denied permission to land in New York City among a trip in Central America while Trump negotiates a trade deal, one of those deal includes TikTok.
+  - After: The administration told Taiwan's President Lai Ching-te to avoid a stopover in New York on his way to Central America, amid U.S.-China trade talks.
+- `2025-07-27-01`
+  - Before: Trump wants to revoke the FCC licenses of stations that he does not like, such as CBS.
+  - After: Trump said the broadcast licenses of ABC and NBC "could, and should, be revoked."
+- `2025-07-27-02`
+  - Before: Trump is complaining that no one said “thank you” for America sending food into Gaza.
+  - After: Trump complained that no one thanked the U.S. for sending $60 million in food aid to Gaza. The Washington Post reported that only about $3 million had been disbursed.
+- `2025-07-27-03`
+  - Before: The Trump Administration is trying to conceal taxpayer dollars used to retrofit an Air Force One from the Qataris. This is money that was taken from a nuclear weapon retrofit program; it was marked as classified, but many are thinking that it's being spent on Air Force One retrofit.
+  - After: The cost of retrofitting the Qatari jet as Air Force One is classified. The Air Force moved $934 million from the Sentinel nuclear missile program to an unnamed classified project, which reports linked to the jet.
+- `2025-07-27-04`
+  - Before: There are growing concerns about the World Cup and Olympics, given the treatment of foreigners seeking visas.
+  - After: Concerns grew about the 2026 World Cup and the 2028 Olympics, since travel bans and visa restrictions could keep foreign fans away.
+- `2025-07-27-05`
+  - Before: Las Vegas tourism is at an all-time low due to immigration issues, and Canada’s boycott.
+  - After: Las Vegas tourism fell about 11% in June from a year earlier, with a sharp drop in Canadian visitors. Unions blamed the immigration crackdown in part.
+- `2025-07-27-06`
+  - Before: Trump caught cheating on the golf course.
+  - After: A video from Trump's round at Turnberry in Scotland appeared to show his caddie dropping a ball for him, leading to accusations of cheating.
+- `2025-07-26-01`
+  - Before: A doctor in Tennessee refused to see an unwed mother for prenatal care, so she had to go to Virginia.
+  - After: A Tennessee woman said a doctor refused her prenatal care because she was unmarried, citing a state medical ethics law, so she sought care in Virginia.
+- `2025-07-26-02`
+  - Before: Protests break out in Scotland to protest Trump’s visit.
+  - After: Hundreds of people protested in Aberdeen and Edinburgh against Trump's visit to Scotland.
+- `2025-07-26-03`
+  - Before: Trump tweets a photo of the famous O.J. Simpson photo, but with Barack Obama’s face in the white Bronco.
+  - After: Trump posted a doctored image based on the O.J. Simpson Bronco chase, showing Barack Obama driving the white Bronco while Trump and J.D. Vance chase him.
+- `2025-07-26-04`
+  - Before: Paramount agrees to a biased monitor overseeing CBS News.
+  - After: To win FCC approval of its merger, Skydance pledged to appoint an ombudsman to review complaints of bias at CBS News.
+- `2025-07-26-05`
+  - Before: The Trump administration denies visas to a Little League team to play in the Little League World Series in the U.S.
+  - After: A Cuban girls' softball team missed a Little League World Series qualifier in Puerto Rico after the U.S. denied visas to its coaches and staff.
+- `2025-07-26-06`
+  - Before: Susan Miller, the Former senior CIA official who oversaw the Russia investigation, calls Tulsi Gabbard a liar.
+  - After: Susan Miller, a retired senior CIA official, said Tulsi Gabbard and the White House were "lying" about the intelligence on Russian interference in the 2016 election. Later reporting disputed her description of her role in the assessment.
+- `2025-07-26-07`
+  - Before: Trump calls for the prosecution of Kamala Harris for some reason. But also calls for the arrest of Beyoncé and Oprah.
+  - After: Trump called for Kamala Harris, Beyoncé and Oprah Winfrey to be prosecuted over what he falsely claimed were illegal payments for endorsements.
+- `2025-07-26-08`
+  - Before: Trump seeks involuntary institutionalization to end homelessness in the United States.
+  - After: Trump signed an executive order encouraging civil commitment of homeless people with serious mental illness or addiction.
+- `2025-07-25-01`
+  - Before: Trey Parker and Matt Stone troll Donald Trump by sarcastically saying, “I’m sorry.”
+  - After: After a South Park episode mocking Trump drew White House anger, co-creator Trey Parker joked that they were "terribly sorry."
+- `2025-07-25-02`
+  - Before: Trump’s FCC may go after “The View”.
+  - After: FCC Chair Brendan Carr suggested "The View" could face consequences after a host's remarks about Trump.
+- `2025-07-25-03`
+  - Before: Kenny Laynez-Ambrosio, a Florida teenager, was told, “You have no rights”. And we were caught joking about it.
+  - After: Kenny Laynez-Ambrocio, an 18-year-old U.S. citizen in Florida, recorded an officer telling him "you have no rights" during an immigration-related traffic stop. Charges against him were later dropped.
+- `2025-07-25-04`
+  - Before: Maxwell was granted limited immunity while talking to Deputy Attorney General Todd Blanche. Seasoned federal prosecutors are confused.
+  - After: Ghislaine Maxwell received limited immunity for her interview with Deputy Attorney General Todd Blanche, an arrangement former prosecutors called unorthodox.
+- `2025-07-25-05`
+  - Before: Gaza is about to enter a devastating famine.
+  - After: U.N.-backed food security experts warned that the worst-case famine scenario was playing out in Gaza.
