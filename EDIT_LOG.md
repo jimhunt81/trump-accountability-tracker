@@ -1911,3 +1911,482 @@ Same rules as batches 1 and 2 (James's expanded source rules: reputable, establi
 - `2026-08-07-03`
   - Before: Puerto Rico has started ration water over a once in a life time drought.
   - After: Puerto Rico began rationing water in San Juan and nearby cities during a severe drought.
+
+## Batch 4 (2026-11-27): Aug 6 back to July 14, 2026
+
+Same rules as batches 1 to 3 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
+
+### Summary
+- Batch range: 2026-08-06 back to 2026-07-14 (111 entries remain in the range after deletions; 100 of them now have sources).
+- Entries that got new sources: 100.
+- Rewritten: 104. Deleted: 4. Corrected, with a note: 41.
+- Site-wide entries with at least one source: 532 of 4029.
+
+### Deleted
+- `2026-08-03-05`: It’s been reported that Trump had bank accounts closed at Capitol One due to potential fraud flags.
+  - Reason: True
+- `2026-07-25-01`: The Trump Admin wiped the names and faces of American casualties who have died fighting in Iran.
+  - Reason: True
+- `2026-07-19-05`: Spain posted images of the World Cup after their win, but they edited out Donald Trump.
+  - Reason: True
+- `2026-07-17-03`: Trump’s own intelligence release shows that Vladimir Putin really did try and help him in the 2016 election.
+  - Reason: True
+
+### Corrections (the wording changed to match reporting)
+- `2026-08-06-02`: The vote was by a Senate committee and was over his refusal to answer questions, so "for no apparent reason" was removed.
+- `2026-08-05-01`: The reports came from sailors' families about the crew, not families aboard the ship.
+- `2026-08-05-02`: Corrected the figure from $2,568 to EPI's $2,358, which is an average allocation, not a bill already paid.
+- `2026-08-04-01`: Removed the claims that Trump and Bari Weiss are covering up the transactions; reporting does not support them, and CBS disputes that the story was killed.
+- `2026-08-03-02`: Original said the military is "not" crowdsourcing ideas; reporting shows it did.
+- `2026-08-03-03`: Original said "gutting"; the proposal removes federal standards, and HHS says it will add slots.
+- `2026-08-02-04`: Original said he could not answer; he gave an answer, which critics called vague.
+- `2026-08-02-05`: Removed a quote attributed to Miller that could not be verified in reputable reporting.
+- `2026-08-02-07`: Removed the unverified "43rd" championship count.
+- `2026-08-01-04`: The accounts were closed in 2021, not recently, and the bank cited an anti-money-laundering review rather than a finding of money laundering.
+- `2026-07-30-01`: This was a request for information, not a contract or deployed system.
+- `2026-07-29-01`: They delivered the files to Senate offices, not door to door.
+- `2026-07-29-04`: Corrected the location from "Linton County" to Sullivan County; the sirens were restored after repairs.
+- `2026-07-28-02`: Removed the line about Trump wanting Infantino as UN secretary-general; that is covered in the Jul 21 entry.
+- `2026-07-28-03`: The 30%-plus decline was July 2025 compared with 2024; Canadian travel in July 2026 was up from the prior year.
+- `2026-07-28-04`: Footage does not confirm he fell asleep; the claim that he made the eulogy about himself was removed as characterization.
+- `2026-07-27-03`: A child-welfare investigation into the alleged broken collarbone was unsubstantiated and prosecutors declined charges, so that detail was removed.
+- `2026-07-25-03`: Reworded to the specific dispute reported, since a broader effort to undermine the results was alleged by Brazil, not established.
+- `2026-07-25-04`: The order was for the judge's private review, not public release.
+- `2026-07-24-02`: Added the Pentagon's explanation and that the four were relisted under a new category.
+- `2026-07-24-04`: The request came from one House Democrat, not Congress as a whole; the claim that Trump brought the Tates back to the U.S. was removed as unverified.
+- `2026-07-24-06`: The quoted sign wording was not verified; the order refers to "inaccurate information."
+- `2026-07-23-03`: The recall was about 1.6 million dozen eggs, not 1.5 million eggs.
+- `2026-07-22-02`: Enrichment is possible after a joint study; it is not immediately allowed.
+- `2026-07-22-03`: Removed the unsupported line about Trump wanting to bomb an eighth country.
+- `2026-07-21-01`: Added the reported figures; "running out of money" was reworded to the funding request.
+- `2026-07-21-04`: Infantino is FIFA's president, not secretary; Trump floated him but made no formal nomination. "Corrupt" was removed as characterization.
+- `2026-07-21-05`: The request came from federal prosecutors in New York and was a request to pause interviews, not an order to shut the probe.
+- `2026-07-20-02`: The donation came before the outbreak, and there is no evidence it influenced the FDA.
+- `2026-07-19-03`: Removed an unverified claim about Zampolli and the Epstein files; Zampolli said it was a personal gathering.
+- `2026-07-17-04`: Reworded "murder" to fatal shooting, since no charges have been filed; the throat-slitting threat detail was removed because NPR does not report it.
+- `2026-07-17-06`: Replaced "for no apparent reason" with the reason Trump gave.
+- `2026-07-17-07`: The bill targets Canadian officials, not Canadians generally, and is a proposal, not law.
+- `2026-07-17-08`: Most of these cuts happened in 2025; the wording no longer implies a new firing on this date.
+- `2026-07-16-05`: After the midterms, Trump said on Nov 4 that he accepted the results.
+- `2026-07-16-07`: Whether a strike is a war crime depends on the target's military use, so the claim is attributed to experts.
+- `2026-07-15-01`: The coin contains no gold, and its legality is disputed rather than settled.
+- `2026-07-15-02`: The quote was "I'm his lawyer," not "I'm the President's lawyer."
+- `2026-07-15-04`: Officials described routine planning with no decision to act.
+- `2026-07-15-06`: This is a bill introduced in the House, not a measure announced by Congress as a whole.
+- `2026-07-14-07`: Trump fired two members and a third resigned; one seat was already vacant.
+
+### Sources added
+- `2026-08-06-01`: [CNN](https://www.cnn.com/2026/08/06/world/live-news/iran-war-trump)
+- `2026-08-06-02`: [Reuters](https://www.reuters.com/legal/litigation/us-senate-panel-votes-hold-fauci-contempt-congress-2026-08-06/)
+- `2026-08-06-03`: [Reuters](https://www.reuters.com/business/media-telecom/us-agency-votes-end-39-local-tv-station-ownership-cap-2026-08-06/)
+- `2026-08-05-01`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/uss-abraham-lincoln-sailor-texts-b3032651.html)
+- `2026-08-05-02`: [Axios](https://www.axios.com/2026/08/05/trump-deportation-costs-taxpayers)
+- `2026-08-04-01`: [Newsweek](https://www.newsweek.com/cbs-not-airing-60-minutes-jeffrey-epstein-12286465)
+- `2026-08-04-02`: [Reuters](https://www.reuters.com/world/us-has-used-virtually-all-its-long-range-precision-missiles-during-iran-war-2026-08-04/)
+- `2026-08-04-03`: [WaPo](https://www.washingtonpost.com/politics/2026/08/04/trump-orders-changes-new-helipad-after-weeks-around-the-clock-work/)
+- `2026-08-04-04`: [HuffPost](https://www.huffpost.com/entry/trump-stolen-valor-pic_n_6a72db27e4b0963665e8cfb7)
+- `2026-08-04-05`: [Politico](https://www.politico.com/news/2026/08/03/blanche-pledged-abortion-pill-crackdown-private-call-01023304)
+- `2026-08-03-01`: [AP](https://apnews.com/article/trump-irs-todd-blanche-tax-settlement-5d70c9d590a0a3f181466660e99b4377)
+- `2026-08-03-02`: [CNN](https://www.cnn.com/2026/08/03/politics/us-military-iran-war-troops-punish)
+- `2026-08-03-03`: [Federal Register](https://www.federalregister.gov/documents/2026/08/07/2026-16134/reducing-federal-burden-for-head-start-programs)
+- `2026-08-03-04`: [CNN](https://www.cnn.com/2026/08/03/politics/jeanine-pirro-removal-reflecting-pool)
+- `2026-08-02-01`: [BBC](https://www.bbc.com/news/articles/c89n5p4g38eo)
+- `2026-08-02-02`: [CNBC](https://www.cnbc.com/2026/08/01/trump-medias-new-data-service-gives-faster-access-to-trumps-posts.html); [NPR](https://www.npr.org/2026/08/01/nx-s1-5912219/trump-truth-social-access-insider-trading)
+- `2026-08-02-03`: [NPR](https://www.npr.org/2026/08/04/nx-s1-5918538/apple-will-invest-tariff-refund-into-u-s-manufacturing)
+- `2026-08-02-04`: [CNN](https://www.cnn.com/2026/08/02/politics/rfk-jr-fauci-medical-misinformation)
+- `2026-08-02-05`: [AP](https://apnews.com/article/max-miller-abuse-allegations-trump-335959b543bb410b51540ea9c6ec2571)
+- `2026-08-02-06`: [Wired](https://www.wired.com/story/humanoid-robot-soldier-eric-trump-foundation-future-industries/)
+- `2026-08-02-07`: [USA Today](https://www.usatoday.com/story/news/politics/2026/08/03/donald-trump-golf-championship-tracker-cheat/91147888007/)
+- `2026-08-02-08`: [Newsweek](https://www.newsweek.com/trump-says-he-likes-bbc-better-than-abc-despite-10-billion-lawsuit-12276145)
+- `2026-08-01-01`: [The Independent](https://www.independent.co.uk/news/world/middle-east/us-military-bomb-civilian-house-iran-centcom-b3026215.html)
+- `2026-08-01-02`: [Politico](https://www.politico.com/news/2026/08/01/trump-jeanine-pirro-reflecting-pool-01021482)
+- `2026-08-01-03`: [Baptist News Global](https://baptistnews.com/article/hegseth-continues-to-apply-isaiah-68-to-us-warfare/)
+- `2026-08-01-04`: [Reuters](https://www.reuters.com/legal/government/capital-one-says-it-closed-trump-organizations-accounts-after-anti-money-2026-08-01/)
+- `2026-07-30-01`: [Military.com](https://www.military.com/fbi-seeks-predictive-ai-to-find-threats-across-government-databases)
+- `2026-07-30-02`: [Axios](https://www.axios.com/2026/07/29/musk-pac-midterm-election)
+- `2026-07-30-03`: [Reuters](https://www.reuters.com/world/africa/us-government-map-africa-mislabels-every-country-global-conference-2026-07-30/)
+- `2026-07-30-04`: [WSJ](https://www.wsj.com/politics/policy/trump-donations-company-fundraising-1e34a78f)
+- `2026-07-30-05`: [AP](https://apnews.com/article/marine-corp-f35-jet-crash-miramar-8731483556a42c793ec2796327d8986c)
+- `2026-07-29-02`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/fauci-face-rand-pauls-us-senate-committee-after-diary-release-2026-07-29/)
+- `2026-07-29-03`: [USA Today](https://www.usatoday.com/story/news/politics/2026/07/29/alex-jones-donald-trump-impeachment-iran-war-draft/91100520007/)
+- `2026-07-29-05`: [Audacy](https://www.audacy.com/national/news/white-house-brags-about-phillip-morris-expanding-zyn-as-manufacturing-jobs)
+- `2026-07-28-01`: [The Guardian](https://www.theguardian.com/us-news/2026/jul/28/trump-administration-forced-treatment-ice-hunger-striker)
+- `2026-07-28-02`: [AP](https://apnews.com/article/world-cup-fifa-investors-kushner-infantino-uefa-8345e0864e3a217632733810c232b423)
+- `2026-07-28-03`: [Axios](https://www.axios.com/2026/07/28/canada-us-tourism-losses-canadian-travel)
+- `2026-07-28-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-sleeping-lindsey-graham-funeral-reaction-b3023477.html)
+- `2026-07-27-02`: [The Independent](https://www.independent.co.uk/tv/news/trump-epstein-heckler-michigan-rally-video-b3022954.html)
+- `2026-07-27-03`: [AP](https://apnews.com/article/max-miller-abuse-allegations-moreno-ohio-congress-2073ea5014328322decb23aaaed3bcfe)
+- `2026-07-26-01`: [State Department](https://www.state.gov/releases/office-of-the-spokesperson/2026/07/state-department-launches-campaign-to-dismantle-international-criminal-courts-threat-to-american-sovereignty)
+- `2026-07-26-02`: [CNN](https://www.cnn.com/2026/07/27/politics/trump-administration-munitions-stockpile)
+- `2026-07-26-03`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-image-kaitlan-collins-dylan-mulvaney-b3021788.html)
+- `2026-07-26-04`: [TechCrunch](https://techcrunch.com/2026/07/24/us-accuses-american-of-allegedly-wiping-his-phone-using-a-duress-password-during-border-search/)
+- `2026-07-26-05`: [Reuters](https://www.reuters.com/world/us-france-trade-barbs-fight-over-un-rights-chiefs-second-term-2026-07-27/)
+- `2026-07-25-03`: [Reuters](https://www.reuters.com/world/americas/lula-says-brazil-denied-visas-us-officials-over-election-meddling-concerns-2026-07-30/)
+- `2026-07-25-04`: [Forbes](https://www.forbes.com/sites/alisondurkee/2026/07/27/could-more-epstein-files-be-released-soon-redacted-docs-will-be-reviewed-by-judge-this-week/)
+- `2026-07-24-01`: [WSJ](https://www.wsj.com/politics/policy/trump-is-losing-patience-over-an-iran-war-with-no-clear-end-in-sight-c411d3cd)
+- `2026-07-24-02`: [USA Today](https://www.usatoday.com/story/news/politics/2026/07/24/pentagon-missing-casualties-data-iran-war/91035264007/); [AP](https://apnews.com/article/iran-war-casualty-count-troops-pentagon-612099f7e3eda9c28625e8bfe7c5c6dd)
+- `2026-07-24-03`: [WaPo](https://www.washingtonpost.com/climate-environment/2026/07/17/trump-administration-allows-killing-species-threatened-with-extinction/); [WGCU](https://news.wgcu.org/text/environment/2026-07-26/florida-wildlife-under-threat-from-trump-administration-rule)
+- `2026-07-24-04`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/barron-trump-testify-andrew-tristan-tate-yassamin-ansari-b3020613.html)
+- `2026-07-24-05`: [Reuters](https://www.reuters.com/sports/president-trump-says-lebron-james-maybe-hes-racist--flm-2026-07-25/); [USA Today](https://www.usatoday.com/story/news/politics/2026/07/24/trump-tariffs-mexico-lettuce-canada-smoke/91042800007/)
+- `2026-07-24-06`: [Reuters](https://www.reuters.com/world/us/trump-signs-executive-order-related-smithsonian-institution-white-house-says-2026-07-24/)
+- `2026-07-24-07`: [CNN](https://www.cnn.com/2026/07/25/media/trump-white-house-correspondents-dinner-speech-whcd)
+- `2026-07-23-01`: [NJ.com](https://www.nj.com/politics/2026/07/trumps-patience-is-running-out-with-this-gop-leader-trying-to-be-nice.html)
+- `2026-07-23-02`: [The Hill](https://thehill.com/homenews/senate/5967362-epstein-survivors-urge-senate-reject-blanche/)
+- `2026-07-23-03`: [Reuters](https://www.reuters.com/legal/litigation/poultry-firm-recalls-nearly-16-mln-dozen-eggs-over-potential-salmonella-us-fda-2026-07-23/)
+- `2026-07-23-04`: [Vox](https://www.vox.com/future-perfect/493710/gestation-crates-farm-bill-save-our-bacon-republicans)
+- `2026-07-23-05`: [The Hill](https://thehill.com/policy/energy-environment/5986955-trump-data-centers-power-bills/)
+- `2026-07-23-06`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/rfk-jr-vaccine-autism-cdc-website-b3021275.html)
+- `2026-07-22-01`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/trump-soldiers-iran-nuclear-weapon-b3019741.html)
+- `2026-07-22-02`: [Reuters](https://www.reuters.com/business/energy/trump-seek-congress-approval-saudi-arabia-nuclear-energy-pact-that-lacks-2026-07-22/)
+- `2026-07-22-03`: [Al Jazeera](https://www.aljazeera.com/news/2026/7/23/us-house-passes-1-15-trillion-military-bill-expanding-israel-cooperation); [Military Times](https://www.militarytimes.com/news/pentagon-congress/2026/07/29/house-passed-defense-bill-includes-controversial-us-israel-tech-measure/)
+- `2026-07-22-04`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/us-fda-says-it-is-investigating-another-cyclospora-outbreak-2026-07-22/)
+- `2026-07-21-01`: [Military Times](https://www.militarytimes.com/news/pentagon-congress/2026/07/21/cost-of-iran-war-rises-to-375-billion-pentagon-requests-671-billion-more/)
+- `2026-07-21-02`: [AP](https://apnews.com/article/laura-loomer-trump-ukraine-russia-interview-101852f6deab17e1d8d215fdde675ee5)
+- `2026-07-21-03`: [ABC News](https://abcnews.com/Politics/trump-appears-downplay-iran-war-deaths-social-posts/story?id=134983380)
+- `2026-07-21-04`: [The Telegraph](https://www.telegraph.co.uk/world-news/2026/07/22/trump-wants-nominate-infantino-un-secretary-general/)
+- `2026-07-21-05`: [Albuquerque Journal](https://www.abqjournal.com/news/feds-asked-new-mexico-to-halt-its-epstein-probe/2990694)
+- `2026-07-20-01`: [USA Today](https://www.usatoday.com/story/sports/soccer/worldcup/2026/07/20/argentina-cristian-romero-trump-handshake-world-cup/90980383007/)
+- `2026-07-20-02`: [PolitiFact](https://politifact.com/article/2026/aug/13/taylor-farms-donations-trump/)
+- `2026-07-20-03`: [Forbes](https://www.forbes.com/sites/conormurray/2026/07/20/fifa-crops-trump-out-of-world-cup-photo-white-house-adds-him-back-in/)
+- `2026-07-19-01`: [NBC News](https://www.nbcnews.com/politics/immigration/fbi-agents-told-no-longer-investigate-confrontations-ice-rcna588276)
+- `2026-07-19-02`: [Reuters](https://www.reuters.com/sports/soccer/boos-trump-infantino-enter-field-world-cup-trophy-ceremony-2026-07-19/)
+- `2026-07-19-03`: [Newsweek](https://www.newsweek.com/andrew-tristan-tate-arrested-trump-ties-explained-12219990)
+- `2026-07-19-04`: [The Guardian](https://www.theguardian.com/football/2026/jul/19/donald-trump-world-cup-final)
+- `2026-07-18-01`: [Reuters](https://www.reuters.com/world/middle-east/iran-renews-attacks-gulf-states-after-another-night-us-strikes-2026-07-18/)
+- `2026-07-18-02`: [Politico](https://www.politico.com/news/2026/07/18/trump-alien-terrorist-deportation-court-01004184)
+- `2026-07-17-01`: [Politico](https://www.politico.com/news/2026/07/16/trump-calls-for-revocation-of-abc-nbc-licenses-over-speech-snub-01002580)
+- `2026-07-17-02`: [ABC News](https://abcnews.com/Politics/blanche-meet-epstein-victims-earn-confirmation-vote-sen/story?id=134823103)
+- `2026-07-17-04`: [NPR](https://www.npr.org/2026/07/17/nx-s1-5896505/ice-agent-who-fatally-shot-a-man-in-maine-has-a-history-of-violence-ex-wife-says)
+- `2026-07-17-05`: [Politico](https://www.politico.com/news/2026/07/17/dhs-secretary-vows-fines-and-even-prison-time-for-election-officials-that-dont-comply-01003116)
+- `2026-07-17-06`: [CNBC](https://www.cnbc.com/2026/07/17/trump-canada-wildfire-tariffs.html)
+- `2026-07-17-07`: [Semafor](https://www.semafor.com/article/07/17/2026/republican-senator-goes-after-canada-for-wildfire-smoke)
+- `2026-07-17-08`: [CBS News](https://www.cbsnews.com/news/trump-election-security-cisa-justice-department-fbi-federal-worker-cuts/)
+- `2026-07-16-01`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/cdc-says-lab-confirmed-us-cases-cyclosporiasis-top-1600-expects-count-rise-2026-07-14/)
+- `2026-07-16-02`: [AP](https://apnews.com/article/vance-epstein-files-mishandled-bondi-eae0ad789db8bc3d0af38edfaadaca1f)
+- `2026-07-16-03`: [CBS News](https://www.cbsnews.com/news/white-house-teleprompter-operator-kalshi-bets/)
+- `2026-07-16-04`: [NBC News](https://www.nbcnews.com/news/us-news/blue-angels-pass-scatters-beachgoers-rcna587822)
+- `2026-07-16-06`: [FactCheck.org](https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/)
+- `2026-07-16-07`: [The Telegraph](https://www.telegraph.co.uk/us/news/2026/07/18/trump-iran-strikes-bridge-bandar-abbas/); [JURIST](https://www.jurist.org/news/2026/07/rights-group-warns-us-iran-attacks-on-infrastructure-amounts-to-war-crimes/)
+- `2026-07-16-08`: [Reuters](https://www.reuters.com/technology/trump-media-unveils-data-feed-businesses-tracking-truth-social-posts-2026-07-16/)
+- `2026-07-15-01`: [NPR](https://www.npr.org/2026/07/17/nx-s1-5897380/trump-coin-face-laws-treasury-250)
+- `2026-07-15-02`: [CNN transcript](https://transcripts.cnn.com/show/cnap/date/2026-07-15/segment/01)
+- `2026-07-15-03`: [Reuters](https://www.reuters.com/3fec1b0a85a0/legal/government/trump-spy-nominee-clayton-will-not-directly-say-biden-won-2020-election-2026-07-15/)
+- `2026-07-15-04`: [CBS News](https://www.cbsnews.com/news/cuba-military-options-pentagon/)
+- `2026-07-15-05`: [The Independent](https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-secret-service-travel-helicopter-b3015964.html)
+- `2026-07-15-06`: [KUNM](https://www.kunm.org/public-health-new-mexico/2026-07-21/nm-lawmakers-help-epstein-investigation-new-transparency-act)
+- `2026-07-14-06`: [Axios](https://www.axios.com/2026/07/15/epstein-investigation-new-mexico-justice-department-us-doj)
+- `2026-07-14-07`: [Reuters](https://www.reuters.com/legal/government/trump-terminates-election-assistance-commission-members-2026-07-10/)
+
+### Rewrites (before / after)
+- `2026-08-06-01`
+  - Before: Trump admits that the U.S. is indeed running low on munitions.
+  - After: Trump acknowledged that supplies of some U.S. munitions are "a little bit tighter" after months of war with Iran, while insisting others are in "virtual unlimited supply."
+- `2026-08-06-02`
+  - Before: Republicans voted to hold Fauci in contempt of Congress for no apparent reason
+  - After: A Senate committee voted along party lines to hold Dr. Anthony Fauci in contempt of Congress after he invoked the Fifth Amendment at a COVID-19 hearing.
+- `2026-08-06-03`
+  - Before: The FCC got rid of a rule that would prohibit in one company a limit of 39% of broadcast companies.
+  - After: The FCC voted 2-1 to scrap the rule barring any one company from owning TV stations that reach more than 39% of U.S. households, a move critics say will fuel media consolidation.
+- `2026-08-05-01`
+  - Before: Families aboard the U.S.S. Lincoln are facing food shortages, including rotten meat, moldy showers, and overall broken down things. This created dangerous conditions.
+  - After: Families of sailors aboard the USS Abraham Lincoln report months without fresh food, frozen meat sometimes arriving rotten, mildewed showers and broken facilities. The Navy acknowledged fresh-food shortages and other problems.
+- `2026-08-05-02`
+  - Before: Economic Policy Institute the American taxpayers have paid each $2,568 towards deportation.
+  - After: The Economic Policy Institute estimates Trump's mass deportation push will cost about $2,358 per taxpayer.
+- `2026-08-04-01`
+  - Before: Senator Ron Wyden released a report that Donald Trump and CBS executive Bari Weis are covering Epstein’s suspicious transaction. The administration is covering it up. Weis taped an interview with Wyden about this issue, but never aired it, and the CBS employee who taped it was terminated.
+  - After: A report from Sen. Ron Wyden on Epstein-linked bank transactions says his interview with 60 Minutes correspondent Sharyn Alfonsi will not air after CBS fired her. CBS says the segment was unfinished, not suppressed.
+- `2026-08-04-02`
+  - Before: A new report from Reuters said that the U.S. military is running out of weapons in Iran.
+  - After: Reuters reports the U.S. has used "virtually all" of its long-range ATACMS and Precision Strike missiles in the Iran war, and nearly half of its Tomahawks.
+- `2026-08-04-03`
+  - Before: WaPo reported that Trump told contractors that this HeliPad at the White House because he didn’t like it, this is at taxpayer expense.
+  - After: The Washington Post reports Trump ordered contractors to redo the new White House helipad, a taxpayer-funded project, because he didn't like how it looked.
+- `2026-08-04-04`
+  - Before: Trump is being accused of stolen valor of him with General Patton and MacArthur.
+  - After: Trump drew "stolen valor" criticism after posting an AI image of himself as a decorated four-star general alongside Patton and MacArthur. He never served in the military.
+- `2026-08-04-05`
+  - Before: Blanche told a group anti-abortion activist to make Dobbs the law of the land.
+  - After: Acting Attorney General Todd Blanche told anti-abortion faith leaders the administration is working to make the Dobbs decision "permanent in every single state."
+- `2026-08-03-01`
+  - Before: The Trump audit agreement is still in effect with the Justice Department, but it only applies retroactively.
+  - After: The Justice Department said Trump's IRS settlement shielding him from audits remains in effect, but only for past tax claims.
+- `2026-08-03-02`
+  - Before: The U.S. military is not crowdsourcing ideas to punish Iran in an email.
+  - After: A U.S. Central Command officer emailed military analysts asking for "creative and unconventional" ideas to punish Iran.
+- `2026-08-03-03`
+  - Before: Trump is planning on gutting the Head Start program
+  - After: The Trump administration proposed overhauling Head Start by replacing many federal standards, such as staffing ratios and background checks, with state decisions.
+- `2026-08-03-04`
+  - Before: Janine Pirro dropped charges against the former olympian. Trump is upset and may fire her.
+  - After: Jeanine Pirro dropped charges against former Olympian David Hearn in the Reflecting Pool case. Trump said she "choked" but did not fire her.
+- `2026-08-02-01`
+  - Before: The Orwellian Hunger Games style “Patriot Games” is almost underway in Ohio.
+  - After: Trump's "Patriot Games" for high school athletes are about to begin in Ohio.
+- `2026-08-02-02`
+  - Before: Trump Media has launched a pay data service, for about $100,000 a month to give people early access to what the president is going to say. The reason this is important is because it manipulates the market.
+  - After: Trump Media launched a data feed, priced up to $100,000 a month, that gives subscribers faster access to Trump's Truth Social posts, raising concerns about trading on market-moving posts.
+- `2026-08-02-03`
+  - Before: Apple is getting over $2 billion in tariff refunds from the government. The American consumer… not so much.
+  - After: Apple is receiving about $2.2 billion in tariff refunds and says it will invest the money in U.S. manufacturing rather than cut prices for consumers.
+- `2026-08-02-04`
+  - Before: RFK was asked “how to prevent a future pandemic” on CNN, and he could not answer.
+  - After: Asked on CNN how to prevent a future pandemic, RFK Jr. said the answer is to listen to frontline doctors and protect constitutional rights. Fact-checkers flagged multiple false claims in the interview.
+- `2026-08-02-05`
+  - Before: Max Miller, who is accused of abusing his ex wife said today about his ex wife “if I assaulted her, would she have cooked me dinner.” Bernie Moreno, who is a mega douche, and the father of the abused woman, finally came out to call on him to resign. Too little, too late.
+  - After: Sen. Bernie Moreno, the father of Rep. Max Miller's ex-wife, said Miller should not serve in the House, following her abuse allegations. Miller denies them.
+- `2026-08-02-06`
+  - Before: Foundation Future Industries is a company that has defense contractors for the United States military, this is a company that is backed by Eric Trump.
+  - After: Foundation Future Industries, a humanoid-robot startup backed by Eric Trump, is pursuing U.S. military contracts and preparing its robots for defense use.
+- `2026-08-02-07`
+  - Before: Donald Trump won his 43rd club champions. He only seems to win at clubs he owns. He has spent hundreds of millions of dollars golfing.
+  - After: Trump said he won another club championship at his own Bedminster course. Estimates put taxpayer costs for his second-term golf trips above $100 million.
+- `2026-08-02-08`
+  - Before: Donald Trump said he likes BBC better than ABC despite him suing the BBC.
+  - After: Trump told an ABC reporter, "I like BBC better than ABC," even though he is suing the BBC for up to $10 billion.
+- `2026-08-01-01`
+  - Before: NYT is reporting that the U.S. has dropped a 1 ton bomb on a private home in Southern Iran. There was no proof that this place they bombed was a military target, and it killed a family of 3, including a 2 year old.
+  - After: A New York Times analysis found a U.S. strike likely dropped a 2,000-pound bomb on a family home on Iran's Qeshm Island, killing a couple and their 2-year-old son. CENTCOM said it never targets civilians.
+- `2026-08-01-02`
+  - Before: The girls are fighting: as one executive cabinet position starts fighting with another
+  - After: Trump and Interior Secretary Doug Burgum publicly clashed with U.S. Attorney Jeanine Pirro after she dropped the Reflecting Pool vandalism case.
+- `2026-08-01-03`
+  - Before: The Department of Defense is now using scripture to support war
+  - After: Official Pentagon accounts posted Isaiah 6:8, "Here am I. Send me," with military imagery during the Iran war. Critics said the verse was taken out of context.
+- `2026-08-01-04`
+  - Before: Capital One has shut down Donald Trump’s bank accounts due to “suspicious activity akin to money laundering.”
+  - After: Capital One told a court it closed more than 300 Trump Organization-linked accounts in 2021 after an anti-money-laundering review, rejecting Trump's claim of political retaliation.
+- `2026-07-30-01`
+  - Before: The FBI Administration is seeking AI data in order to facilitate pre-crime policing in Minority Report type situations.
+  - After: The FBI asked vendors about AI tools, including predictive modeling, for its terrorism watchlist system, drawing "pre-crime" comparisons from critics.
+- `2026-07-30-02`
+  - Before: Axios is reporting that Musk wants to revise the election again.
+  - After: Axios reports Elon Musk is reviving his America PAC for a major spending push for Republicans in the midterms.
+- `2026-07-30-03`
+  - Before: The U.S. State Department is under fire for using AI to print a map where the countries where mislabeled.
+  - After: The State Department apologized after presenting an AI-generated map at an AIDS conference that mislabeled every country it named in Africa.
+- `2026-07-30-04`
+  - Before: The WSJ is reporting that Trump is calling his top fundraiser every night to extort money out of corporations.
+  - After: The Wall Street Journal reports Trump calls his top fundraiser almost every night to ask which companies have donated and to direct her to seek specific sums from executives.
+- `2026-07-30-05`
+  - Before: Another F-35, which was a waste of taxpayer money, has crashed in San Diego
+  - After: Another F-35 crashed near Marine Corps Air Station Miramar in San Diego. The pilot ejected safely.
+- `2026-07-29-01`
+  - Before: Epstein survivors are going door-to-door and giving them copies of the Epstein files since Republicans have no interest reading them.
+  - After: Epstein survivors went office to office on Capitol Hill delivering printed copies of the Epstein files to senators, urging them to vote against Todd Blanche's confirmation.
+- `2026-07-29-02`
+  - Before: Dr. Fauci testified and plead the 5th, and Republicans are furious.
+  - After: Dr. Anthony Fauci invoked the Fifth Amendment more than 100 times at a Senate hearing led by Rand Paul.
+- `2026-07-29-03`
+  - Before: Alex Jones has called for the removal of Trump.
+  - After: Alex Jones called for Trump to be removed from office through the 25th Amendment or impeachment, citing the Iran war.
+- `2026-07-29-04`
+  - Before: A data center project in Indiana cut power to tornado warning alarms in Linton County, Indiana.
+  - After: Construction crews at a data center project in Sullivan County, Indiana, accidentally cut power to four tornado warning sirens ahead of possible severe storms.
+- `2026-07-29-05`
+  - Before: The White House has posted, on the official White House account, something to promote dip.
+  - After: The official White House account posted a promotion of ZYN nicotine pouches, touting Philip Morris's new U.S. plant as "MADE IN AMERICA."
+- `2026-07-28-01`
+  - Before: Trump Admin is being accused of torturing on a migrant detainee who is going on a hunger strike.
+  - After: ICE records show at least one hunger striker in detention was subjected to forced treatment, which medical and human rights groups describe as torture.
+- `2026-07-28-02`
+  - Before: FIFA is introducing a new $20b investment company that is backed by the Kushner family in a massive conflict of interest. Trump also wants to appoint this guy as Secretary-General of the U.N.
+  - After: FIFA proposed a $20 billion World Cup commercial company with a Kushner-backed firm as anchor investor, raising conflict-of-interest concerns. FIFA later dropped the plan.
+- `2026-07-28-03`
+  - Before: American tourism is being hurt by Canadian tourists who are boycotting the U.S., almost 30%.
+  - After: The drop in Canadian travel to the U.S. amid a boycott has cost American tourism billions of dollars.
+- `2026-07-28-04`
+  - Before: Trump fell asleep during Lindsay Graham’s funeral, and then gave a eulogy where he made it all about himself.
+  - After: Trump delivered a eulogy at Lindsey Graham's funeral and was later seen with his eyes closed during the service. The White House said he was reflecting.
+- `2026-07-27-02`
+  - Before: Trump just lashed out at a man at another rally who called him a “pedophile protector” calling him a Communist.
+  - After: When a heckler called Trump a "pedophile protector" during a speech in Michigan, Trump called him "a communist."
+- `2026-07-27-03`
+  - Before: A Republican Congressman Max Miller is being accused of severely abusing his wife and daughter, including putting hot water on her, putting a gun to her head, and breaking her daughter's collarbone.
+  - After: Rep. Max Miller's ex-wife accused him of abuse, including scalding her and threatening her. Miller denies the allegations.
+- `2026-07-26-01`
+  - Before: Trump is actually trying to dismantle the International Criminal Court.
+  - After: The State Department launched a campaign to "dismantle" the International Criminal Court through sanctions, visa bans and pressure on member states.
+- `2026-07-26-02`
+  - Before: New CNN reporting is saying that the U.S. is running out of munitions.
+  - After: CNN reports U.S. munitions stockpiles, especially air defense interceptors, are running low after the Iran war.
+- `2026-07-26-03`
+  - Before: Trump posts a bizarre Tweet of Kaitlyn Collins as Dylan Mulvaney. He’s also being roasted by his own followers.
+  - After: Trump posted an AI image depicting CNN's Kaitlan Collins as Dylan Mulvaney.
+- `2026-07-26-04`
+  - Before: A U.S. citizen is being charged with a using a duress passcode. When agents, who didn’t have a warrant, wanted to see a warrant, it wiped his phone. Now he’s being charged.
+  - After: A U.S. citizen faces a felony charge for allegedly giving border agents a "duress" passcode that wiped his phone during a warrantless airport search.
+- `2026-07-26-05`
+  - Before: An official French government account tweeted that the U.S. voted against extending the human rights chief to continue his job. He did get this extension, but the U.S. voted no.
+  - After: The U.S. was one of 10 countries to vote against renewing UN human rights chief Volker Türk's term. It passed 144-10, and France publicly criticized the U.S. stance.
+- `2026-07-25-02`
+  - Before: Aaron Parnas stated that Trump plagiarized a joke from a country by Brad Paisley
+  - After: Commentator Aaron Parnas claimed one of Trump's jokes was lifted from a Brad Paisley song.
+- `2026-07-25-03`
+  - Before: Trump is also attempting to undermine the upcoming results of the upcoming Brazilian elections.
+  - After: Brazil denied visas to two U.S. State Department officials, saying their visit aimed to cast doubt on its voting system ahead of the October election. Lula accused the U.S. of meddling; Washington called the claim baseless.
+- `2026-07-25-04`
+  - Before: The D.O.J. was forced to hand over Epstein files that the Trump Admin does not want people to know.
+  - After: A federal judge ordered the Justice Department to turn over unredacted Epstein-related documents for private court review.
+- `2026-07-24-01`
+  - Before: According to the WSJ, Trump erupted against Iran because the war isn’t going his way.
+  - After: The Wall Street Journal reports Trump is losing patience with the Iran war and launched an expletive-filled tirade against Iranian leaders in the Oval Office.
+- `2026-07-24-02`
+  - Before: Pentagon removed a list of service members who died in the Middle Easter from 18 to 14 because they feel it technically wasn’t during war that they died.
+  - After: The Pentagon's Iran war death toll dropped from 18 to 14 after four service members killed in July were removed. The Pentagon later listed them under a new "Overseas Operations" category, saying the Iran operation had ended.
+- `2026-07-24-03`
+  - Before: Washington Post is reporting that the Trump Admin is permitting changes that would allow people to trap and even kill the Florida Manatee.
+  - After: The Washington Post reports the Trump administration rolled back Endangered Species Act protections, which could weaken safeguards for threatened species such as the Florida manatee.
+- `2026-07-24-04`
+  - Before: Congress demands an investigation into the ties between Barron Trump and the Tate Brothers. Donald Trump was responsible for bringing the Tate Brothers back to the U.S.
+  - After: Rep. Yassamin Ansari asked House Oversight to investigate possible political interference in the Tate brothers' cases and to call Barron Trump to testify.
+- `2026-07-24-05`
+  - Before: In s press conference, Trump crashed out, called Lebron James a racist, and says he will tariff Mexico over explosive diarrhea.
+  - After: At a press conference, Trump said LeBron James "maybe" is a racist and joked about a "major tariff" on Mexico over lettuce linked to a cyclospora outbreak.
+- `2026-07-24-06`
+  - Before: Trump orders signs to go up in front of the Smithsonian telling visitors the “history inside the museum does not represent accurate history.”
+  - After: Trump ordered signs outside the Smithsonian's American history museum warning visitors about what he calls "inaccurate information" in its exhibits.
+- `2026-07-24-07`
+  - Before: Trump’s speech bombs at the White House Correspondence Dinner, it reminded people of a campaign rally.
+  - After: Trump's speech at the White House Correspondents' Dinner drew widely negative reviews, with critics saying it sounded like a campaign rally.
+- `2026-07-23-01`
+  - Before: Trump said that he will “cry” if the Republicans don’t terminate the filibuster.
+  - After: Trump said he might be "crying" if Senate Republicans don't end the filibuster to pass the SAVE America Act.
+- `2026-07-23-02`
+  - Before: The family of Virginia Guiffre is uring senators to vote “no” on the Blanche nomination.
+  - After: Virginia Giuffre's family urged senators to vote no on Todd Blanche's nomination for attorney general.
+- `2026-07-23-03`
+  - Before: More than 1.5 million eggs have been recalled because due to possible salmonella.
+  - After: A poultry firm recalled nearly 1.6 million dozen eggs over possible salmonella contamination.
+- `2026-07-23-04`
+  - Before: Republicans are trying to invalidate many state animal welfare laws across the country.
+  - After: House Republicans included a provision in the farm bill that would override state animal welfare laws such as California's Proposition 12.
+- `2026-07-23-05`
+  - Before: Trump is urging communities across the country not to fight data centers.
+  - After: Trump urged communities not to oppose data centers, saying, "You can't fight it. You have to go with it."
+- `2026-07-23-06`
+  - Before: The C.D.C. has officially change the website to saying the claim that vaccines cause autism cannot be ruled out there is not enough evidence.
+  - After: The CDC changed its website to say studies have not ruled out that infant vaccines cause autism, contrary to decades of research.
+- `2026-07-22-01`
+  - Before: Trump put words in the mouths of servicemembers who were killed in Iran. He said that “all of those died had said they did not want Iran to receive a nuclear weapon.
+  - After: Trump claimed, without evidence, that the four service members recently killed in the Iran war had all said "we cannot let Iran have a nuclear weapon." One widow said her husband just wanted to come home.
+- `2026-07-22-02`
+  - Before: Trump greenlit a deal with Saudi Arabia that would allow it to enrich uranium for nuclear uses.
+  - After: Trump approved a civil nuclear deal with Saudi Arabia that could eventually allow Saudi uranium enrichment and lacks standard nonproliferation safeguards.
+- `2026-07-22-03`
+  - Before: The U.S. House voted to the pass a $1.15 trillion NDAA, which includes a US/Israel cooperation agreement. This comes as Trump wants to bomb an 8th country.
+  - After: The House narrowly passed a $1.15 trillion defense bill that expands U.S.-Israel military technology cooperation.
+- `2026-07-22-04`
+  - Before: The F.D.A. is now investigating a second cyclospora outbreak.
+  - After: The FDA is investigating a second cyclospora outbreak.
+- `2026-07-21-01`
+  - Before: Pentagon is running out money, and Pentagon is now going to ask Congress for more money to continue Trump’s illegal war.
+  - After: Hegseth said the Iran war has cost $37.5 billion so far, and the Pentagon asked Congress for $67.1 billion more.
+- `2026-07-21-02`
+  - Before: Laura Loomer admits that she was living in a MAGA echo chamber claiming that Russians were the bad people. What world are we living in?
+  - After: After visiting Ukraine, Laura Loomer said she had been living in a "media echo chamber" and was "propagandized by Russian media" about the war.
+- `2026-07-21-03`
+  - Before: In a tweet, Donald Trump minimized the war in Iran by comparing the dead to other wars.
+  - After: Trump posted a comparison of the Iran war's 18 U.S. deaths with deaths in Afghanistan, Iraq, Vietnam and Korea, which critics said downplayed the toll.
+- `2026-07-21-04`
+  - Before: Trump wants to nominate the corrupt FIFA Secretary as the Secretary-General of the United Nations.
+  - After: Trump has reportedly floated FIFA President Gianni Infantino as the next UN secretary-general.
+- `2026-07-21-05`
+  - Before: In 2019, the Trump Justice Department ordered New Mexico to shut down New Mexico’s investigation into Epstein. The DOJ at the time said they’ gave all the criminal leads with regards to state and criminal charges. This did not happen.
+  - After: Records show federal prosecutors in 2019 asked New Mexico to halt its Epstein investigation. The state handed over its file, but says it never got back the leads it was promised for state charges.
+- `2026-07-20-01`
+  - Before: Christian Romero, a star soccer player, snubbed Trump’s handshake refusing to shake his hand. It shows how Trump is viewed internationally.
+  - After: Argentina defender Cristian Romero appeared to skip Trump's handshake at the World Cup final medal ceremony.
+- `2026-07-20-02`
+  - Before: Taylor Farms donated $1 million to Trump’s MAGA Pac. It was later found out that lettuce from Taylor Farms had cyclospora. Then the FDA walked it back, but it’s later found out that Taylor Farms gave $1m to a MAGA pac.
+  - After: Taylor Farms' parent company gave $1 million to MAGA Inc. in 2025. The company's lettuce was later linked to a cyclospora outbreak; the FDA called one positive test a false positive but still named the lettuce as the likely source.
+- `2026-07-20-03`
+  - Before: White House was not happy about being cropped out of photos, so the White House posted all the photos of Trump with the team.
+  - After: After FIFA posted a World Cup photo cropped to leave Trump out, the White House posted its own photos of Trump with the winning team.
+- `2026-07-19-01`
+  - Before: FBI agents have to been told to stop investigating ICE encounters, which will limit prosecution of ICE agents.
+  - After: FBI agents were told to stop investigating confrontations involving ICE officers, which could limit independent scrutiny. The Justice Department denies a policy change.
+- `2026-07-19-02`
+  - Before: Trump booed and the World Cup final
+  - After: Trump was booed at the World Cup final.
+- `2026-07-19-03`
+  - Before: Andrew Tate and his brother before their arrest were partying it up with a Trump appointed Special Envoy named Paolo Zampoli. Zampoli was a guy in the Epstein files, and was the one introduced with Trump and Melania.
+  - After: Days before their arrest, Andrew and Tristan Tate attended a party at the home of Trump special envoy Paolo Zampolli, who introduced Trump to Melania.
+- `2026-07-19-04`
+  - Before: Trump was trying to celebrate with the Spanish team during the World Cup, and the head FIFA tried to get him off stage, but Trump refused.
+  - After: Trump lingered on stage during Spain's World Cup trophy celebration until FIFA President Gianni Infantino moved him aside.
+- `2026-07-18-01`
+  - Before: Two more U.S. Servicemembers have died in Jordan in Trump’s illegal war.
+  - After: Two more U.S. service members were killed in an Iranian attack on a base in Jordan.
+- `2026-07-18-02`
+  - Before: Trump is going to use secret “process” called Alien terrorist removal court, he may be able to deport people on that on secret evidence.
+  - After: The Trump administration activated the never-before-used Alien Terrorist Removal Court, which lets the government seek deportations while keeping much of its evidence classified.
+- `2026-07-17-01`
+  - Before: Trump goes on a social media tirade because no one really wanted to carry his speech
+  - After: After ABC and NBC declined to carry his prime-time address on their main channels, Trump called for their broadcast licenses to be revoked.
+- `2026-07-17-02`
+  - Before: Todd Blanche did end up meeting with Epstein survivors for an hour to appear to check off a box. The Epstein survivors said he was rude and condescending.
+  - After: Todd Blanche met with Epstein survivors for about an hour after a GOP senator demanded it. One survivor called him "abrasive, condescending, and intentionally noncommittal."
+- `2026-07-17-04`
+  - Before: The ICE agent involved in the Maine murder had a history of physical violence including throwing his daughter on the coffee table, and threatening to slit his wife's throat.
+  - After: The ex-wife of the ICE agent who fatally shot a man in Maine says he has a history of violence, including throwing their daughter through a glass coffee table.
+- `2026-07-17-05`
+  - Before: Secretary Markwayne Mullin is threatening jail time to people who don’t comply with the Trump rules on elections.
+  - After: DHS Secretary Markwayne Mullin warned that election officials who don't act on DHS voter information could face fines or even prison time.
+- `2026-07-17-06`
+  - Before: Trump is threatening tariffs on Canada again for no apparent reason.
+  - After: Trump threatened to raise tariffs on Canada over wildfire smoke reaching U.S. cities.
+- `2026-07-17-07`
+  - Before: Republicans are seeking to revoke visas of Canadians due to the smoke from the fires
+  - After: Sen. Bernie Moreno introduced a bill to sanction Canadian officials, including revoking their visas, over wildfire smoke drifting into the U.S.
+- `2026-07-17-08`
+  - Before: Trump fires workers for responsible for cyber security, and guts office meant to protect election security.
+  - After: The Trump administration has cut thousands of election-focused federal workers, including CISA's cybersecurity staff and its election security office.
+- `2026-07-16-01`
+  - Before: Explosive diarrhea cases are exploding all over the country.
+  - After: Confirmed U.S. cases of cyclosporiasis, a parasitic diarrheal illness, topped 1,600 across dozens of states, far above last year's count.
+- `2026-07-16-02`
+  - Before: Vance admitted to the Trump Administration to screwing up the release of the Epstein files.
+  - After: Vice President JD Vance said the administration "screwed up" the release of the Epstein files, blaming former Attorney General Pam Bondi for overstating what the government had.
+- `2026-07-16-03`
+  - Before: Trump’s teleprompter technician has made over $100k by betting on Kalshi.
+  - After: A White House teleprompter operator made more than $100,000 betting on Kalshi using advance knowledge of Trump's speeches.
+- `2026-07-16-04`
+  - Before: Blue Angels under Secretary of Defense Pete Hegseth flew dangerously close to beachgoers.
+  - After: A Blue Angels jet flew so low over Pensacola Beach that it sent chairs and umbrellas flying. No one was hurt, and the Navy said no one would be reprimanded.
+- `2026-07-16-05`
+  - Before: White House is refusing to commit to accept the results of the November 2026 mid-term elections.
+  - After: Press Secretary Karoline Leavitt declined to say whether Trump would accept the results of the November 2026 midterm elections.
+- `2026-07-16-06`
+  - Before: As predicted, Trump gave a “speech” to the nation riddled with lies, accusing China of intervening with the 2020 election.
+  - After: In a prime-time address, Trump accused China of interfering in the 2020 election. Fact-checkers found he overstated what the released documents show.
+- `2026-07-16-07`
+  - Before: The military is bombing Iranian bridges, which is a war crime.
+  - After: The U.S. military is striking Iranian bridges. Rights groups and legal experts warn attacks on civilian infrastructure may amount to war crimes.
+- `2026-07-16-08`
+  - Before: Trump Media & Technology Group (the company behind Truth Social) is launching a paid data service called "Truth API" that will sell real-time access to Truth Social posts to Wall Street firms, hedge funds, banks, and other financial institutions.
+  - After: Trump Media announced "Truth API," a paid data service selling Wall Street firms the fastest real-time access to posts from top Truth Social accounts, including Trump's.
+- `2026-07-15-01`
+  - Before: Taxpayer money is going to launch a gold coin with Trumps face on it, despite it breaking the law.
+  - After: The U.S. Mint is producing a gold-colored $1 coin with Trump's face. Critics say it may violate laws against putting living people on currency; Treasury says it is legal.
+- `2026-07-15-02`
+  - Before: In a Freudian slip, Todd Blanche slipped up and said “I’m the President's lawyer.”
+  - After: Asked at his confirmation hearing whether he and Trump are friends, Todd Blanche said, "I'm his lawyer," then corrected himself to "was his lawyer."
+- `2026-07-15-03`
+  - Before: Trump’s pick to be DNI refuses to say who won the 2020 election
+  - After: Jay Clayton, Trump's nominee for director of national intelligence, refused to say Joe Biden won the 2020 election, saying only that Biden was "certified."
+- `2026-07-15-04`
+  - Before: Military planners have begun discussing an assault on Cuba
+  - After: Senior defense officials have reviewed military options against Cuba, including an air assault plan.
+- `2026-07-15-05`
+  - Before: According to the Secret Service, they are getting sick of the Vance family, so much so that they’re making coins to mock him.
+  - After: Secret Service agents on JD Vance's detail are reportedly fed up with his family's last-minute travel requests and made unofficial challenge coins mocking them.
+- `2026-07-15-06`
+  - Before: Congress has announce Epstein Transparency 2.0 to allow states to sue the Attorney General to get records, and require them to cooperate in state investigations such as New Mexico.
+  - After: New Mexico lawmakers introduced the Epstein Files Transparency Act II, which would let states and victims sue the attorney general to get Epstein records.
+- `2026-07-14-06`
+  - Before: New Mexico Attorney General confirmed that the federal government will not cooperate with them that could possibly help prosecute those responsible in the Epstein files.
+  - After: New Mexico's attorney general said federal prosecutors in New York refused to share materials or cooperate with the state's Epstein investigation.
+- `2026-07-14-07`
+  - Before: Trump removed all members of the Election Assistance Commission (EAC) which is a bipartisan commission to assist in holding free and fair elections.
+  - After: Trump fired the Election Assistance Commission's two Democratic members, and its last Republican resigned, leaving the bipartisan election commission with no commissioners ahead of the midterms.
