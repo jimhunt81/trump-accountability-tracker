@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Trump Accountability Tracker</title>
+<meta name="description" content="A dated, searchable archive of the second Trump administration's record, kept by James Hunt since January 17, 2025.">
+<meta property="og:title" content="The Trump Accountability Tracker">
+<meta property="og:description" content="A dated, searchable archive of the second Trump administration's record.">
+<meta name="theme-color" content="#2E7D32">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to entries</a>
+<header class="site-header">
+  <div class="wrap">
+    <h1><a href="#" id="home-link">The Trump Accountability Tracker</a></h1>
+    <p class="byline">A project by James Hunt, started January 17, 2025</p>
+    <p class="desc">A dated archive of the second Trump administration's record, so you can pull up the receipts.</p>
+    <p class="stats" id="stats" aria-live="polite">Loading entries…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filters">
+    <label class="visually-hidden" for="q">Search entries</label>
+    <div class="search-row">
+      <input id="q" type="search" placeholder="Search entries and tags, e.g. Epstein, tariffs, ICE" autocomplete="off">
+      <select id="month" aria-label="Jump to month"><option value="">All months</option></select>
+    </div>
+    <div class="headings" id="headings" role="group" aria-label="Filter by heading"></div>
+    <div class="active" id="active" hidden></div>
+  </section>
+
+  <section id="results" aria-live="polite" aria-busy="true">
+    <p class="result-count" id="result-count"></p>
+    <div id="list"></div>
+    <div class="more-wrap"><button id="more" class="more" hidden>Show more entries</button></div>
+    <div id="sentinel" aria-hidden="true"></div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About this tracker</h2>
+    <p>James Hunt started this tracker on January 17, 2025, to keep a day-by-day record of the second Trump administration. Every entry is a short, dated note in his own words, filed under one main heading with up to three topic tags.</p>
+    <p>Entries with a source chip link to the reporting behind them. Entries marked <span class="needed">Source needed</span> don't have a link yet. They're being added over time, starting with the most recent months.</p>
+    <p>Tip: every filter has its own link. Filter by a heading, a tag, a month or a search, then tap <strong>Copy link</strong> to share exactly that list.</p>
+    <p class="updated" id="updated"></p>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="wrap">The Trump Accountability Tracker · A project by James Hunt</div></footer>
+<button id="top" class="to-top" aria-label="Back to top" hidden>↑ Top</button>
+<script src="app.js"></script>
+</body>
+</html>

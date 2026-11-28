@@ -1,0 +1,10 @@
+TYPOS={'assylum':'asylum','undcoumented':'undocumented','extrament':'excrement','sentor':'senator','evereywhere':'everywhere','fromt':'from','penalities':'penalties','foriegn':'foreign','hilight':'highlight','undocumetned':'undocumented','storyr':'story','benefis':'benefits','sto':'to','loding':'loading','posinting':'positing','politcally':'politically','hurrican':'hurricane','wepaons':'weapons','dimantles':'dismantles','proprosing':'proposing','hoise':'house','injusred':'injured','pronouce':'pronounce','endoring':'endorsing','uninhabilitable':'uninhabitable','recinds':'rescinds','anwithout':'without','admints':'admits','unconditionional':'unconditional','retliates':'retaliates','inproprieties':'improprieties','reversale':'reversal','sychophant':'sycophant','inceerator':'incinerator','envrioenmental':'environmental','creat':'create','admnistrative':'administrative','embrassed':'embarrassed','disinfranchize':'disenfranchise','calims':'claims','wawr':'war','cocnerns':'concerns','activitists':'activists','underminded':'undermined','annoucned':'announced','servicemmembers':'servicemembers','reponse':'response','injuaries':'injuries','filanderer':'philanderer','delcaring':'declaring','administraiton':'administration','paroned':'pardoned','thier':'their','tiems':'times','immediatel':'immediately','cigaraettes':'cigarettes','whisteblower':'whistleblower','embarasses':'embarrasses','depsite':'despite','vengance':'vengeance','airpots':'airports','labeleled':'labeled','soliders':'soldiers','accomodations':'accommodations','surprasses':'surpasses','critcize':'criticize','improsining':'imprisoning','cyclopspora':'cyclospora','posession':'possession','baloon':'balloon','beastiality':'bestiality','Ststes':'States','Feburary':'February','wifes':"wife's",'womens':"women's",'childrens':"children's",'thats':"that's",'and and':'and','the the':'the','to to':'to','of of':'of'}
+import re
+def fix(s):
+    for a,b in TYPOS.items():
+        def rep(m):
+            w=m.group(0)
+            return b[0].upper()+b[1:] if w[0].isupper() else b
+        s=re.sub(r'\b'+re.escape(a)+r'\b',rep,s,flags=re.I)
+    s=re.sub(r'\s+([,.;:!?])',r'\1',s)
+    return s
