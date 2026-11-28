@@ -1,0 +1,540 @@
+# Edit log
+
+## Batch 1 — 2026-11-27
+
+Scope: entries dated **2026-10-15 through 2026-11-27**, plus the Natalie Harp entry (2026-08-12-01). Sources come only from: NYT, Washington Post, WSJ (news side), The Economist, Axios, AP, Reuters, BBC, NPR, ProPublica, Punchbowl News and Wired. Entries with no trusted source keep "Source needed". Lacking a source was never a reason to delete.
+
+- Entries sourced: 78
+- Entries rewritten: 142
+- Entries deleted: 3
+- Tag "Wtf is he talking about?": not renamed in this batch.
+- Next batch resumes at: **2026-10-14** and works backward.
+
+## Deleted
+
+- `2026-11-20-02` — "Hours after Trump called Putin his “friend”, Putin launched an attack on Ukraine." — Reason: Duplicate of the Nov 21 entry about the Kryvyi Rih strike after Trump called Putin his friend (merged there).
+- `2026-11-02-07` — "Supreme Court rejected Trump’s attempts to throw out ballot." — Reason: Duplicate of the Nov 2 entry on the Supreme Court rejecting the bid to set aside California ballots.
+- `2026-08-12-01` — [text not reproduced: an explicit, unverified claim about Trump and Natalie Harp] — Reason: Explicit, unverified claim about Trump's personal life stated as fact; removal requested by James.
+
+## Corrections (wording changed because reporting differed from the original claim)
+
+- `2026-11-15-04` — Corrected: the quote was Rubio's (amplified by Hegseth), not Trump's.
+- `2026-11-14-02` — Corrected: the $50 billion request came from Duffy, not Mullin; the unverified 'only spent $1b' claim was removed.
+- `2026-11-07-01` — Corrected: the appointee is a special master investigating government lawyers, not a special prosecutor investigating Trump.
+- `2026-11-05-03` — Corrected: the order does not stop future redecorating.
+- `2026-10-27-01` — Original said photos of the two together had surfaced; reporting says they avoided being photographed together, so the claim was corrected.
+- `2026-10-27-04` — Original named Bolsonaro without a first name; the reporting concerns Flávio Bolsonaro.
+- `2026-10-24-01` — Original stated the rollback as done; the EPA proposal had not been finalized, so the entry was reworded.
+- `2026-10-20-04` — Original called him a congressman; Pratt was a congressional candidate.
+- `2026-10-19-02` — Original said Trump tried to procure a voting machine to hack it; the reporting concerns DHS appointees, and the request was not carried out.
+- `2026-10-16-01` — Original said hunters may use human food; state rules govern what bait is allowed, so the wording was generalized.
+
+## Sourced
+
+- `2026-11-26-01` — [ProPublica](https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan)
+- `2026-11-26-02` — [WaPo](https://www.washingtonpost.com/politics/2026/11/27/trumps-thanksgiving-message-attacks-adversaries-migrants-economic-data/)
+- `2026-11-26-03` — [NPR](https://www.npr.org/2026/11/26/nx-s1-6054149/epa-testing-for-lead-contamination-after-lead-azide-detonation-in-iowa)
+- `2026-11-25-01` — [AP](https://apnews.com/article/fbi-hunter-biden-laptop-justice-department-101ccd65d10b5f779985747eb0045b52)
+- `2026-11-25-02` — [AP](https://apnews.com/article/spacex-data-center-elon-musk-b9897fe06f851ffaf92fd304ae69075c)
+- `2026-11-25-03` — [AP](https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14)
+- `2026-11-24-01` — [Reuters](https://www.reuters.com/3fec1b0a85a0/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/)
+- `2026-11-24-04` — [AP](https://apnews.com/article/vance-trump-pardon-nvidia-huang-congress-a8d3d781f182317cbff28863d56add5d)
+- `2026-11-23-01` — [AP](https://apnews.com/article/nvidia-jensen-huang-39d4b34ffaa867b4e669893b5fd5028f)
+- `2026-11-23-02` — [ProPublica](https://www.propublica.org/article/dc-metro-smithsonian-american-history-plan)
+- `2026-11-23-03` — [Axios](https://www.axios.com/2026/11/23/trump-vance-jensen-huang-nvidia-ceo-return)
+- `2026-11-23-04` — [WaPo](https://www.washingtonpost.com/politics/2026/11/23/trump-shares-meme-defiant-bloodied-huang-raising-red-bra-air/)
+- `2026-11-21-01` — [WaPo](https://www.washingtonpost.com/technology/2026/11/20/officials-approved-sale-580000-nvidia-chips-chinese-companies/)
+- `2026-11-21-02` — [Axios](https://www.axios.com/2026/11/21/trump-russia-fbi-hack)
+- `2026-11-21-03` — [AP](https://apnews.com/article/trump-executive-order-congress-oversight-investigation-contractors-9546e1d7acdf3e65b654d1c5162cb0bd)
+- `2026-11-21-04` — [AP](https://apnews.com/article/russia-ukraine-war-missile-zelenskyy-trump-bfdee2ffadc2693e7338d6822e5356ef)
+- `2026-11-20-04` — [AP](https://apnews.com/article/trump-putin-us-russia-friend-961f5a5b381dc7555c7bedfdd20581d8)
+- `2026-11-20-05` — [NPR](https://www.npr.org/2026/11/08/nx-s1-6034036/nvidia-launches-investigation-into-ceos-alleged-relationship-with-chinese-spy)
+- `2026-11-19-04` — [WaPo](https://www.washingtonpost.com/nation/2026/11/19/new-proposed-change-snap-threatens-free-school-meals-17-million-children/)
+- `2026-11-19-05` — [Axios](https://www.axios.com/2026/11/19/trump-national-cyber-director-sean-cairncross-leaving)
+- `2026-11-17-03` — [Reuters](https://www.reuters.com/5f374b32b07b/world/middle-east/oman-iran-foreign-ministers-discuss-safeguarding-maritime-corridors-2026-11-17/)
+- `2026-11-16-02` — [AP](https://apnews.com/article/nationwide-ground-stop-trump-air-travel-faa-6f58e64d9ced2543aaaf7317ec389d06)
+- `2026-11-16-03` — [AP](https://apnews.com/article/head-start-teacher-pay-trump-biden-5fa1e755af4d46c48f6288132292afda)
+- `2026-11-16-04` — [ProPublica](https://www.propublica.org/article/trump-tariff-refunds-corporate-bonuses)
+- `2026-11-15-03` — [WaPo](https://www.washingtonpost.com/national-security/2026/11/17/this-texas-prosecutor-says-hell-investigate-democrats-investigating-trump/)
+- `2026-11-14-01` — [AP](https://apnews.com/article/measles-elimination-status-us-mexico-b6694152aca12e8cf4293d9f50090ec9)
+- `2026-11-14-02` — [AP](https://apnews.com/article/ground-stop-faa-l3harris-94757b1f6aa71c3435c8286e27926786)
+- `2026-11-13-02` — [WaPo](https://www.washingtonpost.com/politics/2026/11/11/spy-scandal-shows-contradictions-trump-china-policies/)
+- `2026-11-13-03` — [Reuters](https://www.reuters.com/5f374b32b07b/world/us/us-consumer-prices-rise-above-expectations-october-2026-11-10/)
+- `2026-11-11-01` — [AP](https://apnews.com/article/hegseth-tomb-of-unknown-soldier-guard-arlington-4d4d5c96d3e0413a0e37742bf012b08e)
+- `2026-11-11-02` — [AP](https://apnews.com/article/veterans-benefits-house-1008ee03a86c196e9f1a66bdd0250b6c)
+- `2026-11-10-02` — [WaPo](https://www.washingtonpost.com/national-security/2026/11/10/hegseths-security-threatens-journalists-with-removal-news-conference/)
+- `2026-11-10-03` — [AP](https://apnews.com/article/snap-trump-administration-school-lunches-2090300a697f6cebe56bbfe1b30ec16a)
+- `2026-11-09-02` — [WaPo](https://www.washingtonpost.com/politics/2026/11/09/trump-casts-doubt-democrats-historic-midterm-wins/)
+- `2026-11-07-01` — [AP](https://apnews.com/article/trump-golf-course-special-master-federal-lawsuit-9c0de85e33cf69d8c22a72f550e67604)
+- `2026-11-07-02` — [WaPo](https://www.washingtonpost.com/politics/2026/11/07/trump-calls-justice-department-investigate-democrats/)
+- `2026-11-06-01` — [AP](https://apnews.com/article/justice-department-resignations-grand-conspiracy-florida-jason-quinones-9a10b4ffcb620edb3c2298cec066062d)
+- `2026-11-06-02` — [Reuters](https://www.reuters.com/3fec1b0a85a0/world/us/trump-says-stephen-miller-become-chief-staff-2026-11-06/)
+- `2026-11-06-03` — [WaPo](https://www.washingtonpost.com/national-security/2026/11/08/us-offers-20-million-reward-information-iran-nuclear-program/)
+- `2026-11-05-01` — [AP](https://apnews.com/article/justice-department-resignations-grand-conspiracy-florida-jason-quinones-9a10b4ffcb620edb3c2298cec066062d)
+- `2026-11-05-02` — [AP](https://apnews.com/article/liv-golf-bankruptcy-plan-liquidation-acf767e3609aedf0378ee5f9eecb4bdd)
+- `2026-11-05-03` — [AP](https://apnews.com/article/trump-oval-office-cabinet-room-white-house-168f569a40f9594d0a836a16923d3f61)
+- `2026-11-05-05` — [AP](https://apnews.com/article/trump-arch-virginia-judge-brinkema-f7b9b0a0480481505038d007bf270cd9)
+- `2026-11-03-01` — [AP](https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226)
+- `2026-11-02-04` — [AP](https://apnews.com/article/midterm-elections-immigration-voter-fraud-trump-48998968a23a4af2f59eaea3dba4d2f3)
+- `2026-11-01-02` — [AP](https://apnews.com/article/fact-check-trump-poverty-rate-425da7f7a8e13c02bf9dfe44ceb2780d)
+- `2026-11-01-03` — [WaPo](https://www.washingtonpost.com/national-security/2026/11/19/justice-dept-drops-appeal-bid-delay-certification-alaska-senate-win/)
+- `2026-10-31-01` — [Axios](https://www.axios.com/2026/10/31/doj-threats-election-workers-midterms)
+- `2026-10-31-03` — [AP](https://apnews.com/article/trump-media-lawsuit-wall-street-journal-dismissed-f27c9fa832044f2f9edea9b1fbbba061)
+- `2026-10-31-04` — [AP](https://apnews.com/article/trump-social-media-government-memes-midterm-elections-1cbe329db22a76762a18c0e97a651aaf)
+- `2026-10-30-03` — [NPR](https://www.npr.org/2026/10/30/nx-s1-6023328/east-potomac-reyes-misconduct-inquiry-doj)
+- `2026-10-29-02` — [AP](https://apnews.com/article/general-firing-hegseth-pentagon-leaks-346ce31afab5dfc2cacc5efac502bc6d)
+- `2026-10-28-01` — [WaPo](https://www.washingtonpost.com/world/2026/10/27/brazilian-judge-orders-investigation-into-jd-vance-donor-network/)
+- `2026-10-28-03` — [AP](https://apnews.com/article/voucher-voting-election-sting-undercover-e32e80590b59ca50adbb6751092e7435)
+- `2026-10-28-04` — [ProPublica](https://www.propublica.org/article/cleta-mitchell-elections-trump)
+- `2026-10-27-02` — [NPR](https://www.npr.org/2026/10/27/nx-s1-6019192/east-potomac-golf-course-renovations-blocked-appeal)
+- `2026-10-27-04` — [Axios](https://www.axios.com/2026/10/27/us-granting-visas-to-flavio-bolsonaro-and-family)
+- `2026-10-26-04` — [AP](https://apnews.com/article/donald-trump-catholic-bishops-photos-prayer-midterms-7ee124ae0462cf2fb550ffa41f296ab8)
+- `2026-10-26-05` — [Axios](https://www.axios.com/2026/10/27/trump-million-reward-5000-checks-cash)
+- `2026-10-22-03` — [NPR](https://www.npr.org/2026/10/22/nx-s1-6002970/trump-merchandise-stores-closing-maga-midterms)
+- `2026-10-22-05` — [NPR](https://www.npr.org/2026/10/22/nx-s1-6012682/judge-dhs-noncitizen-voting-operations)
+- `2026-10-21-01` — [WaPo](https://www.washingtonpost.com/world/2026/10/21/trumps-special-envoy-calls-vladimir-putin-humanitarian/)
+- `2026-10-21-02` — [AP](https://apnews.com/article/epstein-new-mexico-ranch-lawsuit-7b00ad7f809c585a82c4cd9eb4c81467)
+- `2026-10-20-01` — [AP](https://apnews.com/article/election-2026-ohio-governor-acton-mother-ramaswamy-dc59bd5f0c47f9e06f37022e2ba2cce5)
+- `2026-10-20-03` — [WSJ](https://www.wsj.com/world/ukraine-starlink-elon-musk-trump-dbc49193)
+- `2026-10-20-04` — [WaPo](https://www.washingtonpost.com/politics/2026/10/21/directive-keep-trump-out-messaging-appeared-gop-candidates-site/)
+- `2026-10-19-02` — [ProPublica](https://www.propublica.org/article/cisa-election-security-donald-trump)
+- `2026-10-19-05` — [Axios](https://www.axios.com/2026/10/06/doj-strip-citizenship-denaturalization-cases-40-people)
+- `2026-10-18-01` — [AP](https://apnews.com/article/vance-town-hall-iran-immigration-8059afd7e8363df5f4f6943aadf5357f)
+- `2026-10-18-02` — [AP](https://apnews.com/article/trump-washington-golf-course-east-potomac-injunction-df0f89f28f2a216faf09b3d63cdb6f9a)
+- `2026-10-18-03` — [AP](https://apnews.com/article/starlink-starshield-ukraine-russia-trump-vance-musk-1a9279f37cfd4d2a65c8ce4cc3af6f41)
+- `2026-10-17-01` — [WaPo](https://www.washingtonpost.com/politics/2026/10/17/trump-signs-executive-order-waiving-sanctions-against-russia/)
+- `2026-10-16-02` — [Reuters](https://www.reuters.com/5f374b32b07b/world/trump-says-zacharia-should-reconsider-white-house-spokeswoman-role-2026-10-16/)
+- `2026-10-16-03` — [AP](https://apnews.com/article/california-justice-department-voting-noncitizens-c42a8b3497a9529d923274f70cdcbcbb)
+- `2026-10-15-01` — [AP](https://apnews.com/article/russia-ukraine-war-oil-refinery-attacks-resume-0071b4f3792c9912b977b0ee73505b18)
+- `2026-10-15-02` — [WSJ](https://www.wsj.com/livecoverage/stock-market-cpi-inflation-10-14-2026/card/inflation-was-hotter-than-expected-in-september-QQgRxvNL0W25LldEThXl)
+- `2026-10-15-03` — [WSJ](https://www.wsj.com/us-news/trump-cancels-plans-for-livestreamed-execution-of-fort-hood-shooter-b083a50f)
+- `2026-10-15-04` — [AP](https://apnews.com/article/matt-gaetz-trafficking-lawsuit-sex-trafficking-28a96cb4148c0650bfefa1f9e81fa2c1)
+
+## Rewritten (before → after)
+
+- `2026-11-26-01`
+  - Before: Pro-Publica reports Trump is considering giving a $15 billion loan to the company with financial ties to Donald Trump Jr. The loan is worth twice the value of the entire company. This is for a Hadrian Automation that is linked to Trump’s venture capital firm 1789 Capital.
+  - After: ProPublica reports the Pentagon is considering a $15 billion loan to Hadrian Automation, a startup with financial ties to Donald Trump Jr. through the venture firm 1789 Capital. The loan would be worth almost twice the value of the entire company.
+- `2026-11-26-03`
+  - Before: The Army is saying that after the Iowa Detonation of lead azide, there is no traces of lead azide in the air. Several people are doubting this.
+  - After: After the Army's controlled detonation of lead azide in Iowa, the EPA reported no detectable airborne lead. Some residents said they distrust the initial readings and want independent monitoring.
+- `2026-11-25-01`
+  - Before: A judge wrote a scathing review dropping a case important to Trump. The case dropped the charges against two FBI agents, and it was a stinging rebuke of Trump. This was effectively to punish the agents for how they attempted to prosecute Hunter Biden.
+  - After: A federal judge issued a scathing written opinion explaining his dismissal of charges against two former FBI officials, finding the rushed prosecution was pushed by Trump and FBI Director Kash Patel and amounted to the "weaponization" of the Justice Department before the midterms.
+- `2026-11-25-02`
+  - Before: Trump gives the greenlight to allow Trump to build data centers in Space
+  - After: The Trump administration's FCC authorized Elon Musk's SpaceX to deploy up to 1 million satellites to serve as data centers in space.
+- `2026-11-25-03`
+  - Before: The United States is set to get ownership in a major Russian oil giant. It means that if we sanction oil companies, we are sanctioning ourselves.
+  - After: A U.S.-led consortium agreed to acquire the international assets of sanctioned Russian oil giant Lukoil, with the U.S. government expected to take an ownership stake in the deal.
+- `2026-11-24-01`
+  - Before: Trump is planning new tariffs for some reason
+  - After: Days after the midterm defeat, the Trump administration proposed new tariffs on 14 trading partners, including China and the EU, citing excess factory capacity.
+- `2026-11-24-02`
+  - Before: NOLA is reporting Louisiana ICE guards are accused of abusing non-binary and trans detainees at these facilities, including sexually abusing detainees.
+  - After: Four former detainees sued ICE contractor GEO Group, alleging that staff at a Louisiana ICE facility sexually abused and harassed transgender and non-binary detainees.
+- `2026-11-24-04`
+  - Before: Trump says hes open to pardoning Jensen Huang.
+  - After: Trump said a pardon is "always an option" for Nvidia CEO Jensen Huang ahead of Huang's congressional testimony.
+- `2026-11-23-01`
+  - Before: Trump convinces Jensen Huang to be reinstated by NVIDIA.
+  - After: Nvidia's board reinstated Jensen Huang as CEO days after rejecting his offer to return, following pressure from Trump.
+- `2026-11-23-02`
+  - Before: Trump plans a major overhaul is planned at the Smithsonian Institute on how the museum teaches history to children. The way this was found out was that a Trump staffer was reading about it on the Subway.
+  - After: ProPublica reports the administration is planning a major overhaul of how the Smithsonian teaches history to children. The plan came to light when a White House staffer was seen reading it on a laptop on the D.C. Metro.
+- `2026-11-23-03`
+  - Before: Semafor reports that Trump personally called into a board meeting of NVIDIA to lobby for Jensen Huang, despite national security concerns, so that Trump can make a profit.
+  - After: Trump said he spoke "directly and indirectly" with Nvidia's board to push for Jensen Huang's reinstatement as CEO, despite national security concerns about Huang.
+- `2026-11-23-04`
+  - Before: Trump just posted AI slop for Jensen Huang in Trump’s famous assassination attempt photo with Huang wearing a red bra.
+  - After: Trump posted an AI-generated meme that places Jensen Huang in the photo of Trump's Butler assassination attempt, bloodied and raising a red bra.
+- `2026-11-23-05`
+  - Before: Trump admitted that protected Elon from an “incident” without saying what it was, but admitted to a possible cover up.
+  - After: Trump said he had "protected" Elon Musk during his first term after "a tough incident," without saying what the incident was.
+- `2026-11-22-01`
+  - Before: The Department of Education posted a strange tweet that said something about boys playing in girls sports when referring to GTA VI.
+  - After: The Department of Education posted a meme citing the video game GTA VI to argue against transgender girls playing in girls' sports.
+- `2026-11-21-01`
+  - Before: WaPo is reporting that the Trump confirmed that the U.S. commerce approved the sale of over 580,000 AI chips to China.
+  - After: The Washington Post reports the Commerce Department approved the sale of about 580,000 Nvidia AI chips to Chinese companies.
+- `2026-11-21-02`
+  - Before: Trump said that the hack of FBI might be positive because he think it will prove the Russia, Russia, Russia hoax.
+  - After: Trump said a reported hack of an FBI database might have an upside because it could expose what he calls the "Russia, Russia, Russia hoax."
+- `2026-11-21-03`
+  - Before: Trump signed an executive order in the middle of the night to make it more difficult to investigate him by making third party contractors to coordinate with the White House when it comes to such investigations.
+  - After: Trump signed an executive order requiring federal contractors to check with the White House before responding to congressional requests, which could make it harder for Congress to investigate the administration.
+- `2026-11-21-04`
+  - Before: Trump reposted “my friend” photo on his Truth Social. Later, Putin launched a triple tap strike on a Ukrainian city, and killed a 7 year old boy and a paramedic.
+  - After: Trump reposted his "my friend" photo with Vladimir Putin on Truth Social. Hours later, a Russian ballistic missile attack on Zelensky's hometown of Kryvyi Rih killed a 7-year-old boy and a paramedic.
+- `2026-11-20-01`
+  - Before: NBC news is reporting that ICE spent over $13 million on empty warehouses and empty beds for ICE detention facilities.
+  - After: A Government Accountability Office report found ICE was paying about $13 million a month for empty beds at five detention facilities.
+- `2026-11-20-03`
+  - Before: Hegseth held a prayer service at the Pentagon along with a pastor (his personal pastor) who once said women shouldn’t vote.
+  - After: Hegseth held a Pentagon prayer service featuring Christian nationalist pastor Doug Wilson, who has said women should not have the right to vote.
+- `2026-11-20-04`
+  - Before: Trump had a strange press conference with Putin, almost like he was in love with them, and the attacked Canadians, and just embarrassed us again.
+  - After: At a press conference after his China summit, Trump defended calling Vladimir Putin a friend but said he "can't speak" to whether Putin is a friend to the U.S. He also criticized Canada's trade practices.
+- `2026-11-20-05`
+  - Before: The New York Times reported some awful things about what Jensen Huang did as CEO of NVIDIA. Trump is trying to get him to come back as CEO.
+  - After: Despite reporting that Jensen Huang had a relationship with a woman U.S. intelligence reportedly identified as a Chinese spy, Trump is pushing for Huang to return as Nvidia's CEO.
+- `2026-11-20-06`
+  - Before: DHS told members to not discuss their work during Thanksgiving.
+  - After: DHS advised employees to avoid discussing the specifics of their work with family and friends during Thanksgiving gatherings.
+- `2026-11-19-01`
+  - Before: Trump falls asleep at the Asian summit in China. He (a war criminal) wants to protect other war criminals from the International Criminal Court.
+  - After: Trump appeared to fall asleep during Xi Jinping's speech at the APEC summit in China. At the summit, the U.S., China and Russia issued a declaration saying the International Criminal Court must not abuse its jurisdiction.
+- `2026-11-19-02`
+  - Before: The Atlantic is reporting that Jared Kushner failed to disclose to the public his $32 million stake in a U.S. defense company that profits from wars he is mediating.
+  - After: The Atlantic reports that Jared Kushner's firm left a $32 million stake in a U.S. defense supplier off a public SEC filing, adding it only after the midterms, while Kushner mediates wars that affect the industry.
+- `2026-11-19-03`
+  - Before: Trump’s choice to lead CISA couldn’t even confirmed that there was not an attack on the Capitol on January 6th, 2021.
+  - After: Trump's nominee to lead CISA, Michael LoSapio, told senators he did not believe the Capitol was attacked on January 6, 2021.
+- `2026-11-19-04`
+  - Before: Trump Admin seeks to cancel free school meals for 1.7 kids
+  - After: A proposed Trump administration change to SNAP eligibility threatens free school meals for 1.7 million children.
+- `2026-11-19-05`
+  - Before: Trump’s national cyber director abruptly resigns as national cyber security director
+  - After: National Cyber Director Sean Cairncross abruptly left his post after widespread tech outages.
+- `2026-11-18-01`
+  - Before: When Trump was in China and he saw Putin, he basically oggled at his mancrush, Vladimir Putin, and even joked “who is that? It’s my friend.”
+  - After: At the summit in China, Trump greeted Vladimir Putin warmly, joking, "Who is that? It's my friend."
+- `2026-11-18-02`
+  - Before: The United joins Russia to abstain on a resolution to prevent violence against women and girls.
+  - After: The United States joined Russia in abstaining on a U.N. resolution to prevent violence against women and girls, citing objections to abortion-related language.
+- `2026-11-17-01`
+  - Before: Trump said that “its life” when discussing all of the outages, and it really shows the incompetence of the Trump Administration.
+  - After: Asked about widespread outages, including the FAA's nationwide ground stop, Trump said, "It's life. When you're big and powerful and you have all the money, things like that happen. It's fine."
+- `2026-11-17-02`
+  - Before: According to the New York Times, DHS Secretary flew to a college football game while Americans were grounded due to the outage.
+  - After: The New York Times reports DHS Secretary Markwayne Mullin flew on a government plane to a college football game the day after the FAA's nationwide ground stop.
+- `2026-11-17-03`
+  - Before: Military has launched “defensive” strikes against Iran.
+  - After: The U.S. military struck an Iranian missile launch site on Qeshm Island in what it called a "self-defense" strike after Iranian drones targeted a U.S. base in Bahrain.
+- `2026-11-16-01`
+  - Before: Trump posts a strange AI video of troops praying after a whistleblower blew the whistle blower on an Iranian attack.
+  - After: Trump posted an AI-generated video of troops praying, shortly after an Army whistleblower alleged senior officials ignored warnings before a deadly Iranian drone attack on U.S. troops in Kuwait.
+- `2026-11-16-02`
+  - Before: Trump lashed out at reporters when they brought up the fact that he was no where to be found during the ground stop.
+  - After: Trump lashed out at reporters who asked why he was largely absent during the nationwide FAA ground stop, blaming old technology and Biden.
+- `2026-11-16-03`
+  - Before: Trump Admin cancels pay raises for Head Start.
+  - After: The Trump administration canceled a mandatory pay raise for Head Start teachers.
+- `2026-11-16-04`
+  - Before: Pro Publica reports that many corporations such as Black & Decker, T.J. Maxx, Marshalls are using their tariff rebates to give bonuses to their CEO’s, and not pass the savings to the consumer.
+  - After: ProPublica reports corporations such as Stanley Black & Decker and TJX (parent of T.J. Maxx and Marshalls) are using Trump's tariff refunds to pay executive and employee bonuses rather than passing the savings on to consumers.
+- `2026-11-15-01`
+  - Before: Not surprisingly, Trump blamed Biden for the nationwide ground stop.
+  - After: Trump blamed the Biden administration for the nationwide FAA ground stop. Fact-checkers found no evidence supporting the claim.
+- `2026-11-15-02`
+  - Before: Trump is moving to further erode the passenger Bill of Rights for planes
+  - After: The Trump administration is moving ahead with a rule that reclassifies many flight disruptions as outside airlines' control, which would reduce what airlines owe passengers for those delays.
+- `2026-11-15-03`
+  - Before: Trump Admin is now threatening to prosecute Senators like Elizabeth Warren for wanting to investigate Donald Trump.
+  - After: A Trump-appointed U.S. attorney in Texas warned Sen. Elizabeth Warren that her planned congressional investigations of Trump associates could violate the law, and said he would investigate Democrats who investigate Trump.
+- `2026-11-15-04`
+  - Before: Trump tweets out “stop quoting laws to men with swords,” effectively saying that the military should not abide by military law.
+  - After: Secretary of State Marco Rubio told the International Criminal Court to "stop quoting laws to men with swords," and Defense Secretary Pete Hegseth amplified the line.
+- `2026-11-14-02`
+  - Before: Trump Admin suggests contractors are to blame and Mullin demands $50b to upgrade the FAA systems. Notably, the FAA was given $12b in OBBBA and has only spent $1b of it.
+  - After: The administration blamed contractor L3Harris for the FAA ground stop, and Transportation Secretary Sean Duffy asked Congress for $50 billion to modernize air traffic control, on top of the $12.5 billion provided by the 2025 One Big Beautiful Bill Act.
+- `2026-11-14-03`
+  - Before: Trump Admin is spending his time saying how the ground stop is going to affect college football, rather than the American people.
+  - After: During the nationwide ground stop, administration officials publicly focused on how it would affect college football rather than on stranded travelers.
+- `2026-11-14-05`
+  - Before: Mini Mike Johnson is blaming Democrats for the FAA issue.
+  - After: House Speaker Mike Johnson blamed Democrats for the FAA ground stop, saying they had failed to support more modernization funding, and said no investigation was needed.
+- `2026-11-14-06`
+  - Before: Trump still ignoring the nationwide ground stop
+  - After: Trump still had not publicly addressed the nationwide ground stop.
+- `2026-11-13-01`
+  - Before: A video has surfaced at Mar-a-Lago that was incredibly insulting towards Muslims.
+  - After: A video surfaced from a gala hosted by James O'Keefe at Mar-a-Lago showing a skit in which performers dressed in Muslim attire mocked Somali-American voters. Critics called it anti-Muslim.
+- `2026-11-13-02`
+  - Before: It is being reported that Trump knew about Jensen Huang’s relationship with a Chinese spy and did not nothing.
+  - After: Reports say Trump was warned about Jensen Huang's relationship with a suspected Chinese intelligence asset before Huang joined his China delegation, contradicting Trump's claim that he didn't know.
+- `2026-11-13-03`
+  - Before: The Fed is announcing that inflation is increasing.
+  - After: Consumer prices rose faster than expected for a third straight month, and Federal Reserve officials signaled they may raise interest rates more quickly.
+- `2026-11-13-04`
+  - Before: A nationwide grounding of airplanes has occurred, and of course the Trump Administration jumbled it, Trump initially ignored it, and is nowhere to be found.
+  - After: A nationwide FAA ground stop halted flights across the country. The administration's response was disorganized, and Trump initially did not address it publicly.
+- `2026-11-11-01`
+  - Before: Hegseth and his staff have been reprimanded by the guard at the Tomb of the Unknown Soldier for laughing at the tomb.
+  - After: A guard at the Tomb of the Unknown Soldier reprimanded Defense Secretary Pete Hegseth's group after someone in the group laughed at the site.
+- `2026-11-11-02`
+  - Before: Republicans have passed the largest cuts to veterans on Veterans Day.
+  - After: On Veterans Day, House Republicans passed a veterans bill by voice vote that raises compensation for some combat-injured retirees but reduces disability benefits for some future veterans. Democrats called it the largest cut to veterans' benefits in history.
+- `2026-11-10-01`
+  - Before: A whistleblower has told CNN that the Trump Administration is illegally destroying documents in violation of so many laws.
+  - After: Whistleblowers told House Democrats the Interior Department is destroying records tied to Trump's Washington construction projects, which could violate federal records laws. Interior called the claims false.
+- `2026-11-10-02`
+  - Before: Hegseth threatened to physically remove people from the DoD briefing room in a major First Amendment violation. He only took questions from right-wing media.
+  - After: Pentagon security threatened to physically remove reporters from Hegseth's first press conference in months if they got "out of line," raising First Amendment concerns.
+- `2026-11-10-03`
+  - Before: Trump moves to kick off over 6.3 million people off of SNAP benefits.
+  - After: The Trump administration proposed a SNAP rule change that would cut off food assistance for an estimated 6.3 million people.
+- `2026-11-10-04`
+  - Before: DoD is reacting with a photo of Thomas Massie crying.
+  - After: The Pentagon's official social media account posted an AI-generated image of Rep. Thomas Massie crying.
+- `2026-11-09-01`
+  - Before: Trump says he told a major AI CEO to “kiss his wife” and that he is going to jail in a very authoritarian move.
+  - After: In a 60 Minutes interview, Trump said his administration had threatened the head of a major AI company with jail, telling him to kiss his family goodbye.
+- `2026-11-09-02`
+  - Before: Trump has started to question the results of the election.
+  - After: Trump began casting doubt on the midterm results, questioning whether the election was "honest" without offering evidence, after earlier saying he would accept them.
+- `2026-11-08-02`
+  - Before: Trump said in the 60 Minutes that if you invested in the stock market, your net worth could go up to $3 billion.
+  - After: In a 60 Minutes interview, Trump attributed his roughly $3 billion increase in net worth to the stock market. Fact-checkers found that most of it came from his family's crypto ventures.
+- `2026-11-07-01`
+  - Before: A federal judge has appointed a special prosecutor to investigate Trump on the gold course case.
+  - After: A federal judge appointed a former U.S. attorney to investigate whether government lawyers misled the court in the lawsuit over Trump's D.C. golf course project.
+- `2026-11-07-02`
+  - Before: Trump orders the Department of Justice to investigate those who want to investigate Trump.
+  - After: Trump called for the Justice Department to investigate Democrats, accusing them of "threatening" Republicans after Democrats said they would investigate his administration.
+- `2026-11-06-01`
+  - Before: Major resignations are occurring at the Department of Justice.
+  - After: Several senior Justice Department officials resigned after the midterms, including the U.S. attorney who oversaw the "grand conspiracy" probe.
+- `2026-11-06-02`
+  - Before: Trump named Stephen Miller as the WH Chief of Staff
+  - After: Trump named Stephen Miller White House chief of staff, replacing Susie Wiles after the midterm defeat.
+- `2026-11-06-03`
+  - Before: CENTCOM has tweeted out that they are looking for advice on Iran’s nuclear weapons program, and is offering $20 million for it, despite them saying we have “obliterated it.”
+  - After: The U.S. offered a reward of up to $20 million for information on Iran's nuclear program, despite the administration's claims that the program had been "obliterated."
+- `2026-11-05-01`
+  - Before: Resignations have begun in the Trump regime after major loss.
+  - After: Resignations began across the Trump administration after the midterm defeat.
+- `2026-11-05-02`
+  - Before: LIV Golf, something that Trump has personally backed is now bankrupt.
+  - After: LIV Golf, the Saudi-backed league Trump has personally promoted, went bankrupt.
+- `2026-11-05-03`
+  - Before: Trump is going to sign an Executive Order to make the Oval Office a cabinet room to stop them from redecorating.
+  - After: Trump designated the Oval Office and Cabinet Room a national monument to protect his changes, though the order still allows future presidents to redecorate.
+- `2026-11-05-04`
+  - Before: White House posts a parody of “Zelda” or “The Legend of Trump” to cope with the lost.
+  - After: After the midterm losses, the White House posted an AI-generated video styled after "The Legend of Zelda," titled "The Legend of Trump."
+- `2026-11-05-05`
+  - Before: A federal judge says that Trump cannot build his arch.
+  - After: A federal judge blocked construction of Trump's proposed triumphal arch.
+- `2026-11-03-01`
+  - Before: The mid-terms are a blood bath as Democrats took the House, the Senate, flipped several legislative seats, a major defeat for Trump.
+  - After: Democrats won control of both the House and the Senate in the midterms and flipped several state legislative seats, a major defeat for Trump.
+- `2026-11-02-01`
+  - Before: Elizabeth Warren goes scorched on Trump in a video where she shows that Trump’s donors have lawsuits dropped against them government agencies.
+  - After: Sen. Elizabeth Warren released a report and video detailing how federal agencies dropped enforcement cases against companies with financial ties to Trump and his donors.
+- `2026-11-02-02`
+  - Before: Donald Trump, Jr. says in a speech that Democrats will make Ohio a state.
+  - After: At a rally near Toledo, Donald Trump Jr. mistakenly said Democrats want to "make Ohio a state."
+- `2026-11-02-03`
+  - Before: Trump is rolling back pregnant protections in the workplace.
+  - After: The Trump administration is moving to narrow workplace protections for pregnant workers under the Pregnant Workers Fairness Act.
+- `2026-11-02-04`
+  - Before: SCOTUS just rejected attempt to steal California ballots
+  - After: The Supreme Court rejected the Trump administration's request to set aside thousands of California mail ballots.
+- `2026-11-02-05`
+  - Before: Trump is looking for a “fall guy” in the war in Iran.
+  - After: The Atlantic reports Trump is privately looking for someone to blame for the prolonged Iran war, weighing Defense Secretary Pete Hegseth and Joint Chiefs Chairman Gen. Dan Caine.
+- `2026-11-02-06`
+  - Before: Trump spent the day before the major mid-terms with him in front of an empty crowd talking about the reflecting pool.
+  - After: The day before the midterms, Trump spoke in front of a sparse crowd and focused much of his remarks on the Reflecting Pool.
+- `2026-11-01-01`
+  - Before: Trump hosted a party at Mar-a-Lago Halloween party, and said “look at all of my rich members” in a let them eat cake moment.
+  - After: At a Mar-a-Lago Halloween party, Trump told reporters, "Look at all my rich members... These are the biggest guys on Wall Street."
+- `2026-11-01-02`
+  - Before: Trump makes his final push to voters saying that poverty numbers are the best they’ve ever been.
+  - After: In his final push to voters, Trump claimed U.S. poverty numbers are the best they've ever been. An AP fact check found the claim was missing important context.
+- `2026-11-01-03`
+  - Before: Trump’s attempt to delay certification of the Alaska senate race has failed.
+  - After: The Trump administration's attempt to delay certification of the Alaska Senate race failed.
+- `2026-11-01-04`
+  - Before: The Rapid Response account of the White House said that it’s not normal for ballots to not be finished counting on election night trying to sew doubt.
+  - After: The White House Rapid Response account claimed it is not normal for results to remain uncounted on election night, casting doubt on routine vote counting.
+- `2026-10-31-01`
+  - Before: A federal judge has ruled that he cannot interfere with the election.
+  - After: A federal judge barred the Justice Department and DHS from threatening election workers with prosecution or pressuring them not to count ballots.
+- `2026-10-31-02`
+  - Before: Marshall Project reports that pregnant women in ICE detention are being served raw chicken, and not given the attention they need.
+  - After: The Marshall Project reports a pregnant woman held in an ICE detention center in Texas said she was served undercooked chicken and did not receive adequate medical care.
+- `2026-10-31-03`
+  - Before: Trump’s lawsuit against the WSJ about the Epstein birthday card was thrown out
+  - After: A federal judge threw out Trump's lawsuit against the Wall Street Journal over its report on his Epstein birthday letter.
+- `2026-10-31-04`
+  - Before: The USDA Secretary posted a racist meme about a SNAP fraudster on her official government account.
+  - After: Agriculture Secretary Brooke Rollins posted a fake "SNAP Fraudster" Halloween costume image featuring a Black man on her official government account. Critics called it racist.
+- `2026-10-30-01`
+  - Before: Trump posted AI slop that Jesus sent Trump to reverse Obama’s policies.
+  - After: Trump reposted an AI-generated meme suggesting Jesus sent him to reverse Obama's policies.
+- `2026-10-30-02`
+  - Before: Congress is asking Trump whether or not he is asking Grok to wage war.
+  - After: Top House Democrats demanded the White House preserve Trump's conversations with the AI chatbot Grok after reports that he consulted it about a military operation.
+- `2026-10-30-03`
+  - Before: Federal judge reads the Trump Administration the RIOT Act and orders a special review master to review Trump’s lies.
+  - After: A federal judge ordered an inquiry into whether Justice Department and Interior officials misled the court about plans for the East Potomac golf course, and proposed a special master to investigate.
+- `2026-10-29-02`
+  - Before: Trump fires another top General
+  - After: Hegseth fired Lt. Gen. Brett Sylvia, the Joint Staff's top strategy and plans officer, accusing him of sharing information with journalists.
+- `2026-10-29-03`
+  - Before: DOJ to send prison guards, DEA agents to the polls, and the National Guard apparently will be mobilized.
+  - After: The Justice Department planned to send Bureau of Prisons, ATF and DEA personnel to polling places as election monitors. A federal court later restricted the plan.
+- `2026-10-29-04`
+  - Before: A judge has blocked Trump’s attempt to throw out 20,000 ballots
+  - After: A federal judge rejected the Trump administration's attempt to force California to set aside about 20,000 ballots.
+- `2026-10-28-01`
+  - Before: The Brazilian government has opened an investigation into J.D. Vance regarding a donor network founded by the VP.
+  - After: A Brazilian judge ordered an investigation into whether a U.S. donor network co-founded by JD Vance illegally aided Flávio Bolsonaro's presidential campaign.
+- `2026-10-28-02`
+  - Before: The US Ambassador to Canada told the Canadians that if Republicans lose, it’s Canada’s fault.
+  - After: U.S. Ambassador Pete Hoekstra reportedly told Canadian business leaders that Trump could blame Canada if Republicans lose key midterm races. The embassy said the remarks were taken out of context.
+- `2026-10-28-03`
+  - Before: James O’Keefe and Cam Higby, two conservative activists of voter fraud in Minnesota.
+  - After: A Minnesota prosecutor charged conservative activists James O'Keefe and Cam Higby with unlawful voting and identity theft over a sting they filmed during the state's primary.
+- `2026-10-28-04`
+  - Before: Clada Mitchell is trying to steal the election
+  - After: Trump-allied lawyer Cleta Mitchell is pushing for sweeping changes to how elections are run, including urging federal inspection of voting machines.
+- `2026-10-28-05`
+  - Before: Roddy Roadsteamer interrupted Trump’s campaign by saying he was on the Epstein plane.
+  - After: Comedian Rob Potylo ("Robby Roadsteamer") interrupted Trump's Ohio rally by singing that Trump flew on Jeffrey Epstein's plane, and was escorted out.
+- `2026-10-27-01`
+  - Before: Photos have surfaced of Donald Trump Jr with a Russian oligarch, and a close friend of Vladimir Putin.
+  - After: Reports say Donald Trump Jr. went on a hunting trip in Mongolia with Umar Kremlev, a Kremlin-linked Russian businessman and close associate of Vladimir Putin.
+- `2026-10-27-02`
+  - Before: Trump crashed on, again, over his golf course was blocked by a D.C. judge
+  - After: Trump lashed out at a D.C. federal judge after she blocked his renovation of the East Potomac public golf course.
+- `2026-10-27-03`
+  - Before: Trump hated Obama’s comments about the Cheesecake Factory so much, that there’s a rolling video on the White House website of him in front of the Cheesecake Factory.
+  - After: After Obama mocked Trump's White House renovations by comparing them to a Cheesecake Factory, the White House posted an animated video of Trump outside a Cheesecake Factory.
+- `2026-10-27-04`
+  - Before: The U.S. gave Bolsanaro a visa who may be facing criminal charges
+  - After: The U.S. said it would grant visas to Flávio Bolsonaro and his family after his election loss in Brazil, where he may face investigation.
+- `2026-10-26-01`
+  - Before: Trump’s FEMA director is trying to tell people that states need to direct their own emergency management.
+  - After: FEMA's director told state emergency managers that states should prepare to handle more disasters on their own with less federal help.
+- `2026-10-26-02`
+  - Before: The military is preparing major strikes on Iran after the elections
+  - After: Reports say the U.S. military has prepared plans for major strikes on Iran, with Trump's decision expected after the midterm elections.
+- `2026-10-26-03`
+  - Before: House Dems have released a report that not necessarily isn’t totally new, but that Trump was a participant in the Epstein abuse.
+  - After: House Judiciary Democrats released a report detailing what they call mounting evidence linking Trump to Epstein's crimes and accusing the Justice Department of a cover-up.
+- `2026-10-26-04`
+  - Before: Catholic bishops issue an apology that they appeared in a photo praying over Donald Trump.
+  - After: Catholic bishops expressed regret after the White House released photos of them praying over Trump, saying the moment was used for political purposes.
+- `2026-10-26-05`
+  - Before: Trump tweets out a $1m “reward” if they can arrest and convict anyone who arrests and convicts anyone who commits voter fraud.
+  - After: Trump posted that anyone reporting voter fraud will be paid $1 million if the report leads to an arrest and conviction.
+- `2026-10-25-01`
+  - Before: The Russians are openly celebrating Musk as “peacemaker” when shut off Starlink.
+  - After: Russian envoy Kirill Dmitriev praised Elon Musk as a "peacemaker" after SpaceX restricted Ukraine's use of Starlink.
+- `2026-10-25-02`
+  - Before: Defense Department is apparently planning a Doomsday Plan to keep bases running in case there is a larger war
+  - After: The Pentagon is planning a program, "FORTRESS America," to keep major U.S. bases running for up to 90 days without outside power or supplies in a major war.
+- `2026-10-25-03`
+  - Before: Trump told his plans to look at Nikki Minaj’s ass.
+  - After: At a Michigan rally, Trump made a crude public remark about Nicki Minaj's body.
+- `2026-10-24-01`
+  - Before: Trump allows polluters to spew cancer causing gas impacting millions
+  - After: The Trump administration is moving to roll back limits on emissions of ethylene oxide, a cancer-causing gas, from sterilization plants, and has exempted dozens of facilities from the current rule.
+- `2026-10-24-02`
+  - Before: Musk admits he turned off Starlink for Ukraine
+  - After: Elon Musk acknowledged that SpaceX restricted Starlink service used by Ukraine's military, saying it was being used for offensive drone strikes.
+- `2026-10-24-03`
+  - Before: Trump appears to be unhappy that Obama has packed crowds while on election stump
+  - After: Trump claimed Obama's Detroit rally was "empty"; reports showed it drew more than 4,000 people, including an overflow crowd.
+- `2026-10-24-04`
+  - Before: Trump makes a bizarre noise while in doing a speech in Michigan
+  - After: Trump made an unusual noise during a speech in Michigan.
+- `2026-10-22-01`
+  - Before: Trump sells out Alaska to Russians as Trump gives Russians gas control scheme.
+  - After: Reports say U.S. and Russian officials discussed letting Russia's Novatek take part in an Alaska gas project in exchange for sanctions relief.
+- `2026-10-22-02`
+  - Before: Trump is weighing blanket pardons for his staff
+  - After: White House lawyers are reportedly evaluating preemptive pardons for administration staffers ahead of possible post-midterm investigations.
+- `2026-10-22-03`
+  - Before: Trump merchandise stores are starting to go out of business
+  - After: Independent Trump merchandise stores are closing as sales decline.
+- `2026-10-22-04`
+  - Before: Military families describe the horrors of their base in Bahrain getting bombed, and the DoD leaving them behind.
+  - After: Military families describe Iranian attacks on the U.S. Navy base in Bahrain and say they were left with little support after being evacuated.
+- `2026-10-22-05`
+  - Before: Federal agents knock on doors to track down possible noncitizen voters ahead of midterms
+  - After: Federal agents knocked on doors to track down possible noncitizen voters ahead of the midterms. A federal judge later restricted the operations.
+- `2026-10-21-01`
+  - Before: Steve Witkoff, notorious Trump kiss ass called Putin a “great humanitarian” after killing a 1 year old girl and her mom.
+  - After: Special envoy Steve Witkoff told Vladimir Putin "You are a humanitarian" after Russia released a detained American, even as Russian strikes on Ukrainian civilians continue.
+- `2026-10-21-02`
+  - Before: New Mexico Attorney General has filed a civil enforcement action because the U.S. Department of Justice isn’t doing shit.
+  - After: New Mexico's attorney general filed a civil enforcement action against the executors of Jeffrey Epstein's estate, accusing them of facilitating and concealing his crimes, as the Justice Department has not acted.
+- `2026-10-20-01`
+  - Before: Vivek Ramaswamy, candidate for Ohio Governor, used an ad with the mother of his opponent Dr. Amy Acton saying her life was lies despite the fact that the man she married that abused Acton was put in prison, and the mom stayed married to her.
+  - After: Vivek Ramaswamy, the Republican candidate for Ohio governor, ran an ad featuring the estranged mother of his opponent, Dr. Amy Acton, calling Acton a liar about her childhood, despite records documenting abuse in the family.
+- `2026-10-20-02`
+  - Before: Trump threatens another reporter saying “you better be careful.” AGAIN, the President of the United States.
+  - After: Trump told a White House reporter from The Independent, "I don't know who the hell you are, but you better be careful."
+- `2026-10-20-03`
+  - Before: WSJ is reporting that Musk ordered the slowdown Ukranian Starlink, which caused the deaths of Ukranians, including children.
+  - After: The Wall Street Journal reports that Elon Musk ordered the slowdown of Starlink service used by Ukraine's military, impairing its drones.
+- `2026-10-20-04`
+  - Before: A Minnesota Congressman accidentally left his AI prompt in his website. The prompt said “the President is not popular”, and to “write up the affordability message based on that.
+  - After: Minnesota Republican congressional candidate Eric Pratt's campaign website briefly showed an apparent AI prompt reading "The President is not popular, so all messaging should be focused on local politics and needs."
+- `2026-10-20-05`
+  - Before: In something that is no surprise, Alina Habba, former Justice Department official Alina Habba was able to facilitate a $50 million pardon from Trump.
+  - After: The New York Times reports that Venezuelan banker Julio Herrera Velutini received a Trump pardon weeks after his family's company gave former Trump attorney Alina Habba a contract worth more than $50 million. Habba and the White House deny a connection.
+- `2026-10-19-01`
+  - Before: Trump’s lawsuit against BBC may backfire to get Jack Smith to testify
+  - After: The BBC is seeking testimony from former special counsel Jack Smith in Trump's defamation lawsuit against the network.
+- `2026-10-19-02`
+  - Before: Pro Publica confirmed that Trump tried to procure a voting machine in order to hack it.
+  - After: ProPublica reports that Trump's DHS political appointees asked CISA to secretly acquire a voting machine, test it for vulnerabilities, and send the findings to the White House. CISA staff resisted and the request was not carried out.
+- `2026-10-19-03`
+  - Before: Trump tweeted an odd tweet that New Mexico should change its name to “New America”, again, this is the PRESIDENT OF THE UNITED STATES.
+  - After: Trump posted that New Mexico should change its name to "New America."
+- `2026-10-19-04`
+  - Before: J.D. Vance threw out a person who demanded the release of the Epstein. Vance called him an illegal immigrant because he was brown. The crowed chanted USA USA after a guy wanted to protect our children.
+  - After: At a North Carolina rally, JD Vance suggested a protester who called for releasing the Epstein files was an illegal immigrant. The protester was reportedly born and raised in the area.
+- `2026-10-19-05`
+  - Before: Trump is launching a denaturalization drive to instill fear in naturalized citizens with threats to denaturalize them.
+  - After: The Trump administration is expanding a denaturalization drive to strip citizenship from naturalized Americans, which critics say is meant to intimidate immigrants.
+- `2026-10-19-06`
+  - Before: Trump turns gold empire into billion-dollar tax shelters
+  - After: Forbes reports Trump has used conservation easements on his golf properties to claim tax deductions that could shelter more than $1 billion in income.
+- `2026-10-18-01`
+  - Before: J.D. Vance answered a completely tone deaf question regarding the war in Iran, now people are calling him completely out of touch
+  - After: At a town hall, JD Vance drew criticism for his response to a man whose wife was killed in the Iran war, saying it was the first time he had heard of the failures the man described.
+- `2026-10-18-02`
+  - Before: Trump’s big economic announcement today to build a new golf course
+  - After: Trump announced plans to replace Washington's public East Potomac golf course with a championship course. A federal judge later blocked the planned closure.
+- `2026-10-18-03`
+  - Before: Rubio has confirmed that Ukraine does not have access to Starshield
+  - After: Secretary of State Marco Rubio confirmed that Ukraine does not have access to Starshield, the military version of Starlink.
+- `2026-10-17-01`
+  - Before: Trump gave Putin an economic lifeline to continue bombing Ukraine by suspending a sanctions bill that Trump signed into law.
+  - After: Trump signed an order waiving most of the new Russia sanctions in a law he had signed, drawing bipartisan criticism that it gives Russia an economic lifeline while it continues bombing Ukraine.
+- `2026-10-17-02`
+  - Before: Putin has ordered military to make cities uninhabitable and unlivable. Trump is aiding them.
+  - After: Ukrainian officials say a Russian planning document calls for strikes to knock out power, heat and water in Kyiv, Kharkiv and Odesa. Critics say Trump's sanctions waiver helps Russia continue the campaign.
+- `2026-10-17-03`
+  - Before: Another rally in Kentucky is half empty arena
+  - After: Trump's rally in northern Kentucky drew about 2,500 people to an arena that holds nearly 10,000, leaving the upper sections empty.
+- `2026-10-16-01`
+  - Before: A new rule will allow hunters to use human food to lure bears when hunting in Alaska.
+  - After: A new federal rule will allow sport hunters to use bait to lure bears in Alaska's national preserves.
+- `2026-10-16-02`
+  - Before: Katie Zacharia out after 5 days as White House press secretary
+  - After: Katie Zacharia is out as White House press secretary after five days on the job.
+- `2026-10-16-03`
+  - Before: Trump Admin is now threatening California election officials with prosecution that they can’t do what they’ve never done and process ballots from noncitizens votings.
+  - After: The Justice Department warned California election officials they could face prosecution for processing ballots from people it identified as likely noncitizens, and demanded they set those ballots aside.
+- `2026-10-15-01`
+  - Before: Zelenskyy claims to be done with Trump
+  - After: Zelenskyy said Ukraine is done with Trump's "energy ceasefire" and resumed strikes on Russian oil refineries.
+- `2026-10-15-02`
+  - Before: Inflation has surged higher faster than what economists predicted.
+  - After: Inflation rose to 3.7% in September, higher than economists expected.
+- `2026-10-15-03`
+  - Before: TACO: Trump cancels the live execution of Nidal Hassan.
+  - After: Trump reversed course and canceled Hegseth's plan to livestream the execution of Fort Hood shooter Nidal Hasan.
+- `2026-10-15-04`
+  - Before: Former Rep. Matt Gaetz has been hit with a sex trafficking lawsuit. The claims is that he paid 17 year olds for sex. He was at one time was appointed (not confirmed) to be the U.S. Attorney General.
+  - After: Two women sued former Rep. Matt Gaetz, accusing him of sex trafficking. Gaetz, who was once Trump's pick for attorney general, denies the allegations.
+- `2026-10-15-05`
+  - Before: Reuters confirmed that the Starshield access slow down, the order came out of the White House.
+  - After: Reuters reported that the order to slow Starshield service for Ukraine came from inside the White House. The administration denied involvement, and the Wall Street Journal later reported that Musk ordered the slowdown.

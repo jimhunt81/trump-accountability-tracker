@@ -10,7 +10,7 @@ Every entry has one primary heading and 1-3 topic tags, stored in `entries.json`
 Things worth a look by James:
 
 - 2026 January dates in the archive tab were typed as 2025 (e.g. "January 3, 2025" after December 31, 2025); they were moved to 2026.
-- One entry states as fact an unverified personal claim about Natalie Harp; it is kept as written but you may want to soften or remove it.
+- The unverified personal claim about Natalie Harp (2026-08-12) was removed on 2026-11-27 at James's request; see EDIT_LOG.md.
 - Non-entry notes (the "Welcome to my tracker" notes and short sub-headings like "Farmers / beef", "Public health", "GOP midterms", "Trump's 100th Day in Office", "Trump's One Year in Office") were skipped.
 - Bare URL lines were attached as sources to the entry right above them.
 
