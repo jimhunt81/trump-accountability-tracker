@@ -16007,15 +16007,15 @@ Same rules as batches 1 to 12 (reputable, established outlets, court documents a
   - Before: “Big Beautiful Bill” will give $1,000 in something called a “Trump Trust Account” for newborns.
   - After: The House spending bill would create "Trump Accounts" with a one-time $1,000 federal deposit for eligible newborns.
 
-## Batch 14 (2026-11-28): May 21, 2025 back to April 21, 2025
+## Batch 14 (2026-11-28): May 21, 2025 back to March 23, 2025
 
 Same rules as batches 1 to 13 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2025-05-21 back to 2025-04-21 (157 entries remain in the range after deletions; 156 of them now have sources).
-- Entries that got new sources: 156.
-- Rewritten: 157. Deleted: 11. Corrected, with a note: 119.
-- Site-wide entries with at least one source: 3440 of 3924.
+- Batch range: 2025-05-21 back to 2025-03-23 (309 entries remain in the range after deletions; 308 of them now have sources).
+- Entries that got new sources: 309.
+- Rewritten: 310. Deleted: 21. Corrected, with a note: 235.
+- Site-wide entries with at least one source: 3593 of 3914.
 
 ### Deleted
 - `2025-05-12-03`: Trump confirms the plane
@@ -16040,6 +16040,26 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
   - Reason: Duplicate of 2025-04-25-01 (Trump orders an investigation of ActBlue); merged.
 - `2025-04-26-01`: Trump getting rid of NIOSH, the National Institute of Occupational Safety & Health
   - Reason: Duplicate of 2025-05-06-02 (layoffs at NIOSH).
+- `2025-04-25-03`: Musk tried, but failed, to install a friend at the Treasury Department.
+  - Reason: Duplicate of 2025-04-19-01 (Shapley ousted as acting IRS commissioner); merged.
+- `2025-04-18-03`: Trump tells the U.K. that they will negotiate a trade deal so long as they get rid of their LGBT protection laws.
+  - Reason: Unverified: no credible reporting that Trump conditioned a U.K. trade deal on repealing LGBT protection laws.
+- `2025-04-16-05`: Trump said about the Epstein survivors, “victims of whatever”.
+  - Reason: Unverified: no credible reporting found of Trump calling Epstein survivors "victims of whatever."
+- `2025-04-15-01`: Trump Administration is declaring immigrants “dead”, which could ruin their lives, and making it impossible to do anything.
+  - Reason: Duplicate of 2025-04-10-06 (immigrants listed as dead in Social Security records); merged.
+- `2025-04-15-03`: Trump Admin and Bukele refuse to return Kilmar Abregu-Garcia home
+  - Reason: Duplicate of 2025-04-14-01 (Trump and Bukele refuse to return Abrego Garcia); merged.
+- `2025-04-15-05`: Trump tells Bukele build “5 more prisons” for American citizens
+  - Reason: Duplicate of 2025-04-15-04 (Trump on sending U.S. citizens to El Salvador prisons); merged.
+- `2025-04-11-01`: Secretary Rubio believes that he has the right to expel migrants based on “past, current, or EXPECTED beliefs” meaning, something that they might thing, not necessarily that they do believe.
+  - Reason: Duplicate of 2025-04-10-07 (Rubio memo citing Mahmoud Khalil's beliefs); merged.
+- `2025-04-11-06`: Dr. Marks, the former top vaccine database was pushed out of the HHS by RFK because he refused to give them access to a sensitive vaccine database.
+  - Reason: Duplicate of 2025-03-30-08 (Peter Marks forced out of FDA); merged.
+- `2025-04-04-01`: Trump may have fired the guy who saved his life when he had COVID.
+  - Reason: Unverified: no credible reporting that a fired official saved Trump's life when he had COVID.
+- `2025-03-27-04`: The Trump Administration will cut funding for legal representation to unaccompanied children who are here legally through no fault of their own.
+  - Reason: Duplicate of 2025-03-22-01 (cut to legal aid for unaccompanied migrant children); merged.
 
 ### Corrections (the wording changed to match reporting)
 - `2025-05-21-01`: Corrected the details.
@@ -16146,7 +16166,6 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
 - `2025-04-26-07`: Corrected the details.
 - `2025-04-26-08`: Corrected the details; added that testing resumed.
 - `2025-04-25-01`: Merged duplicate entry 2025-04-27-08.
-- `2025-04-25-03`: Corrected the details.
 - `2025-04-25-04`: Corrected: the recording was from 2023.
 - `2025-04-25-05`: Corrected: DHS posted the document.
 - `2025-04-25-06`: Rewritten neutrally.
@@ -16161,6 +16180,123 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
 - `2025-04-21-02`: Corrected the details.
 - `2025-04-21-03`: Rewritten with details.
 - `2025-04-21-04`: Removed opinion.
+- `2025-04-20-01`: Added DHS's account.
+- `2025-04-19-01`: Merged duplicate entry 2025-04-25-03.
+- `2025-04-19-02`: Added Harvard's response.
+- `2025-04-19-03`: Rewritten with details.
+- `2025-04-19-04`: Clarified what was altered.
+- `2025-04-19-06`: Removed an unsupported claim about plans to make parts of El Salvador U.S. territory.
+- `2025-04-18-02`: Corrected: the 90% drop was in imports from the U.S.
+- `2025-04-18-04`: Corrected: launches were cut at some sites, not nationwide.
+- `2025-04-18-05`: Added the court ruling.
+- `2025-04-18-06`: Corrected the scope of the order.
+- `2025-04-17-01`: Added details.
+- `2025-04-17-02`: Added DHS's claim.
+- `2025-04-17-04`: Added details and outcome.
+- `2025-04-17-06`: Rewritten neutrally.
+- `2025-04-17-08`: Rewritten with details.
+- `2025-04-17-09`: Added that most books were returned.
+- `2025-04-16-01`: Corrected: this happened in April 2026, not 2025. Removed a nickname.
+- `2025-04-16-02`: Corrected: this happened in April 2026, not 2025.
+- `2025-04-16-03`: Corrected: this happened in April 2026, not 2025. Attributed the possible cause.
+- `2025-04-16-04`: Corrected: this happened in April 2026, not 2025.
+- `2025-04-16-06`: Corrected: this happened in April 2026, not 2025. Added the Pentagon's denial; removed an unsupported claim about UPS.
+- `2025-04-16-07`: Corrected: this happened in April 2026, not 2025.
+- `2025-04-16-08`: Corrected: the arrest happened on January 31, 2025.
+- `2025-04-16-09`: Corrected: $150 billion was a projected savings figure.
+- `2025-04-16-10`: Added the later proposal.
+- `2025-04-16-11`: Corrected: this happened on March 21, 2025.
+- `2025-04-16-12`: Added the reversal.
+- `2025-04-16-13`: Rewritten with details.
+- `2025-04-15-04`: Merged duplicate entry 2025-04-15-05.
+- `2025-04-15-06`: Rewritten neutrally.
+- `2025-04-15-07`: Added details.
+- `2025-04-14-01`: Merged duplicate entry 2025-04-15-03.
+- `2025-04-14-02`: Added details.
+- `2025-04-14-03`: Rewritten neutrally.
+- `2025-04-14-04`: Rewritten neutrally.
+- `2025-04-13-01`: Corrected the quotation.
+- `2025-04-13-02`: Corrected: he was questioned, not detained by ICE; added CBP's response.
+- `2025-04-13-03`: Rewritten neutrally; added DHS's response.
+- `2025-04-12-02`: Corrected: the Obama portrait was moved, not removed.
+- `2025-04-12-03`: Corrected: he was escorted out, not dragged.
+- `2025-04-12-04`: Rewritten neutrally.
+- `2025-04-12-05`: Corrected: this was a reported idea, not a proposal; added the White House response.
+- `2025-04-11-03`: Corrected: the lab was proposed for closure, not shut down; removed an unsupported claim about the word "climate."
+- `2025-04-11-04`: Removed opinion.
+- `2025-04-11-05`: Corrected and rewritten neutrally.
+- `2025-04-10-01`: Corrected: senior officials resigned, not mass resignations.
+- `2025-04-10-02`: Rewritten neutrally.
+- `2025-04-10-03`: Corrected: he was deported in error.
+- `2025-04-10-04`: Removed reasons that were not reported.
+- `2025-04-10-06`: Merged duplicate entry 2025-04-15-01. Added the later reversal.
+- `2025-04-10-07`: Merged duplicate entry 2025-04-11-01.
+- `2025-04-09-01`: Rewritten with details.
+- `2025-04-09-02`: Removed profanity.
+- `2025-04-09-03`: Added the department's response.
+- `2025-04-09-05`: Corrected: the flight was for official travel, not personal use.
+- `2025-04-09-08`: Corrected her position at the time.
+- `2025-04-09-10`: Rewritten neutrally.
+- `2025-04-09-11`: Removed commentary.
+- `2025-04-09-12`: Removed profanity.
+- `2025-04-09-13`: Clarified which policy was reversed.
+- `2025-04-09-14`: Attributed the report.
+- `2025-04-08-02`: Added HUD's response.
+- `2025-04-08-03`: Corrected the quotation.
+- `2025-04-08-04`: Corrected: the reporting concerned his travel.
+- `2025-04-07-01`: Corrected: visas were revoked, not refugee status.
+- `2025-04-07-02`: Rewritten with details.
+- `2025-04-07-03`: Added that the page was restored.
+- `2025-04-07-05`: Corrected the quotation.
+- `2025-04-06-01`: Added that the email was an error.
+- `2025-04-06-02`: Rewritten neutrally.
+- `2025-04-05-01`: Removed speculation; added ULA's award.
+- `2025-04-05-02`: Shortened.
+- `2025-04-04-02`: Corrected the quotation.
+- `2025-04-04-03`: Added the court ruling.
+- `2025-04-03-01`: Rewritten neutrally.
+- `2025-04-03-02`: Added the post's wording.
+- `2025-04-03-03`: Added Trump's response.
+- `2025-04-03-04`: Corrected: HHS made the layoffs.
+- `2025-04-03-05`: Corrected the scope of the order.
+- `2025-04-03-06`: Rewritten neutrally.
+- `2025-04-02-01`: Removed opinion.
+- `2025-04-02-02`: Rewritten neutrally.
+- `2025-04-02-03`: Removed Hong Kong, which was not listed separately.
+- `2025-04-01-01`: Corrected: the building went to GSA, and USIP receives congressional funding.
+- `2025-04-01-02`: Rewritten with details.
+- `2025-03-31-01`: Corrected the program affected.
+- `2025-03-30-01`: Removed commentary.
+- `2025-03-30-04`: Corrected: this was reported, not stated by Hegseth; added the Pentagon's response.
+- `2025-03-30-06`: Removed commentary.
+- `2025-03-30-07`: Added names and details.
+- `2025-03-30-08`: Merged duplicate entry 2025-04-11-06. Removed an unverified detail about a vaccine database.
+- `2025-03-29-01`: Rewritten with details.
+- `2025-03-29-02`: Corrected the details; added Kennedy's response.
+- `2025-03-29-03`: Removed speculation about taxes.
+- `2025-03-28-01`: Added Milton's response.
+- `2025-03-28-02`: Rewritten neutrally.
+- `2025-03-28-03`: Rewritten neutrally.
+- `2025-03-28-04`: Corrected the statement.
+- `2025-03-28-05`: Rewritten with details.
+- `2025-03-28-06`: Corrected the watch's value.
+- `2025-03-28-07`: Corrected: no no-bid contract was reported; added the later outcome.
+- `2025-03-27-01`: Removed opinion.
+- `2025-03-27-02`: Corrected: the trip was scaled back, not canceled.
+- `2025-03-27-03`: Rewritten neutrally.
+- `2025-03-27-05`: Attributed the allegation; corrected the background.
+- `2025-03-26-02`: Added the court rulings.
+- `2025-03-26-04`: Removed figures not in the reporting.
+- `2025-03-26-05`: Removed an unsupported claim about measles funding.
+- `2025-03-25-02`: Rewritten with details.
+- `2025-03-24-01`: Rewritten neutrally.
+- `2025-03-24-06`: Added the appeals ruling.
+- `2025-03-24-08`: Corrected: two had died at Krome by this date.
+- `2025-03-23-01`: Shortened.
+- `2025-03-23-02`: The agreement was signed in April.
+- `2025-03-23-03`: Rewritten neutrally.
+- `2025-03-23-04`: Shortened.
+- `2025-03-22-01`: Merged duplicate entry 2025-03-27-04. Added the court ruling.
 
 ### Sources added
 - `2025-05-21-01`: [AP](https://apnews.com/article/trump-qatar-air-force-one-gift-plane-c4e1d73c3dbe18397c10e3d3d267bcd6); [Reuters](https://www.reuters.com/business/aerospace-defense/us-formally-accepts-luxury-jet-qatar-trump-new-york-times-2025-05-21/)
@@ -16300,7 +16436,6 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
 - `2025-04-26-08`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/us-fda-suspends-milk-quality-tests-amid-workforce-cuts-2025-04-21/); [USA Today](https://www.usatoday.com/story/news/health/2025/04/22/fda-milk-quality-testing/83218846007/)
 - `2025-04-25-01`: [AP](https://apnews.com/article/trump-actblue-democratic-fundraising-9f990e668572709ce0e3260bbdb6f61b); [The White House](https://www.whitehouse.gov/presidential-actions/2025/04/investigation-into-unlawful-straw-donor-and-foreign-contributions-in-american-elections/)
 - `2025-04-25-02`: [NBC News](https://www.nbcnews.com/politics/justice-department/fbi-arrests-milwaukee-judge-alleging-interfered-immigration-operation-rcna203006); [Reuters](https://www.reuters.com/world/us/fbi-director-says-arrested-judge-obstructing-immigration-operation-2025-04-25/)
-- `2025-04-25-03`: [The New York Times](https://www.nytimes.com/2025/04/18/us/politics/irs-scott-bessent-elon-musk.html); [Axios](https://www.axios.com/2025/04/23/musk-bessent-trump-white-house-irs)
 - `2025-04-25-04`: [NBC News](https://www.nbcnews.com/news/us-news/oklahoma-county-leaders-caught-on-audio-talking-killing-reporters-complai-rcna80055); [NPR](https://www.npr.org/2023/04/18/1170705908/oklahoma-mccurtain-county-officials-racist-recording-resign)
 - `2025-04-25-05`: [MS NOW](https://www.ms.now/top-stories/latest/abrego-garcia-wife-safe-house-homeland-security-address-rcna202761); [U.S. District Court for the District of Maryland](https://storage.courtlistener.com/recap/gov.uscourts.mdd.578815/gov.uscourts.mdd.578815.1.2_3.pdf)
 - `2025-04-25-06`: [Reuters](https://www.reuters.com/world/us-china-met-thursday-ease-trade-war-trump-says-2025-04-24/); [CNBC](https://www.cnbc.com/2025/04/24/china-says-no-talks-with-the-us-on-trade-calls-for-canceling-unilateral-tariffs.html)
@@ -16319,6 +16454,160 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
 - `2025-04-21-02`: [NBC News](https://www.nbcnews.com/news/asian-america/visa-reinstated-byu-student-japan-fishing-citation-speeding-tickets-rcna202216); [Deseret News](https://www.deseret.com/education/2025/04/18/japanese-byu-student-suguru-onda-visa-reinstated/)
 - `2025-04-21-03`: [Reuters](https://www.reuters.com/world/us/disruptor-hegseths-unsettled-pentagon-starts-turning-against-him-2025-04-21/); [NBC News](https://www.nbcnews.com/politics/national-security/john-ullyot-op-ed-pete-hegseth-rcna202071)
 - `2025-04-21-04`: [The Wall Street Journal](https://www.wsj.com/finance/investing/dow-jones-stocks-worst-april-1932-74fe82ac); [Reuters](https://www.reuters.com/world/middle-east/dollar-weakens-concerns-about-feds-independence-under-trump-2025-04-21/)
+- `2025-04-20-01`: [NBC News](https://www.nbcnews.com/politics/immigration/new-mexico-teen-visiting-arizona-detained-immigration-agents-family-sa-rcna202102); [AZPM](https://www.azpm.org/immigration/2025-04-18/224512-us-citizen-in-arizona-detained-by-immigration-officials-for-10-days)
+- `2025-04-19-01`: [Reuters](https://www.reuters.com/world/us/irs-acting-head-ousted-after-us-treasury-chief-wins-power-struggle-with-musk-nyt-2025-04-18/); [The New York Times](https://www.nytimes.com/2025/04/18/us/politics/irs-scott-bessent-elon-musk.html); [CNN](https://www.cnn.com/2025/04/18/politics/irs-commissioner-trump-gary-shapley); [Axios](https://www.axios.com/2025/04/23/musk-bessent-trump-white-house-irs)
+- `2025-04-19-02`: [CNN](https://www.cnn.com/2025/04/19/us/harvard-trump-administration-letter-mistake); [The New York Times](https://www.nytimes.com/2025/04/18/business/trump-harvard-letter-mistake.html); [The Washington Post](https://www.washingtonpost.com/education/2025/04/19/harvard-trump-letter-mistake-unauthorized/)
+- `2025-04-19-03`: [The Washington Post](https://www.washingtonpost.com/nation/2025/04/16/americorps-cuts-doge-trump/); [The Washington Post](https://www.washingtonpost.com/nation/2025/04/25/americorps-grant-cuts-doge/)
+- `2025-04-19-04`: [Snopes](https://www.snopes.com/fact-check/trump-ms13-photo-abrego-garcia/); [The New York Times](https://www.nytimes.com/2025/04/30/us/trump-ms-13-tattoo-abrego-garcia.html); [CBS News](https://www.cbsnews.com/news/trump-claim-kilmar-abrego-garcias-finger-tattoos-ms-13/)
+- `2025-04-19-05`: [Politico](https://www.politico.com/news/2025/04/18/defense-secretary-chief-of-staff-joe-kasper-departure-00299508); [NPR](https://www.npr.org/2025/04/25/nx-s1-5377395/hegseth-defense-department)
+- `2025-04-19-06`: [Reuters](https://www.reuters.com/world/americas/us-rates-el-salvador-safer-us-travelers-2025-04-08/); [Fox News](https://www.foxnews.com/politics/state-dept-upgrades-travel-advisory-el-salvador-considered-safer-than-france-other-european-countries)
+- `2025-04-18-01`: [AP](https://apnews.com/article/trump-deportees-el-salvador-contempt-boasberg-da282511ac6f5c8dd19af620995ca440); [U.S. District Court for D.C. (via Courthouse News)](https://www.courthousenews.com/wp-content/uploads/2025/04/boasberg-probable-cause-contempt-venezuelan-deporations-opinion.pdf)
+- `2025-04-18-02`: [EnergyNow (Bloomberg)](https://energynow.ca/2025/04/china-pivots-from-u-s-to-canada-for-more-oil-as-trade-war-worsens/); [Reuters](https://www.reuters.com/business/energy/with-us-trade-war-china-now-top-buyer-canadian-crude-trans-mountain-pipeline-2025-05-16/)
+- `2025-04-18-04`: [National Weather Service](https://www.weather.gov/media/notification/pdf_2025/scn25-36_suspension_of_raob_launches.pdf); [Alabama Reflector](https://alabamareflector.com/2025/04/01/noaa-cuts-weather-balloon-launches-due-to-staff-shortages-after-doge-layoffs/)
+- `2025-04-18-05`: [AP](https://apnews.com/article/donald-trump-doge-cfpb-elon-musk-456b747c367fccbcf3b74d2893cd1a35); [NPR](https://www.npr.org/2025/04/17/nx-s1-5368206/cfpb-layoffs-rif)
+- `2025-04-18-06`: [Supreme Court of the United States](https://www.supremecourt.gov/orders/courtorders/041925zr_c18e.pdf); [Reuters](https://www.reuters.com/world/us/us-supreme-court-temporarily-blocks-deportations-venezuelan-migrants-under-2025-04-19/)
+- `2025-04-17-01`: [AP](https://apnews.com/article/ice-detention-francisco-mendez-new-bedford-5c5eb62788e58159f3a27915b4416062); [CBS Boston](https://www.cbsnews.com/boston/news/video-ice-agent-smash-car-window-new-bedford-massachusetts/)
+- `2025-04-17-02`: [The Guardian](https://www.theguardian.com/us-news/2025/apr/15/merwil-gutierrez-venezuelan-teen-deported-el-salvador); [DHS](https://www.dhs.gov/news/2025/05/12/dhs-releases-records-tda-associate-deported-cecot)
+- `2025-04-17-03`: [Reuters](https://www.reuters.com/business/aerospace-defense/china-orders-halts-boeing-jet-deliveries-bloomberg-news-reports-2025-04-15/); [CNBC](https://www.cnbc.com/2025/04/23/boeing-ceo-trump-trade-war-tariffs-china.html)
+- `2025-04-17-04`: [CNN](https://www.cnn.com/2025/04/16/politics/trump-rfk-jr-budget-cut-health); [Congressional Research Service](https://www.congress.gov/crs%2Dproduct/R43341)
+- `2025-04-17-05`: [The Washington Post](https://www.washingtonpost.com/health/2025/04/16/hhs-budget-cut-trump/); [AP](https://apnews.com/article/head-start-trump-funding-budget-cuts-education-204077e046329eb22c71445d57ba002b)
+- `2025-04-17-06`: [NPR](https://www.npr.org/sections/shots-health-news/2025/04/16/nx-s1-5366676/autism-cdc-rates-rfk-research); [The Washington Post](https://www.washingtonpost.com/nation/2025/04/17/rfk-jr-autism-children/)
+- `2025-04-17-07`: [CNN](https://www.cnn.com/2025/04/17/us/lopez-gomez-citizen-detained-ice-florida); [Florida Phoenix](https://floridaphoenix.com/2025/04/21/feds-blame-u-s-citizen-for-his-arrest-under-suspended-immigration-law/)
+- `2025-04-17-08`: [Reuters](https://www.reuters.com/world/us/pentagon-leak-probe-expands-two-more-officials-put-leave-2025-04-16/); [AP](https://apnews.com/article/hegseth-leak-probe-officials-ousted-a21e9ee6db5b75707ddc66e360eee874)
+- `2025-04-17-09`: [The New York Times](https://www.nytimes.com/2025/04/11/us/politics/naval-academy-banned-books.html); [The 19th](https://19thnews.org/2025/05/dei-books-naval-academy/)
+- `2025-04-17-10`: [Reuters](https://www.reuters.com/world/us/us-homeland-security-chief-cancels-two-grants-harvard-university-2025-04-17/); [DHS](https://www.dhs.gov/news/2025/04/16/secretary-noem-terminates-27-million-dhs-grants-orders-harvard-prove-compliance)
+- `2025-04-16-01`: [Los Angeles Times](https://www.latimes.com/politics/story/2026-04-16/hegseth-recites-pulp-fiction-speech-at-pentagon-prayer-service); [Snopes](https://www.snopes.com/fact-check/hegseth-bible-pulp-fiction/)
+- `2025-04-16-02`: [NBC News](https://www.nbcnews.com/politics/trump-administration/hegseth-attacks-unpatriotic-media-compares-reporters-jewish-biblical-g-rcna332227); [AP](https://apnews.com/video/hegseth-blasts-unpatriotic-press-compares-reporters-to-biblical-pharisees-00efedf711a249f09adf7e58a6fc2c5f)
+- `2025-04-16-03`: [NBC News](https://www.nbcnews.com/weather/tornadoes/tornadoes-kansas-concerns-changes-national-weather-service-rcna331826); [The Boston Globe](https://www.bostonglobe.com/2026/04/28/metro/tornadoes-severe-weather-balloons-storms/)
+- `2025-04-16-04`: [NBC News](https://www.nbcnews.com/news/us-news/pope-leo-brother-bomb-threat-police-investigate-rcna332136); [National Catholic Reporter](https://www.ncronline.org/news/false-bomb-threat-made-suburban-chicago-home-pope-leos-brother)
+- `2025-04-16-06`: [USA Today](https://www.usatoday.com/story/news/politics/2026/04/16/iran-war-mail-packages-middle-east/89609308007/); [Snopes](https://www.snopes.com/news/2026/04/20/us-navy-ships-food/)
+- `2025-04-16-07`: [USA Today](https://www.usatoday.com/videos/news/politics/2026/04/16/trump-calls-doordash-delivery-to-oval-office-a-little-tacky/89652383007/); [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4533108/trump-tacky-mcdonalds-doordash-white-house/)
+- `2025-04-16-08`: [Chicago Sun-Times](https://chicago.suntimes.com/immigration/2025/03/14/us-citizen-arrested-berwyn-ice-chicago-attorneys); [The Washington Post](https://www.washingtonpost.com/immigration/2025/05/02/citizens-caught-trump-immigration-crackdown/)
+- `2025-04-16-09`: [Reuters](https://www.reuters.com/world/us/musk-anticipate-savings-150-billion-doge-fy2026-2025-04-10/); [The New York Times](https://www.nytimes.com/2025/04/10/us/politics/musk-doge-drops-goal.html)
+- `2025-04-16-10`: [The New York Times](https://www.nytimes.com/2025/04/10/climate/epa-greenhouse-gas-reporting.html); [Federal Register](https://www.federalregister.gov/documents/2025/09/16/2025-17923/reconsideration-of-the-greenhouse-gas-reporting-program)
+- `2025-04-16-11`: [The Washington Post](https://www.washingtonpost.com/immigration/2025/03/21/dhs-immigrant-advocates-watchdogs-oversight/); [Reuters](https://www.reuters.com/world/us/us-homeland-department-targets-oversight-government-cuts-2025-03-21/)
+- `2025-04-16-12`: [FireRescue1](https://www.firerescue1.com/niosh/hhs-revokes-cutbacks-to-niosh-programs-impacting-firefighter-health-and-safety); [Boise State Public Radio](https://www.boisestatepublicradio.org/politics-government/2025-05-14/massive-firefighter-cancer-study-cdc-niosh-kennedy-wildfire)
+- `2025-04-16-13`: [AP](https://apnews.com/article/justice-department-environmental-justice-alabama-dei-1a47e990d804300229206feb01e44e27); [U.S. Department of Justice](https://www.justice.gov/opa/pr/department-justice-terminates-environmental-justice-settlement-agreement-advancing-president)
+- `2025-04-15-02`: [The New York Times](https://www.nytimes.com/2025/04/13/business/china-rare-earths-exports.html); [Reuters](https://www.reuters.com/markets/commodities/chinas-rare-earth-exports-grind-halt-trade-war-controls-bite-2025-04-11/)
+- `2025-04-15-04`: [Axios](https://www.axios.com/2025/04/14/trump-americans-el-salvador-prison-bukele); [Snopes](https://www.snopes.com/fact-check/trump-prisons-homegrown-criminals/)
+- `2025-04-15-06`: [AP](https://apnews.com/article/harvard-trump-administration-federal-cuts-antisemitism-0a1fb70a2c1055bda7c4c5a5c476e18d); [NPR](https://www.npr.org/2025/04/14/nx-s1-5364829/trump-administration-freezes-funds-after-harvard-rejects-dei-demands)
+- `2025-04-15-07`: [AP](https://apnews.com/article/immigration-palestine-protest-trump-deportation-columbia-fca7e73fe2cbd616c1eacf3bdececdbe); [CNN](https://www.cnn.com/2025/04/30/us/vermont-judge-orders-release-of-mohsen-mahdawi)
+- `2025-04-14-01`: [AP](https://apnews.com/article/donald-trump-white-house-el-salvador-kilmar-abrego-garcia-ad338d6b4558a6aba80e8290fd3eece9); [CNN](https://www.cnn.com/2025/04/14/politics/trump-nayib-bukele-white-house-immigration)
+- `2025-04-14-02`: [AP](https://apnews.com/article/josh-shapiro-arson-police-fire-pennsylvania-governor-2d17ec60c48f7d4d15123dda60c88699); [AP](https://apnews.com/article/pennsylvania-governor-shapiro-arson-balmer-7e96380007d5ffb8aed8174892d40f53)
+- `2025-04-14-03`: [The Hill](https://thehill.com/media/5247488-trump-says-cbs-should-lose-license-after-60-minutes-segments-on-ukraine-greenland/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-april-13-2025)
+- `2025-04-14-04`: [Harvard Gazette](https://news.harvard.edu/gazette/story/2025/04/harvard-wont-comply-with-demands-from-trump-administration/); [NPR](https://www.npr.org/2025/04/14/nx-s1-5364829/trump-administration-freezes-funds-after-harvard-rejects-dei-demands)
+- `2025-04-13-01`: [The Guardian](https://www.theguardian.com/us-news/2025/apr/09/ice-todd-lyons-deporation-amazon); [Arizona Mirror](https://azmirror.com/2025/04/08/ice-director-envisions-amazon-like-mass-deportation-system-prime-but-with-human-beings/)
+- `2025-04-13-02`: [The Washington Post](https://www.washingtonpost.com/nation/2025/04/08/michigan-lawyer-border-phone/); [NPR](https://www.npr.org/2025/04/09/nx-s1-5357455/attorney-detained-by-immigration-authorities)
+- `2025-04-13-03`: [Los Angeles Times](https://www.latimes.com/california/story/2025-04-09/federal-agents-arrived-denied-entry-at-los-angeles-schools-officials-say); [AP](https://apnews.com/article/schools-immigration-federal-agents-los-angeles-fe4d1d3ba3f6a7afe6b749cd6a7f2fcb)
+- `2025-04-12-01`: [The White House](https://www.whitehouse.gov/presidential-actions/2025/04/military-mission-for-sealing-the-southern-border-of-the-united-states-and-repelling-invasions/); [AP](https://apnews.com/article/border-trump-roosevelt-military-immigration-85974188a51593351eed70ad26291888)
+- `2025-04-12-02`: [AP](https://apnews.com/article/trump-painting-obama-portrait-bumped-assassination-attempt-dc23fef7f43354e1411f4747dc3f4e4d); [CNN](https://www.cnn.com/2025/04/11/politics/trump-obama-portrait-white-house)
+- `2025-04-12-03`: [The Washington Post](https://www.washingtonpost.com/politics/2025/04/12/trump-immigrants-dead-social-security/); [The Washington Post](https://www.washingtonpost.com/politics/2025/04/15/doge-social-security-data-judge/)
+- `2025-04-12-04`: [Politico](https://www.politico.com/news/2025/04/11/state-report-anti-christian-bias-033535)
+- `2025-04-12-05`: [The New York Times](https://www.nytimes.com/2025/04/10/us/politics/trump-greenland-denmark.html?smid=nytcore-ios-share); [Snopes](https://www.snopes.com/news/2025/04/18/trump-give-greenland-10000-per-person/)
+- `2025-04-11-02`: [TechCrunch](https://techcrunch.com/2025/04/10/the-us-secretary-of-education-referred-to-ai-as-a1-like-the-steak-sauce/); [Snopes](https://www.snopes.com/fact-check/ai-education-linda-mcmahon/)
+- `2025-04-11-03`: [KOSU](https://www.kosu.org/energy-environment/2025-07-01/latest-noaa-budget-plan-would-eliminate-severe-storms-lab-ou-institute); [OU Daily](https://www.oudaily.com/news/ou-norman-national-weather-center-oceanic-atmospheric-administration-layoff-oklahoma-city-lawton-severe-storm/article_0336185e-ff87-11ef-8a5b-b3713f98983c.html)
+- `2025-04-11-04`: [The New York Times](https://www.nytimes.com/2025/04/14/us/politics/marjorie-taylor-greene-bought-stock-trump-tariffs-pause.html); [U.S. House Clerk](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029138.pdf)
+- `2025-04-11-05`: [NBC News](https://www.nbcnews.com/health/health-news/kennedy-draws-misinformation-playbook-touting-inhaled-steroid-treat-me-rcna200085); [American Academy of Pediatrics](https://www.aap.org/en/news-room/fact-checked/fact-checked-budesonide-and-clarithromycin-unproven-and-risky/)
+- `2025-04-10-01`: [Reuters](https://www.reuters.com/world/us/us-irs-chief-quit-over-deal-share-data-with-immigration-officials-report-says-2025-04-08/); [CNN](https://www.cnn.com/2025/04/08/politics/melanie-krause-acting-irs-commissioner-resigning)
+- `2025-04-10-02`: [NBC News](https://www.nbcnews.com/politics/congress/democrats-question-whether-trump-allies-engaged-insider-trading-tariff-rcna200663); [Senate Democrats](https://www.democrats.senate.gov/newsroom/press-releases/schumer-warren-senate-colleagues-call-on-sec-to-launch-investigation-into-possible-trump-tariff-market-manipulation-insider-trading)
+- `2025-04-10-03`: [Supreme Court of the United States](https://www.supremecourt.gov/opinions/24pdf/24a949%5Flkhn.pdf); [Reuters](https://www.reuters.com/legal/us-supreme-court-upholds-order-facilitate-return-deportee-sent-el-salvador-error-2025-04-10/)
+- `2025-04-10-04`: [The Washington Post](https://www.washingtonpost.com/politics/2025/04/09/trump-solicitor-general-office-lawyers-departures/)
+- `2025-04-10-05`: [Reuters](https://www.reuters.com/world/us/trump-signs-orders-targeting-two-ex-officials-who-criticized-him-2025-04-09/); [The White House](https://www.whitehouse.gov/presidential-actions/2025/04/addressing-risks-from-chris-krebs-and-government-censorship/); [The White House](https://www.whitehouse.gov/presidential-actions/2025/04/addressing-risks-associated-with-an-egregious-leaker-and-disseminator-of-falsehoods/)
+- `2025-04-10-06`: [CBS News](https://www.cbsnews.com/news/social-security-dead-immigrants-temporary-legal-status/); [AP](https://apnews.com/article/social-security-immigration-dhs-deportation-12cf4ab92d5cac3406ded3a343f75005); [The New York Times](https://www.nytimes.com/2025/07/01/us/politics/social-security-immigrants-dead.html)
+- `2025-04-10-07`: [NBC News](https://www.nbcnews.com/news/us-news/mahmoud-khalil-deported-serious-foreign-policy-consequences-rubio-memo-rcna200612); [CNN](https://www.cnn.com/2025/04/10/us/mahmoud-khalil-evidence-deadline)
+- `2025-04-10-08`: [The 19th](https://19thnews.org/2025/04/save-act-house-voting/); [The Hill](https://thehill.com/homenews/house/5243925-hillary-clinton-warns-women-over-house-gop-voting-bill/)
+- `2025-04-09-01`: [NBC News](https://www.nbcnews.com/politics/justice-department/fbi-creates-multiagent-bodyguard-team-protect-dan-bongino-rcna199861)
+- `2025-04-09-02`: [Reuters](https://www.reuters.com/world/china-criticises-trump-tariff-blackmail-market-turmoil-settles-2025-04-08/); [The Guardian](https://www.theguardian.com/us-news/2025/apr/08/trump-global-tariffs)
+- `2025-04-09-03`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/04/burgum-cookies/682319/)
+- `2025-04-09-04`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/04/burgum-cookies/682319/)
+- `2025-04-09-05`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/04/burgum-cookies/682319/); [E&E News](https://www.eenews.net/articles/burgum-behavior-prompts-pruitt-comparisons/)
+- `2025-04-09-06`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/04/burgum-cookies/682319/)
+- `2025-04-09-07`: [The Hill](https://thehill.com/homenews/administration/5238540-gallego-noem-rifle-deportations-video/); [Cowboy State Daily](https://cowboystatedaily.com/2025/04/11/noems-rifle-pointing-at-agents-face-broke-major-safety-rule-wyoming-experts-say/)
+- `2025-04-09-08`: [CBS News](https://www.cbsnews.com/news/shoshana-chatfield-admiral-to-nato-fired-senior-military-officers-ousted/); [USA Today](https://www.usatoday.com/story/news/politics/2025/04/07/trump-admiral-fired-military-purge/82984941007/)
+- `2025-04-09-09`: [Reuters](https://www.reuters.com/technology/artificial-intelligence/musks-doge-using-ai-snoop-us-federal-workers-sources-say-2025-04-08/)
+- `2025-04-09-10`: [New York Post](https://nypost.com/2025/04/02/us-news/teen-bloods-gang-member-nabbed-by-feds-nj-cops-with-alina-habba-in-tow/)
+- `2025-04-09-11`: [CNN](https://www.cnn.com/2025/04/08/china/china-slams-vance-peasants-remarks-intl-hnk); [BBC](https://www.bbc.com/news/articles/c20zd4k6d36o)
+- `2025-04-09-12`: [CNN](https://www.cnn.com/2025/04/09/politics/trump-tariffs-retreat-bond-market); [AP](https://apnews.com/article/trump-tariffs-stock-market-china-recession-deals-e8e54a68397e6829e1d27552a1d7bfb9)
+- `2025-04-09-13`: [Reuters](https://www.reuters.com/world/us/social-security-abandons-phone-service-cuts-after-backlash-2025-04-09/); [The Washington Post](https://www.washingtonpost.com/politics/2025/04/09/social-security-phone-doge-cuts/)
+- `2025-04-09-14`: [CBS News](https://www.cbsnews.com/news/h-r-mcmaster-trump-accidental-call/)
+- `2025-04-08-01`: [Reuters](https://www.reuters.com/world/us/us-justice-dept-disbands-cryptocurrency-enforcement-unit-2025-04-08/); [U.S. Department of Justice](https://www.justice.gov/dag/media/1395781/dl)
+- `2025-04-08-02`: [ABC News](https://abcnews.com/US/doge-slashes-key-housing-inspection-contract-putting-low/story?id=120389777); [LeadingAge](https://leadingage.org/reac-to-reschedule-housing-safety-inspections-post-doge-led-contract-changes/)
+- `2025-04-08-03`: [The Irish Times](https://www.irishtimes.com/business/2025/04/07/european-shares-plunge-as-markets-choke-on-trumps-tariffs-medicine/); [CNN](https://transcripts.cnn.com/show/cnr/date/2025-04-06/segment/06)
+- `2025-04-08-04`: [CBS News](https://www.cbsnews.com/news/patel-fbi-director-government-jet/); [NBC News](https://www.nbcnews.com/politics/national-security/kash-patels-new-way-leading-fbi-fewer-morning-intel-briefings-sports-e-rcna202865)
+- `2025-04-07-01`: [AP](https://apnews.com/article/rubio-south-sudan-visas-f2716e1871d8d1422546fdc447bac215); [U.S. Department of State](https://www.state.gov/defending-americas-security-through-visa-and-travel-restrictions-on-south-sudan)
+- `2025-04-07-02`: [Reuters](https://www.reuters.com/markets/asia/taiwan-stock-exchange-unveil-more-market-stabilisation-steps-if-needed-2025-04-07/); [The Wall Street Journal](https://www.wsj.com/livecoverage/stock-market-trump-tariffs-trade-war-04-07-25/card/circuit-breaker-triggered-in-japan-for-stock-futures-trading-Q5iMfZyfPGBEslrIObgB)
+- `2025-04-07-03`: [AP](https://apnews.com/article/harriet-tubman-park-service-trump-dei-a8dbb6fa252518d0598aad5f0ce6f1ab); [Snopes](https://www.snopes.com/fact-check/nps-harriet-tubman-underground-railroad/)
+- `2025-04-07-04`: [Axios](https://www.axios.com/2025/04/07/trump-military-parade-dc); [PBS NewsHour](https://www.pbs.org/newshour/politics/army-confirms-military-parade-for-its-250th-anniversary-will-be-held-on-trumps-birthday)
+- `2025-04-07-05`: [The Hill](https://thehill.com/homenews/administration/5235641-trump-tariffs-criticism/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-april-7-2025)
+- `2025-04-06-01`: [Reuters](https://www.reuters.com/world/trump-administration-sent-erroneous-email-ordering-ukrainians-leave-2025-04-04/); [CNN](https://www.cnn.com/2025/04/05/politics/homeland-security-ukrainians-email-parole-program)
+- `2025-04-06-02`: [NBC News](https://www.nbcnews.com/politics/trump-administration/justice-department-places-attorney-struggled-explain-maryland-mans-dep-rcna199866); [The New York Times](https://www.nytimes.com/2025/04/05/us/politics/justice-dept-immigration-lawyer-leave.html)
+- `2025-04-05-01`: [U.S. Space Force](https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4146459/space-systems-command-awards-national-security-space-launch-phase-3-lane-2-cont); [Reuters](https://www.reuters.com/business/aerospace-defense/spacex-ula-expected-clinch-multibillion-dollar-contract-key-pentagon-launch-2025-04-04/)
+- `2025-04-05-02`: [AP](https://apnews.com/article/trump-national-forests-emergency-logging-rollins-e2d7173bedcc697dee56f94ab613276f); [USDA](https://www.usda.gov/about-usda/news/press-releases/2025/04/04/secretary-rollins-announces-sweeping-reforms-protect-national-forests-and-boost-domestic-timber)
+- `2025-04-04-02`: [The Hill](https://thehill.com/homenews/senate/5229211-senator-jim-banks-wont-apologize-fired-hhs-employee/); [ABC News](https://abcnews.com/Politics/gop-senator-defends-telling-man-fired-hhs-deserved/story?id=120430268)
+- `2025-04-04-03`: [AP](https://apnews.com/article/dei-trump-school-discrimination-federal-funding-7d1025753b9bd924711ace4069fca399); [U.S. Department of Education](https://www.ed.gov/about/news/press-release/ed-requires-k-12-school-districts-certify-compliance-title-vi-and-students-v-harvard-condition-of-receiving-federal-financial-assistance); [Congressional Research Service](https://www.congress.gov/crs-product/LSB11405)
+- `2025-04-03-01`: [AP](https://apnews.com/article/stocks-markets-rates-tariffs-52dbb020a4c41122e31669c2da236d67); [Barron's](https://www.barrons.com/livecoverage/stock-market-today-040325/card/nasdaq-falls-6-dow-sinks-1-600-points-in-market-s-worst-day-since-2020-AL1hAzi5LzJGet5Jz9xN)
+- `2025-04-03-02`: [The Wall Street Journal](https://www.wsj.com/livecoverage/trump-tariffs-trade-war-stock-market-04-03-2025/card/trump-compares-tariffs-to-surgery-the-patient-lived-and-is-healing--eSAjGt5ViiFKAgTH9vFv); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/truth-social-posts-april-3-2025)
+- `2025-04-03-03`: [AP](https://apnews.com/article/trump-waltz-laura-loomer-national-security-council-959b718b04b240c5c8ba3736b4d8aa62); [The New York Times](https://www.nytimes.com/2025/04/03/us/politics/trump-meeting-laura-loomer.html)
+- `2025-04-03-04`: [AP](https://apnews.com/article/heating-assistance-hhs-layoffs-kennedy-trump-91e466c458ac804b098be00867a92106); [NPR](https://www.npr.org/sections/shots-health-news/2025/04/01/g-s1-57716/hhs-layoffs-seniors-disabled-liheap-acl)
+- `2025-04-03-05`: [The New York Times](https://www.nytimes.com/2025/03/22/us/politics/trump-memo-lawyers.html); [The White House](https://www.whitehouse.gov/fact-sheets/2025/03/fact-sheet-president-donald-j-trump-prevents-abuses-of-the-legal-system-and-the-federal-courts/)
+- `2025-04-03-06`: [Snopes](https://www.snopes.com/fact-check/trump-golf-dignified-transfer-soldiers/); [The Hill](https://thehill.com/policy/defense/5232651-trump-hegseth-dover-us-soldiers/); [CBS News](https://www.cbsnews.com/news/trump-hosts-liv-golf-fundraiser-as-stocks-sink-over-tariffs/)
+- `2025-04-03-07`: [NBC News](https://www.nbcnews.com/health/health-news/cdcs-ivf-team-gutted-even-trump-calls-fertilization-president-rcna199261); [NPR](https://www.npr.org/2025/04/07/nx-s1-5352870/trump-administration-cuts-team-in-charge-of-researching-ivf)
+- `2025-04-02-01`: [AP](https://apnews.com/article/trump-tariffs-liberation-day-2a031b3c16120a5672a6ddd01da09933); [The White House](https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/)
+- `2025-04-02-02`: [AP](https://apnews.com/article/new-york-mayor-eric-adams-charges-ff3730a2e870cd219e8fead8899118b1); [U.S. District Court, S.D.N.Y.](https://nysd.uscourts.gov/sites/default/files/2025-04/24cr556%20Rule%2048%20Opinion%20and%20Order%20-%20Docketed%204.2.25.pdf)
+- `2025-04-02-03`: [BBC](https://www.bbc.com/news/articles/cly8xlj0485o); [Snopes](https://www.snopes.com/fact-check/trump-tariffs-heard-and-mcdonald-islands-penguins/)
+- `2025-04-01-01`: [AP](https://apnews.com/article/trump-hegseth-rubio-peace-6b9d71d91f9d893897124631e20e1724); [The Washington Post](https://www.washingtonpost.com/national-security/2025/05/19/judge-denies-trump-shutdown-institute-peace/)
+- `2025-04-01-02`: [AP](https://apnews.com/article/el-salvador-deportation-maryland-man-trump-error-818a0fa1218de714448edcb5be1f7347); [U.S. District Court for Maryland (via CourtListener)](https://storage.courtlistener.com/recap/gov.uscourts.mdd.578815/gov.uscourts.mdd.578815.11.0.pdf)
+- `2025-04-01-03`: [AP](https://apnews.com/article/health-human-services-layoffs-restructuring-rfk-jr-ec4d7731695e4204970c7eab953b2289); [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/trump-administration-begins-mass-layoffs-health-agencies-sources-say-2025-04-01/)
+- `2025-04-01-04`: [The Washington Post](https://www.washingtonpost.com/national-security/2025/04/01/waltz-national-security-council-signal-gmail/); [Fox News](https://www.foxnews.com/politics/nsc-confirms-mike-waltz-staff-used-gmail-government-communication)
+- `2025-03-31-01`: [Healthbeat](https://www.healthbeat.org/atlanta/2025/04/11/hiv-program-cdc-layoffs-infant-cases/); [KFF](https://www.kff.org/hiv-aids/what-do-federal-staffing-cuts-and-hhs-restructuring-mean-for-the-nations-hiv-response/)
+- `2025-03-30-01`: [AP](https://apnews.com/article/us-institute-peace-trump-doge-mass-firing-746aa4fce9ad35fe17e8e22ce29417e3); [Politico](https://www.politico.com/news/2025/03/29/us-institute-of-peace-layoff-doge-00005577)
+- `2025-03-30-02`: [Reuters](https://www.reuters.com/world/trump-says-there-will-be-bombing-if-iran-does-not-make-nuclear-deal-2025-03-30/); [Politico](https://www.politico.com/news/2025/03/30/trump-threatens-bomb-iran-00259786)
+- `2025-03-30-03`: [NBC News](https://www.nbcnews.com/news/us-news/weekend-rundown-march-30-rcna198543); [The Boston Globe](https://www.bostonglobe.com/2025/03/31/metro/trump-nbc-welker-interview-third-term/)
+- `2025-03-30-04`: [The Wall Street Journal](https://www.wsj.com/politics/national-security/hegseth-brought-his-wife-to-sensitive-meetings-with-foreign-military-officials-c16db0ea); [CNN](https://www.cnn.com/2025/04/23/politics/role-of-pete-hegseth-wife-draws-scrutiny)
+- `2025-03-30-05`: [NBC News](https://www.nbcnews.com/politics/donald-trump/trump-third-term-white-house-methods-rcna198752)
+- `2025-03-30-06`: [AP](https://apnews.com/article/hegseth-brother-signal-dhs-hired-68678a8a653c79a4c6ae31a8bee64836); [USA Today](https://www.usatoday.com/story/news/politics/2025/03/31/hegseth-wife-brother-meetings-pentagon/82739513007/)
+- `2025-03-30-07`: [Los Angeles Times](https://www.latimes.com/california/story/2025-03-29/los-angeles-federal-prosecutor-fired); [AP](https://apnews.com/article/justice-department-prosecutor-laura-loomer-white-house-trump-9cd4adc937dd2d915a9a907b1ab312ec)
+- `2025-03-30-08`: [CNN](https://www.cnn.com/2025/03/28/health/fda-vaccine-peter-marks-resigns); [The New York Times](https://www.nytimes.com/2025/03/28/health/fda-vaccines-rfk-jr-peter-marks.html); [Peter Marks (resignation letter)](https://s3.documentcloud.org/documents/25873243/peter-marks-resignation-letter.pdf)
+- `2025-03-29-01`: [The Washington Post](https://www.washingtonpost.com/investigations/2025/03/19/personal-information-jfk-files-social-security-numbers/); [The Washington Post](https://www.washingtonpost.com/politics/2025/03/20/trump-jfk-files-personal-data-social-security/)
+- `2025-03-29-02`: [The Washington Post](https://www.washingtonpost.com/health/2025/03/25/vaccine-skeptic-hhs-rfk-immunization-autism/); [The New York Times](https://www.nytimes.com/2025/03/27/health/rfk-jr-autism-vaccines.html); [Snopes](https://www.snopes.com/fact-check/rfk-jr-autism-researcher/)
+- `2025-03-29-03`: [Reuters](https://www.reuters.com/markets/deals/musks-xai-buys-social-media-platform-x-45-billion-2025-03-28/); [TechCrunch](https://techcrunch.com/2025/03/29/elon-musk-says-xai-acquired-x/)
+- `2025-03-29-04`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/03/signal-group-chat-attack-plans-hegseth-goldberg/682176/); [CBS News](https://www.cbsnews.com/news/house-intelligence-committee-hearing-gabbard-ratcliffe-signal-group-chat-testify/)
+- `2025-03-28-01`: [AP](https://apnews.com/article/nikola-trevor-milton-fraud-trump-pardon-3fcebb0a3820cecb205656f2dc3f6764); [The Washington Post](https://www.washingtonpost.com/politics/2025/03/28/nikola-trevor-milton-pardon-trump/)
+- `2025-03-28-02`: [AP](https://apnews.com/article/greenland-denmark-vance-visit-us-base-dd58fe169672042f803886da55ff3c0b); [CBS News](https://www.cbsnews.com/news/jd-usha-vance-visit-greenland-most-greenlanders-dont-want-to-join-america/)
+- `2025-03-28-03`: [NBC News](https://www.nbcnews.com/news/world/vance-greenland-trump-nuuk-putin-annex-ukraine-waltz-usha-denmark-rcna198514); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-us-troops-pituffik-space-base-and-exchange-with-reporters)
+- `2025-03-28-04`: [CNN](https://www.cnn.com/2025/03/27/americas/canada-trump-tariffs-response-latam-intl); [BBC](https://www.bbc.com/news/articles/c5y41z4351qo)
+- `2025-03-28-05`: [AP](https://apnews.com/article/trump-f35-defense-military-fighter-jets-7e18c5459228d16769385dd0b8c3d930); [Reuters](https://www.reuters.com/world/europe/portugal-wary-trumps-nato-policy-pick-fighter-jets-2025-03-14/)
+- `2025-03-28-06`: [The Washington Post](https://www.washingtonpost.com/politics/2025/03/27/kristi-noem-rolex-controversy/); [The New York Times](https://www.nytimes.com/2025/03/28/style/kristi-noem-venezuela-prison-rolex-watch.html)
+- `2025-03-28-07`: [Reuters](https://www.reuters.com/business/aerospace-defense/musks-spacex-is-frontrunner-build-trumps-golden-dome-missile-shield-2025-04-17/); [Reuters](https://www.reuters.com/business/aerospace-defense/trumps-golden-dome-looks-alternatives-musks-spacex-2025-07-22/)
+- `2025-03-28-08`: [AP](https://apnews.com/article/trump-smithsonian-executive-order-improper-ideology-558ebfab722f603e94e02a1a4b06ed4d); [The White House](https://www.whitehouse.gov/presidential-actions/2025/03/restoring-truth-and-sanity-to-american-history/)
+- `2025-03-27-01`: [AP](https://apnews.com/article/health-human-services-layoffs-restructuring-rfk-jr-fa4e89285e668a3939e20b6cf4c26fd4); [HHS](https://www.hhs.gov/press-room/hhs-restructuring-doge.html)
+- `2025-03-27-02`: [AP](https://apnews.com/article/vance-greenland-trump-denmark-pituffik-base-arctic-ec5ba20a161ba52c9d664706d030b60f); [Reuters](https://www.reuters.com/world/europe/denmark-welcomes-us-change-greenland-visit-2025-03-26/)
+- `2025-03-27-03`: [CNN](https://www.cnn.com/2025/03/26/americas/kristi-noem-salvador-prison-visit-intl-latam); [The Washington Post](https://www.washingtonpost.com/world/2025/03/26/el-salvador-noem-cecot-venezuelans/)
+- `2025-03-27-05`: [Los Angeles Times](https://www.latimes.com/california/story/2025-03-27/andrew-tate-beat-choked-ex-girlfriend-at-beverly-hills-hotel-according-to-lawsuit); [NBC News](https://www.nbcnews.com/news/us-news/andrew-tate-brianna-stern-lawsuit-rcna198242)
+- `2025-03-26-01`: [CNN](https://www.cnn.com/2025/03/26/politics/the-atlantic-publishes-signal-messages-yemen-strike); [Military Times](https://www.militarytimes.com/news/pentagon-congress/2025/03/26/obviously-classified-experts-say-hegseth-chat-leaks-invited-danger/)
+- `2025-03-26-02`: [AP](https://apnews.com/article/trump-elections-executive-order-citizenship-lawsuit-4b683fe2e1106316fdb05621be9b7d0e); [Reuters](https://www.reuters.com/world/us-judge-permanently-blocks-trump-order-requiring-voters-prove-citizenship-2025-10-31/)
+- `2025-03-26-03`: [Politico](https://www.politico.com/news/2025/03/25/trump-floats-possibility-of-compensation-for-jan-6-rioters-00250063); [The New York Times](https://www.nytimes.com/2025/03/26/us/politics/trumo-jan6-rioters-compensation.html)
+- `2025-03-26-04`: [Reuters](https://www.reuters.com/business/healthcare-pharmaceuticals/trump-administration-end-funding-child-vaccines-developing-countries-new-york-2025-03-26/); [The New York Times](https://www.nytimes.com/2025/03/26/health/usaid-cuts-gavi-bird-flu.html)
+- `2025-03-26-05`: [CNN](https://www.cnn.com/2025/03/26/health/texas-measles-vitamin-a-toxicity); [The New York Times](https://www.nytimes.com/2025/03/25/health/measles-kennedy-vitamin-a.html)
+- `2025-03-26-06`: [Reuters](https://www.reuters.com/world/us/doge-staffer-big-balls-provided-tech-support-cybercrime-ring-records-show-2025-03-26/)
+- `2025-03-25-01`: [Reuters](https://www.reuters.com/world/us/us-house-speaker-johnson-says-congress-can-eliminate-district-courts-2025-03-25/); [NBC News](https://www.nbcnews.com/politics/congress/speaker-mike-johnson-floats-eliminating-federal-courts-rcna197986)
+- `2025-03-25-02`: [The Washington Post](https://www.washingtonpost.com/politics/2025/03/25/social-security-phones-doge-cuts/)
+- `2025-03-25-03`: [Reuters](https://www.reuters.com/business/autos-transportation/fbi-says-it-is-probing-increase-violent-activity-toward-tesla-2025-03-24/); [CNN](https://www.cnn.com/2025/03/25/us/fbi-task-force-tesla-attacks-hnk)
+- `2025-03-25-04`: [Reuters](https://www.reuters.com/world/uk/britain-beefs-up-travel-warnings-over-us-border-enforcement-2025-03-20/)
+- `2025-03-25-05`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article302464134.html); [NPR](https://www.npr.org/2025/03/27/nx-s1-5341544/ice-el-salvador-jerce-reyes-barrios)
+- `2025-03-24-01`: [The Atlantic](https://www.theatlantic.com/politics/archive/2025/03/trump-administration-accidentally-texted-me-its-war-plans/682151/); [Snopes](https://www.snopes.com/news/2025/03/28/trump-group-chat-signal/)
+- `2025-03-24-02`: [Reuters](https://www.reuters.com/legal/us-supreme-court-turns-away-casino-mogul-wynns-bid-challenge-ny-times-v-sullivan-2025-03-24/); [AP](https://apnews.com/article/supreme-court-steve-wynn-libel-e5e0aec2f4e1c733491a4423b578bac8)
+- `2025-03-24-03`: [The Washington Post](https://www.washingtonpost.com/politics/2025/03/24/trump-portrait-colorado-removed/); [Politico](https://www.politico.com/news/2025/03/24/trump-portrait-colorado-polis-00244561)
+- `2025-03-24-04`: [Axios](https://www.axios.com/2025/03/24/social-security-cuts-doge); [Reuters](https://www.reuters.com/world/us/us-social-security-agency-delays-rolls-back-some-service-cuts-after-complaints-2025-03-26/)
+- `2025-03-24-05`: [Forbes](https://www.forbes.com/sites/zacheverson/2025/03/24/jd-vance-house-sale-government-contractor-lobbyist-trump/); [Business Insider](https://www.businessinsider.com/jd-vance-quickly-sold-alexandria-virginia-house-sales-price-2025-3)
+- `2025-03-24-06`: [AP](https://apnews.com/article/trump-judge-boasberg-venezuelan-immigrants-e7cca03d3c47b7b443d5374679ff290b); [The Washington Post](https://www.washingtonpost.com/immigration/2025/03/26/trump-deportations-venezuela-boasberg-appeals-court/)
+- `2025-03-24-07`: [CNN](https://www.cnn.com/2025/03/22/politics/food-banks-usda-delivery-halt); [Politico](https://www.politico.com/news/2025/03/19/usda-halts-deliveries-food-banks-trump-00239453)
+- `2025-03-24-08`: [Miami Herald](https://www.miamiherald.com/news/local/immigration/article302968939.html); [Miami Herald](https://www.miamiherald.com/news/local/immigration/article309702105.html)
+- `2025-03-23-01`: [Reuters](https://www.reuters.com/world/us/trump-withdraws-executive-order-targeting-paul-weiss-law-firm-2025-03-20/); [AP](https://apnews.com/article/trump-law-firm-security-clearances-4e0a8f152ccfea86ae2c383bfc41c586)
+- `2025-03-23-02`: [The Washington Post](https://www.washingtonpost.com/us-policy/2025/03/22/ice-irs-immigrants-deport/); [AP](https://apnews.com/article/irs-ice-immigration-enforcement-trump-d2ac6f7ac0a1f60e907cd3b52d0db34d)
+- `2025-03-23-03`: [The Washington Post](https://www.washingtonpost.com/politics/2025/03/23/greenland-trump-usha-vance/); [CNN](https://www.cnn.com/2025/03/24/world/greenland-prime-minister-us-usha-vance-intl-hnk)
+- `2025-03-23-04`: [CNN](https://www.cnn.com/2025/03/23/politics/white-house-easter-egg-roll-corporate-sponsorships); [The New York Times](https://www.nytimes.com/2025/03/23/us/politics/trump-easter-egg-roll-sponsors.html)
+- `2025-03-22-01`: [Reuters](https://www.reuters.com/world/us/us-judge-blocks-trump-cuts-legal-aid-migrant-children-2025-04-02/); [U.S. District Court, N.D. Cal.](https://cases.justia.com/federal/district-courts/california/candce/3:2025cv02847/447078/33/0.pdf)
 
 ### Rewrites (before / after)
 - `2025-05-21-01`
@@ -16735,9 +17024,6 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
 - `2025-04-25-02`
   - Before: The FBI arrests Milwaukee Circuit Judge Hannah Dugan over allegedly harboring an illegal immigrant.
   - After: The FBI arrested Milwaukee County Judge Hannah Dugan, alleging she helped a migrant evade immigration agents. She pleaded not guilty.
-- `2025-04-25-03`
-  - Before: Musk tried, but failed, to install a friend at the Treasury Department.
-  - After: Treasury Secretary Scott Bessent persuaded Trump to replace Gary Shapley, Elon Musk's pick for acting IRS commissioner, days after he was named. The dispute led to a shouting match in the West Wing.
 - `2025-04-25-04`
   - Before: Oklahomans heard on a hot mic saying that they no longer hang black people?
   - After: In a 2023 recording, officials in McCurtain County, Oklahoma, were heard complaining that they could no longer hang Black people and discussing killing local reporters.
@@ -16792,3 +17078,465 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
 - `2025-04-21-04`
   - Before: Financial markets continue to repel Trump. One pace since 1932, Trump is making things less confident in the U.S. economy. Trump is destroying America’s economic status.
   - After: Stocks and the dollar fell as Trump attacked Fed Chair Jerome Powell, and the Dow headed for its worst April since 1932.
+- `2025-04-20-01`
+  - Before: Jose Hermosillo, a U.S. born American citizen was detained by ICE for 10 days in Arizona. Hermosillo and his girlfriend live with his daughter in Albuquerque.
+  - After: Jose Hermosillo, a 19-year-old U.S. citizen from Albuquerque, was held for about 10 days by immigration authorities in Arizona. DHS said he had claimed to be a Mexican citizen, which his family disputed.
+- `2025-04-19-01`
+  - Before: Acting IRS Commissioner ousted due to power struggle in the Whitehouse
+  - After: Treasury Secretary Scott Bessent persuaded Trump to replace Gary Shapley, Elon Musk's pick for acting IRS commissioner, days after he was named. The dispute led to a shouting match in the West Wing.
+- `2025-04-19-02`
+  - Before: Trump Admin admits it made a mistake with regards to sending Harvard that threatening letter.
+  - After: Trump administration officials said their April 11 letter of demands to Harvard had been sent without authorization. Harvard disputed that account.
+- `2025-04-19-03`
+  - Before: DOGE aims to Americorp, which does things like build houses for veterans.
+  - After: After a visit from DOGE, AmeriCorps placed most of its staff on leave. It later cut about $400 million in grants for national service programs.
+- `2025-04-19-04`
+  - Before: Trump shared a doctored photo of Abrego-Garcia’s hand in order prove he was a gang member.
+  - After: Trump shared a photo of Kilmar Abrego Garcia's hand on which the letters "MS13" had been digitally added above his tattoos, and cited it as proof of gang membership. Experts said the tattoos did not show MS-13 ties.
+- `2025-04-19-05`
+  - Before: Pentagon in chaos as Secretary Hegseth loses a fourth staffer
+  - After: Hegseth's chief of staff, Joe Kasper, left his post, the fourth senior Pentagon official to depart in a week of turmoil.
+- `2025-04-19-06`
+  - Before: Erik Prince, founder of the mercenary group Blackwater, plans on making parts of El Salvador a part of U.S. territory, and had the travel safety rating better than that of France and Italy, this way they can profit off of their detention.
+  - After: The State Department upgraded El Salvador to its safest travel advisory level, above France and Italy. Blackwater founder Erik Prince had previously urged the change.
+- `2025-04-18-01`
+  - Before: Judge Boasberg finds probable cause to hold the Trump Administration in contempt.
+  - After: Judge James Boasberg found probable cause to hold the Trump administration in criminal contempt for violating his order on deportation flights to El Salvador.
+- `2025-04-18-02`
+  - Before: China reduces oil imports by 90%, and instead turning to Canada for importing oil.
+  - After: China's imports of U.S. crude oil fell about 90% amid the trade war, while its imports of Canadian crude reached a record.
+- `2025-04-18-04`
+  - Before: Trump wants to suspend weather balloon launching throughout the country
+  - After: The National Weather Service suspended or reduced weather balloon launches at several sites because of staffing shortages after federal cuts.
+- `2025-04-18-05`
+  - Before: Trump tries to downsize the entire staff of the Consumer Financial Protection Bureau
+  - After: The Consumer Financial Protection Bureau moved to lay off about 90% of its staff. A federal judge temporarily blocked the layoffs.
+- `2025-04-18-06`
+  - Before: Supreme Court orders a halt to all deportation under Alien Enemies Act
+  - After: The Supreme Court ordered the administration not to deport a group of Venezuelan detainees in northern Texas under the Alien Enemies Act until further notice.
+- `2025-04-17-01`
+  - Before: ICE breaks the window of a migrant in Massachusetts
+  - After: ICE agents smashed a car window to arrest Juan Francisco Méndez, a Guatemalan asylum seeker with no criminal record, in New Bedford, Massachusetts. He was later released on bond.
+- `2025-04-17-02`
+  - Before: Trump Administration deports a teenager to El Salvador with no criminal record
+  - After: Merwil Gutiérrez, a 19-year-old Venezuelan with no criminal record, according to his family and lawyers, was deported to a prison in El Salvador. DHS later said he was associated with Tren de Aragua.
+- `2025-04-17-03`
+  - Before: China stops accepting shipments of Boeing airplanes to China
+  - After: China ordered its airlines to stop taking deliveries of Boeing jets amid the tariff war.
+- `2025-04-17-04`
+  - Before: Trump wants to get rid of research into heart disease, obesity, and diabetes
+  - After: A draft budget proposal would cut NIH funding by about 40% and merge its heart and diabetes institutes into a new body. Congress later rejected the cut.
+- `2025-04-17-05`
+  - Before: Trump wants to eliminate Head Start, and many other agencies in a leaked 2026 HHS Budget proposal
+  - After: A leaked draft HHS budget for 2026 proposed eliminating funding for Head Start and many other health programs.
+- `2025-04-17-06`
+  - Before: Kennedy says autistic people are not functional in society like not paying taxes, or being in relationships, echoing some eugenics rhetoric.
+  - After: Health Secretary Robert F. Kennedy Jr. said autistic children will "never pay taxes" or "hold a job." Many in the autism community called the remarks inaccurate and harmful.
+- `2025-04-17-07`
+  - Before: ICE detains an American born citizen in Florida Juan Carlos Lopez Gomez, a citizen born in Georgia, being on an ICE hold.
+  - After: Juan Carlos Lopez-Gomez, a U.S. citizen born in Georgia, was held in a Florida jail on an ICE detainer after a traffic stop. He was released.
+- `2025-04-17-08`
+  - Before: People who are third in line at the DoD are suspended
+  - After: Three senior Pentagon officials, including Hegseth's deputy chief of staff, were placed on leave in a leak investigation. They were later fired and said they were not told what they were investigated for.
+- `2025-04-17-09`
+  - Before: Hundreds of books are purged at the service Academies due to DEI. However, Adolf Hitler’s book “Mein Kampf” was not removed.
+  - After: The Naval Academy removed hundreds of library books in a DEI review, while copies of "Mein Kampf" stayed on the shelves. Most books were later returned.
+- `2025-04-17-10`
+  - Before: Trump sends letter to Harvard threatening all international students there.
+  - After: Homeland Security Secretary Kristi Noem threatened to revoke Harvard's ability to enroll international students unless it provided records on student visa holders.
+- `2025-04-16-01`
+  - Before: Whiskey Pete Hegseth quoted a fake Bible verse from the movie Pulp Fiction while giving a speech at the Pentagon
+  - After: In April 2026, Hegseth recited a prayer at a Pentagon service that closely mirrored the fictional "Ezekiel 25:17" speech from the movie "Pulp Fiction."
+- `2025-04-16-02`
+  - Before: Hegseth is blasting the media for being “unpatriotic” for its “negative” coverage of Iran
+  - After: In April 2026, Hegseth called news coverage of the Iran war "incredibly unpatriotic" and compared reporters to biblical Pharisees.
+- `2025-04-16-03`
+  - Before: On Monday, Kansas City was hit by 5 tornadoes, even though no one was forecasting them. This may be due to cuts to the National Weather Service.
+  - After: In April 2026, at least five tornadoes struck southwest of Kansas City with little warning, raising concerns about changes at the National Weather Service, including fewer weather balloon launches.
+- `2025-04-16-04`
+  - Before: Pope Leo’s brother John received a bomb threat at his home in Illinois.
+  - After: In April 2026, police investigated a false bomb threat at the Illinois home of Pope Leo's brother, John Prevost. No explosives were found.
+- `2025-04-16-06`
+  - Before: Naval ships are rationing food and are lacking basic hygiene products because of Trump. UPS and other shipping services have suspended operations to the Middle East.
+  - After: In April 2026, families said sailors on Navy ships in the Iran war were rationing food and running short of hygiene products. The Pentagon denied there were shortages.
+- `2025-04-16-07`
+  - Before: Trump described his own DoorDash stunt as “tacky.”
+  - After: In April 2026, Trump called a staged White House DoorDash delivery "a little tacky."
+- `2025-04-16-08`
+  - Before: ICE detained Julio Noriega, an American born citizen, and detained him for more than 10 hours, and released him without
+  - After: ICE detained Julio Noriega, a U.S. citizen, in Berwyn, Illinois, and released him after more than 10 hours.
+- `2025-04-16-09`
+  - Before: Elon Musk has admitted to only cutting $150 billion from DOGE. And even that has been disputed.
+  - After: Musk said DOGE expected to save $150 billion in fiscal 2026, far less than the $1 trillion he had promised.
+- `2025-04-16-10`
+  - Before: Trump’s EPA plans to stop the data tracking on the worst American polluters
+  - After: The EPA was reported to be planning to end most of its Greenhouse Gas Reporting Program, which tracks emissions from large polluters. It formally proposed the change in September 2025.
+- `2025-04-16-11`
+  - Before: Homeland Security shutters the Office of Civil Rights
+  - After: DHS effectively shut down its Office for Civil Rights and Civil Liberties and two immigration ombudsman offices.
+- `2025-04-16-12`
+  - Before: Trump closes the “Firefighters Cancer Registry” a program Trump started.
+  - After: HHS layoffs shut down the National Firefighter Registry for Cancer, created under a 2018 law Trump signed. HHS later reversed the cuts and restored the registry.
+- `2025-04-16-13`
+  - Before: Trump Admin rips up a settlement against a majority black County based on some public health issues.
+  - After: The Justice Department ended a 2023 settlement to address raw sewage problems in majority-Black Lowndes County, Alabama, citing Trump's order against DEI.
+- `2025-04-15-02`
+  - Before: China suspends rare-earth minerals to the U.S.
+  - After: China halted exports of several rare earth minerals and magnets as the trade war escalated.
+- `2025-04-15-04`
+  - Before: Trump tells media he’s open to sending American citizens there
+  - After: Trump said he was open to sending U.S. citizens convicted of violent crimes to prisons in El Salvador, and told President Bukele that "homegrowns are next" and he should build "about five more places."
+- `2025-04-15-06`
+  - Before: Trump freezes $2.2 billion in grants to Harvard because Harvard wouldn’t bow to him
+  - After: The administration froze $2.2 billion in grants to Harvard after the university rejected its demands on governance, admissions and hiring.
+- `2025-04-15-07`
+  - Before: Immigrant gets arrested at his citizenship appointment
+  - After: ICE arrested Mohsen Mahdawi, a Columbia student and green card holder who had led pro-Palestinian protests, at his citizenship interview in Vermont. A judge later ordered him released.
+- `2025-04-14-01`
+  - Before: The Trump Administration appears to not want to bring back Kilmer Abregu-Garcia to the United States.
+  - After: At a White House meeting with Trump, Salvadoran President Nayib Bukele said he would not return Kilmar Abrego Garcia, and administration officials said it was up to El Salvador.
+- `2025-04-14-02`
+  - Before: Pennsylvania Governor Josh Shapiro house a victim of arson
+  - After: An arsonist set fire to the Pennsylvania governor's residence while Gov. Josh Shapiro and his family were inside. No one was hurt, and the attacker later pleaded guilty to attempted murder.
+- `2025-04-14-03`
+  - Before: Trump calls for investigation in, and possibly taking away their license to CBS for 60 Minutes after an unflatteringly story about him.
+  - After: Trump said CBS should lose its license over "60 Minutes" segments on Ukraine and Greenland and urged the FCC to impose the maximum penalties.
+- `2025-04-14-04`
+  - Before: The Trump administration sent a letter to Harvard in order to demand Trump take control of the University. Harvard told him to pound sand.
+  - After: Harvard rejected the administration's demands to change its governance, hiring, admissions and programs, saying they went beyond the government's authority.
+- `2025-04-13-01`
+  - Before: ICE Director Todd Lyons says deportations should be run like “Amazon Deliveries”
+  - After: Acting ICE Director Todd Lyons said deportations should run "like Amazon Prime, but with human beings."
+- `2025-04-13-02`
+  - Before: American lawyer Amir Makled was detained by ICE and had his phone searched based on his representation of Pro-Palestinian protestors.
+  - After: Border agents at Detroit's airport stopped attorney Amir Makled, who represents a pro-Palestinian student protester, and asked for his phone. He refused, citing client privilege. CBP called it a routine inspection.
+- `2025-04-13-03`
+  - Before: ICE attempts to enter an elementary school in Los Angeles, Superintendent, who entered this country as an illegal speaks out.
+  - After: Federal agents were denied entry to two Los Angeles elementary schools, Superintendent Alberto Carvalho said. DHS said the agents were doing welfare checks on children who had crossed the border alone.
+- `2025-04-12-01`
+  - Before: Trump authorizes U.S. military to take control of federal owned land at the Southern Border.
+  - After: Trump directed the transfer of federal land along the southern border to military control.
+- `2025-04-12-02`
+  - Before: Trump removes painting of Obama at the Whitehouse, and replaces it with painting of his photo op after getting grazed in Butler, Pennsylvania.
+  - After: The White House moved Barack Obama's official portrait to make room for a painting of Trump raising his fist after the assassination attempt in Butler, Pennsylvania.
+- `2025-04-12-03`
+  - Before: Social Security senior executive Greg Pearre was physically dragged from his desk over his objections to letting DOGE cutting off illegal immigrants by declaring them dead.
+  - After: Greg Pearre, a senior Social Security official who objected to listing living immigrants as dead, was escorted out of the building and placed on leave, The Washington Post reported.
+- `2025-04-12-04`
+  - Before: State Department urges employees to snitch on people committing “anti-Christian bias.”
+  - After: The State Department asked employees to report instances of anti-Christian bias by colleagues during the Biden administration.
+- `2025-04-12-05`
+  - Before: Trump has proposed giving Greenland $10,000 for per resident in exchange for buying them.
+  - After: The administration reportedly discussed replacing Denmark's subsidies to Greenland with about $10,000 per resident per year. The White House said there was no plan for direct payments.
+- `2025-04-11-02`
+  - Before: Secretary McMahon mistakes AI education for A1 education.
+  - After: Education Secretary Linda McMahon referred to artificial intelligence as "A1" while discussing technology in schools.
+- `2025-04-11-03`
+  - Before: Administration shuts down the “severe storms laboratory” based on the word climate, because of its proximity to the word climate change.
+  - After: DOGE listed the lease for a NOAA weather facility in Norman, Oklahoma, for termination, and the administration's later budget plan proposed closing the National Severe Storms Laboratory.
+- `2025-04-11-04`
+  - Before: Marjorie Taylor-Greene bought the low in Trump’s market manipulation scheme
+  - After: Rep. Marjorie Taylor Greene disclosed buying stocks on April 8 and 9, just before and on the day Trump paused most tariffs and markets rallied.
+- `2025-04-11-05`
+  - Before: Secretary Kennedy thinks that a steroid to cure asthma may also cure COVID, and measles, without evidence. He’s praising these quack doctors.
+  - After: Kennedy praised two Texas doctors who said they had treated measles with an inhaled steroid and an antibiotic. Medical experts said there is no evidence these treat measles.
+- `2025-04-10-01`
+  - Before: Massive resignations at the I.R.S. are occurring due to the administrations plan on sharing sensitive data to catch illegal immigrants.
+  - After: Acting IRS Commissioner Melanie Krause and other senior IRS officials resigned after the IRS agreed to share taxpayer data with immigration authorities.
+- `2025-04-10-02`
+  - Before: Many are suspecting “day of libertarian” was actually a pump and dump
+  - After: Democrats asked the SEC to investigate possible insider trading or market manipulation after Trump posted "THIS IS A GREAT TIME TO BUY!!!" hours before pausing most tariffs.
+- `2025-04-10-03`
+  - Before: The Supreme Court orders the return of Kilmer Abregu-Garcia, a man who was deported for no reason.
+  - After: The Supreme Court ruled that the administration must "facilitate" the return of Kilmar Abrego Garcia, who was deported to El Salvador in error.
+- `2025-04-10-04`
+  - Before: Mass resignations are occurring at the Solicitor General’s office due to the Justice Departments policies on defending the indefensible in front of the courts because lawyers cannot lie to a judge.
+  - After: About half of the lawyers who argue for the government before the Supreme Court in the Solicitor General's office had left or announced their departures.
+- `2025-04-10-05`
+  - Before: Trump orders Justice Department to open investigations into Chris Krebs and Miles Taylor, two former people who spoke out against him.
+  - After: Trump ordered investigations of Chris Krebs and Miles Taylor, two former officials who had criticized him.
+- `2025-04-10-06`
+  - Before: Trump administration invalidates Social Security numbers of illegal immigrants, pushing them to self-deport.
+  - After: The administration added more than 6,000 immigrants whose legal status had been revoked to Social Security's list of dead people, cutting off their use of Social Security numbers to push them to leave. The agency later removed them from the list.
+- `2025-04-10-07`
+  - Before: Secretary Rubio cites Mahmoud Khalil’s “beliefs” to justify his deportations.
+  - After: A memo from Secretary of State Marco Rubio cited Mahmoud Khalil's beliefs and activities, not any crime, to justify deporting him. It invoked a law that allows removal based on "past, current, or expected beliefs."
+- `2025-04-10-08`
+  - Before: SAVE Act passes House which could put married women's voting at risk.
+  - After: The House passed the SAVE Act, requiring proof of citizenship to register to vote. Critics warned it could make it harder for married women who changed their names to register.
+- `2025-04-09-01`
+  - Before: FBI Deputy Director Dan Bangino has been given over 20 different agents to protect him. This includes already secure areas, 24 hours a day. This is despite draconian cuts to other agencies.
+  - After: The FBI created a round-the-clock security detail of up to 20 agents for Deputy Director Dan Bongino, the first deputy director to get a full detail.
+- `2025-04-09-02`
+  - Before: Trump tariffs China at 104%, wtf?
+  - After: The administration said tariffs on Chinese imports would rise to a combined 104%.
+- `2025-04-09-03`
+  - Before: Interior Secretary is using Interior staff to make him chocolate chip cookies, this is backed up by three sources. They also want people to remake the cookies if not good. There have also been staff members defending this..
+  - After: Interior Secretary Doug Burgum's office had political appointees bake chocolate chip cookies for him and his guests, and one batch was remade, The Atlantic reported. The department said the cookies were part of hospitality for visitors.
+- `2025-04-09-04`
+  - Before: Interior Secretary reportedly has used political appointees to act as servers for different events
+  - After: Burgum's office reportedly had political appointees serve a multicourse lunch and wash dishes afterward.
+- `2025-04-09-05`
+  - Before: Interior Secretary Doug Bergham has reported used U.S. Park Police helicopters for personal transportation.
+  - After: Burgum took a U.S. Park Police helicopter to Andrews Air Force Base after his security team requested it so he could make an Air Force One departure.
+- `2025-04-09-06`
+  - Before: Bergham also used staff to remove water bottle labels.
+  - After: Burgum's office reportedly had political appointees remove labels from water bottles.
+- `2025-04-09-07`
+  - Before: H.S. Secretary Kristi Noem criticized for pointing a rifle at an agent in a photo op.
+  - After: Homeland Security Secretary Kristi Noem was criticized for pointing a rifle toward an agent's head in a video filmed in Arizona.
+- `2025-04-09-08`
+  - Before: Trump terminated Shoshana Chatfield, the first woman to head the Naval War College
+  - After: The administration removed Vice Adm. Shoshana Chatfield, who had been the first woman to lead the Naval War College, from her post as the U.S. military representative to NATO.
+- `2025-04-09-09`
+  - Before: DOGE using AI to snoop on federal employees (Reuters)
+  - After: Reuters reported that DOGE was using AI to monitor at least one agency's communications for hostility to Trump and Musk.
+- `2025-04-09-10`
+  - Before: Alina Habba, Trump’s personal attorney, who is now acting U.S. Attorney for New Jersey, is cosplaying as a cop, along with her executive assistant, posing for the camera.
+  - After: Alina Habba, the acting U.S. attorney for New Jersey and Trump's former personal lawyer, joined a Newark raid wearing a U.S. Marshals vest and was filmed leading out a suspect.
+- `2025-04-09-11`
+  - Before: J.D. Vance calls the Chinese “peasants”. Oh vey.
+  - After: Vice President JD Vance said the U.S. borrows money from "Chinese peasants" to buy what they make. China called the remark ignorant and disrespectful.
+- `2025-04-09-12`
+  - Before: Trump’s reverses course on tariffs after bond market goes to shit
+  - After: Trump paused most of his new tariffs for 90 days after a sell-off in the bond market.
+- `2025-04-09-13`
+  - Before: Social Security reverses on social security cuts after things implode at SSA.
+  - After: The Social Security Administration dropped its plan to stop taking benefit claims by phone after a backlash.
+- `2025-04-09-14`
+  - Before: Trump calls H.R. McMaster accidentally, wanting to call South Carolina Governor Henry McMaster, then berated him on the phone.
+  - After: Trump accidentally called his former national security adviser H.R. McMaster instead of South Carolina Gov. Henry McMaster, and then berated him, CBS News reported.
+- `2025-04-08-01`
+  - Before: DOJ gets rid of its crypto enforcement division
+  - After: The Justice Department disbanded its National Cryptocurrency Enforcement Team.
+- `2025-04-08-02`
+  - Before: DOGE cuts contracts with HUD for companies that inspect low-income housing. This includes things such as gas leaks, faulty smoke detectors, and life-threatening deficiencies.
+  - After: After a DOGE review, HUD canceled a contract to inspect safety systems in thousands of public and subsidized housing buildings. HUD said the inspections would be rescheduled.
+- `2025-04-08-03`
+  - Before: Trump says that the American people need “take their medicine” with regards what is happening to the economy.
+  - After: Trump said he did not want markets to fall, "but sometimes you have to take medicine to fix something."
+- `2025-04-08-04`
+  - Before: Wall Street Journal reports Kash Patel is not working in Washington, despite the administration's mandate to return to work.
+  - After: FBI Director Kash Patel made several weekend trips on the FBI jet to Las Vegas, where he has a home, and to Nashville, where his girlfriend lives.
+- `2025-04-07-01`
+  - Before: Rubio and Trump cancel refugee status for South Sudan, which is on the verge of a civil war.
+  - After: The State Department revoked all visas held by South Sudanese passport holders after South Sudan refused to accept a deportee, while the country faced the risk of renewed civil war.
+- `2025-04-07-02`
+  - Before: Trump triggers circuit breakers in Asian markets. A circuit breaker is triggered when markets drop so low it automatically halts trading in order to stop a potential catastrophic trade.
+  - After: Stock markets in Japan and Taiwan triggered circuit breakers, which pause trading after steep drops, as sell-offs over Trump's tariffs spread through Asia.
+- `2025-04-07-03`
+  - Before: Harriet Tubman removed from the National Parks Service website
+  - After: The National Park Service removed Harriet Tubman's image and quote from its Underground Railroad webpage. After criticism, it restored the original page.
+- `2025-04-07-04`
+  - Before: Donald Trump wants to plan a military parade on his birthday, which is also the birthday of the U.S. Army.
+  - After: Trump sought a military parade in Washington on June 14, his birthday and the Army's 250th anniversary.
+- `2025-04-07-05`
+  - Before: Trump coins the term “panican” for people who he thinks are weak and stupid.
+  - After: Trump told critics of his tariffs not to be a "PANICAN," which he described as "a new party based on Weak and Stupid people."
+- `2025-04-06-01`
+  - Before: Homeland Security sent Ukranian refugees living in this country an e-mail ordering them to leave within 7 days, or else H.S. would find them.
+  - After: DHS emailed some Ukrainians in the U.S. under a humanitarian program telling them to leave within seven days. DHS later said the email was sent in error.
+- `2025-04-06-02`
+  - Before: The Justice Department attorney who struggled to argue the inarguable about why Abregu-Garcia was deported to El Salvador, was placed on leave.
+  - After: The Justice Department placed Erez Reuveni, the lawyer who told a judge that Kilmar Abrego Garcia's deportation was an error, on leave. He was later fired.
+- `2025-04-05-01`
+  - Before: The Trump Administration awarded SpaceX, owned by Elon Musk, a $5.9 billion contract for defense satellite launches. Given Musk’s close ties to Trump and his role in government efficiency efforts, this could be perceived as corrupt or favoritism, especially amid a competitive space race with Jeff Bezos’ Blue Origin, which received a smaller $2.4 billion contract. Public concern might arise over potential conflicts of interest.
+  - After: The Space Force awarded SpaceX about $5.9 billion for national security launches, while ULA received about $5.4 billion and Blue Origin about $2.4 billion. Critics raised concerns about Musk's role in the government.
+- `2025-04-05-02`
+  - Before: The Trump Administration made an announcement about a new policy. This policy involves declaring a wildfire-related emergency, which would allow them to remove existing protections on tens of millions of acres of public forest land. Critics of this move argue that it will result in the destruction of large areas of older trees. These older trees, according to the critics, are more resistant to wildfires compared to younger trees, suggesting that the policy could paradoxically worsen fire risks or environmental damage rather than mitigate them.
+  - After: The administration declared an emergency covering about 112 million acres of national forests to speed up logging and limit environmental reviews. Critics said it would lead to cutting older, more fire-resistant trees.
+- `2025-04-04-02`
+  - Before: Senator Jim Banks calls a laid off HHS worker a “clown” and that “he probably deserved his firing”.
+  - After: Sen. Jim Banks told a fired HHS worker that he "probably deserved it" because "you seem like a clown." Banks said he would not apologize.
+- `2025-04-04-03`
+  - Before: Trump is making K-12 schools affirm that they will do away with DEI program, or risk losing federal funding.
+  - After: The Education Department required K-12 schools to certify they had no illegal DEI practices to keep federal funding. A federal court later struck down the requirement.
+- `2025-04-03-01`
+  - Before: Trump crashed the stock market over 1,500 points
+  - After: The Dow fell about 1,679 points after Trump announced sweeping tariffs, its worst day since 2020.
+- `2025-04-03-02`
+  - Before: Trump tweeted out an allegory for the stock market saying that the was a success..
+  - After: As markets fell, Trump posted "THE OPERATION IS OVER! THE PATIENT LIVED, AND IS HEALING," comparing his tariffs to surgery.
+- `2025-04-03-03`
+  - Before: Trump fired three senior National Security Officials at the behest of conspiracy theorist Laura Loomer.
+  - After: Trump fired several National Security Council officials a day after far-right activist Laura Loomer urged him to remove staff she considered disloyal. Trump said she did not cause the firings.
+- `2025-04-03-04`
+  - Before: Musk fired people responsible for managing the Low Income Home Energy Assistance Program (LIHEAP)
+  - After: HHS laid off the entire federal staff that runs the Low Income Home Energy Assistance Program (LIHEAP).
+- `2025-04-03-05`
+  - Before: Trump is targeting law firms who are representing fired federal employees.
+  - After: Trump directed the attorney general to seek sanctions against lawyers and law firms that bring what he called frivolous lawsuits against the government.
+- `2025-04-03-06`
+  - Before: Instead of recognizing the Presidential tradition of a dignified transfer of dead soldiers at Dover AFB, Delaware, Trump is deciding to spend the weekend at the LIV Golf Course in Miami for a Saudi sponsored golf tournament.
+  - After: Trump was at his golf club in Florida, after attending a LIV Golf dinner, while the remains of four U.S. soldiers killed in Lithuania were returned to Dover Air Force Base. Defense Secretary Hegseth attended.
+- `2025-04-03-07`
+  - Before: The CDC’s fertilization trackers (people who specialize in invitro fertilization were fired, even though Trump called himself the “fertilization president”.
+  - After: HHS layoffs eliminated the CDC team that tracks IVF outcomes, even though Trump has called himself the "fertilization president."
+- `2025-04-02-01`
+  - Before: Orweillian Trump unleashes “Liberation Day” while taxing Americans with tariffs.
+  - After: On what he called "Liberation Day," Trump announced a 10% tariff on imports from all countries and higher rates for dozens of trading partners.
+- `2025-04-02-02`
+  - Before: Charges against Eric Adams dismissed as Adams bows to Trump
+  - After: A judge dismissed the corruption case against New York Mayor Eric Adams with prejudice, saying the Justice Department's request appeared to be a bargain tied to Adams' cooperation on immigration.
+- `2025-04-02-03`
+  - Before: Trump is imposing tariffs on islands where people don’t even live, as well as places like Switzerland and Hong Kong where they don’t charge tariffs.
+  - After: Trump's tariff list included the uninhabited Heard and McDonald Islands and a 31% tariff on Switzerland, which has eliminated its tariffs on industrial goods.
+- `2025-04-01-01`
+  - Before: DOGE is trying to gift itself the building for the U.S. Institute for Peace, despite not being a part of the executive branch, and not funded by taxpayer money.
+  - After: After DOGE took control of the U.S. Institute of Peace, an independent organization created by Congress, its headquarters was transferred to the General Services Administration. A judge later declared the transfer void.
+- `2025-04-01-02`
+  - Before: Deportation of Kilmar Abregu Garcia who had a stay order was illegally deported.
+  - After: The administration admitted in court that Kilmar Abrego Garcia, who had protection from deportation to El Salvador, was sent there because of an "administrative error."
+- `2025-04-01-03`
+  - Before: Mass layoffs at the Department of Health & Human Services
+  - After: Mass layoffs began at the Department of Health and Human Services, affecting about 10,000 employees.
+- `2025-04-01-04`
+  - Before: It is alleged that Trump staff was conducting business over Gmail
+  - After: National Security Adviser Mike Waltz and his staff used personal Gmail accounts for some government communications, The Washington Post reported.
+- `2025-03-31-01`
+  - Before: RFK gets rid of agency that works to help the world get rid of HIV
+  - After: HHS layoffs eliminated several branches of the CDC's Division of HIV Prevention.
+- `2025-03-30-01`
+  - Before: The Trump Administration fired the staff for the U.S. Institute for Peace for no apparent reason. According to the Trump Administration, they were fired because they were fired because of their failure to “deliver peace”, when that’s kind of an over simplification of what the organization did. It appears to be gaslighting.
+  - After: Most U.S.-based employees of the U.S. Institute of Peace were fired by late-night email after DOGE took control of the organization.
+- `2025-03-30-02`
+  - Before: Trump threatens to bomb Iran if they don’t agree to a nuclear deal.
+  - After: Trump said there would be bombing if Iran did not agree to a nuclear deal.
+- `2025-03-30-03`
+  - Before: Trump states that he would not rule out military force against Greenland.
+  - After: Trump said he would not rule out military force to take Greenland.
+- `2025-03-30-04`
+  - Before: Hegseth stated that he brought his wife to highly classified Defense meetings.
+  - After: Hegseth brought his wife to meetings with foreign military officials where sensitive information was discussed, The Wall Street Journal reported. The Pentagon said she left before sensitive discussions.
+- `2025-03-30-05`
+  - Before: Trump does not rule out a third term
+  - After: Trump said he was "not joking" about a third term and that "there are methods" for seeking one. The Constitution bars a third term.
+- `2025-03-30-06`
+  - Before: Pete’s younger brother Phil for some reason is appointed to a top level Defense position despite not having qualifications.
+  - After: Hegseth's younger brother, Phil, was serving as a senior adviser and DHS liaison at the Pentagon.
+- `2025-03-30-07`
+  - Before: Trump fires career prosecutor who was investigating one of Trump’s closest business in allies in Los Angeles.
+  - After: The White House ordered the firing of Adam Schleifer, a Los Angeles federal prosecutor handling a case against former Fatburger CEO Andrew Wiederhorn, a Trump donor.
+- `2025-03-30-08`
+  - Before: Dr. Peter Marks, the FDA’s top vaccine regulator, has resigned, an HHS official says.
+  - After: Dr. Peter Marks, the FDA's top vaccine regulator, resigned after being told to resign or be fired. He cited Kennedy's "misinformation and lies."
+- `2025-03-29-01`
+  - Before: When Trump released the JFK files, his staff did not redact information such as Social Security numbers, and DOB’s of people who are still alive, including his own lawyer- FD
+  - After: The JFK files released by the administration exposed more than 400 Social Security numbers, many belonging to people still alive.
+- `2025-03-29-02`
+  - Before: Donald Trump has commissioned a study with the NIH with the intent of discrediting the efficacy of vaccines, that is headed by a person without a medical or science license, and was punished for practicing medicine without a license.
+  - After: HHS hired vaccine skeptic David Geier, who was disciplined in Maryland for practicing medicine without a license, to analyze data for a study of vaccines and autism. Kennedy said Geier was not leading autism research.
+- `2025-03-29-03`
+  - Before: Elon Musk sells Twitter to his own AI, at a loss, quite possibly to avoid paying taxes on it.
+  - After: Elon Musk's AI company xAI acquired X in an all-stock deal valuing X at $33 billion, or $45 billion including debt.
+- `2025-03-29-04`
+  - Before: In Signalgate, there was the name of an undercover CIA officer that was leaked mentioned in the chat. CIA Director Ratcliffe denies the claim.
+  - After: CIA Director John Ratcliffe named an active CIA officer in the Signal group chat. Ratcliffe said the officer was not undercover.
+- `2025-03-28-01`
+  - Before: Trump pardoned Trevor Milton, a man who defrauded investors out of millions, and someone who the U.S. Attorney said should pay millions. Milton was represented by Attorney General Pam Bondi’s brother.
+  - After: Trump pardoned Nikola founder Trevor Milton, who was convicted of defrauding investors. Brad Bondi, the attorney general's brother, had represented him in the criminal case. Milton said Bondi did not work on the pardon.
+- `2025-03-28-02`
+  - Before: J.D. Vance and Usha Vance fly to Thule AB, Greenland, because no one in Nuuk, Greenland wanted them there.
+  - After: JD and Usha Vance visited the U.S. military base at Pituffik, Greenland, after their trip was scaled back amid objections from Greenland and Denmark.
+- `2025-03-28-03`
+  - Before: J.D. Vance states that Denmark has not been a very good ally. And they have not done a good job for Greenland. Denmark lost more soldiers per capita in Afghanistan, other than the United States.
+  - After: Vance said Denmark had "not done a good job" for Greenland. Denmark suffered one of the highest per-capita death tolls among U.S. allies in Afghanistan.
+- `2025-03-28-04`
+  - Before: Canada is saying we’re not good trading partners.
+  - After: Canadian Prime Minister Mark Carney said the old relationship with the U.S. "is over" after Trump announced auto tariffs.
+- `2025-03-28-05`
+  - Before: Europe is saying that America can no longer be trusted as a partner to buy weapons systems from. The United States is the #1 exporter of weapons systems in the world.
+  - After: Canada and some European countries began reconsidering purchases of U.S. fighter jets amid doubts about the U.S. as a reliable partner.
+- `2025-03-28-06`
+  - Before: Kristi Noem wears a $60k watch in her El Salvador prison photo op.
+  - After: Kristi Noem wore a Rolex watch worth about $50,000 while filming at a prison in El Salvador.
+- `2025-03-28-07`
+  - Before: Pentagon offering SpaceX a no bid contract
+  - After: SpaceX was reported to be the frontrunner for a key part of Trump's Golden Dome missile defense system. The company later lost ground amid the Trump-Musk feud.
+- `2025-03-28-08`
+  - Before: Trump’s Executive to the Smithsonian targets programs with “improper ideology”.
+  - After: Trump signed an executive order targeting what he called "improper ideology" at the Smithsonian.
+- `2025-03-27-01`
+  - Before: Department of HHS to lay of 10,000 employees without any methodical reasons
+  - After: HHS announced it would lay off 10,000 employees as part of a restructuring.
+- `2025-03-27-02`
+  - Before: The Vances canceled their trip to Greenland because they couldn’t find anyone who would welcome them.
+  - After: JD Vance said he would join his wife's trip to Greenland, and the visit was scaled back to the U.S. military base after objections from Greenland and Denmark.
+- `2025-03-27-03`
+  - Before: Kristi Noem films a disgusting video at the concentration camps in El Salvador to encourage people not to come.
+  - After: Kristi Noem filmed a video in front of a cell of inmates at El Salvador's CECOT prison, warning migrants not to come to the U.S. illegally.
+- `2025-03-27-05`
+  - Before: Andrew Tate accused of choking women two weeks after being let back into the United States byTrump Administration.
+  - After: A lawsuit filed by an ex-girlfriend accused Andrew Tate of choking and beating her in Los Angeles, weeks after he was allowed to leave Romania and fly to the U.S. Tate denied the allegations.
+- `2025-03-26-01`
+  - Before: Houthi group chat released, according to experts, show classified information
+  - After: The Atlantic published the full Signal chat messages about strikes on the Houthis. Experts and sources said the attack details shared were classified.
+- `2025-03-26-02`
+  - Before: Trump signs plans to overhaul federal elections, despite no power to do so
+  - After: Trump signed an executive order to overhaul federal elections, including requiring proof of citizenship to register. Courts later blocked parts of it, saying the president lacks that authority.
+- `2025-03-26-03`
+  - Before: Trump talks about giving reparations to J6ers
+  - After: Trump said there was "a lot of talk" about a compensation fund for people charged over January 6.
+- `2025-03-26-04`
+  - Before: The United States will cut off funding for world vaccinations efforts. These vaccinations efforts have been estimated to save 19 million children since its inception. This was done without warning.
+  - After: The administration planned to end U.S. funding for Gavi, the vaccine alliance for poor countries.
+- `2025-03-26-05`
+  - Before: Trump cut funding for Measles outbreak, and since RFK mentioned giving cod liver oil for treatment of measles, children are now suffering from Vitamin A overdose.
+  - After: Doctors in Lubbock, Texas, treated children with measles for signs of vitamin A toxicity after Kennedy promoted vitamin A and cod liver oil.
+- `2025-03-26-06`
+  - Before: Reuters uncovered DOGE staffer Edward “Big Balls” Coristine once worked once provided tech support for a cyber crime ring.
+  - After: Reuters reported that DOGE staffer Edward Coristine had provided tech support to a cybercrime ring through a company he ran.
+- `2025-03-25-01`
+  - Before: Speaker Mike Johnson floats the idea of getting rid of lower courts.
+  - After: Speaker Mike Johnson said Congress could "eliminate an entire district court."
+- `2025-03-25-02`
+  - Before: Social Security Administration in chaos because of DOGE
+  - After: Long waits, website crashes and crowded field offices hit the Social Security Administration amid DOGE-driven cuts.
+- `2025-03-25-03`
+  - Before: FBI creates a Tesla taskforce
+  - After: The FBI created a task force to investigate attacks on Tesla vehicles and dealerships.
+- `2025-03-25-04`
+  - Before: Great Britain issues travel advisory to the U.S.
+  - After: Britain updated its travel advice for the U.S., warning that visitors who break entry rules could be detained.
+- `2025-03-25-05`
+  - Before: According Miami Herald, one of the people deported to El Salvador prison had legal status, and was only identified by tattoos.
+  - After: The Miami Herald reported that a Venezuelan refugee deported to El Salvador's prison had legal status. Lawyers said others were identified as gang members based on tattoos.
+- `2025-03-24-01`
+  - Before: Pete Hegseth, the U.S. Secretary of Defense under the Trump administration, and a Signal group chat that inadvertently included Jeffrey Goldberg, editor-in-chief of The Atlantic. This incident, detailed in Goldberg’s article “The Trump Administration Accidentally Texted Me Its War Plans,” published that day, exposed sensitive military plans. This was done on Signal, which is banned by the Department of Defense.
+  - After: The Atlantic's editor, Jeffrey Goldberg, reported that he had been added to a Signal group chat in which Hegseth and other senior officials discussed plans for strikes in Yemen before they happened.
+- `2025-03-24-02`
+  - Before: US Supreme Court turns away casino mogul Wynn's bid to challenge NY Times v. Sullivan defamation rule.
+  - After: The Supreme Court turned away casino mogul Steve Wynn's bid to challenge the New York Times v. Sullivan defamation standard.
+- `2025-03-24-03`
+  - Before: Trump tweets and complains about the portrait of him hanging in the Colorado State House.
+  - After: Trump complained that his portrait in the Colorado State Capitol was "purposefully distorted," and lawmakers had it taken down.
+- `2025-03-24-04`
+  - Before: Social Security rushing cuts at the White House request.
+  - After: The Social Security Administration rushed cuts to phone services at the White House's request, Axios reported.
+- `2025-03-24-05`
+  - Before: Lobbyist and government contractor bought J.D. Vance’s house for $170,000 over asking price.
+  - After: JD Vance's Virginia house was bought for about $170,000 over the asking price by a government contractor and former lobbyist who worked in Trump's first administration.
+- `2025-03-24-06`
+  - Before: Judge James Boasberg upholds ban on Trump’s wartime power
+  - After: Judge James Boasberg kept in place his order blocking deportations under the Alien Enemies Act, and an appeals court upheld it.
+- `2025-03-24-07`
+  - Before: Trump orders USDA to half $500 million in deliveries.
+  - After: The USDA halted about $500 million in food deliveries to food banks.
+- `2025-03-24-08`
+  - Before: Three detainees die at Krome Detention Center in Miami, FL
+  - After: Two detainees died in early 2025 at the Krome detention center in Miami, which was holding far more people than its capacity. A third died there in June.
+- `2025-03-23-01`
+  - Before: Reports indicate that Trump issued executive orders targeting law firms such as Paul, Weiss, Rifkind, Wharton & Garrison, Perkins Coie, and Covington & Burling, which had ties to his political or legal adversaries. For example, Trump signed an executive order that barred Paul Weiss from federal contracts and access to government buildings, citing its past association with lawyers like Mark Pomerantz, who investigated Trump. The firm later settled with Trump, agreeing to provide $40 million in pro bono legal services to causes he supported, after which the order was withdrawn.
+  - After: Trump issued orders targeting law firms tied to his opponents, including Paul, Weiss and Perkins Coie. He withdrew the Paul, Weiss order after the firm agreed to provide $40 million in free legal work for causes the administration supports.
+- `2025-03-23-02`
+  - Before: The IRS is prepared to reach an agreement with ICE that would allow the IRS to obtain home addresses of illegal immigrants.
+  - After: The IRS neared a deal to help ICE find the addresses of immigrants it suspects are in the country illegally.
+- `2025-03-23-03`
+  - Before: Second Lady Usha Vance going to Greenland for “no apparent reason”.
+  - After: Second lady Usha Vance announced a visit to Greenland. Greenland's prime minister called the U.S. delegation's visit "highly aggressive."
+- `2025-03-23-04`
+  - Before: The White House, through an outside event production company called Harbinger, is soliciting corporate sponsors for this year’s Easter Egg Roll, which is prompting major concerns from ethics experts and shock from former White House officials from both parties.
+  - After: The White House sought corporate sponsors for its Easter Egg Roll through an event company, Harbinger, raising concerns among ethics experts.
+- `2025-03-22-01`
+  - Before: Termination of Legal Aid for Unaccompanied Migrant Children: The administration halted funding for a program providing legal representation to unaccompanied migrant children. This decision affects over $200 million in federal grants, limiting legal support for these minors and raising concerns about their vulnerability to exploitation and trafficking.
+  - After: The administration cut funding for a program that provides lawyers for unaccompanied migrant children. A federal judge temporarily blocked the cut.
