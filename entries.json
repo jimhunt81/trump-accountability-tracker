@@ -96,6 +96,31 @@
   },
   "entries": [
     {
+      "id": "2026-11-29-05",
+      "date": "2026-11-29",
+      "text": "Elon Musk posted on X that USAID is responsible for a “vast number of deaths” due to “regime change operations, particularly in Ukraine,” and agreed with claims that the agency was used as a weapon for interference. These statements amplify narratives long pushed by Russian officials, who celebrated the 2025 DOGE-led dismantling of USAID as a “smart move” and a blow to U.S. soft power and independent media. Russian figures including Dmitry Medvedev publicly praised the cuts at the time.",
+      "heading": "Foreign Policy and National Security",
+      "tags": [
+        "DOGE and Elon Musk",
+        "Foreign aid cuts",
+        "Russia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tribuneindia.com/news/usa-news/elon-musk-slams-usaid-accuses-it-of-causing-vast-number-of-deaths/",
+          "outlet": "The Tribune"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2025/02/05/world/foreign-strongmen-cheer-musk-dismantles-us-aid-agency/",
+          "outlet": "The Boston Globe"
+        },
+        {
+          "url": "https://www.axios.com/2025/02/05/trump-usaid-musk-doge-russia-iran",
+          "outlet": "Axios"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-04",
       "date": "2026-11-29",
       "text": "President Trump attacked Fox News and anchor Shannon Bream on Truth Social for continuing to use the term “Artificial Intelligence” (AI) instead of his preferred “Super Intelligence” (SI). He claimed SEC Chairman Paul Atkins would soon make SI mandatory and criticized Fox and The Wall Street Journal for refusing the rebrand. Fox’s Brit Hume and others pushed back, noting that no government agency can dictate private language use. Bream opened her Sunday show still using AI.",
