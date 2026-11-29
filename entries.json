@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-11-29",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,22 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-11-29-01",
+      "date": "2026-11-29",
+      "text": "The World Liberty Financial crypto token (WLFI), backed by President Trump’s sons, plunged more than 50% overnight—and is down over 60% in the past week—marking one of the sharpest drops for a Trump-linked asset. The token has lost more than 90% of its value since launching in 2025.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest",
+        "Grift"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/",
+          "outlet": "Washington Post"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-06",
       "date": "2026-11-28",
