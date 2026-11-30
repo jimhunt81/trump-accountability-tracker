@@ -16263,6 +16263,124 @@
       ]
     },
     {
+      "id": "2026-04-16-06",
+      "date": "2026-04-16",
+      "text": "Trump called a staged White House DoorDash delivery \"a little tacky.\"",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Embarrassing us"
+      ],
+      "sources": [
+        {
+          "url": "https://www.usatoday.com/videos/news/politics/2026/04/16/trump-calls-doordash-delivery-to-oval-office-a-little-tacky/89652383007/",
+          "outlet": "USA Today"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/white-house/4533108/trump-tacky-mcdonalds-doordash-white-house/",
+          "outlet": "Washington Examiner"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-16-05",
+      "date": "2026-04-16",
+      "text": "Families said sailors on Navy ships in the Iran war were rationing food and running short of hygiene products. The Pentagon denied there were shortages.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.usatoday.com/story/news/politics/2026/04/16/iran-war-mail-packages-middle-east/89609308007/",
+          "outlet": "USA Today"
+        },
+        {
+          "url": "https://www.snopes.com/news/2026/04/20/us-navy-ships-food/",
+          "outlet": "Snopes"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-16-04",
+      "date": "2026-04-16",
+      "text": "Police investigated a false bomb threat at the Illinois home of Pope Leo's brother, John Prevost. No explosives were found.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Embarrassing us"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/news/us-news/pope-leo-brother-bomb-threat-police-investigate-rcna332136",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.ncronline.org/news/false-bomb-threat-made-suburban-chicago-home-pope-leos-brother",
+          "outlet": "National Catholic Reporter"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-16-03",
+      "date": "2026-04-16",
+      "text": "At least five tornadoes struck southwest of Kansas City on April 13 with little warning, raising concerns about changes at the National Weather Service, including fewer weather balloon launches.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Health and science"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/weather/tornadoes/tornadoes-kansas-concerns-changes-national-weather-service-rcna331826",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/04/28/metro/tornadoes-severe-weather-balloons-storms/",
+          "outlet": "The Boston Globe"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-16-02",
+      "date": "2026-04-16",
+      "text": "Hegseth called news coverage of the Iran war \"incredibly unpatriotic\" and compared reporters to biblical Pharisees.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Orwellian actions"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/hegseth-attacks-unpatriotic-media-compares-reporters-jewish-biblical-g-rcna332227",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://apnews.com/video/hegseth-blasts-unpatriotic-press-compares-reporters-to-biblical-pharisees-00efedf711a249f09adf7e58a6fc2c5f",
+          "outlet": "AP"
+        }
+      ]
+    },
+    {
+      "id": "2026-04-16-01",
+      "date": "2026-04-16",
+      "text": "Hegseth recited a prayer at a Pentagon service that closely mirrored the fictional \"Ezekiel 25:17\" speech from the movie \"Pulp Fiction.\"",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Blatant lies"
+      ],
+      "sources": [
+        {
+          "url": "https://www.latimes.com/politics/story/2026-04-16/hegseth-recites-pulp-fiction-speech-at-pentagon-prayer-service",
+          "outlet": "Los Angeles Times"
+        },
+        {
+          "url": "https://www.snopes.com/fact-check/hegseth-bible-pulp-fiction/",
+          "outlet": "Snopes"
+        }
+      ]
+    },
+    {
       "id": "2026-04-15-09",
       "date": "2026-04-15",
       "text": "The FBI has stepped up its criminal investigation of former CIA Director John Brennan over the 2017 intelligence assessment on Russia.",
@@ -19394,6 +19512,218 @@
         {
           "url": "https://www.cnn.com/2026/03/16/media/trump-carr-hegseth-fcc-media-iran-war",
           "outlet": "CNN"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-11",
+      "date": "2026-03-13",
+      "text": "Tesla reported no current federal income tax on about $5.7 billion of U.S. income for 2025, according to an analysis of its filings.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "sources": [
+        {
+          "url": "https://itep.org/tesla-reported-zero-federal-income-tax-in-2025/",
+          "outlet": "Institute on Taxation and Economic Policy"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/R86.htm",
+          "outlet": "SEC (Tesla 10-K)"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-10",
+      "date": "2026-03-13",
+      "text": "Democrat Andy Thomson won the Boca Raton mayor's race by five votes after a recount.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://floridapolitics.com/archives/785255-andy-thomson-wins-boca-raton-mayors-race-after-recount/",
+          "outlet": "Florida Politics"
+        },
+        {
+          "url": "https://www.wptv.com/news/political/elections-local/palm-beach-county-recounts-3-races-after-razor-thin-margins",
+          "outlet": "WPTV"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-09",
+      "date": "2026-03-13",
+      "text": "Sen. Josh Hawley introduced a bill to revoke FDA approval of the abortion pill mifepristone. Some Republicans backed it, while others were hesitant ahead of the midterms.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Health and science"
+      ],
+      "sources": [
+        {
+          "url": "https://thehill.com/homenews/senate/5800153-gop-support-hawley-mifepristone-bill/",
+          "outlet": "The Hill"
+        },
+        {
+          "url": "https://www.sltrib.com/news/politics/2026/03/27/2026-midterms-pro-life-republicans/",
+          "outlet": "The Salt Lake Tribune"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-08",
+      "date": "2026-03-13",
+      "text": "Reports said Vice President JD Vance had been skeptical of the Iran strikes. Trump said Vance was \"philosophically\" different on the issue but downplayed a split.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-vance-split-2028-iran-foreign-wars-5cf505d10aa873e2e53b376261bd8bf6",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/03/13/jd-vance-skeptical-iran-operation-00826780",
+          "outlet": "Politico"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-07",
+      "date": "2026-03-13",
+      "text": "Reports said Kristi Noem's DHS approved about $1 billion in border wall contracts for SLSCO, a Galveston company once accused in a lawsuit of using armed migrants as guards. The lawsuit was later dismissed.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration",
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.galvnews.com/news/lawsuit-accuses-galveston-company-of-using-armed-illegals-to-guard-border-wall/article_4da61b92-aaed-542c-b92f-744e847f4163.html",
+          "outlet": "The Galveston County Daily News"
+        },
+        {
+          "url": "https://www.cbp.gov/border-security/along-us-borders/smart-wall-map/faqs",
+          "outlet": "U.S. Customs and Border Protection"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-06",
+      "date": "2026-03-13",
+      "text": "Politico reported that top military leaders had warned Hegseth not to gut the offices that limit civilian casualties, but he cut them anyway.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2026/03/13/military-leaders-warned-hegseth-not-to-gut-offices-that-limit-risk-to-civilians-00827722",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.propublica.org/article/trump-defense-department-iran-hegseth-civilian-casualties",
+          "outlet": "ProPublica"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-05",
+      "date": "2026-03-13",
+      "text": "Trump said Putin \"might be helping\" Iran \"a little bit\" in the war.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat",
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/03/13/trump-iran-war-putin-russia.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://thehill.com/homenews/administration/5783021-trump-putin-iran-us-bases/",
+          "outlet": "The Hill"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-04",
+      "date": "2026-03-13",
+      "text": "Airfares began rising as jet fuel prices surged during the Iran war.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/03/12/airfare-prices-jet-fuel-iran-war.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://apnews.com/article/jet-fuel-airfares-flights-prices-oil-ac2446896f112746345702bd6e1986cc",
+          "outlet": "AP"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-03",
+      "date": "2026-03-13",
+      "text": "Hegseth said of CNN's war coverage, \"The sooner David Ellison takes over that network, the better.\" Ellison's Paramount Skydance was set to acquire CNN's parent company.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thewrap.com/creative-content/tv-shows/john-oliver-pete-hegseth-impatient-for-david-ellison-takeover-cnn-reaction/",
+          "outlet": "TheWrap"
+        },
+        {
+          "url": "https://www.newser.com/story/385389/hegseth-i-cant-wait-for-cnns-new-owner.html",
+          "outlet": "Newser"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-02",
+      "date": "2026-03-13",
+      "text": "France worked with European, Asian and Gulf states on a plan to escort ships through the Strait of Hormuz once the fighting eased, without a U.S. role.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/europe/france-italy-open-talks-with-iran-securing-safe-hormuz-passage-ft-reports-2026-03-13/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/france-will-never-take-part-operations-unblock-hormuz-strait-amid-hostilities-2026-03-17/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13-01",
+      "date": "2026-03-13",
+      "text": "CNN reported that the Pentagon and National Security Council significantly underestimated Iran's willingness to close the Strait of Hormuz. Hegseth called the report \"patently ridiculous.\"",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2026/03/12/politics/hormuz-trump-administration-underestimated-iran",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://thehill.com/homenews/administration/5782946-trump-officials-cnn-strait-hormuz/",
+          "outlet": "The Hill"
         }
       ]
     },
@@ -63505,124 +63835,6 @@
       ]
     },
     {
-      "id": "2025-04-16-07",
-      "date": "2025-04-16",
-      "text": "In April 2026, Trump called a staged White House DoorDash delivery \"a little tacky.\"",
-      "heading": "Truth and Fitness",
-      "tags": [
-        "Embarrassing us"
-      ],
-      "sources": [
-        {
-          "url": "https://www.usatoday.com/videos/news/politics/2026/04/16/trump-calls-doordash-delivery-to-oval-office-a-little-tacky/89652383007/",
-          "outlet": "USA Today"
-        },
-        {
-          "url": "https://www.washingtonexaminer.com/news/white-house/4533108/trump-tacky-mcdonalds-doordash-white-house/",
-          "outlet": "Washington Examiner"
-        }
-      ]
-    },
-    {
-      "id": "2025-04-16-06",
-      "date": "2025-04-16",
-      "text": "In April 2026, families said sailors on Navy ships in the Iran war were rationing food and running short of hygiene products. The Pentagon denied there were shortages.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering",
-        "Administration drama and dysfunction"
-      ],
-      "sources": [
-        {
-          "url": "https://www.usatoday.com/story/news/politics/2026/04/16/iran-war-mail-packages-middle-east/89609308007/",
-          "outlet": "USA Today"
-        },
-        {
-          "url": "https://www.snopes.com/news/2026/04/20/us-navy-ships-food/",
-          "outlet": "Snopes"
-        }
-      ]
-    },
-    {
-      "id": "2025-04-16-04",
-      "date": "2025-04-16",
-      "text": "In April 2026, police investigated a false bomb threat at the Illinois home of Pope Leo's brother, John Prevost. No explosives were found.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering",
-        "Embarrassing us"
-      ],
-      "sources": [
-        {
-          "url": "https://www.nbcnews.com/news/us-news/pope-leo-brother-bomb-threat-police-investigate-rcna332136",
-          "outlet": "NBC News"
-        },
-        {
-          "url": "https://www.ncronline.org/news/false-bomb-threat-made-suburban-chicago-home-pope-leos-brother",
-          "outlet": "National Catholic Reporter"
-        }
-      ]
-    },
-    {
-      "id": "2025-04-16-03",
-      "date": "2025-04-16",
-      "text": "In April 2026, at least five tornadoes struck southwest of Kansas City with little warning, raising concerns about changes at the National Weather Service, including fewer weather balloon launches.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Health and science"
-      ],
-      "sources": [
-        {
-          "url": "https://www.nbcnews.com/weather/tornadoes/tornadoes-kansas-concerns-changes-national-weather-service-rcna331826",
-          "outlet": "NBC News"
-        },
-        {
-          "url": "https://www.bostonglobe.com/2026/04/28/metro/tornadoes-severe-weather-balloons-storms/",
-          "outlet": "The Boston Globe"
-        }
-      ]
-    },
-    {
-      "id": "2025-04-16-02",
-      "date": "2025-04-16",
-      "text": "In April 2026, Hegseth called news coverage of the Iran war \"incredibly unpatriotic\" and compared reporters to biblical Pharisees.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering",
-        "Orwellian actions"
-      ],
-      "sources": [
-        {
-          "url": "https://www.nbcnews.com/politics/trump-administration/hegseth-attacks-unpatriotic-media-compares-reporters-jewish-biblical-g-rcna332227",
-          "outlet": "NBC News"
-        },
-        {
-          "url": "https://apnews.com/video/hegseth-blasts-unpatriotic-press-compares-reporters-to-biblical-pharisees-00efedf711a249f09adf7e58a6fc2c5f",
-          "outlet": "AP"
-        }
-      ]
-    },
-    {
-      "id": "2025-04-16-01",
-      "date": "2025-04-16",
-      "text": "In April 2026, Hegseth recited a prayer at a Pentagon service that closely mirrored the fictional \"Ezekiel 25:17\" speech from the movie \"Pulp Fiction.\"",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering",
-        "Blatant lies"
-      ],
-      "sources": [
-        {
-          "url": "https://www.latimes.com/politics/story/2026-04-16/hegseth-recites-pulp-fiction-speech-at-pentagon-prayer-service",
-          "outlet": "Los Angeles Times"
-        },
-        {
-          "url": "https://www.snopes.com/fact-check/hegseth-bible-pulp-fiction/",
-          "outlet": "Snopes"
-        }
-      ]
-    },
-    {
       "id": "2025-04-15-07",
       "date": "2025-04-15",
       "text": "ICE arrested Mohsen Mahdawi, a Columbia student and green card holder who had led pro-Palestinian protests, at his citizenship interview in Vermont. A judge later ordered him released.",
@@ -65597,7 +65809,7 @@
     {
       "id": "2025-03-25-05",
       "date": "2025-03-25",
-      "text": "The Miami Herald reported that a Venezuelan refugee deported to El Salvador's prison had legal status. Lawyers said others were identified as gang members based on tattoos.",
+      "text": "The Miami Herald reported that a Venezuelan refugee deported to El Salvador's prison had legal status. Lawyers said others, including a professional soccer player with a Real Madrid tattoo, were identified as gang members based on tattoos.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations"
@@ -65896,7 +66108,7 @@
     {
       "id": "2025-03-23-01",
       "date": "2025-03-23",
-      "text": "Trump issued orders targeting law firms tied to his opponents, including Paul, Weiss and Perkins Coie. He withdrew the Paul, Weiss order after the firm agreed to provide $40 million in free legal work for causes the administration supports.",
+      "text": "Trump issued orders targeting law firms tied to his opponents, including Paul, Weiss and Perkins Coie, suspending their security clearances. He withdrew the Paul, Weiss order after the firm agreed to provide $40 million in free legal work for causes the administration supports.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach",
@@ -65916,58 +66128,103 @@
     {
       "id": "2025-03-22-06",
       "date": "2025-03-22",
-      "text": "In a post on his Truth Social account, President Trump demanded an apology from Maine Governor Janet Mills. He threatened federal investigations and potential funding cuts to the University of Maine unless she retracted her opposition to his executive order banning transgender athletes from women's sports.",
+      "text": "Trump demanded a \"full throated apology\" from Maine Gov. Janet Mills on Truth Social, after the two clashed over his order barring transgender athletes from girls' and women's sports. His administration had already moved against federal funding for Maine.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
         "Scapegoating DEI"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.mainepublic.org/politics/2025-03-23/donald-trump-demands-full-throated-apology-from-janet-mills-after-clash-over-transgender-athletes",
+          "outlet": "Maine Public"
+        },
+        {
+          "url": "https://www.newscentermaine.com/article/news/politics/national-politics/president-donald-trump-truth-social-post-maine-governor-janet-mills-apology/97-e285e92c-f6bc-4097-abb3-4b3e2e273fe7",
+          "outlet": "NEWS CENTER Maine"
+        }
+      ]
     },
     {
       "id": "2025-03-22-05",
       "date": "2025-03-22",
-      "text": "Threatened Shutdown of Social Security Administration: Leland Dudek, head of the Social Security Administration (SSA), threatened to shut down the agency after a court limited DOGE's access to SSA data, citing privacy concerns. This standoff underscores tensions between government efficiency initiatives and the protection of personal information.",
+      "text": "Acting Social Security commissioner Leland Dudek said he might shut down the agency after a judge blocked DOGE's access to its data, then backed down the next day.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "DOGE: Law and privacy violations",
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trumps-social-security-chief-backs-down-shutting-down-agency-2025-03-22/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/03/21/social-security-benefits-trump-doge/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-22-04",
       "date": "2025-03-22",
-      "text": "Elon Musk's Criticism of Judiciary: Following a federal judge's ruling that the dismantling of USAID by Elon Musk's Department of Government Efficiency (DOGE) likely violated the constitution, Musk launched online attacks against the U.S. judiciary. He called for the removal of judges opposing his reforms, raising concerns about the independence of the judiciary and the potential undermining of constitutional checks and balances.",
+      "text": "After a federal judge ruled that DOGE's dismantling of USAID likely violated the Constitution, Elon Musk escalated his online attacks on judges and called for the impeachment of judges who ruled against the administration.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/technology/2025/mar/22/elon-musk-doge-judges-usaid",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://www.washingtonpost.com/dc-md-va/2025/03/18/maryland-judge-blocks-doge/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-22-03",
       "date": "2025-03-22",
-      "text": "Lawsuit Over Closure of Voice of America: A federal lawsuit was filed accusing the administration of unlawfully shutting down Voice of America (VOA), a government-funded international news source. Plaintiffs argue this action deprives global audiences of unbiased news, leaving them reliant on state-controlled media, and raises concerns about press freedom and access to information.",
+      "text": "Voice of America journalists, unions and press freedom groups sued the administration, arguing that the effective shutdown of VOA was unlawful.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.npr.org/2025/03/21/nx-s1-5336351/voice-of-america-trump-lawsuit-kari-lake-voa",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.reuters.com/legal/voice-america-employees-sue-trump-administration-over-shuttered-us-funded-news-2025-03-21/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-22-02",
       "date": "2025-03-22",
-      "text": "Revocation of Legal Status for Immigrants: President Trump revoked the legal status of approximately 530,000 immigrants from countries including Cuba, Haiti, Nicaragua, and Venezuela, effective April 24. This action subjects these individuals to potential deportation, prompting debates about the humanitarian implications and the abruptness of the policy change.",
+      "text": "The administration revoked the temporary legal status of about 530,000 Cubans, Haitians, Nicaraguans and Venezuelans who had entered under a humanitarian parole program, effective April 24, leaving them open to deportation. The Supreme Court later allowed the move to proceed.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Warmongering",
         "Immigration"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-revokes-legal-status-530000-cubans-haitians-nicaraguans-venezuelans-2025-03-21/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/immigration-humanitarian-parole-china-haiti-nicaragua-venezuela-c10f422939934cf8d1cf8a6f4dfc4610",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-22-01",
@@ -65991,1097 +66248,1785 @@
       ]
     },
     {
-      "id": "2025-03-21-09",
-      "date": "2025-03-21",
-      "text": "The Trump Administration all but extorts Paul Weiss law firm, among others, by revoking their security clearance. Then to rescind that executive order, they offer legal services. He is doing this with other law firms as well.",
-      "heading": "Abuse of Power",
-      "tags": [
-        "Authoritarian overreach",
-        "Trump as a national security threat"
-      ],
-      "sources": []
-    },
-    {
       "id": "2025-03-21-08",
       "date": "2025-03-21",
-      "text": "Commerce Secretary Howard Lutnik said that if his mother-in-law missed a social security payment, that his MIL wouldn’t complain. It shows how out of touch he is. Insinuating that people who complain about social security are fraudsters.",
+      "text": "Commerce Secretary Howard Lutnick said his 94-year-old mother-in-law would not complain if her Social Security check didn't arrive, and that \"the fraudster always makes the loudest noise, screaming, yelling and complaining.\"",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://thehill.com/homenews/administration/5208187-commerce-secretary-social-security-fraud/",
+          "outlet": "The Hill"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/politics/2025/03/21/social-security-lutnick-fraudsters/82603442007/",
+          "outlet": "USA Today"
+        }
+      ]
     },
     {
       "id": "2025-03-21-07",
       "date": "2025-03-21",
-      "text": "Musk tweeted, without evidence, that transgender people were responsible for the recent Tesla vandalism, blaming it on “hormonal factors”.",
+      "text": "Elon Musk suggested without evidence that transgender people were behind attacks on Tesla property and claimed hormone treatment causes \"extreme emotional volatility.\"",
       "heading": "DOGE",
       "tags": [
         "DOGE lies/misinformation",
         "Scapegoating DEI"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/03/20/media/vivian-wilson-teen-vogue-criticism-musk-tesla-trans",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.them.us/story/elon-musk-blame-tesla-vandalism-trans-violence-twitter-misinformation",
+          "outlet": "Them"
+        }
+      ]
     },
     {
       "id": "2025-03-21-06",
       "date": "2025-03-21",
-      "text": "Trump revokes security clearance against former Secretary of State Hillary Clinton, and former Vice President Kamala Harris.",
+      "text": "Trump revoked the security clearances of political rivals including Kamala Harris, Hillary Clinton, Liz Cheney and members of the Biden family.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-pulls-security-clearances-kamala-harris-hillary-clinton-2025-03-22/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2025/03/21/politics/security-clearances-trump-harris-clinton",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-03-21-05",
       "date": "2025-03-21",
-      "text": "Elon tweets out photo of Trump meme in front of a grave that says “Department of Education” on it.",
+      "text": "Elon Musk posted a meme of Trump beside a gravestone reading \"Departmen of Education\" to celebrate Trump's order to dismantle the department.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nj.com/politics/2025/03/elon-musk-makes-humiliating-mistake-in-tweet-praising-trump.html",
+          "outlet": "NJ.com"
+        },
+        {
+          "url": "https://gizmodo.com/musk-celebrates-death-of-the-departmen-of-education-with-meme-2000578863",
+          "outlet": "Gizmodo"
+        }
+      ]
     },
     {
       "id": "2025-03-21-04",
       "date": "2025-03-21",
-      "text": "Trump tweets teasing the fact that he wants to send those who torched the Tesla dealership to the prison in El Salvador.",
+      "text": "Trump suggested that people convicted of attacking Tesla property could serve their sentences in El Salvador's prisons, calling them \"sick terrorist thugs.\"",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
         "ICE: Unlawful detentions and deportations"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-21-03",
-      "date": "2025-03-21",
-      "text": "Trump deports a Venezuelan soccer star to the prison in El Salvador who was seeking asylum. They said it was over his tattoos, when it was a Real Madrid tattoo. This was one of those deported to El Salvador.",
-      "heading": "Immigration and ICE",
-      "tags": [
-        "ICE: Unlawful detentions and deportations",
-        "Warmongering"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/03/21/trump-musk-tesla-protests-el-salvador-prisons",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.cnbc.com/2025/03/20/tesla-charges-arson-trump-musk-bondi-doj.html",
+          "outlet": "CNBC"
+        }
+      ]
     },
     {
       "id": "2025-03-21-02",
       "date": "2025-03-21",
-      "text": "Elon gets access top-secret war plans at the Pentagon.",
+      "text": "The New York Times reported that the Pentagon had planned to brief Elon Musk on plans for a potential war with China. After the report, Trump said Musk should not see such plans, and Musk met with Hegseth instead.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/03/20/us/politics/musk-pentagon-briefing-china-war-plan.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/pentagon-brief-musk-top-secret-plan-potential-war-with-china-nyt-reports-2025-03-21/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-21-01",
       "date": "2025-03-21",
-      "text": "Trump Administration attempts to deport a Georgetown University fellow who has pro Palestinian views.",
+      "text": "Immigration agents detained Georgetown postdoctoral fellow Badar Khan Suri and moved to deport him, accusing him of spreading Hamas propaganda. His lawyers said he was targeted for his views and his wife's Palestinian heritage. A judge blocked his deportation and he was released after 58 days.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Gaza",
         "ICE: Unlawful detentions and deportations",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/immigration/2025/03/19/trump-deportation-georgetown-fellow-immigration/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/07/24/georgetown-scholar-detained-by-ice-can-remain-free-court-rules/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-20-03",
       "date": "2025-03-20",
-      "text": "French scientific researcher denied entry at the airport for anti-Trump rhetoric on his phone. Former agent who accused FBI of political bias is charged with disclosing confidential records",
+      "text": "France said a French space scientist was denied entry to the U.S. after border agents found messages on his phone criticizing Trump's research policies. U.S. officials said the denial was over confidential Los Alamos information. Separately, Johnathan Buma, a former FBI agent who had accused the bureau of political bias, was charged with disclosing confidential records.",
       "heading": "Abuse of Power",
       "tags": [
         "Malicious prosecutions",
         "Weaponizing the DOJ",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/french-scientist-denied-entry-into-us-french-government-says-2025-03-20/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2025/03/20/europe/french-researcher-expelled-trump-intl-latam",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://apnews.com/article/fbi-agent-arrested-c1d202f3e8e305797ed86a89d20e8f9e",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-20-02",
       "date": "2025-03-20",
-      "text": "The GEO group, an ICE contractor, is fighting to pay detainees who have not been convicted of a crime, $1 a day, despite the company's $4 billion valuation.",
+      "text": "ICE contractor GEO Group kept fighting a $23 million verdict over paying immigrant detainees $1 a day for work at its Tacoma detention center. An appeals court upheld the verdict.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Immigration"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/geo-group-loses-latest-bid-nix-23-mln-verdict-over-immigrant-detainee-pay-2025-08-13/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/daily-labor-report/geo-group-denied-rehearing-of-23-2-million-migrant-wage-verdict",
+          "outlet": "Bloomberg Law"
+        }
+      ]
     },
     {
       "id": "2025-03-20-01",
       "date": "2025-03-20",
-      "text": "Trump Administration claims 4th Amendment rights to not apply when arresting an undocumented migrant due to the Alien Enemies Act of 1798.",
+      "text": "The New York Times reported that administration officials believed the Alien Enemies Act allowed immigration agents to enter homes and make arrests without a judicial warrant, which experts said would conflict with the Fourth Amendment.",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration",
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/03/20/us/politics/trump-alien-enemies-immigration-agents.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://reason.com/2025/03/21/will-ice-use-the-alien-enemies-act-to-enter-homes-without-warrants/",
+          "outlet": "Reason"
+        }
+      ]
     },
     {
       "id": "2025-03-19-08",
       "date": "2025-03-19",
-      "text": "Commerce Secretary Howard Lutnick illegally urges people to buy Tesla stock on Fox news.",
+      "text": "Commerce Secretary Howard Lutnick urged Fox News viewers to buy Tesla stock. Legal experts said this broke federal ethics rules against using public office to endorse a company.",
       "heading": "Corruption",
       "tags": [
         "Conflict of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/musk-trump-tesla-stock-lutnick-commerce-secretary-ethics-5a89c2f4a68a9470692630b5c56cffd6",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/03/20/lutnick-urges-fox-news-viewers-buy-tesla-stock-raising-ethical-questions/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-19-07",
       "date": "2025-03-19",
-      "text": "Trump cutting back on State Department’s Annual human rights report",
+      "text": "The State Department began cutting its annual human rights report, removing sections on issues such as LGBTQ rights, gender-based violence and corruption.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2025/03/19/trump-human-rights-report-00238581",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.npr.org/2025/04/18/nx-s1-5357511/state-department-human-rights-report-cuts",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-03-19-06",
       "date": "2025-03-19",
-      "text": "Pam Bondi threatened federal judges by name.",
+      "text": "Attorney General Pam Bondi publicly attacked federal judges who ruled against the administration, naming Judges Beryl Howell, Ana Reyes and James Boasberg and saying they should be removed.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ",
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/magazine/2025/10/07/pam-bondi-speeches-trump-justice-department-column-00589860",
+          "outlet": "Politico"
+        }
+      ]
     },
     {
       "id": "2025-03-19-05",
       "date": "2025-03-19",
-      "text": "Trump Administration admits that Venezuelan migrants held at a prison in El Salvador do not have a criminal record, some may have been picked out because of a tattoo.",
+      "text": "An ICE official acknowledged in a court filing that \"many\" of the Venezuelans deported to El Salvador under the Alien Enemies Act had no U.S. criminal records. Lawyers said some were identified as gang members based on tattoos.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering",
         "ICE: Unlawful detentions and deportations",
         "Immigration"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://abcnews.com/US/noncitizens-deported-alien-enemies-act-criminal-records-ice/story?id=119912375",
+          "outlet": "ABC News"
+        },
+        {
+          "url": "https://www.npr.org/2025/03/18/nx-s1-5331986/deportation-flight-tren-de-aragua-justice-department-boasberg",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-03-19-04",
       "date": "2025-03-19",
-      "text": "The U.S. has cut funding for the Ukraine Conflict Observatory, a key initiative that documented Russian war crimes, including the abduction of over 30,000 Ukrainian children. The funding freeze led to researchers losing access to critical evidence, satellite imaging, and a major database used for war crimes prosecution. Lawmakers fear the data may be lost permanently, though the State Department and MITRE, which managed the platform, claim it is still preserved. The situation raises concerns about Ukraine’s ability to recover abducted children and hold Russia accountable.",
+      "text": "The administration cut funding for Yale's Ukraine Conflict Observatory, which documented Russian war crimes including the abduction of Ukrainian children. Lawmakers feared the evidence would be lost; the State Department said it was preserved, and later restored short-term funding so the data could be transferred.",
       "heading": "Abuse of Power",
       "tags": [
         "Impoundment violations",
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-administration-halts-program-track-abducted-ukrainian-children-lawmakers-2025-03-18/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.npr.org/2025/03/19/nx-s1-5333328/trump-admin-cuts-funding-for-program-that-tracked-ukrainian-children-abducted-by-russia",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/us-provide-short-term-funding-program-tracking-abducted-ukrainian-children-2025-03-28/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-19-03",
       "date": "2025-03-19",
-      "text": "Trump to sign an order to shut down the Department of Education",
+      "text": "Trump signed an executive order directing the Education Secretary to dismantle the Education Department as far as the law allows. Fully closing it requires Congress.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-education-department-shutdown-b1d25a2e1bdcd24cfde8ad8b655b9843",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/improving-education-outcomes-by-empowering-parents-states-and-communities/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-03-19-02",
       "date": "2025-03-19",
-      "text": "Putin leaves Trump on hold for an hour while joking about it with Russian oligarchs. Ignores ceasefire agreement, bombs a Ukrainian energy plant.",
+      "text": "Putin joked about his scheduled call with Trump while speaking to business leaders, and the call started about an hour late. He agreed only to a 30-day pause in strikes on energy facilities, not a full ceasefire, and Russian attacks on Ukraine continued that night.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/europe/trump-hold-call-with-putin-test-deal-making-strength-2025-03-18/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "http://en.kremlin.ru/events/president/news/76474",
+          "outlet": "Kremlin (transcript)"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/kremlin-says-russia-called-off-drone-attack-ukrainian-energy-infrastructure-2025-03-19/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-19-01",
       "date": "2025-03-19",
-      "text": "Trump and Elon call for impeachment of “rogue judges”.",
+      "text": "Trump called for the impeachment of Judge James Boasberg after he halted deportation flights, and Elon Musk repeatedly called for impeaching judges who ruled against the administration.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2025/03/18/trump-impeachment-judge-deportations-00235173",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/03/20/musk-trump-impeach-judges/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-18-03",
       "date": "2025-03-18",
-      "text": "Trump fires Democratically appointed members for the Federal Trade Commission.",
+      "text": "Trump fired the Federal Trade Commission's two Democratic commissioners, Rebecca Kelly Slaughter and Alvaro Bedoya. The Supreme Court later ruled that FTC commissioners can be removed at will.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-ftc-firings-bedoya-slaughter-488bfe5419e48d5acbd95d3f9401404b",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/25-332%5Fqn12.pdf",
+          "outlet": "Supreme Court"
+        }
+      ]
     },
     {
       "id": "2025-03-18-02",
       "date": "2025-03-18",
-      "text": "Segregated facilities clause is no longer a requirement in federal contracts.",
+      "text": "The administration dropped the clause prohibiting segregated facilities from new federal contracts. Contractors are still bound by civil rights laws.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Racism: Nazi or Nazi-adjacent"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-administration-removes-ban-segregated-facilities-federal-contracts-2025-03-19/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.acquisition.gov/sites/default/files/caac/CAAC_Letter_2025-01_Supplement-1.pdf",
+          "outlet": "GSA"
+        }
+      ]
     },
     {
       "id": "2025-03-18-01",
       "date": "2025-03-18",
-      "text": "Chief Justice John Roberts rebukes Trump’s rhetoric regarding impeaching judges when they don’t agree with their opinion.",
+      "text": "Chief Justice John Roberts rebuked calls to impeach judges, saying \"impeachment is not an appropriate response to disagreement concerning a judicial decision.\"",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/us-chief-justice-roberts-calls-judges-impeachment-are-inappropriate-after-trump-2025-03-18/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.scotusblog.com/2025/03/chief-justice-rebukes-trumps-call-for-judicial-impeachment/",
+          "outlet": "SCOTUSblog"
+        }
+      ]
     },
     {
       "id": "2025-03-17-04",
       "date": "2025-03-17",
-      "text": "Navajo Codetalker’s, instrumental in helping win World War II, were erased from military website due to Trump’s DEI policy.",
+      "text": "Pages about the Navajo Code Talkers were removed from Defense Department websites during a purge of diversity content. Most were restored after an outcry.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/navajo-code-talkers-dei-pentagon-native-american-5ae814f99a5c5e00128613b2be9b554e",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.militarytimes.com/news/your-military/2025/03/18/articles-about-navajo-code-talkers-removed-in-pentagons-dei-purge/",
+          "outlet": "Military Times"
+        }
+      ]
     },
     {
       "id": "2025-03-17-03",
       "date": "2025-03-17",
-      "text": "Doge broke into the institute for peace. The US Institute for Peace is an independent organization that is aimed at maintaining peace around the world through information. They had gone into the Institute last week, but were turned away.",
+      "text": "DOGE staff entered the U.S. Institute of Peace, an independent nonprofit created by Congress, with help from police after staff tried to keep them out. They had been turned away the week before.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/03/17/politics/doge-us-institute-of-peace-trump-administration-overhaul-board",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://mpdc.dc.gov/release/mpd-statement-response-call-service-united-states-institute-peace",
+          "outlet": "DC Metropolitan Police"
+        }
+      ]
     },
     {
       "id": "2025-03-17-02",
       "date": "2025-03-17",
-      "text": "Whitehouse hosts a convicted rapist, Connor McGregor, to the Whitehouse for St. Patrick’s Day.",
+      "text": "Trump hosted MMA fighter Conor McGregor at the White House for St. Patrick's Day, months after a civil jury in Dublin found McGregor had raped a woman.",
       "heading": "Epstein Files and Sexual Predators",
       "tags": [
         "Relationships with sexual predators"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/conor-mcgregor-trump-white-house-st-patricks-9211fa05da0bd04866e4bbb42378d2d4",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cedleq79902o",
+          "outlet": "BBC"
+        }
+      ]
     },
     {
       "id": "2025-03-17-01",
       "date": "2025-03-17",
-      "text": "Trump declares Biden’s pardons void due to autopen",
+      "text": "Trump claimed Biden's pardons of Jan. 6 committee members were \"void\" because they were signed with an autopen. Legal experts said the claim has no legal basis.",
       "heading": "Corruption",
       "tags": [
         "Controversial pardons"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-says-bidens-pardons-jan-6-committee-are-void-used-autopen-rcna196670",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://politifact.com/factchecks/2025/mar/17/donald-trump/are-biden-pardons-void-because-he-used-an-autopen/",
+          "outlet": "PolitiFact"
+        }
+      ]
     },
     {
       "id": "2025-03-16-02",
       "date": "2025-03-16",
-      "text": "Trump Admin refuses a judges lawful order in turning around a flight heading to El Salvador to house migrants from Venezuela.",
+      "text": "Two deportation flights carrying Venezuelans continued to El Salvador despite Judge James Boasberg's order to turn them around. Boasberg later found probable cause that the administration had willfully disobeyed him.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
         "ICE: Unlawful detentions and deportations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/aclu-trump-deportations-el-salvador-boasberg-e447c61de031150669d01687edc4b11b",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.cnn.com/2025/04/16/politics/boasberg-contempt-deportation-flights",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-03-16-01",
       "date": "2025-03-16",
-      "text": "Trump begins bombing Yemen despite promises of no foreign wars. Threatens Iran.",
+      "text": "Trump ordered large-scale strikes on Yemen's Houthis, killing at least 31 people, and warned Iran to stop supporting the group.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/trump-launches-strikes-against-yemens-houthis-warns-iran-2025-03-15/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/trump-yemen-houthis-rebels-attack-airstrike-11b0e080b3982542dd621338a7b18afd",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-15-01",
       "date": "2025-03-15",
-      "text": "26 dead in a storm, NOAA cuts draw scrutiny",
+      "text": "A tornado outbreak and severe storms killed dozens of people across the South and Midwest, weeks after staff cuts at NOAA and the National Weather Service. The weather service said its warnings worked normally, but the cuts drew scrutiny.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://politifact.com/article/2025/mar/26/noaa-firings-came-before-us-tornado-outbreak/",
+          "outlet": "PolitiFact"
+        },
+        {
+          "url": "https://insideclimatenews.org/news/17032025/severe-storm-fire-warnings-amid-national-weather-service-layoffs/",
+          "outlet": "Inside Climate News"
+        }
+      ]
     },
     {
       "id": "2025-03-14-06",
       "date": "2025-03-14",
-      "text": "EPA administrator Lee zeldon announces rollback of major environmental regulations",
+      "text": "EPA Administrator Lee Zeldin announced 31 actions to roll back environmental rules, including limits on power plant emissions and vehicle pollution.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/sustainability/climate-energy/us-epa-reconsider-biden-clean-power-plant-rule-2025-03-12/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.epa.gov/newsreleases/epa-launches-biggest-deregulatory-action-us-history",
+          "outlet": "EPA"
+        }
+      ]
     },
     {
       "id": "2025-03-14-05",
       "date": "2025-03-14",
-      "text": "Trump invokes the Alien Enemies Act of 1798, which is a wartime power, not invoked since World War II, in order to deport illegal aliens.",
+      "text": "Trump invoked the Alien Enemies Act of 1798, a wartime law last used during World War II, to speed deportations of Venezuelans he said were members of the Tren de Aragua gang.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/politics/trump-invokes-18th-century-law-declaring-invasion-by-gangs-to-speed-mass-deportations",
+          "outlet": "PBS News"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/invocation-of-the-alien-enemies-act-regarding-the-invasion-of-the-united-states-by-tren-de-aragua/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-03-14-04",
       "date": "2025-03-14",
-      "text": "ICE detains and deports Rhode Island kidney doctor back to Lebanon for no apparent reason.",
+      "text": "Dr. Rasha Alawieh, a Brown University kidney specialist with a valid U.S. work visa, was deported to Lebanon despite a judge's order. U.S. officials said she had attended the funeral of Hezbollah's former leader and had sympathetic photos on her phone.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Cognitive and health decline"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/doctor-brown-university-deported-lebanon-despite-us-judges-order-2025-03-16/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/trump-immigration-doctor-deportation-82da65b55159243df4fd27b8be47db87",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-14-03",
       "date": "2025-03-14",
-      "text": "DOGE cuts funding to library services",
+      "text": "Trump ordered the Institute of Museum and Library Services, which funds libraries and museums nationwide, cut to the minimum required by law. A federal court later ruled the order unlawful.",
       "heading": "Abuse of Power",
       "tags": [
         "Impoundment violations",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/institute-doge-musk-museum-library-services-executive-order-trump-30ebde013ce3e9f97e2f4af72c869c0b",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/continuing-the-reduction-of-the-federal-bureaucracy/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-03-14-02",
       "date": "2025-03-14",
-      "text": "Vance booed at Kennedy Center",
+      "text": "Vice President JD Vance and his wife were loudly booed as they took their seats at a National Symphony Orchestra concert at the Kennedy Center, weeks after Trump took control of the center.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions",
         "Embarrassing us"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.npr.org/2025/03/14/nx-s1-5328234/jd-vance-boo-kennedy-center",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/03/13/jd-vance-booed-kennedy-center/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-14-01",
       "date": "2025-03-14",
-      "text": "Trump calls for jailing opponents at a speech at the Department of Justice",
+      "text": "In a speech at the Justice Department, Trump called prosecutors and lawyers who had pursued him \"scum\" and said \"the people who did this to us should go to jail.\"",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-bondi-patel-justice-fbi-retribution-ec275e730c6e75f2d6ee29eeec30fa07",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.politico.com/news/2025/03/14/trump-doj-speech-prison-opponents-00231438",
+          "outlet": "Politico"
+        }
+      ]
     },
     {
       "id": "2025-03-13-16",
       "date": "2025-03-13",
-      "text": "Continuing resolution passes, but deep cuts are made. Democrats mad at Schumer for caving.",
+      "text": "The Senate passed a Republican stopgap bill to fund the government through September. Many Democrats criticized Senate leader Chuck Schumer for letting it advance.",
       "heading": "Government Dysfunction",
       "tags": [
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-senate-poised-pass-republican-stopgap-spending-bill-avert-shutdown-2025-03-14/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.npr.org/2025/03/14/nx-s1-5328229/senate-spending-bill-vote-government-shutdown",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-03-13-15",
       "date": "2025-03-13",
-      "text": "Multiple deaths from Measles in Texas",
+      "text": "An unvaccinated adult in New Mexico who died tested positive for measles, the second death in an outbreak that had already killed an unvaccinated child in Texas.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-mexico-patient-tests-positive-measles-after-death-2025-03-06/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm2nzyjgrwxo",
+          "outlet": "BBC"
+        }
+      ]
     },
     {
       "id": "2025-03-13-14",
       "date": "2025-03-13",
-      "text": "Federal judge orders reinstatement of thousands of laid off employees. Calls it a “sham”.",
+      "text": "A federal judge ordered six agencies to offer reinstatement to thousands of fired probationary employees, calling the administration's performance-based reason for the firings a \"sham.\"",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-13",
-      "date": "2025-03-13",
-      "text": "Tesla pays $0 corporate tax",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Economy"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/03/13/politics/judge-opm-probationary-employees-fired-hearing",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.npr.org/2025/03/13/nx-s1-5325959/federal-employees-court-firing",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-03-13-12",
       "date": "2025-03-13",
-      "text": "S&P enters correction territory",
+      "text": "The S&P 500 fell into correction territory, down 10% from its February high, amid tariff and recession worries.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/markets/us/futures-slip-government-funding-bill-deadline-looms-growth-fears-persist-2025-03-13/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-13-11",
       "date": "2025-03-13",
-      "text": "Consumer panic hits",
+      "text": "Consumer sentiment fell sharply in March as Americans worried about tariffs and inflation.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-10",
-      "date": "2025-03-13",
-      "text": "Boca Raton elects its first Democrat in over 30 years in a razor-thin election",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Administration drama and dysfunction"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-09",
-      "date": "2025-03-13",
-      "text": "Republicans are leading the charge to ban the abortion pill Mifepristone.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Health and science"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-08",
-      "date": "2025-03-13",
-      "text": "There appears to be a schism between Vance and Trump.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Administration drama and dysfunction"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-07",
-      "date": "2025-03-13",
-      "text": "The Daily Beast is reporting that Noem gave $1b contract to a company that has been accused of smuggling illegal immigrants into the country and arming them.",
-      "heading": "Immigration and ICE",
-      "tags": [
-        "Immigration",
-        "Administration drama and dysfunction"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-06",
-      "date": "2025-03-13",
-      "text": "Politico is reporting that Hegseth ignored advice from top military leaders used to protect civilians against death in combat.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-05",
-      "date": "2025-03-13",
-      "text": "Trump admits that Putin is likely helping the Iranians",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Trump as a national security threat",
-        "Warmongering"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-04",
-      "date": "2025-03-13",
-      "text": "Airfare is skyrocketing because of this needless war",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-03",
-      "date": "2025-03-13",
-      "text": "Pete Hegseth said he can’t wait until for David Ellison to take over CNN.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-02",
-      "date": "2025-03-13",
-      "text": "Europeans are going around the United States to open up the Strait of Hormuz",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering",
-        "Trump as a national security threat"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-03-13-01",
-      "date": "2025-03-13",
-      "text": "It is being reported that the Trump Administration vastly underestimated Iran, thinking they would not close the Straight of Hormuz",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/markets/us/us-consumer-sentiment-deteriorates-sharply-march-2025-03-14/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnbc.com/2025/03/14/university-of-michigan-consumer-sentiment-survey-drops-in-march-to-57point9-worse-than-expected.html",
+          "outlet": "CNBC"
+        }
+      ]
     },
     {
       "id": "2025-03-12-03",
       "date": "2025-03-12",
-      "text": "U.S. budget deficit surpasses $1 trillion, a new record for this time.",
+      "text": "The federal budget deficit for the first five months of the fiscal year reached a record $1.147 trillion.",
       "heading": "Corruption",
       "tags": [
         "Trump crypto",
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-budget-deficit-trumps-first-full-month-office-reaches-307-billion-2025-03-12/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnbc.com/2025/03/12/us-budget-deficit-surged-in-february-passing-1-trillion-for-new-year-to-date-record.html",
+          "outlet": "CNBC"
+        }
+      ]
     },
     {
       "id": "2025-03-12-02",
       "date": "2025-03-12",
-      "text": "Trump vacillates back and forth on tariffs, causing uncertainty in the economy",
+      "text": "Trump said he would double tariffs on Canadian steel and aluminum to 50%, then backed off hours later after Ontario suspended an electricity surcharge. The shifting tariff plans added to economic uncertainty.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/americas/trump-says-he-will-raise-tariffs-canada-metals-50-2025-03-11/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2025/03/11/business/tariffs-canada-trump",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-03-12-01",
       "date": "2025-03-12",
-      "text": "Education Department guts its civil rights division",
+      "text": "Education Department layoffs cut the Office for Civil Rights roughly in half and closed seven of its 12 regional offices.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Racism: Nazi or Nazi-adjacent",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.propublica.org/article/education-department-civil-rights-division-eroded-by-massive-layoffs",
+          "outlet": "ProPublica"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/03/13/us/politics/trump-firings-gut-education-departments-civil-rights-division.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-03-11-02",
       "date": "2025-03-11",
-      "text": "Donald Trump didn’t know that the bad trade deal with Canada was his trade deal.",
+      "text": "Trump complained about the terms of the U.S. trade deal with Canada, asking who would sign such a deal. He had negotiated and signed it, the USMCA, in his first term.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-canada-tariffs-trade-deal-b2713806.html",
+          "outlet": "The Independent"
+        },
+        {
+          "url": "https://nationalpost.com/news/one-of-the-nastiest-countries-what-donald-trump-said-about-canada-to-laura-ingraham",
+          "outlet": "National Post"
+        }
+      ]
     },
     {
       "id": "2025-03-11-01",
       "date": "2025-03-11",
-      "text": "Trump and Musk try to hock Tesla’s in front of the Whitehouse.",
+      "text": "Trump showcased Teslas on the White House South Lawn and said he would buy one, in an event that ethics experts said improperly promoted Musk's company.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/03/11/trump-musk-tesla-white-house/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://abcnews.com/Politics/trumps-white-house-tesla-showcase-raises-ethics-concerns/story?id=119719123",
+          "outlet": "ABC News"
+        }
+      ]
     },
     {
       "id": "2025-03-10-04",
       "date": "2025-03-10",
-      "text": "Stock market begins to plunge",
+      "text": "Stocks plunged after Trump declined to rule out a recession. The Nasdaq fell 4%, its worst day since 2022.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/markets/us/investors-flee-equities-trump-driven-uncertainty-sparks-economic-worry-2025-03-10/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnbc.com/2025/03/10/nvidia-down-30percent-from-high-as-tech-led-sell-off-hits-magnificent-seven.html",
+          "outlet": "CNBC"
+        }
+      ]
     },
     {
       "id": "2025-03-10-03",
       "date": "2025-03-10",
-      "text": "Musk calls Senator Mark Kelly a “traitor” on Twitter",
+      "text": "Elon Musk called Sen. Mark Kelly, a former Navy combat pilot and astronaut, a \"traitor\" over his support for Ukraine.",
       "heading": "DOGE",
       "tags": [
         "DOGE lies/misinformation"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/congress/elon-musk-calls-mark-kelly-traitor-support-ukraine-rcna195738",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/us-senator-accuses-trump-weakening-ukraines-defense-dismisses-musk-traitor-2025-03-10/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-10-02",
       "date": "2025-03-10",
-      "text": "Trump sends letters to 60 universities warning of funding being pulled if they don’t protect students from anti-Semitism.",
+      "text": "The Education Department warned 60 universities under investigation for antisemitism that they could lose federal funding if they did not protect Jewish students.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/03/10/us/department-of-education-warning-universities-title-vi-antisemitism",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.ed.gov/about/news/press-release/us-department-of-educations-office-civil-rights-sends-letters-60-universities-under-investigation-antisemitic-discrimination-and-harassment",
+          "outlet": "U.S. Department of Education"
+        }
+      ]
     },
     {
       "id": "2025-03-10-01",
       "date": "2025-03-10",
-      "text": "Federal judges orders Trump to pay contractors from USAID.",
+      "text": "A federal judge ordered the administration to pay USAID and State Department contractors and grant recipients for work already completed.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/usaid-trump-foreign-aid-funding-freeze-02e8ed553e55c79c43fe8811de952d02",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.axios.com/2025/03/11/trump-usaid-foreign-aid-payments-power",
+          "outlet": "Axios"
+        }
+      ]
     },
     {
       "id": "2025-03-09-02",
       "date": "2025-03-09",
-      "text": "Musk threatens to cut off Starlink in Poland because someone offended him",
+      "text": "After Poland's foreign minister said Poland might look for alternatives to Starlink in Ukraine, Elon Musk told him to \"be quiet, small man.\" Musk had said earlier that Ukraine's front line would collapse if he turned off Starlink.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/europe/poland-says-it-may-need-alternative-musks-starlink-ukraine-2025-03-09/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cy87vg38dnpo",
+          "outlet": "BBC"
+        }
+      ]
     },
     {
       "id": "2025-03-09-01",
       "date": "2025-03-09",
-      "text": "Justice Barrett joined Chief Justice Roberts in a majority decision to order Trump Administration to pay foreign aid. She faces backlash.",
+      "text": "Justice Amy Coney Barrett faced attacks from Trump supporters after she joined Chief Justice Roberts and the court's liberal justices in a 5-4 decision requiring the administration to pay for completed foreign aid work.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/03/07/politics/amy-coney-barrett-maga-backlash",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/supreme-court/maga-world-turns-supreme-court-justice-amy-coney-barrett-rcna194283",
+          "outlet": "NBC News"
+        }
+      ]
     },
     {
       "id": "2025-03-08-01",
       "date": "2025-03-08",
-      "text": "ICE arrests Mahmoud Khalil, a Palestinian activist, who has a lawful Green Card. He was arrested over free speech issues.",
+      "text": "ICE arrested Mahmoud Khalil, a Palestinian activist and lawful permanent resident who had led protests at Columbia University. The administration said it was revoking his green card over his activism.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Gaza",
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/columbia-university-mahmoud-khalil-ice-15014bcbb921f21a9f704d5acdcae7a8",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/arrested-palestinian-columbia-student-moved-louisiana-jail-lawyers-fight-2025-03-10/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-07-06",
       "date": "2025-03-07",
-      "text": "ICE detains Fabian Schmidt, a German national in this country legally, who has lived here since 2007.",
+      "text": "Fabian Schmidt, a German-born green card holder who had lived in the U.S. since 2007, was detained at Boston's Logan Airport. He was held for about two months before being released.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Immigration"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.bostonglobe.com/2025/03/15/metro/german-national-trump-ice-logan-airport-fabian-schmidt-immigrant-immigration/",
+          "outlet": "The Boston Globe"
+        },
+        {
+          "url": "https://www.wgbh.org/news/local/2025-05-09/ice-releases-fabian-schmidt-n-h-green-card-holder-in-detention-for-2-months",
+          "outlet": "GBH"
+        }
+      ]
     },
     {
       "id": "2025-03-07-05",
       "date": "2025-03-07",
-      "text": "Enola Gay, the plane that dropped the first atomic bomb on Hiroshima, was removed from the website due to DEI because it had the word “gay”.",
+      "text": "Photos of the Enola Gay, the plane that dropped the atomic bomb on Hiroshima, were among more than 26,000 images flagged for removal in the Pentagon's purge of diversity content, apparently because of the word \"gay.\"",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/dei-purge-images-pentagon-diversity-women-black-8efcfaec909954f4a24bad0d49c78074",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.snopes.com/news/2025/03/10/dei-enola-gay-wwii/",
+          "outlet": "Snopes"
+        }
+      ]
     },
     {
       "id": "2025-03-07-04",
       "date": "2025-03-07",
-      "text": "The Justice Department fires Pardon Attorney for not reinstating Mel Gibson’s firearms privileges from a domestic violence case.",
+      "text": "The Justice Department fired pardon attorney Liz Oyer. She said she was fired after refusing to recommend restoring actor Mel Gibson's gun rights, which he lost over a domestic violence conviction.",
       "heading": "Corruption",
       "tags": [
         "Controversial pardons",
         "Weaponizing the DOJ"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/03/10/us/politics/justice-department-mel-gibson.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://apnews.com/article/justice-department-pardons-mel-gibson-c82d73651d7f7ea519ff0856db168bc4",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-07-03",
       "date": "2025-03-07",
-      "text": "Trump names Fox News hosts and sycophants Laura Ingraham and Maria Bartaromo to the Kennedy Center Board.",
+      "text": "Trump appointed Fox News hosts Laura Ingraham and Maria Bartiromo to the Kennedy Center's board of trustees.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-appoints-anchors-laura-ingraham-maria-bartiromo-kennedy-center-board-2025-03-08/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.politico.com/news/2025/03/07/fox-news-personalities-kennedy-center-board-00219719",
+          "outlet": "Politico"
+        }
+      ]
     },
     {
       "id": "2025-03-07-02",
       "date": "2025-03-07",
-      "text": "Trump signs executive order limiting Public Service Loan Forgiveness excluding “radical” organizations.",
+      "text": "Trump ordered that workers at nonprofits engaged in what he called \"substantial illegal purpose,\" such as aiding illegal immigration, be excluded from Public Service Loan Forgiveness. A court later vacated the rule.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/public-service-student-loan-forgiveness-trump-457a24f8dba3c52dfe58f1e72ba61fa4",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/restoring-public-service-loan-forgiveness/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-03-07-01",
       "date": "2025-03-07",
-      "text": "Trump installs loyalists Walt Nauta and Sean Spicer at Naval Academy board",
+      "text": "Trump appointed allies including Walt Nauta, his co-defendant in the classified documents case, and former press secretary Sean Spicer to the Naval Academy's Board of Visitors.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach",
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2025/03/08/trump-navy-board-of-visitors-00002938",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://thehill.com/policy/defense/5184260-trump-walt-nauta-classified-documents-naval-academy-board/",
+          "outlet": "The Hill"
+        }
+      ]
     },
     {
       "id": "2025-03-06-04",
       "date": "2025-03-06",
-      "text": "Trump suspends security clearances for employees of Perkins Coie citing their DEI initiatives.",
+      "text": "Trump suspended the security clearances of employees at the law firm Perkins Coie, which represented Hillary Clinton's 2016 campaign, citing its diversity policies among other reasons. A judge later struck down most of the order.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Trump as a national security threat",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-fbi-russia-security-clearances-0d3693f0ec1bfb8e380b3c21d5ea5016",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/addressing-risks-from-perkins-coie-llp/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-03-06-03",
       "date": "2025-03-06",
-      "text": "Trump establishes a strategic crypto reserve which artificially inflates the price",
+      "text": "Trump signed an order creating a strategic bitcoin reserve funded with cryptocurrency the government had seized. Bitcoin's price fell after the order.",
       "heading": "Corruption",
       "tags": [
         "Trump crypto"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/technology/trump-signs-order-establish-strategic-bitcoin-reserve-white-house-crypto-czar-2025-03-07/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.coindesk.com/policy/2025/03/06/trump-signs-order-setting-up-bitcoin-fort-knox-and-digital-assets-stockpile",
+          "outlet": "CoinDesk"
+        }
+      ]
     },
     {
       "id": "2025-03-06-02",
       "date": "2025-03-06",
-      "text": "Trump tells cabinet officials they are in charge of their own agencies after contentious cabinet meeting with Elon Musk",
+      "text": "After a tense cabinet meeting where Elon Musk clashed with Secretary of State Marco Rubio and Transportation Secretary Sean Duffy, who objected to DOGE trying to cut air traffic controllers, Trump said cabinet secretaries, not Musk, were in charge of staffing at their agencies.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty",
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-tells-cabinet-secretaries-they-not-musk-are-charge-staff-cuts-2025-03-06/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/03/07/briefing/trump-cabinet-elon-musk-canada-prime-minister.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-03-06-01",
       "date": "2025-03-06",
-      "text": "Social Security Administration bars employees from looking at news",
+      "text": "The Social Security Administration blocked general news websites on employees' work devices.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/social-security-administration-bars-employees-reading-news-work-rcna195096",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://fedscoop.com/ssa-bans-news-websites-on-agency-devices/",
+          "outlet": "FedScoop"
+        }
+      ]
     },
     {
       "id": "2025-03-05-03",
       "date": "2025-03-05",
-      "text": "Rep. Al Greene censured for doing same thing MTG did in 2024",
+      "text": "The House censured Rep. Al Green for disrupting Trump's address to Congress. Republican Reps. Marjorie Taylor Greene and Lauren Boebert were not censured for heckling President Biden during his 2022 address.",
       "heading": "Government Dysfunction",
       "tags": [
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/house-censure-green-trump-joint-address-61d82026983c99a269209bbeb32b45a5",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://apnews.com/article/state-of-the-union-address-joe-biden-lauren-boebert-nancy-pelosi-lindsey-graham-4e6c24d54eee0b656a88eede126918e8",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-05-02",
       "date": "2025-03-05",
-      "text": "Trump delays tariffs on Canada",
+      "text": "A day after new tariffs on Canada and Mexico took effect, Trump gave automakers a one-month exemption.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-tariffs-canada-mexico-china-lutnick-2b269614084027a4894aa14f3dc16227",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/americas/us-make-canada-mexico-tariff-announcement-wednesday-commerce-chief-says-2025-03-05/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-05-01",
       "date": "2025-03-05",
-      "text": "DOGE claims that Musk has no part in mass layoffs despite evidence.",
+      "text": "In court filings, the White House said Elon Musk was not a DOGE employee and had no authority to make decisions, even as Musk publicly led the cost-cutting effort.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "DOGE: Acts of cruelty",
         "DOGE lies/misinformation"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/white-house-says-musk-is-not-doge-employee-has-no-authority-make-decisions-2025-02-18/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.propublica.org/article/doge-leadership-elon-musk-amy-gleason-trump-ethics-conflict-of-interest",
+          "outlet": "ProPublica"
+        }
+      ]
     },
     {
       "id": "2025-03-04-04",
       "date": "2025-03-04",
-      "text": "The SEC drops dozens of Biden era crypto investigations after those companies donate money to Trump, and his inaugural fund.",
+      "text": "The SEC dropped or paused many crypto enforcement cases begun under Biden, including against Coinbase and Kraken, both of which had donated to Trump's inauguration.",
       "heading": "Corruption",
       "tags": [
         "Trump crypto",
         "Pay-to-play"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/12/14/us/politics/sec-crypto-firms-trump-investigation.html?searchResultPosition=1",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.forbes.com/sites/danalexander/2025/11/25/trumps-crypto-cronies-they-sent-the-president-money-and-got-off-easy/",
+          "outlet": "Forbes"
+        }
+      ]
     },
     {
       "id": "2025-03-04-03",
       "date": "2025-03-04",
-      "text": "Trump suspends all military aid and intel to Ukraine",
+      "text": "The U.S. paused military aid and intelligence sharing with Ukraine after the Oval Office clash with Zelenskyy. Both resumed about a week later.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us-cuts-off-intelligence-sharing-with-ukraine-ft-reports-2025-03-05/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/text-us-ukraine-statement-paving-way-resumption-aid-intelligence-sharing-2025-03-11/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-03-04-02",
       "date": "2025-03-04",
-      "text": "Trump threatens arrest for students who protest US policy on Israel",
+      "text": "Trump said all federal funding would stop for schools that allow \"illegal protests\" and that \"agitators\" would be imprisoned or deported.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Gaza",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-says-federal-funding-will-stop-colleges-schools-allowing-illegal-protests-2025-03-04/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2025/mar/04/trump-university-funding-protests",
+          "outlet": "The Guardian"
+        }
+      ]
     },
     {
       "id": "2025-03-04-01",
       "date": "2025-03-04",
-      "text": "Trump gives his annual address to Congress. Tells a lot of lies.",
+      "text": "Fact-checkers found many false or misleading claims in Trump's address to Congress, including on Social Security, Ukraine aid and DOGE savings.",
       "heading": "Truth and Fitness",
       "tags": [
         "Blatant lies"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/fact-check-misinformation-trump-ukraine-3bea1df50167ac0a91f8c419b58c4b97",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/",
+          "outlet": "FactCheck.org"
+        }
+      ]
     },
     {
       "id": "2025-03-03-07",
       "date": "2025-03-03",
-      "text": "ICE detained Canadian actress Jasmine Mooney for 12 days in inhumane conditions, including no bed, no real food, and lack of sleep due to the lights not going out.",
+      "text": "ICE detained Canadian actress Jasmine Mooney for 12 days over a visa issue. She described freezing cells, constant lights, no beds and little food.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Immigration"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2025/mar/19/canadian-detained-us-immigration-jasmine-mooney",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/jasmine-mooney-canadian-detained-ice-us-mexico/",
+          "outlet": "CBS News"
+        }
+      ]
     },
     {
       "id": "2025-03-03-06",
       "date": "2025-03-03",
-      "text": "Wired Magazine reports that very wealthy individuals are paying over $5 million to dine with President Trump alone, while others are paying $1 million to do so in a group setting. This was all being advertised.",
+      "text": "WIRED reported that the pro-Trump super PAC MAGA Inc. was charging $5 million for one-on-one meetings with Trump at Mar-a-Lago and $1 million per seat at a group dinner.",
       "heading": "Corruption",
       "tags": [
         "Pay-to-play"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.wired.com/story/people-paying-millions-donald-trump-mar-a-lago/",
+          "outlet": "WIRED"
+        },
+        {
+          "url": "https://www.axios.com/2025/03/04/trump-maga-inc-fundraiser-cost",
+          "outlet": "Axios"
+        }
+      ]
     },
     {
       "id": "2025-03-03-05",
       "date": "2025-03-03",
-      "text": "NOAA to close critical weather facilities",
+      "text": "DOGE moved to cancel leases on key NOAA weather facilities, including the Center for Weather and Climate Prediction in Maryland. Some leases were later spared.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/03/03/doge-noaa-weather-building-leases-trump",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://text.npr.org/2025/03/06/nx-s1-5316917/noaa-trump-impact-layoffs",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-03-03-04",
       "date": "2025-03-03",
-      "text": "Conspiracy theorist Dan Bongino nominated as Deputy Director of the FBI despite not being qualified",
+      "text": "Trump named podcaster Dan Bongino, who had promoted conspiracy theories and had never worked at the FBI, as the bureau's deputy director, a post traditionally held by a career agent.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ",
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/slap-face-bongino-appointment-sends-shockwaves-through-fbi-2025-02-27/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/trump-fbi-bongino-patel-cad5f4ea22ada9768ea90a08168568d1",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-03-03-03",
       "date": "2025-03-03",
-      "text": "Trump proposes an immigration gold card for wealthiest foreigners",
+      "text": "Trump proposed selling $5 million \"gold cards\" giving wealthy foreigners residency and a path to citizenship.",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration",
         "Pay-to-play"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/investor-visas-trump-immigration-eb5-gold-cards-cdb943dd1633bc234bb715fa20914e05",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.npr.org/2025/02/25/nx-s1-5308649/trump-green-card-gold-card-immigration",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-03-03-02",
       "date": "2025-03-03",
-      "text": "Musk calls social security a Ponzi scheme",
+      "text": "Elon Musk called Social Security \"the biggest Ponzi scheme of all time\" on Joe Rogan's podcast. Fact-checkers said the comparison is inaccurate.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/03/03/us/politics/elon-musk-joe-rogan-podcast.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://politifact.com/factchecks/2025/mar/19/elon-musk/is-social-security-a-ponzi-scheme-fact-checking-el/",
+          "outlet": "PolitiFact"
+        }
+      ]
     },
     {
       "id": "2025-03-03-01",
       "date": "2025-03-03",
-      "text": "Social Security payments face disruption",
+      "text": "Former Social Security officials warned that DOGE-driven staff cuts could disrupt benefit payments, as the agency's website suffered repeated outages.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/03/08/politics/social-security-administration-staff-cuts",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/03/25/social-security-phones-doge-cuts/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-02-04",
       "date": "2025-03-02",
-      "text": "DoD Secretary Pete Hegseth orders halt of against cyber operations of Russia",
+      "text": "Defense Secretary Pete Hegseth ordered U.S. Cyber Command to pause offensive cyber operations against Russia during Ukraine peace talks.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/cyber-command-russia-putin-trump-hegseth-c46ef1396e3980071cab81c27e0c0236",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/national-security/2025/03/01/trump-putin-russia-cyber-offense-cisa/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-03-02-03",
       "date": "2025-03-02",
-      "text": "Norway refuses to refuel U.S. submarines",
+      "text": "A Norwegian fuel company, Haltbakk Bunkers, said it would stop fueling U.S. Navy ships over the Oval Office clash with Zelenskyy. Norway's government said U.S. forces would still get the fuel they need.",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us",
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/norway-says-it-will-keep-supplying-fuel-us-navy-after-company-calls-boycott-2025-03-02/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.snopes.com/news/2025/03/04/norwegian-fuel-us-navy/",
+          "outlet": "Snopes"
+        }
+      ]
     },
     {
       "id": "2025-03-02-02",
       "date": "2025-03-02",
-      "text": "Kremlin says U.S. foreign policy shift aligns with them",
+      "text": "The Kremlin said the Trump administration's shift in foreign policy \"largely coincides\" with Russia's vision.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2025/mar/02/kremlin-us-foreign-policy-pivot-largely-coincides-vision",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://kyivindependent.com/kremlin-comments-on-trump-policy-shift/",
+          "outlet": "The Kyiv Independent"
+        }
+      ]
     },
     {
       "id": "2025-03-02-01",
       "date": "2025-03-02",
-      "text": "Musk advocates for U.S. pullout of NATO",
+      "text": "Elon Musk replied \"I agree\" to a post saying the U.S. should leave NATO and the United Nations.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://kyivindependent.com/elon-musk-publicly-supports-call-for-us-to-exit-nato-un/",
+          "outlet": "The Kyiv Independent"
+        },
+        {
+          "url": "https://nypost.com/2025/03/02/us-news/elon-musk-appears-to-back-us-withdrawing-from-nato-the-un/",
+          "outlet": "New York Post"
+        }
+      ]
     },
     {
       "id": "2025-03-01-02",
       "date": "2025-03-01",
-      "text": "Five things you did last week emails go back to Musk",
+      "text": "Federal workers received a second email asking them to list what they did the previous week, and were told the request would now come weekly.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.npr.org/2025/03/01/g-s1-51490/federal-workers-new-email-accomplishments",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/second-what-did-you-do-last-week-goes-out-some-federal-workers/",
+          "outlet": "CBS News"
+        }
+      ]
     },
     {
       "id": "2025-03-01-01",
       "date": "2025-03-01",
-      "text": "Vice President Vance met with furious protestors at his ski vacation in Vermont",
+      "text": "Hundreds of protesters lined the roads near a Vermont ski resort where Vice President JD Vance was vacationing, a day after the Oval Office clash with Zelenskyy.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach",
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/vance-ukraine-protest-vermont-russia-2d482305a98275b580ab9a82a4d7bf2e",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://vtdigger.org/2025/03/01/more-than-a-thousand-people-protest-vice-president-jd-vances-visit-to-vermont/",
+          "outlet": "VTDigger"
+        }
+      ]
     },
     {
       "id": "2025-02-28-05",
       "date": "2025-02-28",
-      "text": "Trump Admin terminates funds with regards to Ukraine’s energy infrastructure",
+      "text": "The State Department ended USAID's support for repairing Ukraine's energy grid, which had been damaged by Russian attacks.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/state-department-terminates-us-support-ukraine-energy-grid-restoration-rcna194259",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://kyivindependent.com/nbc-us-terminated-support-of-ukraine-energy-grid-restoration/",
+          "outlet": "The Kyiv Independent"
+        }
+      ]
     },
     {
       "id": "2025-02-28-04",
       "date": "2025-02-28",
-      "text": "Rubio says Zelenskyy should apologize after tense exchange",
+      "text": "Secretary of State Marco Rubio said Zelenskyy should apologize for the Oval Office meeting.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/02/28/politics/rubio-zelensky-apology-trump-cnntv",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.state.gov/secretary-of-state-marco-rubio-with-kaitlan-collins-of-cnn",
+          "outlet": "U.S. State Department"
+        }
+      ]
     },
     {
       "id": "2025-02-28-03",
       "date": "2025-02-28",
-      "text": "Trump takes boxes seized from FBI raid back to Mar-a-Lago",
+      "text": "The FBI returned boxes seized in the 2022 Mar-a-Lago search to Trump. The White House did not say whether they included classified documents.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-takes-back-property-seized-by-fbi-white-house-says-2025-02-28/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/white-house/white-house-staffers-seen-transporting-trump-boxes-mar-lago-rcna194316",
+          "outlet": "NBC News"
+        }
+      ]
     },
     {
       "id": "2025-02-28-02",
       "date": "2025-02-28",
-      "text": "Trump signs an executive order declaring English as the official language",
+      "text": "Trump signed an executive order designating English as the official language of the United States.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.npr.org/2025/03/01/nx-s1-5313883/trump-english-official-language-executive-order",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/designating-english-as-the-official-language-of-the-united-states/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-02-28-01",
       "date": "2025-02-28",
-      "text": "Trump and Vance ambush Ukrainian President Volodymyr Zelenskyy in the Whitehouse, essentially giving credence to the Russians, and abandoning Americas leadership on the world state.",
+      "text": "Trump and Vice President JD Vance berated Ukrainian President Volodymyr Zelenskyy in the Oval Office, accusing him of ingratitude. Zelenskyy left without signing a planned minerals deal.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-zelenskyy-vance-transcript-oval-office-80685f5727628c64065da81525f8f0cf",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/trump-zelenskiy-sign-minerals-deal-white-house-meeting-2025-02-28/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-27-02",
       "date": "2025-02-27",
-      "text": "Trump meets with U.K. Prime Minister Kier Starmer in the Whitehouse. Trump provides to him a letter from King Charles, Trump can’t read it.",
+      "text": "British Prime Minister Keir Starmer gave Trump a letter from King Charles inviting him on a second state visit to the U.K., which Trump accepted.",
       "heading": "Truth and Fitness",
       "tags": [
         "Cognitive and health decline",
         "Embarrassing us"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/uk/king-charles-invites-trump-unprecedented-second-uk-state-visit-2025-02-27/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c5yxxpxe5qko",
+          "outlet": "BBC"
+        }
+      ]
     },
     {
       "id": "2025-02-27-01",
       "date": "2025-02-27",
-      "text": "Trump proposes tariffs on the European Union",
+      "text": "Trump said he would put 25% tariffs on goods from the European Union and claimed the EU was \"formed in order to screw the United States.\"",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2025/feb/26/trump-european-union-tariffs",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c05ml3q2gn7o",
+          "outlet": "BBC"
+        }
+      ]
     },
     {
       "id": "2025-02-26-03",
       "date": "2025-02-26",
-      "text": "Elon Musk announces that the FAA will cancel a contract with Verizon, which has been in the works for a long time, and substitute Starlink, a company which Elon owns.",
+      "text": "The Washington Post reported that the FAA was preparing to cancel a $2.4 billion Verizon contract to upgrade air traffic communications and give the work to Musk's Starlink. SpaceX denied seeking the contract, and the FAA later said it was not replacing Verizon.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/business/2025/02/26/musk-starlink-doge-faa-verizon/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.reuters.com/business/media-telecom/us-faa-not-considering-replacing-l3harris-verizon-contracts-with-musks-starlink-2025-07-16/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-26-02",
       "date": "2025-02-26",
-      "text": "Trump tweets a strange AI video of Trump Gaza Resort",
+      "text": "Trump posted an AI-generated video showing Gaza as a luxury resort with a giant golden statue of him. Its creators said it was meant as satire.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
         "Gaza"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/02/26/world/trump-promotes-gaza-plan-ai-video-intl",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.nbcnews.com/tech/internet/trump-gaza-ai-video-propaganda-machine-rcna194097",
+          "outlet": "NBC News"
+        }
+      ]
     },
     {
       "id": "2025-02-26-01",
       "date": "2025-02-26",
-      "text": "White House cabinet meeting, Musk reportedly demanded faster agency cuts, clashing with Transportation Secretary Sean Duffy over air traffic controller layoffs amid recent plane crashes. His unelected push for control was seen as an abuse of power and raised corruption concerns, given his firms’ $8 billion in federal contracts, amplifying unease about his influence over Trump’s team.",
+      "text": "Elon Musk, who was not a cabinet member, spoke at Trump's first cabinet meeting and defended DOGE's cuts, wearing a \"Tech Support\" shirt. Trump backed him and said cabinet members were happy with his work.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty",
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-elon-musk-doge-cabinet-briefing-d7c881a79a57a9014a915d815280a790",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/02/26/trump-musk-cabinet-meeting/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-25-02",
@@ -67096,12 +68041,21 @@
     {
       "id": "2025-02-25-01",
       "date": "2025-02-25",
-      "text": "DOGE faces mounting pressure over V.A. cuts",
+      "text": "Under DOGE pressure, the Department of Veterans Affairs moved to cancel hundreds of contracts, including some supporting cancer care and burial services, then paused the cancellations after an outcry.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/02/26/veterans-affairs-contracts-canceled-reversal/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.npr.org/2025/02/27/nx-s1-5310280/veterans-groups-raise-the-alarm-about-doge-cuts-at-the-va",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-02-24-04",
