@@ -18641,3 +18641,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-11-30 (autopilot, 3:51 PM ET run)
 
 - Added `2026-11-29-09`: ICE agent filmed dragging a worker out of a Lamont, California, grocery store and pepper-spraying people holding his legs (source: AP).
+
+## 2026-11-30 (autopilot, 5:47 PM ET run)
+
+- Added `2026-11-28-10`: Immigration judge rules Georgetown scholar Badar Khan Suri can be deported (sources: Reuters, Al Jazeera).
