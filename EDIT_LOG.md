@@ -18633,3 +18633,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-11-30 (autopilot, 7:46 AM ET run)
 
 - Added `2026-11-29-08`: Hassett on Face the Nation defends Trump push to reinstate Nvidia CEO Jensen Huang (source: CBS News transcript).
+
+## 2026-11-30 (autopilot, 11:54 AM ET run)
+
+- Added `2026-11-27-04`: ACLU-backed lawsuit (Bluesky Poster 1 v. Pirro) seeks to shut down grand jury probe used to unmask online ICE critics (sources: AP, NPR).
