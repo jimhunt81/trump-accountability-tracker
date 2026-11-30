@@ -18629,3 +18629,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - `2025-01-17-01`
   - Before: Trump sets up a meme coin, which is technically legal, but highly suspect due to its propensity of allowing foreign governments to be able to funnel money to him.
   - After: Trump launched a meme coin, $TRUMP, days before taking office. Ethics experts warned it could let foreign governments and others enrich him and seek influence.
+
+## 2026-11-30 (autopilot, 7:46 AM ET run)
+
+- Added `2026-11-29-08`: Hassett on Face the Nation defends Trump push to reinstate Nvidia CEO Jensen Huang (source: CBS News transcript).
