@@ -67972,7 +67972,7 @@
     {
       "id": "2025-02-26-03",
       "date": "2025-02-26",
-      "text": "The Washington Post reported that the FAA was preparing to cancel a $2.4 billion Verizon contract to upgrade air traffic communications and give the work to Musk's Starlink. SpaceX denied seeking the contract, and the FAA later said it was not replacing Verizon.",
+      "text": "The Washington Post reported that the FAA was preparing to cancel a $2.4 billion Verizon contract to upgrade air traffic communications and give the work to Musk's Starlink. Democratic senators later asked for a criminal conflict-of-interest investigation. SpaceX denied seeking the contract, and the FAA later said it was not replacing Verizon.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest"
@@ -67985,6 +67985,10 @@
         {
           "url": "https://www.reuters.com/business/media-telecom/us-faa-not-considering-replacing-l3harris-verizon-contracts-with-musks-starlink-2025-07-16/",
           "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2025/mar/17/democrats-elon-musk-investigation",
+          "outlet": "The Guardian"
         }
       ]
     },
@@ -68029,14 +68033,42 @@
       ]
     },
     {
+      "id": "2025-02-25-03",
+      "date": "2025-02-25",
+      "text": "21 staffers at the U.S. DOGE Service, formerly the U.S. Digital Service, resigned, saying they would not help \"dismantle critical public services\" or put Americans' data at risk.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Resignations in protest"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/doge-elon-musk-federal-government-resignations-usds-6b7e9b7022e6d89d69305e9510f2a43c",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.npr.org/2025/02/25/nx-s1-5308095/doge-staff-resignations-elon-musk",
+          "outlet": "NPR"
+        }
+      ]
+    },
+    {
       "id": "2025-02-25-02",
       "date": "2025-02-25",
-      "text": "Republicans start to skip townhalls over cuts backlash",
+      "text": "After angry crowds confronted Republican lawmakers about DOGE cuts at town halls, House Speaker Mike Johnson and party leaders advised Republicans to stop holding in-person town halls.",
       "heading": "Government Dysfunction",
       "tags": [
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/town-halls-musk-doge-trump-gop-749d91ea516284057e4c7bcb1615527e",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/congress/republicans-advised-avoid-person-town-halls-confrontations-cuts-go-vir-rcna194689",
+          "outlet": "NBC News"
+        }
+      ]
     },
     {
       "id": "2025-02-25-01",
@@ -68060,1101 +68092,1730 @@
     {
       "id": "2025-02-24-04",
       "date": "2025-02-24",
-      "text": "Trump meets with French president Emmanuel Macron, Macron makes Trump look like an idiot for correcting him.",
+      "text": "During an Oval Office meeting, French President Emmanuel Macron corrected Trump's claim that Europe's aid to Ukraine was a loan, saying Europe had given \"real money.\"",
       "heading": "Truth and Fitness",
       "tags": [
         "Embarrassing us"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-24-03",
-      "date": "2025-02-24",
-      "text": "Stocks dropped another 4% after a week of declines, driven by DOGE cuts, Ukraine aid news, and rebate uncertainty. Economists warned of a looming recession, calling the approach mean to workers and raising eyebrows about economic policy recklessness under Trump and Musk.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Economy",
-        "Trump as a national security threat",
-        "Conflict of interest"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-24-02",
-      "date": "2025-02-24",
-      "text": "Whistleblowers alleged Musk’s DOGE team used the IRS’s Income Data Verification System (IDVS) to leak tax records of Democratic donors to conservative media.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Trump as a national security threat",
-        "DOGE: Law and privacy violations",
-        "Pay-to-play"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/world/watch-macron-corrects-trump-after-he-says-european-support-for-ukraine-was-a-loan",
+          "outlet": "PBS News"
+        },
+        {
+          "url": "https://time.com/7261261/macron-trump-ukraine/",
+          "outlet": "Time"
+        }
+      ]
     },
     {
       "id": "2025-02-24-01",
       "date": "2025-02-24",
-      "text": "E.U. threatens trade sanctions over blocking of Ukrainian aid",
+      "text": "On the third anniversary of Russia's invasion, the U.S. sided with Russia in voting against a U.N. resolution condemning the war, splitting with its European allies. The EU adopted new sanctions against Russia the same day.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/un-russia-ukraine-war-resolution-trump-zelenskyy-cde221e5850196776525403e788c272c",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://news.un.org/en/story/2025/02/1160456",
+          "outlet": "UN News"
+        }
+      ]
     },
     {
       "id": "2025-02-23-03",
       "date": "2025-02-23",
-      "text": "A civil complaint in the DOJ pending against SpaceX was dropped by the Department of Justice.",
+      "text": "The Justice Department dropped its case accusing Elon Musk's SpaceX of refusing to hire refugees and asylum seekers.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/us-says-it-will-drop-immigration-case-against-spacex-2025-02-21/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/02/20/us/politics/spacex-elon-musk-discrimination-doj.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-02-23-02",
       "date": "2025-02-23",
-      "text": "Trump’s failure to replace fired military leaders (from February 15) left defense roles vacant as Iran tested missiles.",
+      "text": "Trump fired Joint Chiefs Chairman Gen. CQ Brown, the second Black officer to hold the post, along with the Navy's top officer, Adm. Lisa Franchetti, and other senior leaders. Critics called it a political purge.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-pushes-out-top-us-general-nominates-retired-three-star-2025-02-22/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2025/02/21/politics/trump-fires-top-us-general-cq-brown",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-02-23-01",
       "date": "2025-02-23",
-      "text": "V.A. layoffs trigger protests",
+      "text": "The Department of Veterans Affairs fired more than 1,000 employees, and federal workers and veterans protested outside VA medical centers in several cities.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://news.va.gov/press-room/va-dismisses-more-than-1000-employees/",
+          "outlet": "VA News"
+        },
+        {
+          "url": "https://www.wvxu.org/local-news/2025-02-28/protest-cincinnati-va-government-cuts",
+          "outlet": "WVXU"
+        },
+        {
+          "url": "https://abc7chicago.com/post/federal-workers-rally-chicago-jesse-brown-va-west-side-protest-mass-layoffs-president-donald-trumps-administration/15957573/",
+          "outlet": "ABC7 Chicago"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-22-03",
+      "date": "2025-02-22",
+      "text": "Elon Musk said federal workers would get an email asking what they did the past week, and that failing to respond would be taken as a resignation. The email from the Office of Personnel Management did not say that, and OPM later told agencies responding was voluntary.",
+      "heading": "DOGE",
+      "tags": [
+        "DOGE: Acts of cruelty"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/musk-orders-us-federal-workers-report-work-or-get-fired-2025-02-22/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/nation/2025/02/22/musk-email-federal-workers/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-22-02",
       "date": "2025-02-22",
-      "text": "Stock market dips 3% over uncertainty",
+      "text": "Stocks had their worst day of the year as the Dow fell about 750 points, after a survey showed consumer sentiment plunging on worries about tariffs and inflation.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-22-01",
-      "date": "2025-02-22",
-      "text": "Federal layoffs target the V.A.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Economy"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/stock-markets-earnings-economy-fed-cb7171a5bb3bc3d64c9247454d753d06",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/markets/us/us-consumer-sentiment-plunges-february-tariff-worries-2025-02-21/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-21-02",
       "date": "2025-02-21",
-      "text": "Reports emerged that the DOGE team gained access to the IRS’s highly restricted “Income Data Verification System” (IDVS), a database typically accessible only to a handful of top-tier IRS officials with strict security clearance. This system contains detailed taxpayer income data, including Social Security numbers and financial records, used for fraud detection and audits. The breach was seen as an abuse of power, as DOGE lacked legal authorization, and raised eyebrows about potential corruption, given Musk’s business interests could benefit from such data (e.g., Tesla tax credits or SpaceX contractor insights).",
+      "text": "DOGE sought access to the IRS's Integrated Data Retrieval System, which holds sensitive taxpayer records. After pushback, Treasury and the White House agreed to limit DOGE's access.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-21-01",
-      "date": "2025-02-21",
-      "text": "Musk’s DOGE team reportedly rerouted Treasury funds away from social programs toward defense contractors, despite judicial limits on their authority.",
-      "heading": "DOGE",
-      "tags": [
-        "DOGE: Conflicts of interest",
-        "DOGE: Law and privacy violations",
-        "DOGE: Acts of cruelty"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/doge-treasury-irs-taxpayer-data-musk-7d6b80e429106250afa6d02e55a981b1",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.politico.com/news/2025/02/20/treasury-irs-data-white-house-doge-00205391",
+          "outlet": "Politico"
+        }
+      ]
     },
     {
       "id": "2025-02-20-04",
       "date": "2025-02-20",
-      "text": "Musk wields a chainsaw at CPAC calling it a “chainsaw for democracy”.",
+      "text": "Elon Musk waved a chainsaw on stage at CPAC, a gift from Argentina's president, and called it \"the chainsaw for bureaucracy.\"",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty",
         "Embarrassing us"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/elon-musk-wields-chainsaw-conservative-gathering-gift-argentinas-milei-2025-02-21/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/musk-chainsaw-trump-doge-6568e9e0cfc42ad6cdcfd58a409eb312",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-02-20-03",
       "date": "2025-02-20",
-      "text": "CDC advisory committee on immunization is cancelled, and not rescheduled. RFK makes money off of attacking vaccines.",
+      "text": "A meeting of the CDC's vaccine advisory committee was postponed days after Robert F. Kennedy Jr., a longtime vaccine critic, became health secretary. It was later rescheduled for April.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-20-02",
-      "date": "2025-02-20",
-      "text": "Trump freezes more foreign spending, as well as Ukraine aid, calling it “wasteful spending”.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Trump as a national security threat"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/vaccines-cdc-rfk-trump-acip-74ad20e0a5430bfd6b48d35900c34d13",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/us-cdc-vaccine-advisory-meeting-be-postponed-stat-news-reports-2025-02-20/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-20-01",
       "date": "2025-02-20",
-      "text": "DOGE layoffs target the IRS & Department of Justice. The biggest chunk of people who are going to be laid off are the ones who audits the 1% and the corporations.",
+      "text": "The IRS began firing about 6,700 probationary employees during tax season, many of them in compliance and audit roles.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-irs-expected-fire-6700-employees-thursday-trump-downsizing-spree-2025-02-20/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2025/02/21/irs-layoffs-tax-refunds/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-19-02",
       "date": "2025-02-19",
-      "text": "Advertising on Twitter begins to grow again. Because Elon has so much power, people can buy advertisement, in order to get access to Elon.",
+      "text": "Advertisers began returning to X. Reports said some saw advertising there as a way to stay on good terms with Musk, given his influence in the administration.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest",
         "Pay-to-play"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.businessinsider.com/x-advertisers-back-again-investors-musk-trump-2025-2",
+          "outlet": "Business Insider"
+        },
+        {
+          "url": "https://www.reuters.com/business/amazon-ramps-up-ad-spending-elon-musks-x-wsj-reports-2025-01-30/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-19-01",
       "date": "2025-02-19",
-      "text": "Feds launch Operation Whirlwind, it aims to investigate and prosecute perceived threats against public officials, including federal workers, with a particular focus on those associated with the Department of Government Efficiency (DOGE), led by Elon Musk. The operation initially targeted statements made by prominent Democrats, such as Senate Minority Leader Chuck Schumer and Representative Robert Garcia, citing past remarks that Martin interprets as potentially threatening.",
+      "text": "Acting D.C. U.S. Attorney Ed Martin launched \"Operation Whirlwind\" to investigate threats against public officials, including DOGE staff, and opened inquiries into comments by Democrats such as Chuck Schumer.",
       "heading": "Abuse of Power",
       "tags": [
         "Malicious prosecutions",
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/washington-prosecutor-probes-threats-against-doge-names-schumer-target-2025-02-19/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/dc-md-va/2025/02/19/trump-justice-operation-whirlwind-democrats/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-18-05",
+      "date": "2025-02-18",
+      "text": "The White House posted a video captioned \"ASMR: Illegal Alien Deportation Flight\" showing migrants in handcuffs and chains being loaded onto a plane.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations",
+        "Unhinged and odd social media posts"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2025/02/18/white-house-x-immigrants-deportation-shackles-asmr-video.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://www.newsweek.com/white-house-asmr-ice-deportation-video-2033313",
+          "outlet": "Newsweek"
+        }
+      ]
     },
     {
       "id": "2025-02-18-04",
       "date": "2025-02-18",
-      "text": "Trump calls Zelenskyy a dictator, blames him for the war in Ukraine.",
+      "text": "Trump called Ukrainian President Volodymyr Zelenskyy \"a dictator without elections\" and suggested Ukraine was to blame for the war. Ukraine's elections were postponed under martial law after Russia's invasion.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "Warmongering"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-18-03",
-      "date": "2025-02-18",
-      "text": "Several mid-level Treasury officials resigned, citing Musk’s unauthorized data access as a breach of protocol and ethics.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Resignations in protest",
-        "DOGE: Law and privacy violations"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-18-02",
-      "date": "2025-02-18",
-      "text": "Edward Coristine aka Big Balls, a DOGE “senior advisor,” was linked to FEMA layoffs, despite his lack of disaster management experience and past data-leak allegations.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Trump as a national security threat",
-        "Economy",
-        "Health and science"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-zelenskyy-ukraine-russia-war-7d18400b935166773bbd3b3323c8aa5f",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.politico.com/news/2025/02/19/trump-attacks-zelenskyy-as-a-dictator-without-elections-who-duped-us-00204881",
+          "outlet": "Politico"
+        }
+      ]
     },
     {
       "id": "2025-02-18-01",
       "date": "2025-02-18",
-      "text": "Acting head of the SSA Dudek terminated more people at the Social Security Administration",
+      "text": "Under acting commissioner Leland Dudek, the Social Security Administration moved to cut its workforce by about 7,000 people and consolidate its 10 regional offices into four.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-17-02",
-      "date": "2025-02-17",
-      "text": "Firing of top military leaders, including the Joint Chief Chairman and Navy chief, continued to stir controversy. Described as a loyalty purge by critics, this abrupt move without analysis was seen as an abuse of power and cruel to decorated officers, raising eyebrows about Trump’s intent to militarize his agenda with DOGE’s backing.",
-      "heading": "War, National Security, and Foreign Policy",
-      "tags": [
-        "Warmongering",
-        "Orwellian actions",
-        "Authoritarian overreach"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-social-security-administration-cut-7000-workers-2025-03-01/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.ssa.gov/news/en/press/releases/2025-02-28.html",
+          "outlet": "Social Security Administration"
+        }
+      ]
     },
     {
       "id": "2025-02-17-01",
       "date": "2025-02-17",
-      "text": "The newly installed Social Security Administration (SSA) Acting Commissioner Leland Dudek, who replaced Michelle King after her resistance to DOGE demands, was actively cooperating with Musk’s team.",
+      "text": "Acting Social Security Commissioner Michelle King stepped down after refusing DOGE access to sensitive beneficiary records. She was replaced by Leland Dudek, who cooperated with DOGE.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "Authoritarian overreach",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/social-security-elon-musk-doge-164c91f8477d5e7833af7f6de4bbde57",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/02/17/doge-social-security-musk/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-16-03",
       "date": "2025-02-16",
-      "text": "Scrutiny intensified over 19-year-old Edward Coristine aka Big Balls, a “senior advisor” to DOGE with access to sensitive departments like Homeland Security and FEMA. His youth and past allegations of leaking data at a cybersecurity firm sparked concerns about corruption or nepotism in his appointment, raising eyebrows about the administration’s vetting process and Musk’s influence in placing inexperienced allies in critical roles.",
+      "text": "Scrutiny grew over 19-year-old DOGE staffer Edward Coristine, who had access to sensitive systems at agencies including FEMA. He had been fired from a cybersecurity firm in 2022 over leaking company information.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "DOGE: Law and privacy violations",
         "Health and science"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-16-02",
-      "date": "2025-02-16",
-      "text": "Social Security Administrator Michelle King resigns after resisting handing over sensitive records at DOGE.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Resignations in protest",
-        "Economy"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/climate-environment/2025/02/07/musk-trump-fema-doge/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://gizmodo.com/doge-staffer-previously-fired-from-cybersecurity-company-for-leaking-secrets-2000561131",
+          "outlet": "Gizmodo"
+        }
+      ]
     },
     {
       "id": "2025-02-16-01",
       "date": "2025-02-16",
-      "text": "Despite a federal judge blocking DOGE from accessing personal data at OPM, and the Department of Education, DOGE continued to access personal data at other agencies.",
+      "text": "Unions sued to stop DOGE from accessing personal data at the Education Department, the Office of Personnel Management and Treasury, as DOGE sought data at other agencies too. A judge later blocked access at Education and OPM.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations",
         "Obstruction of Congress/Judiciary",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-education-doge-musk-lawsuit-46f348d9d1b55076b0eb6da35eeb75a0",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/us-judge-blocks-musks-doge-team-accessing-education-department-opm-data-2025-02-24/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-15-03",
       "date": "2025-02-15",
-      "text": "Fifty percent of cuts announced at the FDA. The FDA regulates things such as the supplements that people in Trump Administration sell, such as Kash Patel selling vaccine reversal pills that are basically snake oil.",
+      "text": "Health agencies including the FDA fired hundreds of probationary employees, including medical device and food safety staff.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science",
         "Weaponizing the DOJ"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/02/18/us/politics/fda-cdc-health-department-trump.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-02-15-02",
       "date": "2025-02-15",
-      "text": "DOGE fires several people overseeing Elon’s Musk’s neuralink at the FDA. Twenty people were fired from the FDA’s office of Neurological and Physical Medical Devices.",
+      "text": "About 20 people in the FDA office that oversees neurological devices were fired, including several reviewing applications from Musk's company Neuralink. Some were later asked to return.",
       "heading": "Truth and Fitness",
       "tags": [
         "Cognitive and health decline",
         "Health and science",
         "DOGE: Conflicts of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/fda-staff-reviewing-musks-neuralink-were-included-doge-employee-firings-sources-2025-02-17/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/us-fda-asks-fired-scientists-return-including-some-reviewing-musks-neuralink-2025-02-22/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-15-01",
       "date": "2025-02-15",
-      "text": "Reports surfaced detailing frustration among Trump’s senior aides, including Chief of Staff Susie Wiles, over Musk’s unilateral actions at DOGE.",
+      "text": "Reports said some senior White House officials, including Chief of Staff Susie Wiles, were frustrated that Musk was making cuts without keeping them informed.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty",
         "Administration drama and dysfunction"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trumps-white-house-musks-tactics-frustrate-some-senior-officials-sources-say-2025-02-14/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2025/02/21/doge-cuts-frustration-musk-trump/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
-      "id": "2025-02-14-05",
+      "id": "2025-02-14-04",
       "date": "2025-02-14",
-      "text": "Approximately 1,200 to 2,000 Department of Energy workers, including 325 from the National Nuclear Security Administration (NNSA), were fired on February 14, 2025, but some layoffs were “partly rescinded” after concerns about nuclear security. The initial firings, then partial reversal, raised eyebrows about the administration’s competence and intent, with some viewing the hasty cuts as reckless or cruel to essential workers.",
+      "text": "The administration moved to strip civil service protections from many career federal employees by reviving \"Schedule F,\" renamed Schedule Policy/Career, which makes them at-will employees who are easier to fire. The rule was finalized in 2026.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/documents/2025/04/23/2025-06904/improving-performance-accountability-and-responsiveness-in-the-civil-service",
+          "outlet": "Federal Register"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2026/02/06/2026-02375/improving-performance-accountability-and-responsiveness-in-the-civil-service",
+          "outlet": "Federal Register"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-14-02",
+      "date": "2025-02-14",
+      "text": "The NIH lost about 1,200 probationary employees, and the Agriculture Department said it had accidentally fired staff working on the bird flu response and tried to rehire them.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Health and science",
+        "Anti-intellectualism"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/usda-firings-doge-bird-flu-trump-fdd6495cbe44c96d471ae8c6cf4dd0a8",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.science.org/content/article/more-nih-job-cuts-coming-agency-scientists-already-reeling-after-week-firings",
+          "outlet": "Science"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-14-01",
+      "date": "2025-02-14",
+      "text": "More than 9,500 federal workers, mostly probationary employees, were fired across a dozen agencies. Reports said even senior White House aides were not always told about DOGE's moves.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction",
+        "DOGE: Acts of cruelty"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/thousands-fired-trump-musk-take-ax-us-government-offices-2025-02-14/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/trumps-white-house-musks-tactics-frustrate-some-senior-officials-sources-say-2025-02-14/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-13-02",
+      "date": "2025-02-13",
+      "text": "The Energy Department fired more than 300 staff at the National Nuclear Security Administration, which oversees the nuclear weapons stockpile, then rescinded most of the firings.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Warmongering",
         "Economy",
         "Administration drama and dysfunction"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-14-04",
-      "date": "2025-02-14",
-      "text": "Trump Administration attempted to strip civil service protection from federal workers, and make them political appointees they can fire at-will.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Administration drama and dysfunction"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-14-03",
-      "date": "2025-02-14",
-      "text": "Musk issues his “send me 5 things you did this week, or face termination email”",
-      "heading": "DOGE",
-      "tags": [
-        "DOGE: Acts of cruelty"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-14-02",
-      "date": "2025-02-14",
-      "text": "DOGE fired people at the NIH, including many scientists working on the bird flu.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Health and science",
-        "Anti-intellectualism"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-14-01",
-      "date": "2025-02-14",
-      "text": "Over 10,000 federal workers fired. DOGE was accused of a lack of coordination in the firings among even those Trump staffers, including Chief of Staff Susie Wiles.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Administration drama and dysfunction",
-        "DOGE: Acts of cruelty"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-13-01",
-      "date": "2025-02-13",
-      "text": "Several USAID officials resign in protest of the dismantling of the agency",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Resignations in protest"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/nuclear-doge-firings-trump-federal-916e6819104f04f44c345b7dde4904d5",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.cnn.com/2025/02/17/climate/trump-nnsa-nuclear-staff-reinstated",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-02-12-04",
       "date": "2025-02-12",
-      "text": "Trump is appointed as Chair of the Kennedy Center, after firing the entire board, and installing loyalists.",
+      "text": "After replacing much of the Kennedy Center's board with allies, Trump was elected its chairman. The board fired the center's president and named Richard Grenell interim president.",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions",
         "Administration drama and dysfunction"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-12-03",
-      "date": "2025-02-12",
-      "text": "Whitehouse tweets out an ASMR video of a migrant being loaded onto a plane to be deported.",
-      "heading": "Immigration and ICE",
-      "tags": [
-        "ICE: Unlawful detentions and deportations",
-        "Unhinged and odd social media posts"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/kennedy-center-board-with-trump-new-chair-fires-its-president-2025-02-12/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.npr.org/2025/02/12/nx-s1-5294697/trump-kennedy-center-chairman",
+          "outlet": "NPR"
+        }
+      ]
     },
     {
       "id": "2025-02-12-02",
       "date": "2025-02-12",
-      "text": "State Department announces that is going to buy $400 million of armored Tesla’s.",
+      "text": "A State Department procurement forecast listed a planned $400 million purchase of \"Armored Tesla\" vehicles. After reports, Tesla's name was removed and the department said the plan was on hold.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest",
         "Conflict of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/technology/2025/02/13/armored-tesla-state-musk-trump/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.axios.com/2025/02/13/musk-contract-armored-tesla",
+          "outlet": "Axios"
+        }
+      ]
     },
     {
       "id": "2025-02-12-01",
       "date": "2025-02-12",
-      "text": "DOGE gains access to the system at the Department of Labor. The DOGE representative manages to get access to enforcement information at OSHA with Elon Musk’s companies to see what kind of workplace violations they have.",
+      "text": "DOGE sought access to Labor Department systems, including OSHA records. Unions sued, noting OSHA had investigated Musk's companies Tesla and SpaceX. A judge declined to block the access.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-11-03",
-      "date": "2025-02-11",
-      "text": "21 Staffers from the US Digital Service aka DOGE resigned in protest to protest DOGE”s actions.",
-      "heading": "Government Dysfunction",
-      "tags": [
-        "Resignations in protest"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/doge-elon-musk-trump-labor-department-de7e6f872fab70082447631887c7e27e",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/union-asks-judge-block-elon-musks-doge-labor-dept-systems-2025-02-05/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-11-02",
       "date": "2025-02-11",
-      "text": "DOGE redirected FEMA funds to what Musk claims are “more efficient priorities” violating the law and the Constitution from money already appropriated.",
+      "text": "After Elon Musk said FEMA had sent $59 million to New York City hotels for migrants, FEMA took back more than $80 million in already-approved grants from the city. The city sued.",
       "heading": "Abuse of Power",
       "tags": [
         "Impoundment violations",
         "Health and science"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/fema-migrant-hotels-new-york-musk-immigration-a41f36b2bfdc0bb78a5859bcec8dfb72",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/new-york-city-loses-bid-swift-return-805-million-fema-migrants-grant-2025-03-05/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-11-01",
       "date": "2025-02-11",
-      "text": "DOGE fully halts USAID",
+      "text": "The administration moved to put nearly all USAID staff on leave and shut its overseas missions. A judge briefly paused the plan, then allowed it to go ahead.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/state-dept-orders-shutdown-usaid-overseas-missions-recalls-staff-sources-say-2025-02-05/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/judge-clears-way-usaid-put-more-than-2000-employees-leave-2025-02-21/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-10-07",
       "date": "2025-02-10",
-      "text": "Trump directs the Department of Justice pause enforcement of U.S. laws that prohibit companies from paying bribes overseas. This comes from companies like Goldman Sachs that bribed the Malaysian government to allow them to manage its sovereign wealth fund.",
+      "text": "Trump ordered the Justice Department to pause enforcement of the Foreign Corrupt Practices Act, which bars companies from bribing foreign officials, while it wrote new guidelines.",
       "heading": "Corruption",
       "tags": [
         "Pay-to-play",
         "Weaponizing the DOJ"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-10-06",
-      "date": "2025-02-10",
-      "text": "$900 million in research contracts are cut in the Department of Education.",
-      "heading": "Cruelty and Bigotry",
-      "tags": [
-        "Anti-intellectualism",
-        "Health and science"
-      ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-10-05",
-      "date": "2025-02-10",
-      "text": "Acting CFPB Director Russell Vought halts all CFPB work and activity, effectively paralyzing the agency.",
-      "heading": "Abuse of Power",
-      "tags": [
-        "Authoritarian overreach"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-loosen-enforcement-us-law-banning-bribery-foreign-officials-2025-02-10/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-economic-and-national-security/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-02-10-04",
       "date": "2025-02-10",
-      "text": "Trump signs executive order regarding massive workforce reduction in the federal government",
+      "text": "Trump signed an executive order directing agencies to plan large-scale layoffs and to hire only one worker for every four who leave.",
       "heading": "Abuse of Power",
       "tags": [
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-order-us-agencies-plan-large-scale-staff-cuts-2025-02-11/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/02/implementing-the-presidents-department-of-government-efficiency-workforce-optimization-initiative/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-02-10-03",
       "date": "2025-02-10",
-      "text": "Mayor Eric Adams quid-pro-quo in which pending charges against Eric Adams are dropped, in exchange for Adams’ cooperation in exchange for political loyalty. Six DOJ charges resigned because they refused to drop the charges.",
+      "text": "A top Justice Department official ordered prosecutors to drop corruption charges against New York Mayor Eric Adams, citing his help with immigration enforcement. Acting U.S. Attorney Danielle Sassoon and several other prosecutors resigned rather than comply.",
       "heading": "Government Dysfunction",
       "tags": [
         "Resignations in protest",
         "Weaponizing the DOJ",
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/manhattan-us-attorney-sassoon-resigns-after-request-drop-eric-adams-case-2025-02-13/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/new-york-city-us-attorney-0395055315864924a3a5cc9a808f76fd",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-02-10-02",
       "date": "2025-02-10",
-      "text": "Elon’s infamous oval office appearance where he claims to have uncovered “billions in waste”",
+      "text": "Elon Musk appeared in the Oval Office with his young son and made broad claims that DOGE had uncovered fraud and waste, without offering evidence.",
       "heading": "DOGE",
       "tags": [
         "DOGE lies/misinformation"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/02/11/us/politics/trump-musk-oval-office.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://politifact.com/article/2025/feb/13/trump-musk-claim-government-fraud-without-showing/",
+          "outlet": "PolitiFact"
+        }
+      ]
     },
     {
       "id": "2025-02-10-01",
       "date": "2025-02-10",
-      "text": "Federal judge blocks DOGE’s access to Treasury Payment System",
+      "text": "A federal judge temporarily blocked DOGE staff and other political appointees from accessing the Treasury Department's payment systems and ordered them to destroy any data they had downloaded.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations",
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/us-judge-temporarily-blocks-musks-doge-accessing-payment-systems-2025-02-08/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2025/02/08/politics/elon-musk-doge-treasury-payment-system",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-02-09-04",
       "date": "2025-02-09",
-      "text": "Vance tweets out \"judges aren’t allowed to control the executive’s legitimate power.” Which was complete misinformation.",
+      "text": "Vice President JD Vance posted that \"judges aren't allowed to control the executive's legitimate power.\" Legal experts said courts have the power to rule on whether executive actions are lawful.",
       "heading": "Truth and Fitness",
       "tags": [
         "Unhinged and odd social media posts",
         "Blatant lies",
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/02/09/us/politics/vance-trump-federal-courts-executive-order.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://apnews.com/article/trump-judiciary-musk-separation-of-powers-balance-checks-069c169ea1ddf6eea76f502d544c4c16",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-02-09-03",
       "date": "2025-02-09",
-      "text": "Trump fired four FEMA officials—a chief financial officer, two program analysts, and a grant specialist—following Musk’s X post claiming FEMA wasted millions on migrant lodging in New York hotels. This abrupt action, tied to DOGE’s influence, drew outrage from emergency management experts and unions, who called it retaliatory and potentially illegal without due process, raising questions about politicized purges. The post regarding migrant lodging was without merit, and has never been proven.",
+      "text": "DHS fired four FEMA employees, including its chief financial officer, after Elon Musk claimed FEMA had paid for luxury hotels for migrants in New York City.",
       "heading": "Government Dysfunction",
       "tags": [
         "Health and science",
         "DOGE: Law and privacy violations",
         "Conflict of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.dhs.gov/news/2025/02/11/statement-dhs-spokesperson-termination-4-fema-employees-who-made-payments-luxury",
+          "outlet": "DHS"
+        },
+        {
+          "url": "https://www.washingtonpost.com/climate-environment/2025/02/12/immigrants-fema-firings/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-09-02",
       "date": "2025-02-09",
-      "text": "Elon Musk, via DOGE, intensified efforts to dismantle the Consumer Financial Protection Bureau (CFPB), with acting director Russell Vought (appointed by Trump) ordering staff to halt nearly all work. Musk’s earlier X post of “CFPB RIP” resurfaced in coverage, drawing accusations from Democrats and consumer advocates of an illegal shutdown of a congressionally established agency.",
+      "text": "Acting CFPB Director Russell Vought ordered staff to stop nearly all work and closed the agency's headquarters. Elon Musk had posted \"CFPB RIP.\"",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "Obstruction of Congress/Judiciary",
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-consumer-protection-cease-1b93c60a773b6b5ee629e769ae6850e9",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/acting-cfpb-chief-tells-all-staff-cease-any-work-tasks-2025-02-10/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-09-01",
       "date": "2025-02-09",
-      "text": "President Trump, while aboard Air Force One traveling from West Palm Beach to New Orleans, signed a proclamation declaring February 9 as “the first ever Gulf of America Day.”",
+      "text": "Aboard Air Force One on the way to the Super Bowl, Trump signed a proclamation declaring February 9 \"Gulf of America Day.\"",
       "heading": "Abuse of Power",
       "tags": [
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-signing-proclamation-gulf-america-day-and-exchange-with-reporters-aboard-air-force",
+          "outlet": "The American Presidency Project"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2025/02/12/2025-02637/gulf-of-america-day-2025",
+          "outlet": "Federal Register"
+        }
+      ]
     },
     {
       "id": "2025-02-08-03",
       "date": "2025-02-08",
-      "text": "News emerged that DOGE had accessed federal payment systems beyond the Treasury, including Social Security Administration data, per X posts and insider leaks. This sparked outrage from privacy advocates and lawmakers like Representative Jamie Raskin, who called it a “corrupt data grab” by Musk, potentially violating federal privacy laws and raising fears of misuse given his private business interests.",
+      "text": "DOGE gained access to payment and contracting systems at the Centers for Medicare and Medicaid Services, beyond its access at Treasury, raising privacy concerns from lawmakers and advocates.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/doge-aides-search-medicare-agency-payment-systems-fraud-wsj-reports-2025-02-05/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.axios.com/2025/02/06/elon-musk-doge-health-data-cms",
+          "outlet": "Axios"
+        }
+      ]
     },
     {
       "id": "2025-02-08-02",
       "date": "2025-02-08",
-      "text": "Democratic lawmakers attempted to convene an emergency session to subpoena Musk over DOGE’s actions. Republicans in Congress, led by House Speaker Mike Johnson, quashed the effort, drawing accusations of complicity in an unconstitutional scheme.",
+      "text": "House Oversight Committee Republicans voted 20-19 to block a Democratic motion to subpoena Elon Musk over DOGE.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
         "Malicious prosecutions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/02/05/elon-musk-subpoena-house-democrats-oversight",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://thehill.com/homenews/house/5127932-gop-oversight-democrats-subpoena-elon-musk/",
+          "outlet": "The Hill"
+        }
+      ]
     },
     {
       "id": "2025-02-08-01",
       "date": "2025-02-08",
-      "text": "DOGE had deepened its presence at the Department of Education, slashing nearly $900 million in research contracts from the Institute of Education Sciences, as confirmed by a department spokesperson.",
+      "text": "DOGE cut nearly $900 million in research contracts at the Education Department's Institute of Education Sciences. Analysts later said the figure was overstated.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Anti-intellectualism",
         "Health and science",
         "DOGE: Conflicts of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.insidehighered.com/news/faculty/research/2025/02/12/900m-institute-education-sciences-contracts-axed",
+          "outlet": "Inside Higher Ed"
+        },
+        {
+          "url": "https://www.propublica.org/article/department-of-education-institute-education-science-contracts-doge",
+          "outlet": "ProPublica"
+        }
+      ]
     },
     {
       "id": "2025-02-07-03",
       "date": "2025-02-07",
-      "text": "Democratic members of Congress were physically prevented by DOGE and Trump officials from entering the Department of Education headquarters to investigate DOGE’s activities. This unprecedented barring of elected officials sparked accusations of authoritarianism and corruption, with Democrats protesting outside affected agencies and attempting (but failing) to subpoena Musk, blocked by Republican resistance",
+      "text": "House Democrats were denied entry to the Education Department's headquarters when they tried to get answers about plans to dismantle it. It was the fourth agency to turn them away.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/02/07/house-democrats-education-department-doge-musk",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.k12dive.com/news/Congressional-members-locked-out-at-Education-Department/739598/",
+          "outlet": "K-12 Dive"
+        }
+      ]
     },
     {
       "id": "2025-02-07-02",
       "date": "2025-02-07",
-      "text": "Workers were photographed removing the USAID sign from its headquarters in Washington, D.C., symbolizing DOGE’s aggressive dismantling efforts.",
+      "text": "Workers removed the USAID sign from its Washington headquarters after Trump called for the agency to be shut down.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.pbs.org/newshour/nation/usaid-signs-covered-with-black-tape-or-removed-at-washington-headquarters",
+          "outlet": "PBS News"
+        },
+        {
+          "url": "https://www.businessinsider.com/photos-crew-remove-usaid-sign-elon-musk-donald-trump-doge-2025-2",
+          "outlet": "Business Insider"
+        }
+      ]
     },
     {
       "id": "2025-02-07-01",
       "date": "2025-02-07",
-      "text": "DOGE had gained access to sensitive federal student loan data at the Department of Education. This followed DOGE’s presence at the department, which Trump vowed to dismantle.",
+      "text": "DOGE gained access to Education Department systems holding federal student aid data on millions of borrowers. Students sued to stop it.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Anti-intellectualism",
         "DOGE: Law and privacy violations",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/education-department-trump-doge-8c5bba3883b3d924b28114a4f291bec4",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/nation/2025/02/06/elon-musk-doge-ai-department-education/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-06-01",
       "date": "2025-02-06",
-      "text": "Attorney General Pam Bondi issues a memorandum to dull the Foreign Agents Registration Act. Trump decided to limit the applicability of that statue to make it easier for Trump’s friends to get paid for foreign governments.",
+      "text": "Attorney General Pam Bondi limited criminal charges under the Foreign Agents Registration Act to cases resembling traditional espionage and disbanded the FBI's foreign influence task force.",
       "heading": "Abuse of Power",
       "tags": [
         "Weaponizing the DOJ",
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/national-security/bondi-ends-fbi-effort-combat-foreign-influence-us-politics-rcna191012",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.cov.com/en/news-and-insights/insights/2025/02/attorney-general-issues-memorandum-regarding-fara-criminal-enforcement",
+          "outlet": "Covington & Burling"
+        }
+      ]
     },
     {
       "id": "2025-02-05-01",
       "date": "2025-02-05",
-      "text": "Signed Executive Order banning Title IX funding if schools allow transgender students in women's sports.",
+      "text": "Trump signed an executive order threatening federal funding for schools that let transgender girls and women compete in girls' and women's sports.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Anti-intellectualism",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/donald-trump-transgender-athletes-3606411fc12efffec95a893351624e1b",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/02/keeping-men-out-of-womens-sports/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-02-04-06",
       "date": "2025-02-04",
-      "text": "ICE deports parents of a child with brain cancer while she’s recovering.",
+      "text": "A family including a 10-year-old U.S. citizen recovering from brain cancer surgery was deported to Mexico after her undocumented parents were stopped at a Texas checkpoint on the way to her medical appointment.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Unlawful detentions and deportations",
         "Health and science",
         "ICE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/news/latino/us-citizen-child-recovering-brain-cancer-deported-mexico-undocumented-rcna196049",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2025/mar/18/deported-family-girl-brain-cancer",
+          "outlet": "The Guardian"
+        }
+      ]
     },
     {
       "id": "2025-02-04-05",
       "date": "2025-02-04",
-      "text": "Trump suggests to Netanyahu that the United States should send troops to Gaza in order to ethnic cleansing.",
+      "text": "At a news conference with Israeli Prime Minister Benjamin Netanyahu, Trump said the U.S. would \"take over\" Gaza and resettle its Palestinian residents elsewhere. Critics called it ethnic cleansing.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Gaza"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-netanyahu-washington-ceasefire-1c8deec4dd46177e08e07d669d595ed3",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/trump-netanyahu-set-pivotal-talks-middle-east-agenda-2025-02-04/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-04-04",
       "date": "2025-02-04",
-      "text": "Trump attempts to mediate an issue between his business partners between the Saudi Golf League, and the PGA to negotiate a dispute. Trump has a business interest during this settlement. He did this inside the Whitehouse.",
+      "text": "Trump met with PGA Tour leaders at the White House to help advance a deal with Saudi Arabia's sovereign wealth fund, which backs LIV Golf and has hosted tournaments at Trump's golf courses.",
       "heading": "Corruption",
       "tags": [
         "Conflict of interest",
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-pga-tour-monahan-liv-golf-pif-d2ef4945c2c6031ce04e3fbf9bb2e428",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/02/06/us/politics/trump-golf-pga-liv-monahan.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-02-04-03",
       "date": "2025-02-04",
-      "text": "Musk used X on February 4 to justify DOGE’s actions, claiming Treasury officials “break the law every hour” by approving payments he deemed fraudulent, without evidence.",
+      "text": "Elon Musk claimed without evidence that career Treasury officials were \"breaking the law\" by approving fraudulent payments.",
       "heading": "DOGE",
       "tags": [
         "DOGE lies/misinformation",
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.theverge.com/news/604996/elon-musk-trump-doge-usaid-treasury-payments",
+          "outlet": "The Verge"
+        },
+        {
+          "url": "https://www.cbpp.org/research/federal-budget/doge-access-to-treasury-payment-systems-raises-serious-risks",
+          "outlet": "Center on Budget and Policy Priorities"
+        }
+      ]
     },
     {
       "id": "2025-02-04-02",
       "date": "2025-02-04",
-      "text": "Trump was testing a strategy championed by his budget director nominee, Russ Vought, to “impound” federal funds—essentially withholding congressionally appropriated money, which is illegal and violates the Impoundment Act of 1973.",
+      "text": "The administration tested budget director nominee Russ Vought's strategy of \"impounding\" funds, withholding money Congress had approved. Critics said this violates the Impoundment Control Act of 1974.",
       "heading": "Abuse of Power",
       "tags": [
         "Impoundment violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/newsletters/politico-nightly/2025/02/05/origin-story-federal-aid-freeze-trump-vought-00202767",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2025/01/30/trump-impoundment-spending-control/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-02-04-01",
       "date": "2025-02-04",
-      "text": "DOGE targeted the Small Business Administration, the SBA granted DOGE access to all its systems, following similar moves at other agencies.",
+      "text": "DOGE staffers were reportedly given broad access to Small Business Administration systems, including HR, contracting and loan systems. Democrats demanded answers.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations",
         "Conflict of interest",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.wired.com/story/edward-coristine-big-balls-doge-federal-pay-roll-system/",
+          "outlet": "WIRED"
+        },
+        {
+          "url": "https://www.sbc.senate.gov/public/index.cfm/2025/2/ranking-member-markey-demands-answers-on-musk-and-doge-meddling-in-the-small-business-administration",
+          "outlet": "Senate Small Business Committee"
+        }
+      ]
     },
     {
       "id": "2025-02-03-02",
       "date": "2025-02-03",
-      "text": "Trump’s meme coin made almost $100 million in trading fees while small traders lost money (Reuters.",
+      "text": "Reuters reported that Trump's meme coin generated nearly $100 million in trading fees for entities behind it, while many small traders lost money.",
       "heading": "Corruption",
       "tags": [
         "Trump crypto",
         "Unhinged and odd social media posts"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/markets/currencies/trumps-meme-coin-made-nearly-100-million-trading-fees-small-traders-lost-money-2025-02-03/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/02/09/us/politics/trump-crypto-memecoin.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-02-03-01",
       "date": "2025-02-03",
-      "text": "Musk’s X posts calling USAID a “criminal organization” without evidence, coupled with Trump’s agreement to dismantle it, drew international criticism and raised eyebrows. Legal experts argued this violated Congress’s authority to create and dissolve agencies, fueling perceptions of unconstitutional action.",
+      "text": "Elon Musk called USAID \"a criminal organization\" without evidence and said Trump agreed it should be shut down. Legal experts said closing it would require Congress.",
       "heading": "DOGE",
       "tags": [
         "DOGE lies/misinformation"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-02-02-02",
-      "date": "2025-02-02",
-      "text": "Trump fires head of the CFPB, rendering it powerless. The CFPB was investigating Elon Musk.",
-      "heading": "DOGE",
-      "tags": [
-        "DOGE: Conflicts of interest",
-        "Authoritarian overreach"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2025/02/02/musk-usaid-time-00201987",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.cnn.com/2025/02/02/politics/usaid-officials-leave-musk-doge",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-02-02-01",
       "date": "2025-02-02",
-      "text": "DOGE was actively working to dismantle the U.S. Agency for International Development (USAID). Reports indicate that two top USAID security officials were placed on leave this day for resisting DOGE’s attempts to access restricted areas and classified information. This move was criticized as potentially illegal, as USAID’s status as an independent agency requires congressional approval for such changes, raising concerns about executive overreach and lack of oversight.",
+      "text": "Two top USAID security officials were placed on leave after trying to keep DOGE staff out of restricted areas, and USAID's chief of staff resigned.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/doge-musk-trump-classified-information-usaid-security-35101dee28a766e0d9705e0d47958611",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/more-usaid-staff-ousted-trump-administration-dismantles-aid-agency-2025-02-02/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-01-04",
       "date": "2025-02-01",
-      "text": "Treasury Secretary Scott Bessent granted DOGE staffers “read only” access to a sensitive federal payment system where over $5 trillion in government payments are sent each year, including social security, Medicare/Medicaid, tax refunds, veterans benefits etc.",
+      "text": "Treasury Secretary Scott Bessent gave DOGE staff access to the federal payment system, which sends out more than $5 trillion a year, including Social Security and Medicare payments. Treasury said the access was read-only.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "Health and science",
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2025/02/01/us/politics/elon-musk-doge-federal-payments-system.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/us-treasury-dept-gives-musks-doge-read-only-access-payment-systems-2025-02-04/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-01-03",
       "date": "2025-02-01",
-      "text": "Former Russian President Dmitry Medvedev cheered Musk’s move to \"plug USAID’s Deep Throat\" on X, interpreting it as a blow to American soft power, which underscored the global implications of these actions and further amplified concerns about the Trump Administration’s direction.",
+      "text": "Former Russian President Dmitry Medvedev praised Musk's effort to shut down USAID, calling it a \"smart move.\"",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Trump as a national security threat",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/02/05/trump-usaid-musk-doge-russia-iran",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/02/05/world/europe/usaid-russia-putin.html?smid=nytcore-ios-share",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-02-01-02",
       "date": "2025-02-01",
-      "text": "The U.S. Agency for International Development (USAID) website stopped functioning. This followed his public statements about dismantling the agency, which he discussed in detail with President Trump. Musk’s moves to interfere with USAID, a key foreign aid organization established by Congress—raised alarms among critics who argued that such actions exceeded executive authority and required congressional approval, potentially violating legal norms. The sudden outage of USAID’s online presence was seen as a tangible step toward Musk’s stated goal of shutting it down, prompting accusations of overreach and questions about the legality of bypassing legislative processes.",
+      "text": "USAID's website went offline as the administration moved to fold the agency into the State Department.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary",
         "DOGE: Acts of cruelty",
         "Embarrassing us"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/usaid-website-offline-trump-foreign-funding-freeze-9d2ecdaff5c74a9f6b0d6096fa2228ff",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/website-usaid-appears-be-offline-2025-02-01/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-02-01-01",
       "date": "2025-02-01",
-      "text": "Trump announces plans for the closure of the Consumer Financial Protection Bureau (CFPB) which had many cases pending against Elon Musk.",
+      "text": "Trump fired Consumer Financial Protection Bureau Director Rohit Chopra, the first step in efforts to shut down the agency. Critics noted the CFPB would have oversight of the payment service planned by Musk's X.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-chopra-consumer-financial-protection-bureau-47b6b39d0eff05ea0c9bca4eacf55b79",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.cnn.com/2025/02/01/business/rohit-chopra-cfpb-trump",
+          "outlet": "CNN"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-31-01",
+      "date": "2025-01-31",
+      "text": "David Lebryk, the Treasury Department's top career official, left the agency after resisting requests from Musk's DOGE team for access to the federal payment system.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Resignations in protest",
+        "DOGE: Law and privacy violations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/business/2025/01/31/elon-musk-treasury-department-payment-systems/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.nytimes.com/2025/01/31/us/politics/david-lebryk-treasury-resigns-musk.html",
+          "outlet": "The New York Times"
+        }
+      ]
     },
     {
       "id": "2025-01-30-02",
       "date": "2025-01-30",
-      "text": "President Donald Trump ordered the release of over 2 billion gallons of water from California's Lake Kaweah and Lake Success reservoirs. The stated purpose was to aid Southern California's firefighting efforts; however, the water did not reach the intended areas, leading to criticism from local farmers and officials who deemed the release unnecessary and potentially harmful to agricultural interests.",
+      "text": "On Trump's orders, the Army Corps of Engineers released billions of gallons of water from two Central California reservoirs, saying it would help fight Los Angeles wildfires. The water could not reach Southern California, and local officials worried about flooding and losing water needed for summer.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.latimes.com/environment/story/2025-01-31/trump-california-dams-opened-up",
+          "outlet": "Los Angeles Times"
+        },
+        {
+          "url": "https://www.washingtonpost.com/climate-environment/2025/03/07/trump-water-release-california-fires/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-01-30-01",
       "date": "2025-01-30",
-      "text": "Trump awards over $800,000 worth of stock from his media company “Trump Media”. This makes it so many members of his cabinet including Kash Patel and Linda McMahon are able to cash out money from his publicly traded company.",
+      "text": "Trump Media awarded shares worth about $800,000 each to board members Kash Patel and Linda McMahon, Trump's nominees for FBI director and education secretary. Patel declined the award, and McMahon said she would give up or sell her shares if confirmed.",
       "heading": "Corruption",
       "tags": [
         "Conflict of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.politico.com/news/2025/01/31/trump-media-patel-mcmahon-shares-00201841",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.cnbc.com/2025/01/31/trump-media-djt-stock-shares-kash-patel.html",
+          "outlet": "CNBC"
+        }
+      ]
     },
     {
       "id": "2025-01-29-04",
       "date": "2025-01-29",
-      "text": "A mid-air collision between an Army Blackhawk helicopter, and an American Eagle flight causes chaos around Washington D.C. Trump botches the response. Without evidence, blames DEI. Many are suspect of the timing given Musk’s role in the dismissal of the head of the FAA.",
+      "text": "After an Army helicopter collided with an American Eagle passenger jet near Washington, D.C., killing 67 people, Trump blamed diversity hiring policies at the FAA without evidence.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Warmongering",
         "Blatant lies"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-takes-aim-without-evidence-diversity-policies-over-midair-collision-2025-01-30/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/plane-crash-washington-dc-trump-dei-claims-3ac5486ec594d81e919e8ebbd9733869",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-01-29-03",
       "date": "2025-01-29",
-      "text": "DOGE's access to sensitive government data raised alarms about privacy violations. Observers drew parallels to historical abuses of data for harmful purposes, emphasizing the need for transparency and accountability in handling personal information.",
+      "text": "Federal employees sued over a new government-wide email system set up by Musk allies at the Office of Personnel Management, saying it collected their data without required privacy protections. Privacy advocates warned about DOGE's access to sensitive data.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/01/27/politics/federal-employees-email-system-privacy-concerns-lawsuit",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.wired.com/story/federal-workers-sue-over-doge-server/",
+          "outlet": "WIRED"
+        }
+      ]
     },
     {
       "id": "2025-01-29-02",
       "date": "2025-01-29",
-      "text": "Elon Musk, initiated a rapid restructuring of federal agencies aimed at reducing spending by up to $2 trillion. This \"slash-and-burn\" approach resulted in the dismissal of approximately 77,000 federal employees and the cancellation of numerous contracts.",
+      "text": "Musk's DOGE began rapid cuts across federal agencies, aiming to cut spending by up to $2 trillion, a goal Musk later called a best case. About 75,000 federal workers later accepted a deferred resignation offer.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/about-75000-us-federal-workers-accept-trump-administration-buyout-program-2025-02-13/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/musk-acknowledges-2-trillion-spending-cut-goal-long-shot-2025-01-09/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-01-29-01",
       "date": "2025-01-29",
-      "text": "The Office of Management and Budget (OMB), announced a comprehensive freeze on all federal grant funding. This abrupt action led to widespread uncertainty, particularly affecting nonprofits and state governments reliant on federal assistance.",
+      "text": "The Office of Management and Budget ordered a freeze on federal grants and loans, causing confusion for states, nonprofits and others. It rescinded the order two days later after a court challenge.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Anti-intellectualism",
         "Economy"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/donald-trump-pause-federal-grants-aid-6d41961940585544fa43a3f66550e7be",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/white-house-revokes-spending-freeze-face-legal-challenges-2025-01-29/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-01-28-02",
       "date": "2025-01-28",
-      "text": "Elon Musk sent an email to approximately two million federal employees outlining a \"Fork in the Road\" policy. This initiative aims to rapidly reduce the federal workforce by offering employees financial incentives to resign, with payments deferred over eight months.",
+      "text": "The Office of Personnel Management emailed about two million federal employees a \"Fork in the Road\" offer to resign and keep their pay until September, mirroring the email Musk sent Twitter staff in 2022.",
       "heading": "Government Dysfunction",
       "tags": [
         "Resignations in protest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/white-house-offers-incentives-federal-employees-resign-warns-downsizing-2025-01-28/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://abcnews.com/Politics/trump-administration-offers-federal-workers-payouts-resignations-move/story?id=118200352",
+          "outlet": "ABC News"
+        }
+      ]
     },
     {
       "id": "2025-01-28-01",
       "date": "2025-01-28",
-      "text": "Musk initiated a comprehensive overhaul of federal government data and AI systems. This operation involved deploying DOGE personnel to agencies like Agriculture, Defense, and Education to dismantle existing codebases and seize control of critical databases. The goal is to reduce federal spending by up to $2 trillion, but the process has led to significant unrest among federal employees and has sparked legal challenges",
+      "text": "Musk aides took control of the Office of Personnel Management and locked some career staff out of systems holding personal data on millions of federal workers, as DOGE teams spread to other agencies.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations",
         "Orwellian actions",
         "Anti-intellectualism"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/musk-aides-lock-government-workers-out-computer-systems-us-agency-sources-say-2025-01-31/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2025/01/10/musk-ramaswamy-doge-federal-agencies/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-01-27-02",
       "date": "2025-01-27",
-      "text": "Signed Executive Order banning transgender from the military. Source: Wikipedia",
+      "text": "Trump signed an executive order effectively banning transgender people from serving in the military.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Warmongering",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/01/27/politics/donald-trump-military-executive-orders",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/prioritizing-military-excellence-and-readiness/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-01-27-01",
       "date": "2025-01-27",
-      "text": "Trump illegally fired Gwynn Wilcox from the National Labor Relations Board (NLRB), effectively rendering the NLRB useless without her. Elon Musk, as many of the billionaires standing behind Trump during the inauguration have hundreds of pending cases in front of the NLRB for illegal labor practices.",
+      "text": "Trump fired National Labor Relations Board member Gwynne Wilcox, leaving the board without a quorum to decide cases. A judge reinstated her, but an appeals court later upheld the firing.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trump-fires-us-labor-board-member-hobbling-agency-amid-legal-battles-2025-01-28/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.reuters.com/legal/us-judge-reinstates-democratic-labor-board-member-fired-by-trump-2025-03-06/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-01-25-02",
       "date": "2025-01-25",
-      "text": "Elon Musk delivered a video address at a campaign event for Germany's Alternative for Germany (AfD) party, expressing enthusiasm for their platform. This endorsement of a far-right political party drew criticism and concerns about his involvement in foreign political affairs.",
+      "text": "Elon Musk spoke by video at a campaign rally for Germany's far-right Alternative for Germany (AfD) party, telling supporters there was \"too much focus on past guilt.\"",
       "heading": "DOGE",
       "tags": [
         "DOGE: Law and privacy violations",
         "Trump as a national security threat"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/europe/elon-musk-appears-video-german-far-right-campaign-event-2025-01-25/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2025/01/25/europe/elon-musk-germany-afd-protests-intl-latam",
+          "outlet": "CNN"
+        }
+      ]
     },
     {
       "id": "2025-01-25-01",
       "date": "2025-01-25",
-      "text": "President Trump suggested relocating over 1 million Palestinians from the Gaza Strip to other countries, proposing to \"clean out the whole thing.\" This statement raised international concerns regarding its feasibility and humanitarian implications.",
+      "text": "Trump suggested moving Palestinians from Gaza to Jordan and Egypt, saying \"we just clean out that whole thing.\" Both countries rejected the idea.",
       "heading": "War, National Security, and Foreign Policy",
       "tags": [
         "Gaza"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2025/01/25/politics/trump-gaza-strip-jordan-egypt",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://thehill.com/policy/international/5107238-trump-gaza-strip-cnn/",
+          "outlet": "The Hill"
+        }
+      ]
     },
     {
       "id": "2025-01-24-02",
       "date": "2025-01-24",
-      "text": "The Trump administration issued a notice implementing an executive order that called for stop-work orders on all existing foreign assistance awards, excluding specific waivers. This action affected numerous global health programs, raising concerns about the potential impact on international health initiatives.",
+      "text": "The State Department ordered work stopped on nearly all existing foreign aid programs, including HIV treatment programs, with few exceptions. A waiver for lifesaving aid followed days later.",
       "heading": "Abuse of Power",
       "tags": [
         "Impoundment violations"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://apnews.com/article/state-department-trump-foreign-aid-bf047e17ef64cb42a1a1b7fdf05caffa",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/trump-pause-applies-all-foreign-aid-israel-egypt-get-waiver-says-state-dept-memo-2025-01-24/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-01-24-01",
       "date": "2025-01-24",
-      "text": "Trump fires 17 Inspectors General from various departments. Inspectors General are independent agency watch dogs responsible for looking for corruption in government agencies, as well as waste, fraud, and abuse. He violated the law due to firing them without cause, and not giving 30 days notice to Congress. He has since not replaced those IG’s.",
+      "text": "Trump fired about 17 inspectors general, the independent watchdogs who investigate waste and fraud in federal agencies, without the 30 days' notice to Congress required by law. A judge later found the firings broke the law but declined to reinstate them.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.lawfaremedia.org/article/trump-fired-17-inspectors-general-was-it-legal",
+          "outlet": "Lawfare"
+        },
+        {
+          "url": "https://apnews.com/article/inspectors-general-fired-trump-ruling-87145a36a311ce6d4c2e2e4c3276c17d",
+          "outlet": "AP"
+        }
+      ]
     },
     {
       "id": "2025-01-23-02",
       "date": "2025-01-23",
-      "text": "The watchdog group American Oversight issued warnings to Musk's Department of Government Efficiency (DOGE) regarding potential conflicts of interest. Concerns centered on Musk's dual roles as a private entrepreneur and a government official, particularly regarding the preservation of federal records and adherence to ethical guidelines.",
+      "text": "The watchdog group American Oversight warned Musk and federal agencies that DOGE must preserve its records under the Federal Records Act, citing Musk's potential conflicts of interest. Other groups sued DOGE over transparency rules.",
       "heading": "DOGE",
       "tags": [
         "DOGE: Conflicts of interest"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://americanoversight.org/press-release/new-american-oversight-warns-musk-and-federal-agencies-against-violating-the-federal-records-act/",
+          "outlet": "American Oversight"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2025/01/20/doge-trump-musk-ramaswamy/",
+          "outlet": "The Washington Post"
+        }
+      ]
     },
     {
       "id": "2025-01-23-01",
       "date": "2025-01-23",
-      "text": "Elon Musk faced backlash after making straight-arm gestures at an inauguration event. The gestures were widely interpreted as mimicking a Nazi salute, leading to public outrage. Musk attempted to downplay the incident by making light of it on social media, but organizations like the Anti-Defamation League condemned his actions as inappropriate and offensive.",
+      "text": "Elon Musk faced criticism for gestures at an inauguration event that many said resembled a Nazi salute. He responded with Nazi-themed puns, which the Anti-Defamation League condemned.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Racism: Nazi or Nazi-adjacent",
         "Unhinged and odd social media posts",
         "Orwellian actions"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.npr.org/2025/01/23/nx-s1-5269719/elon-musk-salute-inauguration-day-nazis",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.axios.com/2025/01/23/elon-musk-nazi-joke-adl",
+          "outlet": "Axios"
+        }
+      ]
     },
     {
       "id": "2025-01-22-02",
       "date": "2025-01-22",
-      "text": "Appoints Elon Musk the head of the Department of Government Efficiency (DOGE) despite Musk’s many conflicts of interest. The goal for DOGE is to reduce government spending by $2.5 trillion, which includes massive government layoffs, massive government spending on the backs of people who depend on government subsidies.",
+      "text": "Trump created the \"Department of Government Efficiency\" (DOGE), led by Elon Musk, despite Musk's many business dealings with the government. Musk had set a goal of cutting $2 trillion in spending, which he later called a best case.",
       "heading": "Government Dysfunction",
       "tags": [
         "Economy",
         "DOGE: Conflicts of interest",
         "DOGE: Acts of cruelty"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/establishing-and-implementing-the-presidents-department-of-government-efficiency/",
+          "outlet": "The White House"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/musk-acknowledges-2-trillion-spending-cut-goal-long-shot-2025-01-09/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-01-22-01",
       "date": "2025-01-22",
-      "text": "In a slurry of tweets, attacked the independent judicial branch of the government",
+      "text": "A federal judge blocked Trump's birthright citizenship order, calling it \"blatantly unconstitutional.\" Trump said he would appeal.",
       "heading": "Abuse of Power",
       "tags": [
         "Obstruction of Congress/Judiciary"
       ],
-      "sources": []
-    },
-    {
-      "id": "2025-01-21-02",
-      "date": "2025-01-21",
-      "text": "Leading Democrats demanded an investigation into Elon Musk for potential criminal corruption linked to his involvement in government operations under President Trump. Concerns were raised over the cancellation of a $2.4 billion FAA contract with Verizon, which was replaced by Musk's company, Starlink. Lawmakers alleged conflicts of interest, given Musk's substantial financial gains from government contracts, and questioned his role as a special government employee influencing federal bodies, including the FAA.",
-      "heading": "DOGE",
-      "tags": [
-        "DOGE: Conflicts of interest",
-        "DOGE: Acts of cruelty"
-      ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-judge-hear-states-bid-block-trump-birthright-citizenship-order-2025-01-23/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.freep.com/story/news/politics/2025/01/23/trump-appeal-birthright-citizenship-ruling/77913420007/",
+          "outlet": "Detroit Free Press"
+        }
+      ]
     },
     {
       "id": "2025-01-21-01",
       "date": "2025-01-21",
-      "text": "Trump issues a blanket pardon for all those convicted of storming the Capitol on January 6, 2021. This includes violent people who were convicted of Seditious Conspiracy, beating cops, and people charged in separate crimes of sexual violence in children.",
+      "text": "Trump pardoned about 1,500 people charged in the January 6, 2021, Capitol attack and commuted the sentences of 14 others, including leaders convicted of seditious conspiracy and people convicted of assaulting police.",
       "heading": "Corruption",
       "tags": [
         "Controversial pardons",
         "Malicious prosecutions",
         "Blatant lies"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.npr.org/2025/01/20/g-s1-36809/trump-pardons-january-6-riot",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/trump-preparing-issue-sweeping-pardons-defendants-charged-jan-6-attack-abc-news-2025-01-20/",
+          "outlet": "Reuters"
+        }
+      ]
     },
     {
       "id": "2025-01-20-05",
       "date": "2025-01-20",
-      "text": "Trump signs Executive Order 13985 banning DEI in government",
+      "text": "Trump signed an executive order ending diversity, equity and inclusion (DEI) programs in the federal government. A separate order the next day revoked Biden's Executive Order 13985 on racial equity.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/ending-radical-and-wasteful-government-dei-programs-and-preferencing/",
+          "outlet": "The White House"
+        },
+        {
+          "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12497/IN12497.2.pdf",
+          "outlet": "Congressional Research Service"
+        }
+      ]
     },
     {
       "id": "2025-01-20-04",
       "date": "2025-01-20",
-      "text": "Executive Order: Defending Women from Gender Ideology Extremism and Restoring Biological Truth to the Federal Government",
+      "text": "Trump signed an executive order titled \"Defending Women from Gender Ideology Extremism,\" declaring that the federal government recognizes only two sexes, male and female.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/",
+          "outlet": "The White House"
+        },
+        {
+          "url": "https://www.presidency.ucsb.edu/documents/executive-order-14168-defending-women-from-gender-ideology-extremism-and-restoring",
+          "outlet": "The American Presidency Project"
+        }
+      ]
     },
     {
       "id": "2025-01-20-03",
       "date": "2025-01-20",
-      "text": "Issued Executive Order reversing birthright citizenship, usurping the 14th Amendment.",
+      "text": "Trump signed an executive order to end birthright citizenship for many children born in the U.S. In June 2026, the Supreme Court ruled the order unconstitutional under the 14th Amendment.",
       "heading": "Immigration and ICE",
       "tags": [
         "Immigration",
         "Authoritarian overreach"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/lawsuits-challenge-trumps-birthright-citizenship-other-orders-2025-01-21/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/25pdf/25-365_4hdj.pdf",
+          "outlet": "Supreme Court"
+        }
+      ]
     },
     {
       "id": "2025-01-20-02",
       "date": "2025-01-20",
-      "text": "Trump unveils an energy strategy which favors oil and gas, some of his biggest campaign donors. Some of the richest men in the world attended his inauguration, and donated to his inauguration fund, when they did not give to Biden, or any other past president, including Trump’s first term.",
+      "text": "Trump declared a \"national energy emergency\" to boost oil, gas and coal production, while excluding wind and solar. Business leaders and tech billionaires who attended his inauguration were among donors to a record $239 million inaugural fund.",
       "heading": "Corruption",
       "tags": [
         "Pay-to-play"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/energy/trumps-energy-actions-his-first-day-2025-01-21/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/major-corporate-interests-megadonors-gave-239-million-fund-trumps-inau-rcna202074",
+          "outlet": "NBC News"
+        }
+      ]
     },
     {
       "id": "2025-01-20-01",
       "date": "2025-01-20",
-      "text": "Trump issues a flurry of executive orders including reversing DEI, pulling the U.S. out of the Paris Climate Accords, the World Health Organization.",
+      "text": "On his first day, Trump signed a flurry of executive orders, including ending diversity programs and withdrawing the U.S. from the Paris climate agreement and the World Health Organization.",
       "heading": "Cruelty and Bigotry",
       "tags": [
         "Scapegoating DEI",
         "Health and science"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2025/jan/20/tump-executive-orders-list",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/withdrawing-the-united-states-from-the-worldhealth-organization/",
+          "outlet": "The White House"
+        }
+      ]
     },
     {
       "id": "2025-01-17-01",
       "date": "2025-01-17",
-      "text": "Trump sets up a meme coin, which is technically legal, but highly suspect due to its propensity of allowing foreign governments to be able to funnel money to him.",
+      "text": "Trump launched a meme coin, $TRUMP, days before taking office. Ethics experts warned it could let foreign governments and others enrich him and seek influence.",
       "heading": "Corruption",
       "tags": [
         "Trump crypto",
         "Unhinged and odd social media posts"
       ],
-      "sources": []
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/trumps-new-crypto-coin-sparks-ethics-concerns-2025-01-20/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2025/01/19/trump-meme-coin-crypto/",
+          "outlet": "The Washington Post"
+        }
+      ]
     }
   ]
 }

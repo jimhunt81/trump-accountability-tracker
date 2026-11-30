@@ -17541,21 +17541,47 @@ Same rules as batches 1 to 13 (reputable, established outlets, court documents a
   - Before: Termination of Legal Aid for Unaccompanied Migrant Children: The administration halted funding for a program providing legal representation to unaccompanied migrant children. This decision affects over $200 million in federal grants, limiting legal support for these minors and raising concerns about their vulnerability to exploitation and trafficking.
   - After: The administration cut funding for a program that provides lawyers for unaccompanied migrant children. A federal judge temporarily blocked the cut.
 
-## Batch 15 (2026-11-30): March 22, 2025 back to February 25, 2025
+## Batch 15 (2026-11-30): March 22, 2025 back to January 17, 2025
 
 Same rules as batches 1 to 14 (reputable, established outlets, court documents and official government pages; no unofficial archive sites). No official Truth Social post URL was verified through a news article linking it directly, so entries about his posts cite news coverage.
 
 ### Summary
-- Batch range: 2025-03-22 back to 2025-02-25 (99 entries remain in the range after deletions; 98 of them now have sources).
-- Entries that got new sources: 108.
-- Rewritten: 116. Deleted: 2. Corrected, with a note: 116.
-- Site-wide entries with at least one source: 3721 of 3932.
+- Batch range: 2025-03-22 back to 2025-01-17 (187 entries remain in the range after deletions; 187 of them now have sources).
+- Entries that got new sources: 197.
+- Rewritten: 205. Deleted: 15. Corrected, with a note: 205.
+- Site-wide entries with at least one source: 3810 of 3919.
 
 ### Deleted
 - `2025-03-21-09`: The Trump Administration all but extorts Paul Weiss law firm, among others, by revoking their security clearance. Then to rescind that executive order, they offer legal services. He is doing this with other law firms as well.
   - Reason: Duplicate of 2025-03-23-01 (Paul, Weiss order withdrawn after $40 million pro bono deal); merged.
 - `2025-03-21-03`: Trump deports a Venezuelan soccer star to the prison in El Salvador who was seeking asylum. They said it was over his tattoos, when it was a Real Madrid tattoo. This was one of those deported to El Salvador.
   - Reason: Duplicate of 2025-03-25-05 (Venezuelan deported to El Salvador over a Real Madrid tattoo); merged.
+- `2025-02-24-03`: Stocks dropped another 4% after a week of declines, driven by DOGE cuts, Ukraine aid news, and rebate uncertainty. Economists warned of a looming recession, calling the approach mean to workers and raising eyebrows about economic policy recklessness under Trump and Musk.
+  - Reason: Duplicate of 2025-02-22-02 (stock decline after weak economic data); merged. The 4% figure was not supported.
+- `2025-02-24-02`: Whistleblowers alleged Musk’s DOGE team used the IRS’s Income Data Verification System (IDVS) to leak tax records of Democratic donors to conservative media.
+  - Reason: No credible reporting found that DOGE used an IRS system to leak Democratic donors' tax records. DOGE's effort to access IRS data is covered in 2025-02-21-02.
+- `2025-02-22-01`: Federal layoffs target the V.A.
+  - Reason: Duplicate of 2025-02-23-01 (VA firings); merged.
+- `2025-02-21-01`: Musk’s DOGE team reportedly rerouted Treasury funds away from social programs toward defense contractors, despite judicial limits on their authority.
+  - Reason: No credible reporting found. Treasury said DOGE had read-only access and that no payments were rerouted.
+- `2025-02-20-02`: Trump freezes more foreign spending, as well as Ukraine aid, calling it “wasteful spending”.
+  - Reason: No credible reporting found of a new foreign aid or Ukraine aid freeze on this date. The January foreign aid freeze is covered in 2025-01-24-02.
+- `2025-02-18-02`: Edward Coristine aka Big Balls, a DOGE “senior advisor,” was linked to FEMA layoffs, despite his lack of disaster management experience and past data-leak allegations.
+  - Reason: Duplicate of 2025-02-16-03 (scrutiny of DOGE staffer Edward Coristine); merged.
+- `2025-02-17-02`: Firing of top military leaders, including the Joint Chief Chairman and Navy chief, continued to stir controversy. Described as a loyalty purge by critics, this abrupt move without analysis was seen as an abuse of power and cruel to decorated officers, raising eyebrows about Trump’s intent to militarize his agenda with DOGE’s backing.
+  - Reason: Duplicate of 2025-02-23-02 (firing of top military leaders on February 21); merged.
+- `2025-02-16-02`: Social Security Administrator Michelle King resigns after resisting handing over sensitive records at DOGE.
+  - Reason: Duplicate of 2025-02-17-01 (Michelle King leaves SSA; Leland Dudek named acting commissioner); merged.
+- `2025-02-13-01`: Several USAID officials resign in protest of the dismantling of the agency
+  - Reason: Duplicate of 2025-02-02-01 (USAID officials resign or are put on leave over DOGE); merged.
+- `2025-02-10-06`: $900 million in research contracts are cut in the Department of Education.
+  - Reason: Duplicate of 2025-02-08-01 (about $900 million in Education Department research contracts cut); merged.
+- `2025-02-10-05`: Acting CFPB Director Russell Vought halts all CFPB work and activity, effectively paralyzing the agency.
+  - Reason: Duplicate of 2025-02-09-02 (Vought orders CFPB staff to halt work); merged.
+- `2025-02-02-02`: Trump fires head of the CFPB, rendering it powerless. The CFPB was investigating Elon Musk.
+  - Reason: Duplicate of 2025-02-01-01 (Trump fires CFPB Director Rohit Chopra); merged.
+- `2025-01-21-02`: Leading Democrats demanded an investigation into Elon Musk for potential criminal corruption linked to his involvement in government operations under President Trump. Concerns were raised over the cancellation of a $2.4 billion FAA contract with Verizon, which was replaced by Musk's company, Starlink. Lawmakers alleged conflicts of interest, given Musk's substantial financial gains from government contracts, and questioned his role as a special government employee influencing federal bodies, including the FAA.
+  - Reason: Duplicate of 2025-02-26-03 (Musk, the FAA and the Verizon contract); merged. The Democrats' demand for an investigation came in March 2025.
 
 ### Moved to the correct date
 - `2025-04-16-07` is now `2026-04-16-06`
@@ -17575,6 +17601,11 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - `2025-03-13-03` is now `2026-03-13-03`
 - `2025-03-13-02` is now `2026-03-13-02`
 - `2025-03-13-01` is now `2026-03-13-01`
+- `2025-02-18-03` is now `2025-01-31-01`
+- `2025-02-14-05` is now `2025-02-13-02`
+- `2025-02-14-03` is now `2025-02-22-03`
+- `2025-02-12-03` is now `2025-02-18-05`
+- `2025-02-11-03` is now `2025-02-25-03`
 
 ### Corrections (the wording changed to match reporting)
 - `2025-04-16-07`: Moved to its correct 2026 date.
@@ -17689,10 +17720,99 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - `2025-02-28-01`: Rewrote neutrally and added sources.
 - `2025-02-27-02`: Removed an unsupported claim that Trump could not read the letter; added sources.
 - `2025-02-27-01`: Added details and sources.
-- `2025-02-26-03`: Corrected: this was reported, not announced by Musk. Added the outcome and sources.
+- `2025-02-26-03`: Corrected: this was reported, not announced by Musk. Merged duplicate entry 2025-01-21-02. Added the outcome and sources.
 - `2025-02-26-02`: Added details and sources.
 - `2025-02-26-01`: Corrected: the clash with Transportation Secretary Duffy came at a later meeting (see March 6, 2025). Removed opinion; added sources.
+- `2025-02-25-02`: Added details and sources.
 - `2025-02-25-01`: Added details and sources.
+- `2025-02-24-04`: Rewrote neutrally and added sources.
+- `2025-02-24-01`: Corrected: the EU's sanctions targeted Russia, not the U.S.; added the U.N. vote and sources.
+- `2025-02-23-03`: Added details and sources.
+- `2025-02-23-02`: Corrected: the firings happened February 21; removed an unsupported claim about Iran missile tests. Merged duplicate entry 2025-02-17-02. Added sources.
+- `2025-02-23-01`: Merged duplicate entry 2025-02-22-01. Added details and sources.
+- `2025-02-22-02`: Corrected the figures; merged duplicate entry 2025-02-24-03. Added sources.
+- `2025-02-21-02`: Corrected the system's name and added the outcome; added sources.
+- `2025-02-20-04`: Corrected the quotation and added sources.
+- `2025-02-20-03`: Corrected: it was rescheduled. Removed an unsupported claim. Added sources.
+- `2025-02-20-01`: Corrected the details and added sources.
+- `2025-02-19-02`: Attributed the motive to reports and added sources.
+- `2025-02-19-01`: Added details and sources.
+- `2025-02-18-04`: Added context and sources.
+- `2025-02-18-03`: Corrected: one senior official, not several mid-level officials, left, on January 31. Moved to the correct date and added sources.
+- `2025-02-18-01`: Added details and sources.
+- `2025-02-17-01`: Merged duplicate entry 2025-02-16-02. Added sources.
+- `2025-02-16-03`: Merged duplicate entry 2025-02-18-02. Added details and sources.
+- `2025-02-16-01`: Corrected: no judge had blocked DOGE at OPM or Education by this date. Added sources.
+- `2025-02-15-03`: Corrected: the 50% figure was not supported. Removed an unsupported claim about Kash Patel. Added sources.
+- `2025-02-15-02`: Added details and sources.
+- `2025-02-15-01`: Added sources.
+- `2025-02-14-05`: Moved to the correct date (the firings were on February 13). Condensed and added sources.
+- `2025-02-14-04`: Corrected the details and added the outcome and sources.
+- `2025-02-14-03`: Corrected: this happened February 22. Moved to the correct date and added sources.
+- `2025-02-14-02`: Corrected: the bird flu staff were at USDA. Added sources.
+- `2025-02-14-01`: Corrected the figure and added sources.
+- `2025-02-12-04`: Added details and sources.
+- `2025-02-12-03`: Moved to the correct date (February 18) and added sources.
+- `2025-02-12-02`: Corrected: no purchase was announced or made. Added sources.
+- `2025-02-12-01`: Rewrote: the motive was a concern raised in the lawsuit, not an established fact. Added sources.
+- `2025-02-11-03`: Moved to the correct date (February 25) and added sources.
+- `2025-02-11-02`: Corrected: FEMA clawed back New York City's grants rather than redirecting funds; removed unsupported legal conclusions. Added sources.
+- `2025-02-11-01`: Corrected the details and added sources.
+- `2025-02-10-07`: Removed an example that was not tied to this order; added sources.
+- `2025-02-10-04`: Added details and sources.
+- `2025-02-10-03`: Corrected the details and attributed the quid pro quo claim; added sources.
+- `2025-02-10-02`: Rewrote neutrally and added sources.
+- `2025-02-10-01`: Added details and sources.
+- `2025-02-09-04`: Attributed the rebuttal to legal experts and added sources.
+- `2025-02-09-03`: Removed opinion and added sources.
+- `2025-02-09-02`: Merged duplicate entry 2025-02-10-05. Removed opinion; added sources.
+- `2025-02-09-01`: Added sources.
+- `2025-02-08-03`: Corrected: replaced claims sourced to social media posts with reported facts. Added sources.
+- `2025-02-08-02`: Corrected the details and added sources.
+- `2025-02-08-01`: Merged duplicate entry 2025-02-10-06. Added sources.
+- `2025-02-07-03`: Corrected: building security, not DOGE, denied entry. Added sources.
+- `2025-02-07-02`: Removed opinion and added sources.
+- `2025-02-07-01`: Added details and sources.
+- `2025-02-06-01`: Removed speculation about motive and added sources.
+- `2025-02-05-01`: Added sources.
+- `2025-02-04-06`: Corrected the details and added sources.
+- `2025-02-04-05`: Corrected the details and attributed the characterization; added sources.
+- `2025-02-04-04`: Rewrote neutrally and added sources.
+- `2025-02-04-03`: Corrected the quotation and added sources.
+- `2025-02-04-02`: Attributed the legal claim to critics and added sources.
+- `2025-02-04-01`: Added details and sources.
+- `2025-02-03-02`: Added sources.
+- `2025-02-03-01`: Added sources.
+- `2025-02-02-01`: Merged duplicate entry 2025-02-13-01. Added sources.
+- `2025-02-01-04`: Added sources.
+- `2025-02-01-03`: Added sources.
+- `2025-02-01-02`: Condensed and added sources.
+- `2025-02-01-01`: Merged duplicate entry 2025-02-02-02. Corrected: the CFPB had no known cases against Musk. Added sources.
+- `2025-01-30-02`: Corrected the details and added sources.
+- `2025-01-30-01`: Corrected the details and added sources.
+- `2025-01-29-04`: Removed speculation and added sources.
+- `2025-01-29-03`: Rewrote with specific reported facts and added sources.
+- `2025-01-29-02`: Corrected: the 77,000 figure was workers who accepted buyouts, not dismissals. Added sources.
+- `2025-01-29-01`: Added the outcome and sources.
+- `2025-01-28-02`: Corrected: the email came from OPM. Added sources.
+- `2025-01-28-01`: Corrected: replaced unsupported claims with reported facts. Added sources.
+- `2025-01-27-02`: Replaced a Wikipedia citation with news and official sources.
+- `2025-01-27-01`: Rewrote neutrally, added the outcome and sources.
+- `2025-01-25-02`: Added details and sources.
+- `2025-01-25-01`: Corrected the quotation and added sources.
+- `2025-01-24-02`: Added details and sources.
+- `2025-01-24-01`: Added details and sources.
+- `2025-01-23-02`: Added sources.
+- `2025-01-23-01`: Condensed and added sources.
+- `2025-01-22-02`: Corrected the figure and added sources.
+- `2025-01-22-01`: Corrected: the original claim was too vague to verify; replaced with the reported clash with the courts. Added sources.
+- `2025-01-21-01`: Rewrote neutrally and added sources.
+- `2025-01-20-05`: Corrected: Executive Order 13985 was Biden's order, which Trump revoked. Added sources.
+- `2025-01-20-04`: Added a summary and sources.
+- `2025-01-20-03`: Rewrote neutrally, added the outcome and sources.
+- `2025-01-20-02`: Rewrote neutrally and corrected the details; added sources.
+- `2025-01-20-01`: Added sources.
+- `2025-01-17-01`: Rewrote neutrally and added sources.
 
 ### Sources added
 - `2025-03-22-06`: [Maine Public](https://www.mainepublic.org/politics/2025-03-23/donald-trump-demands-full-throated-apology-from-janet-mills-after-clash-over-transgender-athletes); [NEWS CENTER Maine](https://www.newscentermaine.com/article/news/politics/national-politics/president-donald-trump-truth-social-post-maine-governor-janet-mills-apology/97-e285e92c-f6bc-4097-abb3-4b3e2e273fe7)
@@ -17799,10 +17919,99 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - `2025-02-28-01`: [AP](https://apnews.com/article/trump-zelenskyy-vance-transcript-oval-office-80685f5727628c64065da81525f8f0cf); [Reuters](https://www.reuters.com/world/trump-zelenskiy-sign-minerals-deal-white-house-meeting-2025-02-28/)
 - `2025-02-27-02`: [Reuters](https://www.reuters.com/world/uk/king-charles-invites-trump-unprecedented-second-uk-state-visit-2025-02-27/); [BBC](https://www.bbc.com/news/articles/c5yxxpxe5qko)
 - `2025-02-27-01`: [The Guardian](https://www.theguardian.com/us-news/2025/feb/26/trump-european-union-tariffs); [BBC](https://www.bbc.com/news/articles/c05ml3q2gn7o)
-- `2025-02-26-03`: [The Washington Post](https://www.washingtonpost.com/business/2025/02/26/musk-starlink-doge-faa-verizon/); [Reuters](https://www.reuters.com/business/media-telecom/us-faa-not-considering-replacing-l3harris-verizon-contracts-with-musks-starlink-2025-07-16/)
+- `2025-02-26-03`: [The Washington Post](https://www.washingtonpost.com/business/2025/02/26/musk-starlink-doge-faa-verizon/); [Reuters](https://www.reuters.com/business/media-telecom/us-faa-not-considering-replacing-l3harris-verizon-contracts-with-musks-starlink-2025-07-16/); [The Guardian](https://www.theguardian.com/us-news/2025/mar/17/democrats-elon-musk-investigation)
 - `2025-02-26-02`: [CNN](https://www.cnn.com/2025/02/26/world/trump-promotes-gaza-plan-ai-video-intl); [NBC News](https://www.nbcnews.com/tech/internet/trump-gaza-ai-video-propaganda-machine-rcna194097)
 - `2025-02-26-01`: [AP](https://apnews.com/article/trump-elon-musk-doge-cabinet-briefing-d7c881a79a57a9014a915d815280a790); [The Washington Post](https://www.washingtonpost.com/politics/2025/02/26/trump-musk-cabinet-meeting/)
+- `2025-02-25-02`: [AP](https://apnews.com/article/town-halls-musk-doge-trump-gop-749d91ea516284057e4c7bcb1615527e); [NBC News](https://www.nbcnews.com/politics/congress/republicans-advised-avoid-person-town-halls-confrontations-cuts-go-vir-rcna194689)
 - `2025-02-25-01`: [The Washington Post](https://www.washingtonpost.com/politics/2025/02/26/veterans-affairs-contracts-canceled-reversal/); [NPR](https://www.npr.org/2025/02/27/nx-s1-5310280/veterans-groups-raise-the-alarm-about-doge-cuts-at-the-va)
+- `2025-02-24-04`: [PBS News](https://www.pbs.org/newshour/world/watch-macron-corrects-trump-after-he-says-european-support-for-ukraine-was-a-loan); [Time](https://time.com/7261261/macron-trump-ukraine/)
+- `2025-02-24-01`: [AP](https://apnews.com/article/un-russia-ukraine-war-resolution-trump-zelenskyy-cde221e5850196776525403e788c272c); [UN News](https://news.un.org/en/story/2025/02/1160456)
+- `2025-02-23-03`: [Reuters](https://www.reuters.com/legal/us-says-it-will-drop-immigration-case-against-spacex-2025-02-21/); [The New York Times](https://www.nytimes.com/2025/02/20/us/politics/spacex-elon-musk-discrimination-doj.html)
+- `2025-02-23-02`: [Reuters](https://www.reuters.com/world/us/trump-pushes-out-top-us-general-nominates-retired-three-star-2025-02-22/); [CNN](https://www.cnn.com/2025/02/21/politics/trump-fires-top-us-general-cq-brown)
+- `2025-02-23-01`: [VA News](https://news.va.gov/press-room/va-dismisses-more-than-1000-employees/); [WVXU](https://www.wvxu.org/local-news/2025-02-28/protest-cincinnati-va-government-cuts); [ABC7 Chicago](https://abc7chicago.com/post/federal-workers-rally-chicago-jesse-brown-va-west-side-protest-mass-layoffs-president-donald-trumps-administration/15957573/)
+- `2025-02-22-02`: [AP](https://apnews.com/article/stock-markets-earnings-economy-fed-cb7171a5bb3bc3d64c9247454d753d06); [Reuters](https://www.reuters.com/markets/us/us-consumer-sentiment-plunges-february-tariff-worries-2025-02-21/)
+- `2025-02-21-02`: [AP](https://apnews.com/article/doge-treasury-irs-taxpayer-data-musk-7d6b80e429106250afa6d02e55a981b1); [Politico](https://www.politico.com/news/2025/02/20/treasury-irs-data-white-house-doge-00205391)
+- `2025-02-20-04`: [Reuters](https://www.reuters.com/world/us/elon-musk-wields-chainsaw-conservative-gathering-gift-argentinas-milei-2025-02-21/); [AP](https://apnews.com/article/musk-chainsaw-trump-doge-6568e9e0cfc42ad6cdcfd58a409eb312)
+- `2025-02-20-03`: [AP](https://apnews.com/article/vaccines-cdc-rfk-trump-acip-74ad20e0a5430bfd6b48d35900c34d13); [Reuters](https://www.reuters.com/world/us/us-cdc-vaccine-advisory-meeting-be-postponed-stat-news-reports-2025-02-20/)
+- `2025-02-20-01`: [Reuters](https://www.reuters.com/world/us/us-irs-expected-fire-6700-employees-thursday-trump-downsizing-spree-2025-02-20/); [The Washington Post](https://www.washingtonpost.com/business/2025/02/21/irs-layoffs-tax-refunds/)
+- `2025-02-19-02`: [Business Insider](https://www.businessinsider.com/x-advertisers-back-again-investors-musk-trump-2025-2); [Reuters](https://www.reuters.com/business/amazon-ramps-up-ad-spending-elon-musks-x-wsj-reports-2025-01-30/)
+- `2025-02-19-01`: [Reuters](https://www.reuters.com/world/us/washington-prosecutor-probes-threats-against-doge-names-schumer-target-2025-02-19/); [The Washington Post](https://www.washingtonpost.com/dc-md-va/2025/02/19/trump-justice-operation-whirlwind-democrats/)
+- `2025-02-18-04`: [AP](https://apnews.com/article/trump-zelenskyy-ukraine-russia-war-7d18400b935166773bbd3b3323c8aa5f); [Politico](https://www.politico.com/news/2025/02/19/trump-attacks-zelenskyy-as-a-dictator-without-elections-who-duped-us-00204881)
+- `2025-02-18-03`: [The Washington Post](https://www.washingtonpost.com/business/2025/01/31/elon-musk-treasury-department-payment-systems/); [The New York Times](https://www.nytimes.com/2025/01/31/us/politics/david-lebryk-treasury-resigns-musk.html)
+- `2025-02-18-01`: [Reuters](https://www.reuters.com/world/us/us-social-security-administration-cut-7000-workers-2025-03-01/); [Social Security Administration](https://www.ssa.gov/news/en/press/releases/2025-02-28.html)
+- `2025-02-17-01`: [AP](https://apnews.com/article/social-security-elon-musk-doge-164c91f8477d5e7833af7f6de4bbde57); [The Washington Post](https://www.washingtonpost.com/politics/2025/02/17/doge-social-security-musk/)
+- `2025-02-16-03`: [The Washington Post](https://www.washingtonpost.com/climate-environment/2025/02/07/musk-trump-fema-doge/); [Gizmodo](https://gizmodo.com/doge-staffer-previously-fired-from-cybersecurity-company-for-leaking-secrets-2000561131)
+- `2025-02-16-01`: [AP](https://apnews.com/article/trump-education-doge-musk-lawsuit-46f348d9d1b55076b0eb6da35eeb75a0); [Reuters](https://www.reuters.com/world/us/us-judge-blocks-musks-doge-team-accessing-education-department-opm-data-2025-02-24/)
+- `2025-02-15-03`: [The New York Times](https://www.nytimes.com/2025/02/18/us/politics/fda-cdc-health-department-trump.html)
+- `2025-02-15-02`: [Reuters](https://www.reuters.com/world/us/fda-staff-reviewing-musks-neuralink-were-included-doge-employee-firings-sources-2025-02-17/); [Reuters](https://www.reuters.com/world/us/us-fda-asks-fired-scientists-return-including-some-reviewing-musks-neuralink-2025-02-22/)
+- `2025-02-15-01`: [Reuters](https://www.reuters.com/world/us/trumps-white-house-musks-tactics-frustrate-some-senior-officials-sources-say-2025-02-14/); [The Washington Post](https://www.washingtonpost.com/business/2025/02/21/doge-cuts-frustration-musk-trump/)
+- `2025-02-14-05`: [AP](https://apnews.com/article/nuclear-doge-firings-trump-federal-916e6819104f04f44c345b7dde4904d5); [CNN](https://www.cnn.com/2025/02/17/climate/trump-nnsa-nuclear-staff-reinstated)
+- `2025-02-14-04`: [Federal Register](https://www.federalregister.gov/documents/2025/04/23/2025-06904/improving-performance-accountability-and-responsiveness-in-the-civil-service); [Federal Register](https://www.federalregister.gov/documents/2026/02/06/2026-02375/improving-performance-accountability-and-responsiveness-in-the-civil-service)
+- `2025-02-14-03`: [Reuters](https://www.reuters.com/world/us/musk-orders-us-federal-workers-report-work-or-get-fired-2025-02-22/); [The Washington Post](https://www.washingtonpost.com/nation/2025/02/22/musk-email-federal-workers/)
+- `2025-02-14-02`: [AP](https://apnews.com/article/usda-firings-doge-bird-flu-trump-fdd6495cbe44c96d471ae8c6cf4dd0a8); [Science](https://www.science.org/content/article/more-nih-job-cuts-coming-agency-scientists-already-reeling-after-week-firings)
+- `2025-02-14-01`: [Reuters](https://www.reuters.com/world/us/thousands-fired-trump-musk-take-ax-us-government-offices-2025-02-14/); [Reuters](https://www.reuters.com/world/us/trumps-white-house-musks-tactics-frustrate-some-senior-officials-sources-say-2025-02-14/)
+- `2025-02-12-04`: [Reuters](https://www.reuters.com/world/us/kennedy-center-board-with-trump-new-chair-fires-its-president-2025-02-12/); [NPR](https://www.npr.org/2025/02/12/nx-s1-5294697/trump-kennedy-center-chairman)
+- `2025-02-12-03`: [CNBC](https://www.cnbc.com/2025/02/18/white-house-x-immigrants-deportation-shackles-asmr-video.html); [Newsweek](https://www.newsweek.com/white-house-asmr-ice-deportation-video-2033313)
+- `2025-02-12-02`: [The Washington Post](https://www.washingtonpost.com/technology/2025/02/13/armored-tesla-state-musk-trump/); [Axios](https://www.axios.com/2025/02/13/musk-contract-armored-tesla)
+- `2025-02-12-01`: [AP](https://apnews.com/article/doge-elon-musk-trump-labor-department-de7e6f872fab70082447631887c7e27e); [Reuters](https://www.reuters.com/world/us/union-asks-judge-block-elon-musks-doge-labor-dept-systems-2025-02-05/)
+- `2025-02-11-03`: [AP](https://apnews.com/article/doge-elon-musk-federal-government-resignations-usds-6b7e9b7022e6d89d69305e9510f2a43c); [NPR](https://www.npr.org/2025/02/25/nx-s1-5308095/doge-staff-resignations-elon-musk)
+- `2025-02-11-02`: [AP](https://apnews.com/article/fema-migrant-hotels-new-york-musk-immigration-a41f36b2bfdc0bb78a5859bcec8dfb72); [Reuters](https://www.reuters.com/world/us/new-york-city-loses-bid-swift-return-805-million-fema-migrants-grant-2025-03-05/)
+- `2025-02-11-01`: [Reuters](https://www.reuters.com/world/us/state-dept-orders-shutdown-usaid-overseas-missions-recalls-staff-sources-say-2025-02-05/); [Reuters](https://www.reuters.com/world/us/judge-clears-way-usaid-put-more-than-2000-employees-leave-2025-02-21/)
+- `2025-02-10-07`: [Reuters](https://www.reuters.com/world/us/trump-loosen-enforcement-us-law-banning-bribery-foreign-officials-2025-02-10/); [The White House](https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-economic-and-national-security/)
+- `2025-02-10-04`: [Reuters](https://www.reuters.com/world/us/trump-order-us-agencies-plan-large-scale-staff-cuts-2025-02-11/); [The White House](https://www.whitehouse.gov/presidential-actions/2025/02/implementing-the-presidents-department-of-government-efficiency-workforce-optimization-initiative/)
+- `2025-02-10-03`: [Reuters](https://www.reuters.com/world/us/manhattan-us-attorney-sassoon-resigns-after-request-drop-eric-adams-case-2025-02-13/); [AP](https://apnews.com/article/new-york-city-us-attorney-0395055315864924a3a5cc9a808f76fd)
+- `2025-02-10-02`: [The New York Times](https://www.nytimes.com/2025/02/11/us/politics/trump-musk-oval-office.html); [PolitiFact](https://politifact.com/article/2025/feb/13/trump-musk-claim-government-fraud-without-showing/)
+- `2025-02-10-01`: [Reuters](https://www.reuters.com/legal/us-judge-temporarily-blocks-musks-doge-accessing-payment-systems-2025-02-08/); [CNN](https://www.cnn.com/2025/02/08/politics/elon-musk-doge-treasury-payment-system)
+- `2025-02-09-04`: [The New York Times](https://www.nytimes.com/2025/02/09/us/politics/vance-trump-federal-courts-executive-order.html); [AP](https://apnews.com/article/trump-judiciary-musk-separation-of-powers-balance-checks-069c169ea1ddf6eea76f502d544c4c16)
+- `2025-02-09-03`: [DHS](https://www.dhs.gov/news/2025/02/11/statement-dhs-spokesperson-termination-4-fema-employees-who-made-payments-luxury); [The Washington Post](https://www.washingtonpost.com/climate-environment/2025/02/12/immigrants-fema-firings/)
+- `2025-02-09-02`: [AP](https://apnews.com/article/trump-consumer-protection-cease-1b93c60a773b6b5ee629e769ae6850e9); [Reuters](https://www.reuters.com/world/us/acting-cfpb-chief-tells-all-staff-cease-any-work-tasks-2025-02-10/)
+- `2025-02-09-01`: [The American Presidency Project](https://www.presidency.ucsb.edu/documents/remarks-signing-proclamation-gulf-america-day-and-exchange-with-reporters-aboard-air-force); [Federal Register](https://www.federalregister.gov/documents/2025/02/12/2025-02637/gulf-of-america-day-2025)
+- `2025-02-08-03`: [Reuters](https://www.reuters.com/world/us/doge-aides-search-medicare-agency-payment-systems-fraud-wsj-reports-2025-02-05/); [Axios](https://www.axios.com/2025/02/06/elon-musk-doge-health-data-cms)
+- `2025-02-08-02`: [Axios](https://www.axios.com/2025/02/05/elon-musk-subpoena-house-democrats-oversight); [The Hill](https://thehill.com/homenews/house/5127932-gop-oversight-democrats-subpoena-elon-musk/)
+- `2025-02-08-01`: [Inside Higher Ed](https://www.insidehighered.com/news/faculty/research/2025/02/12/900m-institute-education-sciences-contracts-axed); [ProPublica](https://www.propublica.org/article/department-of-education-institute-education-science-contracts-doge)
+- `2025-02-07-03`: [Axios](https://www.axios.com/2025/02/07/house-democrats-education-department-doge-musk); [K-12 Dive](https://www.k12dive.com/news/Congressional-members-locked-out-at-Education-Department/739598/)
+- `2025-02-07-02`: [PBS News](https://www.pbs.org/newshour/nation/usaid-signs-covered-with-black-tape-or-removed-at-washington-headquarters); [Business Insider](https://www.businessinsider.com/photos-crew-remove-usaid-sign-elon-musk-donald-trump-doge-2025-2)
+- `2025-02-07-01`: [AP](https://apnews.com/article/education-department-trump-doge-8c5bba3883b3d924b28114a4f291bec4); [The Washington Post](https://www.washingtonpost.com/nation/2025/02/06/elon-musk-doge-ai-department-education/)
+- `2025-02-06-01`: [NBC News](https://www.nbcnews.com/politics/national-security/bondi-ends-fbi-effort-combat-foreign-influence-us-politics-rcna191012); [Covington & Burling](https://www.cov.com/en/news-and-insights/insights/2025/02/attorney-general-issues-memorandum-regarding-fara-criminal-enforcement)
+- `2025-02-05-01`: [AP](https://apnews.com/article/donald-trump-transgender-athletes-3606411fc12efffec95a893351624e1b); [The White House](https://www.whitehouse.gov/presidential-actions/2025/02/keeping-men-out-of-womens-sports/)
+- `2025-02-04-06`: [NBC News](https://www.nbcnews.com/news/latino/us-citizen-child-recovering-brain-cancer-deported-mexico-undocumented-rcna196049); [The Guardian](https://www.theguardian.com/us-news/2025/mar/18/deported-family-girl-brain-cancer)
+- `2025-02-04-05`: [AP](https://apnews.com/article/trump-netanyahu-washington-ceasefire-1c8deec4dd46177e08e07d669d595ed3); [Reuters](https://www.reuters.com/world/trump-netanyahu-set-pivotal-talks-middle-east-agenda-2025-02-04/)
+- `2025-02-04-04`: [AP](https://apnews.com/article/trump-pga-tour-monahan-liv-golf-pif-d2ef4945c2c6031ce04e3fbf9bb2e428); [The New York Times](https://www.nytimes.com/2025/02/06/us/politics/trump-golf-pga-liv-monahan.html)
+- `2025-02-04-03`: [The Verge](https://www.theverge.com/news/604996/elon-musk-trump-doge-usaid-treasury-payments); [Center on Budget and Policy Priorities](https://www.cbpp.org/research/federal-budget/doge-access-to-treasury-payment-systems-raises-serious-risks)
+- `2025-02-04-02`: [Politico](https://www.politico.com/newsletters/politico-nightly/2025/02/05/origin-story-federal-aid-freeze-trump-vought-00202767); [The Washington Post](https://www.washingtonpost.com/business/2025/01/30/trump-impoundment-spending-control/)
+- `2025-02-04-01`: [WIRED](https://www.wired.com/story/edward-coristine-big-balls-doge-federal-pay-roll-system/); [Senate Small Business Committee](https://www.sbc.senate.gov/public/index.cfm/2025/2/ranking-member-markey-demands-answers-on-musk-and-doge-meddling-in-the-small-business-administration)
+- `2025-02-03-02`: [Reuters](https://www.reuters.com/markets/currencies/trumps-meme-coin-made-nearly-100-million-trading-fees-small-traders-lost-money-2025-02-03/); [The New York Times](https://www.nytimes.com/2025/02/09/us/politics/trump-crypto-memecoin.html)
+- `2025-02-03-01`: [Politico](https://www.politico.com/news/2025/02/02/musk-usaid-time-00201987); [CNN](https://www.cnn.com/2025/02/02/politics/usaid-officials-leave-musk-doge)
+- `2025-02-02-01`: [AP](https://apnews.com/article/doge-musk-trump-classified-information-usaid-security-35101dee28a766e0d9705e0d47958611); [Reuters](https://www.reuters.com/world/us/more-usaid-staff-ousted-trump-administration-dismantles-aid-agency-2025-02-02/)
+- `2025-02-01-04`: [The New York Times](https://www.nytimes.com/2025/02/01/us/politics/elon-musk-doge-federal-payments-system.html); [Reuters](https://www.reuters.com/world/us/us-treasury-dept-gives-musks-doge-read-only-access-payment-systems-2025-02-04/)
+- `2025-02-01-03`: [Axios](https://www.axios.com/2025/02/05/trump-usaid-musk-doge-russia-iran); [The New York Times](https://www.nytimes.com/2025/02/05/world/europe/usaid-russia-putin.html?smid=nytcore-ios-share)
+- `2025-02-01-02`: [AP](https://apnews.com/article/usaid-website-offline-trump-foreign-funding-freeze-9d2ecdaff5c74a9f6b0d6096fa2228ff); [Reuters](https://www.reuters.com/world/us/website-usaid-appears-be-offline-2025-02-01/)
+- `2025-02-01-01`: [AP](https://apnews.com/article/trump-chopra-consumer-financial-protection-bureau-47b6b39d0eff05ea0c9bca4eacf55b79); [CNN](https://www.cnn.com/2025/02/01/business/rohit-chopra-cfpb-trump)
+- `2025-01-30-02`: [Los Angeles Times](https://www.latimes.com/environment/story/2025-01-31/trump-california-dams-opened-up); [The Washington Post](https://www.washingtonpost.com/climate-environment/2025/03/07/trump-water-release-california-fires/)
+- `2025-01-30-01`: [Politico](https://www.politico.com/news/2025/01/31/trump-media-patel-mcmahon-shares-00201841); [CNBC](https://www.cnbc.com/2025/01/31/trump-media-djt-stock-shares-kash-patel.html)
+- `2025-01-29-04`: [Reuters](https://www.reuters.com/world/us/trump-takes-aim-without-evidence-diversity-policies-over-midair-collision-2025-01-30/); [AP](https://apnews.com/article/plane-crash-washington-dc-trump-dei-claims-3ac5486ec594d81e919e8ebbd9733869)
+- `2025-01-29-03`: [CNN](https://www.cnn.com/2025/01/27/politics/federal-employees-email-system-privacy-concerns-lawsuit); [WIRED](https://www.wired.com/story/federal-workers-sue-over-doge-server/)
+- `2025-01-29-02`: [Reuters](https://www.reuters.com/world/us/about-75000-us-federal-workers-accept-trump-administration-buyout-program-2025-02-13/); [Reuters](https://www.reuters.com/world/us/musk-acknowledges-2-trillion-spending-cut-goal-long-shot-2025-01-09/)
+- `2025-01-29-01`: [AP](https://apnews.com/article/donald-trump-pause-federal-grants-aid-6d41961940585544fa43a3f66550e7be); [Reuters](https://www.reuters.com/world/us/white-house-revokes-spending-freeze-face-legal-challenges-2025-01-29/)
+- `2025-01-28-02`: [Reuters](https://www.reuters.com/world/us/white-house-offers-incentives-federal-employees-resign-warns-downsizing-2025-01-28/); [ABC News](https://abcnews.com/Politics/trump-administration-offers-federal-workers-payouts-resignations-move/story?id=118200352)
+- `2025-01-28-01`: [Reuters](https://www.reuters.com/world/us/musk-aides-lock-government-workers-out-computer-systems-us-agency-sources-say-2025-01-31/); [The Washington Post](https://www.washingtonpost.com/business/2025/01/10/musk-ramaswamy-doge-federal-agencies/)
+- `2025-01-27-02`: [CNN](https://www.cnn.com/2025/01/27/politics/donald-trump-military-executive-orders); [The White House](https://www.whitehouse.gov/presidential-actions/2025/01/prioritizing-military-excellence-and-readiness/)
+- `2025-01-27-01`: [Reuters](https://www.reuters.com/world/us/trump-fires-us-labor-board-member-hobbling-agency-amid-legal-battles-2025-01-28/); [Reuters](https://www.reuters.com/legal/us-judge-reinstates-democratic-labor-board-member-fired-by-trump-2025-03-06/)
+- `2025-01-25-02`: [Reuters](https://www.reuters.com/world/europe/elon-musk-appears-video-german-far-right-campaign-event-2025-01-25/); [CNN](https://www.cnn.com/2025/01/25/europe/elon-musk-germany-afd-protests-intl-latam)
+- `2025-01-25-01`: [CNN](https://www.cnn.com/2025/01/25/politics/trump-gaza-strip-jordan-egypt); [The Hill](https://thehill.com/policy/international/5107238-trump-gaza-strip-cnn/)
+- `2025-01-24-02`: [AP](https://apnews.com/article/state-department-trump-foreign-aid-bf047e17ef64cb42a1a1b7fdf05caffa); [Reuters](https://www.reuters.com/world/us/trump-pause-applies-all-foreign-aid-israel-egypt-get-waiver-says-state-dept-memo-2025-01-24/)
+- `2025-01-24-01`: [Lawfare](https://www.lawfaremedia.org/article/trump-fired-17-inspectors-general-was-it-legal); [AP](https://apnews.com/article/inspectors-general-fired-trump-ruling-87145a36a311ce6d4c2e2e4c3276c17d)
+- `2025-01-23-02`: [American Oversight](https://americanoversight.org/press-release/new-american-oversight-warns-musk-and-federal-agencies-against-violating-the-federal-records-act/); [The Washington Post](https://www.washingtonpost.com/business/2025/01/20/doge-trump-musk-ramaswamy/)
+- `2025-01-23-01`: [NPR](https://www.npr.org/2025/01/23/nx-s1-5269719/elon-musk-salute-inauguration-day-nazis); [Axios](https://www.axios.com/2025/01/23/elon-musk-nazi-joke-adl)
+- `2025-01-22-02`: [The White House](https://www.whitehouse.gov/presidential-actions/2025/01/establishing-and-implementing-the-presidents-department-of-government-efficiency/); [Reuters](https://www.reuters.com/world/us/musk-acknowledges-2-trillion-spending-cut-goal-long-shot-2025-01-09/)
+- `2025-01-22-01`: [Reuters](https://www.reuters.com/world/us/us-judge-hear-states-bid-block-trump-birthright-citizenship-order-2025-01-23/); [Detroit Free Press](https://www.freep.com/story/news/politics/2025/01/23/trump-appeal-birthright-citizenship-ruling/77913420007/)
+- `2025-01-21-01`: [NPR](https://www.npr.org/2025/01/20/g-s1-36809/trump-pardons-january-6-riot); [Reuters](https://www.reuters.com/world/us/trump-preparing-issue-sweeping-pardons-defendants-charged-jan-6-attack-abc-news-2025-01-20/)
+- `2025-01-20-05`: [The White House](https://www.whitehouse.gov/presidential-actions/2025/01/ending-radical-and-wasteful-government-dei-programs-and-preferencing/); [Congressional Research Service](https://www.congress.gov/crs_external_products/IN/PDF/IN12497/IN12497.2.pdf)
+- `2025-01-20-04`: [The White House](https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/); [The American Presidency Project](https://www.presidency.ucsb.edu/documents/executive-order-14168-defending-women-from-gender-ideology-extremism-and-restoring)
+- `2025-01-20-03`: [Reuters](https://www.reuters.com/legal/lawsuits-challenge-trumps-birthright-citizenship-other-orders-2025-01-21/); [Supreme Court](https://www.supremecourt.gov/opinions/25pdf/25-365_4hdj.pdf)
+- `2025-01-20-02`: [Reuters](https://www.reuters.com/business/energy/trumps-energy-actions-his-first-day-2025-01-21/); [NBC News](https://www.nbcnews.com/politics/trump-administration/major-corporate-interests-megadonors-gave-239-million-fund-trumps-inau-rcna202074)
+- `2025-01-20-01`: [The Guardian](https://www.theguardian.com/us-news/2025/jan/20/tump-executive-orders-list); [The White House](https://www.whitehouse.gov/presidential-actions/2025/01/withdrawing-the-united-states-from-the-worldhealth-organization/)
+- `2025-01-17-01`: [Reuters](https://www.reuters.com/world/us/trumps-new-crypto-coin-sparks-ethics-concerns-2025-01-20/); [The Washington Post](https://www.washingtonpost.com/politics/2025/01/19/trump-meme-coin-crypto/)
 
 ### Rewrites (before / after)
 - `2025-04-16-07`
@@ -18143,13 +18352,280 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
   - After: Trump said he would put 25% tariffs on goods from the European Union and claimed the EU was "formed in order to screw the United States."
 - `2025-02-26-03`
   - Before: Elon Musk announces that the FAA will cancel a contract with Verizon, which has been in the works for a long time, and substitute Starlink, a company which Elon owns.
-  - After: The Washington Post reported that the FAA was preparing to cancel a $2.4 billion Verizon contract to upgrade air traffic communications and give the work to Musk's Starlink. SpaceX denied seeking the contract, and the FAA later said it was not replacing Verizon.
+  - After: The Washington Post reported that the FAA was preparing to cancel a $2.4 billion Verizon contract to upgrade air traffic communications and give the work to Musk's Starlink. Democratic senators later asked for a criminal conflict-of-interest investigation. SpaceX denied seeking the contract, and the FAA later said it was not replacing Verizon.
 - `2025-02-26-02`
   - Before: Trump tweets a strange AI video of Trump Gaza Resort
   - After: Trump posted an AI-generated video showing Gaza as a luxury resort with a giant golden statue of him. Its creators said it was meant as satire.
 - `2025-02-26-01`
   - Before: White House cabinet meeting, Musk reportedly demanded faster agency cuts, clashing with Transportation Secretary Sean Duffy over air traffic controller layoffs amid recent plane crashes. His unelected push for control was seen as an abuse of power and raised corruption concerns, given his firms’ $8 billion in federal contracts, amplifying unease about his influence over Trump’s team.
   - After: Elon Musk, who was not a cabinet member, spoke at Trump's first cabinet meeting and defended DOGE's cuts, wearing a "Tech Support" shirt. Trump backed him and said cabinet members were happy with his work.
+- `2025-02-25-02`
+  - Before: Republicans start to skip townhalls over cuts backlash
+  - After: After angry crowds confronted Republican lawmakers about DOGE cuts at town halls, House Speaker Mike Johnson and party leaders advised Republicans to stop holding in-person town halls.
 - `2025-02-25-01`
   - Before: DOGE faces mounting pressure over V.A. cuts
   - After: Under DOGE pressure, the Department of Veterans Affairs moved to cancel hundreds of contracts, including some supporting cancer care and burial services, then paused the cancellations after an outcry.
+- `2025-02-24-04`
+  - Before: Trump meets with French president Emmanuel Macron, Macron makes Trump look like an idiot for correcting him.
+  - After: During an Oval Office meeting, French President Emmanuel Macron corrected Trump's claim that Europe's aid to Ukraine was a loan, saying Europe had given "real money."
+- `2025-02-24-01`
+  - Before: E.U. threatens trade sanctions over blocking of Ukrainian aid
+  - After: On the third anniversary of Russia's invasion, the U.S. sided with Russia in voting against a U.N. resolution condemning the war, splitting with its European allies. The EU adopted new sanctions against Russia the same day.
+- `2025-02-23-03`
+  - Before: A civil complaint in the DOJ pending against SpaceX was dropped by the Department of Justice.
+  - After: The Justice Department dropped its case accusing Elon Musk's SpaceX of refusing to hire refugees and asylum seekers.
+- `2025-02-23-02`
+  - Before: Trump’s failure to replace fired military leaders (from February 15) left defense roles vacant as Iran tested missiles.
+  - After: Trump fired Joint Chiefs Chairman Gen. CQ Brown, the second Black officer to hold the post, along with the Navy's top officer, Adm. Lisa Franchetti, and other senior leaders. Critics called it a political purge.
+- `2025-02-23-01`
+  - Before: V.A. layoffs trigger protests
+  - After: The Department of Veterans Affairs fired more than 1,000 employees, and federal workers and veterans protested outside VA medical centers in several cities.
+- `2025-02-22-02`
+  - Before: Stock market dips 3% over uncertainty
+  - After: Stocks had their worst day of the year as the Dow fell about 750 points, after a survey showed consumer sentiment plunging on worries about tariffs and inflation.
+- `2025-02-21-02`
+  - Before: Reports emerged that the DOGE team gained access to the IRS’s highly restricted “Income Data Verification System” (IDVS), a database typically accessible only to a handful of top-tier IRS officials with strict security clearance. This system contains detailed taxpayer income data, including Social Security numbers and financial records, used for fraud detection and audits. The breach was seen as an abuse of power, as DOGE lacked legal authorization, and raised eyebrows about potential corruption, given Musk’s business interests could benefit from such data (e.g., Tesla tax credits or SpaceX contractor insights).
+  - After: DOGE sought access to the IRS's Integrated Data Retrieval System, which holds sensitive taxpayer records. After pushback, Treasury and the White House agreed to limit DOGE's access.
+- `2025-02-20-04`
+  - Before: Musk wields a chainsaw at CPAC calling it a “chainsaw for democracy”.
+  - After: Elon Musk waved a chainsaw on stage at CPAC, a gift from Argentina's president, and called it "the chainsaw for bureaucracy."
+- `2025-02-20-03`
+  - Before: CDC advisory committee on immunization is cancelled, and not rescheduled. RFK makes money off of attacking vaccines.
+  - After: A meeting of the CDC's vaccine advisory committee was postponed days after Robert F. Kennedy Jr., a longtime vaccine critic, became health secretary. It was later rescheduled for April.
+- `2025-02-20-01`
+  - Before: DOGE layoffs target the IRS & Department of Justice. The biggest chunk of people who are going to be laid off are the ones who audits the 1% and the corporations.
+  - After: The IRS began firing about 6,700 probationary employees during tax season, many of them in compliance and audit roles.
+- `2025-02-19-02`
+  - Before: Advertising on Twitter begins to grow again. Because Elon has so much power, people can buy advertisement, in order to get access to Elon.
+  - After: Advertisers began returning to X. Reports said some saw advertising there as a way to stay on good terms with Musk, given his influence in the administration.
+- `2025-02-19-01`
+  - Before: Feds launch Operation Whirlwind, it aims to investigate and prosecute perceived threats against public officials, including federal workers, with a particular focus on those associated with the Department of Government Efficiency (DOGE), led by Elon Musk. The operation initially targeted statements made by prominent Democrats, such as Senate Minority Leader Chuck Schumer and Representative Robert Garcia, citing past remarks that Martin interprets as potentially threatening.
+  - After: Acting D.C. U.S. Attorney Ed Martin launched "Operation Whirlwind" to investigate threats against public officials, including DOGE staff, and opened inquiries into comments by Democrats such as Chuck Schumer.
+- `2025-02-18-04`
+  - Before: Trump calls Zelenskyy a dictator, blames him for the war in Ukraine.
+  - After: Trump called Ukrainian President Volodymyr Zelenskyy "a dictator without elections" and suggested Ukraine was to blame for the war. Ukraine's elections were postponed under martial law after Russia's invasion.
+- `2025-02-18-03`
+  - Before: Several mid-level Treasury officials resigned, citing Musk’s unauthorized data access as a breach of protocol and ethics.
+  - After: David Lebryk, the Treasury Department's top career official, left the agency after resisting requests from Musk's DOGE team for access to the federal payment system.
+- `2025-02-18-01`
+  - Before: Acting head of the SSA Dudek terminated more people at the Social Security Administration
+  - After: Under acting commissioner Leland Dudek, the Social Security Administration moved to cut its workforce by about 7,000 people and consolidate its 10 regional offices into four.
+- `2025-02-17-01`
+  - Before: The newly installed Social Security Administration (SSA) Acting Commissioner Leland Dudek, who replaced Michelle King after her resistance to DOGE demands, was actively cooperating with Musk’s team.
+  - After: Acting Social Security Commissioner Michelle King stepped down after refusing DOGE access to sensitive beneficiary records. She was replaced by Leland Dudek, who cooperated with DOGE.
+- `2025-02-16-03`
+  - Before: Scrutiny intensified over 19-year-old Edward Coristine aka Big Balls, a “senior advisor” to DOGE with access to sensitive departments like Homeland Security and FEMA. His youth and past allegations of leaking data at a cybersecurity firm sparked concerns about corruption or nepotism in his appointment, raising eyebrows about the administration’s vetting process and Musk’s influence in placing inexperienced allies in critical roles.
+  - After: Scrutiny grew over 19-year-old DOGE staffer Edward Coristine, who had access to sensitive systems at agencies including FEMA. He had been fired from a cybersecurity firm in 2022 over leaking company information.
+- `2025-02-16-01`
+  - Before: Despite a federal judge blocking DOGE from accessing personal data at OPM, and the Department of Education, DOGE continued to access personal data at other agencies.
+  - After: Unions sued to stop DOGE from accessing personal data at the Education Department, the Office of Personnel Management and Treasury, as DOGE sought data at other agencies too. A judge later blocked access at Education and OPM.
+- `2025-02-15-03`
+  - Before: Fifty percent of cuts announced at the FDA. The FDA regulates things such as the supplements that people in Trump Administration sell, such as Kash Patel selling vaccine reversal pills that are basically snake oil.
+  - After: Health agencies including the FDA fired hundreds of probationary employees, including medical device and food safety staff.
+- `2025-02-15-02`
+  - Before: DOGE fires several people overseeing Elon’s Musk’s neuralink at the FDA. Twenty people were fired from the FDA’s office of Neurological and Physical Medical Devices.
+  - After: About 20 people in the FDA office that oversees neurological devices were fired, including several reviewing applications from Musk's company Neuralink. Some were later asked to return.
+- `2025-02-15-01`
+  - Before: Reports surfaced detailing frustration among Trump’s senior aides, including Chief of Staff Susie Wiles, over Musk’s unilateral actions at DOGE.
+  - After: Reports said some senior White House officials, including Chief of Staff Susie Wiles, were frustrated that Musk was making cuts without keeping them informed.
+- `2025-02-14-05`
+  - Before: Approximately 1,200 to 2,000 Department of Energy workers, including 325 from the National Nuclear Security Administration (NNSA), were fired on February 14, 2025, but some layoffs were “partly rescinded” after concerns about nuclear security. The initial firings, then partial reversal, raised eyebrows about the administration’s competence and intent, with some viewing the hasty cuts as reckless or cruel to essential workers.
+  - After: The Energy Department fired more than 300 staff at the National Nuclear Security Administration, which oversees the nuclear weapons stockpile, then rescinded most of the firings.
+- `2025-02-14-04`
+  - Before: Trump Administration attempted to strip civil service protection from federal workers, and make them political appointees they can fire at-will.
+  - After: The administration moved to strip civil service protections from many career federal employees by reviving "Schedule F," renamed Schedule Policy/Career, which makes them at-will employees who are easier to fire. The rule was finalized in 2026.
+- `2025-02-14-03`
+  - Before: Musk issues his “send me 5 things you did this week, or face termination email”
+  - After: Elon Musk said federal workers would get an email asking what they did the past week, and that failing to respond would be taken as a resignation. The email from the Office of Personnel Management did not say that, and OPM later told agencies responding was voluntary.
+- `2025-02-14-02`
+  - Before: DOGE fired people at the NIH, including many scientists working on the bird flu.
+  - After: The NIH lost about 1,200 probationary employees, and the Agriculture Department said it had accidentally fired staff working on the bird flu response and tried to rehire them.
+- `2025-02-14-01`
+  - Before: Over 10,000 federal workers fired. DOGE was accused of a lack of coordination in the firings among even those Trump staffers, including Chief of Staff Susie Wiles.
+  - After: More than 9,500 federal workers, mostly probationary employees, were fired across a dozen agencies. Reports said even senior White House aides were not always told about DOGE's moves.
+- `2025-02-12-04`
+  - Before: Trump is appointed as Chair of the Kennedy Center, after firing the entire board, and installing loyalists.
+  - After: After replacing much of the Kennedy Center's board with allies, Trump was elected its chairman. The board fired the center's president and named Richard Grenell interim president.
+- `2025-02-12-03`
+  - Before: Whitehouse tweets out an ASMR video of a migrant being loaded onto a plane to be deported.
+  - After: The White House posted a video captioned "ASMR: Illegal Alien Deportation Flight" showing migrants in handcuffs and chains being loaded onto a plane.
+- `2025-02-12-02`
+  - Before: State Department announces that is going to buy $400 million of armored Tesla’s.
+  - After: A State Department procurement forecast listed a planned $400 million purchase of "Armored Tesla" vehicles. After reports, Tesla's name was removed and the department said the plan was on hold.
+- `2025-02-12-01`
+  - Before: DOGE gains access to the system at the Department of Labor. The DOGE representative manages to get access to enforcement information at OSHA with Elon Musk’s companies to see what kind of workplace violations they have.
+  - After: DOGE sought access to Labor Department systems, including OSHA records. Unions sued, noting OSHA had investigated Musk's companies Tesla and SpaceX. A judge declined to block the access.
+- `2025-02-11-03`
+  - Before: 21 Staffers from the US Digital Service aka DOGE resigned in protest to protest DOGE”s actions.
+  - After: 21 staffers at the U.S. DOGE Service, formerly the U.S. Digital Service, resigned, saying they would not help "dismantle critical public services" or put Americans' data at risk.
+- `2025-02-11-02`
+  - Before: DOGE redirected FEMA funds to what Musk claims are “more efficient priorities” violating the law and the Constitution from money already appropriated.
+  - After: After Elon Musk said FEMA had sent $59 million to New York City hotels for migrants, FEMA took back more than $80 million in already-approved grants from the city. The city sued.
+- `2025-02-11-01`
+  - Before: DOGE fully halts USAID
+  - After: The administration moved to put nearly all USAID staff on leave and shut its overseas missions. A judge briefly paused the plan, then allowed it to go ahead.
+- `2025-02-10-07`
+  - Before: Trump directs the Department of Justice pause enforcement of U.S. laws that prohibit companies from paying bribes overseas. This comes from companies like Goldman Sachs that bribed the Malaysian government to allow them to manage its sovereign wealth fund.
+  - After: Trump ordered the Justice Department to pause enforcement of the Foreign Corrupt Practices Act, which bars companies from bribing foreign officials, while it wrote new guidelines.
+- `2025-02-10-04`
+  - Before: Trump signs executive order regarding massive workforce reduction in the federal government
+  - After: Trump signed an executive order directing agencies to plan large-scale layoffs and to hire only one worker for every four who leave.
+- `2025-02-10-03`
+  - Before: Mayor Eric Adams quid-pro-quo in which pending charges against Eric Adams are dropped, in exchange for Adams’ cooperation in exchange for political loyalty. Six DOJ charges resigned because they refused to drop the charges.
+  - After: A top Justice Department official ordered prosecutors to drop corruption charges against New York Mayor Eric Adams, citing his help with immigration enforcement. Acting U.S. Attorney Danielle Sassoon and several other prosecutors resigned rather than comply.
+- `2025-02-10-02`
+  - Before: Elon’s infamous oval office appearance where he claims to have uncovered “billions in waste”
+  - After: Elon Musk appeared in the Oval Office with his young son and made broad claims that DOGE had uncovered fraud and waste, without offering evidence.
+- `2025-02-10-01`
+  - Before: Federal judge blocks DOGE’s access to Treasury Payment System
+  - After: A federal judge temporarily blocked DOGE staff and other political appointees from accessing the Treasury Department's payment systems and ordered them to destroy any data they had downloaded.
+- `2025-02-09-04`
+  - Before: Vance tweets out "judges aren’t allowed to control the executive’s legitimate power.” Which was complete misinformation.
+  - After: Vice President JD Vance posted that "judges aren't allowed to control the executive's legitimate power." Legal experts said courts have the power to rule on whether executive actions are lawful.
+- `2025-02-09-03`
+  - Before: Trump fired four FEMA officials—a chief financial officer, two program analysts, and a grant specialist—following Musk’s X post claiming FEMA wasted millions on migrant lodging in New York hotels. This abrupt action, tied to DOGE’s influence, drew outrage from emergency management experts and unions, who called it retaliatory and potentially illegal without due process, raising questions about politicized purges. The post regarding migrant lodging was without merit, and has never been proven.
+  - After: DHS fired four FEMA employees, including its chief financial officer, after Elon Musk claimed FEMA had paid for luxury hotels for migrants in New York City.
+- `2025-02-09-02`
+  - Before: Elon Musk, via DOGE, intensified efforts to dismantle the Consumer Financial Protection Bureau (CFPB), with acting director Russell Vought (appointed by Trump) ordering staff to halt nearly all work. Musk’s earlier X post of “CFPB RIP” resurfaced in coverage, drawing accusations from Democrats and consumer advocates of an illegal shutdown of a congressionally established agency.
+  - After: Acting CFPB Director Russell Vought ordered staff to stop nearly all work and closed the agency's headquarters. Elon Musk had posted "CFPB RIP."
+- `2025-02-09-01`
+  - Before: President Trump, while aboard Air Force One traveling from West Palm Beach to New Orleans, signed a proclamation declaring February 9 as “the first ever Gulf of America Day.”
+  - After: Aboard Air Force One on the way to the Super Bowl, Trump signed a proclamation declaring February 9 "Gulf of America Day."
+- `2025-02-08-03`
+  - Before: News emerged that DOGE had accessed federal payment systems beyond the Treasury, including Social Security Administration data, per X posts and insider leaks. This sparked outrage from privacy advocates and lawmakers like Representative Jamie Raskin, who called it a “corrupt data grab” by Musk, potentially violating federal privacy laws and raising fears of misuse given his private business interests.
+  - After: DOGE gained access to payment and contracting systems at the Centers for Medicare and Medicaid Services, beyond its access at Treasury, raising privacy concerns from lawmakers and advocates.
+- `2025-02-08-02`
+  - Before: Democratic lawmakers attempted to convene an emergency session to subpoena Musk over DOGE’s actions. Republicans in Congress, led by House Speaker Mike Johnson, quashed the effort, drawing accusations of complicity in an unconstitutional scheme.
+  - After: House Oversight Committee Republicans voted 20-19 to block a Democratic motion to subpoena Elon Musk over DOGE.
+- `2025-02-08-01`
+  - Before: DOGE had deepened its presence at the Department of Education, slashing nearly $900 million in research contracts from the Institute of Education Sciences, as confirmed by a department spokesperson.
+  - After: DOGE cut nearly $900 million in research contracts at the Education Department's Institute of Education Sciences. Analysts later said the figure was overstated.
+- `2025-02-07-03`
+  - Before: Democratic members of Congress were physically prevented by DOGE and Trump officials from entering the Department of Education headquarters to investigate DOGE’s activities. This unprecedented barring of elected officials sparked accusations of authoritarianism and corruption, with Democrats protesting outside affected agencies and attempting (but failing) to subpoena Musk, blocked by Republican resistance
+  - After: House Democrats were denied entry to the Education Department's headquarters when they tried to get answers about plans to dismantle it. It was the fourth agency to turn them away.
+- `2025-02-07-02`
+  - Before: Workers were photographed removing the USAID sign from its headquarters in Washington, D.C., symbolizing DOGE’s aggressive dismantling efforts.
+  - After: Workers removed the USAID sign from its Washington headquarters after Trump called for the agency to be shut down.
+- `2025-02-07-01`
+  - Before: DOGE had gained access to sensitive federal student loan data at the Department of Education. This followed DOGE’s presence at the department, which Trump vowed to dismantle.
+  - After: DOGE gained access to Education Department systems holding federal student aid data on millions of borrowers. Students sued to stop it.
+- `2025-02-06-01`
+  - Before: Attorney General Pam Bondi issues a memorandum to dull the Foreign Agents Registration Act. Trump decided to limit the applicability of that statue to make it easier for Trump’s friends to get paid for foreign governments.
+  - After: Attorney General Pam Bondi limited criminal charges under the Foreign Agents Registration Act to cases resembling traditional espionage and disbanded the FBI's foreign influence task force.
+- `2025-02-05-01`
+  - Before: Signed Executive Order banning Title IX funding if schools allow transgender students in women's sports.
+  - After: Trump signed an executive order threatening federal funding for schools that let transgender girls and women compete in girls' and women's sports.
+- `2025-02-04-06`
+  - Before: ICE deports parents of a child with brain cancer while she’s recovering.
+  - After: A family including a 10-year-old U.S. citizen recovering from brain cancer surgery was deported to Mexico after her undocumented parents were stopped at a Texas checkpoint on the way to her medical appointment.
+- `2025-02-04-05`
+  - Before: Trump suggests to Netanyahu that the United States should send troops to Gaza in order to ethnic cleansing.
+  - After: At a news conference with Israeli Prime Minister Benjamin Netanyahu, Trump said the U.S. would "take over" Gaza and resettle its Palestinian residents elsewhere. Critics called it ethnic cleansing.
+- `2025-02-04-04`
+  - Before: Trump attempts to mediate an issue between his business partners between the Saudi Golf League, and the PGA to negotiate a dispute. Trump has a business interest during this settlement. He did this inside the Whitehouse.
+  - After: Trump met with PGA Tour leaders at the White House to help advance a deal with Saudi Arabia's sovereign wealth fund, which backs LIV Golf and has hosted tournaments at Trump's golf courses.
+- `2025-02-04-03`
+  - Before: Musk used X on February 4 to justify DOGE’s actions, claiming Treasury officials “break the law every hour” by approving payments he deemed fraudulent, without evidence.
+  - After: Elon Musk claimed without evidence that career Treasury officials were "breaking the law" by approving fraudulent payments.
+- `2025-02-04-02`
+  - Before: Trump was testing a strategy championed by his budget director nominee, Russ Vought, to “impound” federal funds—essentially withholding congressionally appropriated money, which is illegal and violates the Impoundment Act of 1973.
+  - After: The administration tested budget director nominee Russ Vought's strategy of "impounding" funds, withholding money Congress had approved. Critics said this violates the Impoundment Control Act of 1974.
+- `2025-02-04-01`
+  - Before: DOGE targeted the Small Business Administration, the SBA granted DOGE access to all its systems, following similar moves at other agencies.
+  - After: DOGE staffers were reportedly given broad access to Small Business Administration systems, including HR, contracting and loan systems. Democrats demanded answers.
+- `2025-02-03-02`
+  - Before: Trump’s meme coin made almost $100 million in trading fees while small traders lost money (Reuters.
+  - After: Reuters reported that Trump's meme coin generated nearly $100 million in trading fees for entities behind it, while many small traders lost money.
+- `2025-02-03-01`
+  - Before: Musk’s X posts calling USAID a “criminal organization” without evidence, coupled with Trump’s agreement to dismantle it, drew international criticism and raised eyebrows. Legal experts argued this violated Congress’s authority to create and dissolve agencies, fueling perceptions of unconstitutional action.
+  - After: Elon Musk called USAID "a criminal organization" without evidence and said Trump agreed it should be shut down. Legal experts said closing it would require Congress.
+- `2025-02-02-01`
+  - Before: DOGE was actively working to dismantle the U.S. Agency for International Development (USAID). Reports indicate that two top USAID security officials were placed on leave this day for resisting DOGE’s attempts to access restricted areas and classified information. This move was criticized as potentially illegal, as USAID’s status as an independent agency requires congressional approval for such changes, raising concerns about executive overreach and lack of oversight.
+  - After: Two top USAID security officials were placed on leave after trying to keep DOGE staff out of restricted areas, and USAID's chief of staff resigned.
+- `2025-02-01-04`
+  - Before: Treasury Secretary Scott Bessent granted DOGE staffers “read only” access to a sensitive federal payment system where over $5 trillion in government payments are sent each year, including social security, Medicare/Medicaid, tax refunds, veterans benefits etc.
+  - After: Treasury Secretary Scott Bessent gave DOGE staff access to the federal payment system, which sends out more than $5 trillion a year, including Social Security and Medicare payments. Treasury said the access was read-only.
+- `2025-02-01-03`
+  - Before: Former Russian President Dmitry Medvedev cheered Musk’s move to "plug USAID’s Deep Throat" on X, interpreting it as a blow to American soft power, which underscored the global implications of these actions and further amplified concerns about the Trump Administration’s direction.
+  - After: Former Russian President Dmitry Medvedev praised Musk's effort to shut down USAID, calling it a "smart move."
+- `2025-02-01-02`
+  - Before: The U.S. Agency for International Development (USAID) website stopped functioning. This followed his public statements about dismantling the agency, which he discussed in detail with President Trump. Musk’s moves to interfere with USAID, a key foreign aid organization established by Congress—raised alarms among critics who argued that such actions exceeded executive authority and required congressional approval, potentially violating legal norms. The sudden outage of USAID’s online presence was seen as a tangible step toward Musk’s stated goal of shutting it down, prompting accusations of overreach and questions about the legality of bypassing legislative processes.
+  - After: USAID's website went offline as the administration moved to fold the agency into the State Department.
+- `2025-02-01-01`
+  - Before: Trump announces plans for the closure of the Consumer Financial Protection Bureau (CFPB) which had many cases pending against Elon Musk.
+  - After: Trump fired Consumer Financial Protection Bureau Director Rohit Chopra, the first step in efforts to shut down the agency. Critics noted the CFPB would have oversight of the payment service planned by Musk's X.
+- `2025-01-30-02`
+  - Before: President Donald Trump ordered the release of over 2 billion gallons of water from California's Lake Kaweah and Lake Success reservoirs. The stated purpose was to aid Southern California's firefighting efforts; however, the water did not reach the intended areas, leading to criticism from local farmers and officials who deemed the release unnecessary and potentially harmful to agricultural interests.
+  - After: On Trump's orders, the Army Corps of Engineers released billions of gallons of water from two Central California reservoirs, saying it would help fight Los Angeles wildfires. The water could not reach Southern California, and local officials worried about flooding and losing water needed for summer.
+- `2025-01-30-01`
+  - Before: Trump awards over $800,000 worth of stock from his media company “Trump Media”. This makes it so many members of his cabinet including Kash Patel and Linda McMahon are able to cash out money from his publicly traded company.
+  - After: Trump Media awarded shares worth about $800,000 each to board members Kash Patel and Linda McMahon, Trump's nominees for FBI director and education secretary. Patel declined the award, and McMahon said she would give up or sell her shares if confirmed.
+- `2025-01-29-04`
+  - Before: A mid-air collision between an Army Blackhawk helicopter, and an American Eagle flight causes chaos around Washington D.C. Trump botches the response. Without evidence, blames DEI. Many are suspect of the timing given Musk’s role in the dismissal of the head of the FAA.
+  - After: After an Army helicopter collided with an American Eagle passenger jet near Washington, D.C., killing 67 people, Trump blamed diversity hiring policies at the FAA without evidence.
+- `2025-01-29-03`
+  - Before: DOGE's access to sensitive government data raised alarms about privacy violations. Observers drew parallels to historical abuses of data for harmful purposes, emphasizing the need for transparency and accountability in handling personal information.
+  - After: Federal employees sued over a new government-wide email system set up by Musk allies at the Office of Personnel Management, saying it collected their data without required privacy protections. Privacy advocates warned about DOGE's access to sensitive data.
+- `2025-01-29-02`
+  - Before: Elon Musk, initiated a rapid restructuring of federal agencies aimed at reducing spending by up to $2 trillion. This "slash-and-burn" approach resulted in the dismissal of approximately 77,000 federal employees and the cancellation of numerous contracts.
+  - After: Musk's DOGE began rapid cuts across federal agencies, aiming to cut spending by up to $2 trillion, a goal Musk later called a best case. About 75,000 federal workers later accepted a deferred resignation offer.
+- `2025-01-29-01`
+  - Before: The Office of Management and Budget (OMB), announced a comprehensive freeze on all federal grant funding. This abrupt action led to widespread uncertainty, particularly affecting nonprofits and state governments reliant on federal assistance.
+  - After: The Office of Management and Budget ordered a freeze on federal grants and loans, causing confusion for states, nonprofits and others. It rescinded the order two days later after a court challenge.
+- `2025-01-28-02`
+  - Before: Elon Musk sent an email to approximately two million federal employees outlining a "Fork in the Road" policy. This initiative aims to rapidly reduce the federal workforce by offering employees financial incentives to resign, with payments deferred over eight months.
+  - After: The Office of Personnel Management emailed about two million federal employees a "Fork in the Road" offer to resign and keep their pay until September, mirroring the email Musk sent Twitter staff in 2022.
+- `2025-01-28-01`
+  - Before: Musk initiated a comprehensive overhaul of federal government data and AI systems. This operation involved deploying DOGE personnel to agencies like Agriculture, Defense, and Education to dismantle existing codebases and seize control of critical databases. The goal is to reduce federal spending by up to $2 trillion, but the process has led to significant unrest among federal employees and has sparked legal challenges
+  - After: Musk aides took control of the Office of Personnel Management and locked some career staff out of systems holding personal data on millions of federal workers, as DOGE teams spread to other agencies.
+- `2025-01-27-02`
+  - Before: Signed Executive Order banning transgender from the military. Source: Wikipedia
+  - After: Trump signed an executive order effectively banning transgender people from serving in the military.
+- `2025-01-27-01`
+  - Before: Trump illegally fired Gwynn Wilcox from the National Labor Relations Board (NLRB), effectively rendering the NLRB useless without her. Elon Musk, as many of the billionaires standing behind Trump during the inauguration have hundreds of pending cases in front of the NLRB for illegal labor practices.
+  - After: Trump fired National Labor Relations Board member Gwynne Wilcox, leaving the board without a quorum to decide cases. A judge reinstated her, but an appeals court later upheld the firing.
+- `2025-01-25-02`
+  - Before: Elon Musk delivered a video address at a campaign event for Germany's Alternative for Germany (AfD) party, expressing enthusiasm for their platform. This endorsement of a far-right political party drew criticism and concerns about his involvement in foreign political affairs.
+  - After: Elon Musk spoke by video at a campaign rally for Germany's far-right Alternative for Germany (AfD) party, telling supporters there was "too much focus on past guilt."
+- `2025-01-25-01`
+  - Before: President Trump suggested relocating over 1 million Palestinians from the Gaza Strip to other countries, proposing to "clean out the whole thing." This statement raised international concerns regarding its feasibility and humanitarian implications.
+  - After: Trump suggested moving Palestinians from Gaza to Jordan and Egypt, saying "we just clean out that whole thing." Both countries rejected the idea.
+- `2025-01-24-02`
+  - Before: The Trump administration issued a notice implementing an executive order that called for stop-work orders on all existing foreign assistance awards, excluding specific waivers. This action affected numerous global health programs, raising concerns about the potential impact on international health initiatives.
+  - After: The State Department ordered work stopped on nearly all existing foreign aid programs, including HIV treatment programs, with few exceptions. A waiver for lifesaving aid followed days later.
+- `2025-01-24-01`
+  - Before: Trump fires 17 Inspectors General from various departments. Inspectors General are independent agency watch dogs responsible for looking for corruption in government agencies, as well as waste, fraud, and abuse. He violated the law due to firing them without cause, and not giving 30 days notice to Congress. He has since not replaced those IG’s.
+  - After: Trump fired about 17 inspectors general, the independent watchdogs who investigate waste and fraud in federal agencies, without the 30 days' notice to Congress required by law. A judge later found the firings broke the law but declined to reinstate them.
+- `2025-01-23-02`
+  - Before: The watchdog group American Oversight issued warnings to Musk's Department of Government Efficiency (DOGE) regarding potential conflicts of interest. Concerns centered on Musk's dual roles as a private entrepreneur and a government official, particularly regarding the preservation of federal records and adherence to ethical guidelines.
+  - After: The watchdog group American Oversight warned Musk and federal agencies that DOGE must preserve its records under the Federal Records Act, citing Musk's potential conflicts of interest. Other groups sued DOGE over transparency rules.
+- `2025-01-23-01`
+  - Before: Elon Musk faced backlash after making straight-arm gestures at an inauguration event. The gestures were widely interpreted as mimicking a Nazi salute, leading to public outrage. Musk attempted to downplay the incident by making light of it on social media, but organizations like the Anti-Defamation League condemned his actions as inappropriate and offensive.
+  - After: Elon Musk faced criticism for gestures at an inauguration event that many said resembled a Nazi salute. He responded with Nazi-themed puns, which the Anti-Defamation League condemned.
+- `2025-01-22-02`
+  - Before: Appoints Elon Musk the head of the Department of Government Efficiency (DOGE) despite Musk’s many conflicts of interest. The goal for DOGE is to reduce government spending by $2.5 trillion, which includes massive government layoffs, massive government spending on the backs of people who depend on government subsidies.
+  - After: Trump created the "Department of Government Efficiency" (DOGE), led by Elon Musk, despite Musk's many business dealings with the government. Musk had set a goal of cutting $2 trillion in spending, which he later called a best case.
+- `2025-01-22-01`
+  - Before: In a slurry of tweets, attacked the independent judicial branch of the government
+  - After: A federal judge blocked Trump's birthright citizenship order, calling it "blatantly unconstitutional." Trump said he would appeal.
+- `2025-01-21-01`
+  - Before: Trump issues a blanket pardon for all those convicted of storming the Capitol on January 6, 2021. This includes violent people who were convicted of Seditious Conspiracy, beating cops, and people charged in separate crimes of sexual violence in children.
+  - After: Trump pardoned about 1,500 people charged in the January 6, 2021, Capitol attack and commuted the sentences of 14 others, including leaders convicted of seditious conspiracy and people convicted of assaulting police.
+- `2025-01-20-05`
+  - Before: Trump signs Executive Order 13985 banning DEI in government
+  - After: Trump signed an executive order ending diversity, equity and inclusion (DEI) programs in the federal government. A separate order the next day revoked Biden's Executive Order 13985 on racial equity.
+- `2025-01-20-04`
+  - Before: Executive Order: Defending Women from Gender Ideology Extremism and Restoring Biological Truth to the Federal Government
+  - After: Trump signed an executive order titled "Defending Women from Gender Ideology Extremism," declaring that the federal government recognizes only two sexes, male and female.
+- `2025-01-20-03`
+  - Before: Issued Executive Order reversing birthright citizenship, usurping the 14th Amendment.
+  - After: Trump signed an executive order to end birthright citizenship for many children born in the U.S. In June 2026, the Supreme Court ruled the order unconstitutional under the 14th Amendment.
+- `2025-01-20-02`
+  - Before: Trump unveils an energy strategy which favors oil and gas, some of his biggest campaign donors. Some of the richest men in the world attended his inauguration, and donated to his inauguration fund, when they did not give to Biden, or any other past president, including Trump’s first term.
+  - After: Trump declared a "national energy emergency" to boost oil, gas and coal production, while excluding wind and solar. Business leaders and tech billionaires who attended his inauguration were among donors to a record $239 million inaugural fund.
+- `2025-01-20-01`
+  - Before: Trump issues a flurry of executive orders including reversing DEI, pulling the U.S. out of the Paris Climate Accords, the World Health Organization.
+  - After: On his first day, Trump signed a flurry of executive orders, including ending diversity programs and withdrawing the U.S. from the Paris climate agreement and the World Health Organization.
+- `2025-01-17-01`
+  - Before: Trump sets up a meme coin, which is technically legal, but highly suspect due to its propensity of allowing foreign governments to be able to funnel money to him.
+  - After: Trump launched a meme coin, $TRUMP, days before taking office. Ethics experts warned it could let foreign governments and others enrich him and seek influence.
