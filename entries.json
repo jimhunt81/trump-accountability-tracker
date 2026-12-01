@@ -96,6 +96,26 @@
   },
   "entries": [
     {
+      "id": "2026-11-30-02",
+      "date": "2026-11-30",
+      "text": "A New York Times review of financial filings found nearly a dozen financial links between the Trump family and Nvidia, including at least 80 purchases of Nvidia stock and debt by Trump worth as much as $80.5 million, co-investments with Nvidia by Donald Trump Jr.'s firm 1789 Capital, and a Hut 8 data-center venture tied to Eric Trump and Donald Trump Jr.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest",
+        "Trump crypto"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+          "outlet": "NYT"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/trumps-nvidia-connections-run-deeper-185548790.html",
+          "outlet": "Yahoo Finance"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-01",
       "date": "2026-11-30",
       "text": "Several right-wing accounts on X have continued to spread false claims that USAID paid actor Ben Stiller $4 million for a goodwill trip to Ukraine. Fact-checkers including Snopes, Reuters, and AFP have debunked the claims, which originated from a fabricated E! News video tied to Russian disinformation campaigns. Stiller has publicly stated he completely self-funded the 2022 humanitarian visit as a UNHCR goodwill ambassador, with no USAID involvement or payment. Such false stories circulated widely amid the dismantling of USAID.",

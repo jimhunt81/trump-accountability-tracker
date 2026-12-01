@@ -18645,3 +18645,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-11-30 (autopilot, 5:47 PM ET run)
 
 - Added `2026-11-28-10`: Immigration judge rules Georgetown scholar Badar Khan Suri can be deported (sources: Reuters, Al Jazeera).
+
+## 2026-11-30 (about 10:05 PM ET)
+
+- Added `2026-11-30-02`: New York Times review of financial filings found nearly a dozen financial links between the Trump family and Nvidia, including at least 80 purchases of Nvidia stock and debt worth as much as $80.5 million, 1789 Capital co-investments, and a Hut 8 venture tied to Trump's sons (sources: NYT, Yahoo Finance).
