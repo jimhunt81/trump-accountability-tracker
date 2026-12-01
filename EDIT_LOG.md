@@ -18680,3 +18680,10 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 3:40 PM ET)
 
 - Added `2025-12-17-10`: ProPublica investigation found that after the administration cut off World Food Program funding for Kenya, rations in Kakuma camp fell to historic lows; almost 12,000 malnourished children were referred for immediate care and at least 54 children died in the hospital in 2025 with malnutrition-related complications. A senior State Department official told ProPublica that no one had died as a result of the cuts (source: ProPublica).
+
+## 2026-12-01 (autopilot, 3:51 PM ET run)
+
+- Added `2026-12-01-04`: Trump repeats false claim the 2020 election was stolen during Oval Office meeting with Azerbaijan's President Aliyev (sources: APA, C-SPAN).
+- Added `2026-12-01-05`: Rhode Island federal judge rules March executive order dismantling four small agencies (IMLS, MBDA, FMCS, USICH) unlawfully withheld appropriated funds (source: FEDweek).
+- Added `2026-12-01-06`: ACLU of New Jersey files class action over conditions at ICE's Delaney Hall in Newark (sources: New Jersey Monitor, Gothamist).
+- Added `2026-11-30-08`: Administration names Sara Brenner acting FDA commissioner after pulling Heidi Overton's nomination (source: AP).
