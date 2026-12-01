@@ -18649,3 +18649,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-11-30 (about 10:05 PM ET)
 
 - Added `2026-11-30-02`: New York Times review of financial filings found nearly a dozen financial links between the Trump family and Nvidia, including at least 80 purchases of Nvidia stock and debt worth as much as $80.5 million, 1789 Capital co-investments, and a Hut 8 venture tied to Trump's sons (sources: NYT, Yahoo Finance).
+
+## 2026-12-01 (about 6:10 AM ET)
+
+- Added `2026-12-01-01`: Early on Dec. 1, Elon Musk attacked New York Times columnist Nicholas Kristof on X over Kristof's South Sudan reporting on unmarked graves and deaths after USAID cuts, calling Kristof a "propagandist clown"; Kristof's Nov. 28 column said he had invited Musk on the trip and that Musk declined (sources: X/Elon Musk, New York Times, The Verge).

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-01",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,29 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-01-01",
+      "date": "2026-12-01",
+      "text": "Early on Dec. 1, Elon Musk attacked New York Times columnist Nicholas Kristof on X over Kristof's reporting from South Sudan on unmarked graves and deaths after USAID cuts, calling Kristof a \"propagandist clown\" and \"an incredibly racist, patronizing, disgusting jackass,\" and writing that \"by his own math, he murders hundreds of children per day by not sending his daily income to Africa.\" Kristof's Nov. 28 column said he had invited Musk to join the Africa trip and that Musk declined.",
+      "heading": "DOGE",
+      "tags": [
+        "DOGE lies/misinformation"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2127646745031053696",
+          "outlet": "X (Elon Musk)"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
+          "outlet": "New York Times"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1045795/musk-refused-results-usaid-wood-chipper",
+          "outlet": "The Verge"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-02",
       "date": "2026-11-30",
