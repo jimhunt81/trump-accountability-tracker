@@ -18672,3 +18672,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (autopilot, 1:48 PM ET run)
 
 - Added `2026-12-01-03`: Federal judge denies Trump administration's bid to block a Columbus, Ohio, municipal court rule barring ICE courthouse arrests (source: Bloomberg Law).
+
+## 2026-12-01 (about 3:35 PM ET)
+
+- Added `2026-11-24-05`: SSA sent November notices to about 300,000 Medicare enrollees who may lose coverage under One Big Beautiful Bill Act citizenship and immigration eligibility rules unless they document that they still qualify; coverage for those who do not qualify is set to end Feb. 1, 2027, and CMS has estimated about 32,000 people would lose Medicare coverage in 2027 (sources: WaPo, KFF).
