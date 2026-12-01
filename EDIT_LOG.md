@@ -18664,3 +18664,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-11-30-06`: Trump nominates former Rep. Louie Gohmert as U.S. attorney for the Eastern District of Texas (sources: CNN, Texas Tribune).
 - Added `2026-11-30-07`: WSJ and Rupert Murdoch seek about $1.01 million in attorneys' fees from Trump after his Epstein-letter defamation suit was dismissed (source: Deadline).
+
+## 2026-12-01 (autopilot, 11:48 AM ET run)
+
+- Added `2026-12-01-02`: Joint investigation finds ICE moved most Operation Metro Surge detainees out of Minnesota within 48 hours, and about 71% of those were deported (source: MPR News).
