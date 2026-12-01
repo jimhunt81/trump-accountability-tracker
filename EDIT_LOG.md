@@ -18653,3 +18653,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 6:10 AM ET)
 
 - Added `2026-12-01-01`: Early on Dec. 1, Elon Musk attacked New York Times columnist Nicholas Kristof on X over Kristof's South Sudan reporting on unmarked graves and deaths after USAID cuts, calling Kristof a "propagandist clown"; Kristof's Nov. 28 column said he had invited Musk on the trip and that Musk declined (sources: X/Elon Musk, New York Times, The Verge).
+
+## 2026-12-01 (autopilot, 7:48 AM ET run)
+
+- Added `2026-11-30-03`: U.S. military strike on alleged drug boat in the Caribbean kills six; AP count of boat-strike deaths at least 246 (sources: AP, Stars and Stripes).
+- Added `2026-11-30-04`: NYT internal records show ICE rushed to release Daphy Michel, a Haitian woman with schizophrenia, who died of hypothermia three days later (sources: Boston Globe/NYT, People).
+- Added `2026-11-30-05`: Federal judge bars ICE from deporting or transferring Massachusetts lottery winner Ariel Velasquez-Morales during his habeas case (sources: NewsNation, El País).
