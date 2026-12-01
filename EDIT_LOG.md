@@ -18687,3 +18687,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-01-05`: Rhode Island federal judge rules March executive order dismantling four small agencies (IMLS, MBDA, FMCS, USICH) unlawfully withheld appropriated funds (source: FEDweek).
 - Added `2026-12-01-06`: ACLU of New Jersey files class action over conditions at ICE's Delaney Hall in Newark (sources: New Jersey Monitor, Gothamist).
 - Added `2026-11-30-08`: Administration names Sara Brenner acting FDA commissioner after pulling Heidi Overton's nomination (source: AP).
+
+## 2026-12-01 (autopilot, 5:45 PM ET run)
+
+- Added `2026-12-01-07`: GSA confirms Trump library foundation's unsolicited offer to buy the federally owned Red Cross Square complex next to the White House; Red Cross says it knows of no lawful mechanism for a sale (sources: Washington Post, American Red Cross).
