@@ -18668,3 +18668,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (autopilot, 11:48 AM ET run)
 
 - Added `2026-12-01-02`: Joint investigation finds ICE moved most Operation Metro Surge detainees out of Minnesota within 48 hours, and about 71% of those were deported (source: MPR News).
+
+## 2026-12-01 (autopilot, 1:48 PM ET run)
+
+- Added `2026-12-01-03`: Federal judge denies Trump administration's bid to block a Columbus, Ohio, municipal court rule barring ICE courthouse arrests (source: Bloomberg Law).

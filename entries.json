@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-12-01-03",
+      "date": "2026-12-01",
+      "text": "U.S. District Judge Edmund A. Sargus Jr. denied the Trump administration's request for a preliminary injunction against a Franklin County Municipal Court rule in Columbus, Ohio, that bars arrests on administrative warrants of people with official business at the courthouse, allowing the ban to stay in place while the administration's lawsuit proceeds.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://news.bloomberglaw.com/litigation/ohio-capitals-court-can-restrict-ice-arrests-judge-rules",
+          "outlet": "Bloomberg Law"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-02",
       "date": "2026-12-01",
       "text": "A joint investigation by The Marshall Project, the Minnesota Star Tribune, Sahan Journal, Minnesota Public Radio and ProPublica found that more than half of the immigrants detained in ICE's Operation Metro Surge in Minnesota were moved out of state within 48 hours, and about 71% of those swiftly transferred were deported. Several federal judges in Minnesota had described ICE's transfers as an effort to hide detainees' locations; DHS said agents targeted public safety threats and every detainee had access to a lawyer.",
