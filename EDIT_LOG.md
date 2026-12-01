@@ -18659,3 +18659,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-11-30-03`: U.S. military strike on alleged drug boat in the Caribbean kills six; AP count of boat-strike deaths at least 246 (sources: AP, Stars and Stripes).
 - Added `2026-11-30-04`: NYT internal records show ICE rushed to release Daphy Michel, a Haitian woman with schizophrenia, who died of hypothermia three days later (sources: Boston Globe/NYT, People).
 - Added `2026-11-30-05`: Federal judge bars ICE from deporting or transferring Massachusetts lottery winner Ariel Velasquez-Morales during his habeas case (sources: NewsNation, El País).
+
+## 2026-12-01 (autopilot, 9:55 AM ET run)
+
+- Added `2026-11-30-06`: Trump nominates former Rep. Louie Gohmert as U.S. attorney for the Eastern District of Texas (sources: CNN, Texas Tribune).
+- Added `2026-11-30-07`: WSJ and Rupert Murdoch seek about $1.01 million in attorneys' fees from Trump after his Epstein-letter defamation suit was dismissed (source: Deadline).
