@@ -18765,3 +18765,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-01-18`: ICE arrested Henrique Rodrigues Vasconcelos Costa, 55, in a Sea-Tac jet bridge on Nov. 10; his partner told FOX 13 he complied, and ICE said he overstayed and accepted voluntary departure. Available coverage does not include an ICE claim that he resisted, so no resistance conflict was added (source: FOX 13 Seattle).
 - Added `2026-12-01-19`: Lawyers for indicted ICE agent Mario Morales filed to move his Harris County aggravated-assault case to federal court (source: Houston Public Media).
 - Added `2026-12-02-05`: Durham father Noel Garcia was detained by ICE at a Nov. 17 Sampson County traffic stop (sources: CBS 17, The News & Observer).
+
+## 2026-12-02 1:50 PM ET (autopilot)
+- Added `2026-12-02-06`: Senate passes Epstein Files Transparency Act II, sending it to Trump; DOJ calls it "deeply flawed" (sources: NBC News, AP via KSN).
+- Added `2026-12-02-07`: Judge Hurson bars ICE warrantless arrests in Maryland without probable cause, certifies class (sources: Baltimore Banner, CBS Baltimore).
+- Added `2026-11-30-17`: Judge Alonso's final judgment barring immigration/DEI conditions on DOJ community policing grants to Chicago, St. Paul, Santa Monica (source: Fox News).

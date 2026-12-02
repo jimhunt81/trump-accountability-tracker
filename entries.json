@@ -96,6 +96,44 @@
   },
   "entries": [
     {
+      "id": "2026-12-02-07",
+      "date": "2026-12-02",
+      "text": "U.S. District Judge Brendan Hurson on Dec. 2 barred ICE from making warrantless arrests in Maryland without establishing probable cause, including an assessment of whether a person is likely to flee, and certified the lawsuit as a class action. The judge found that four plaintiffs, including U.S. citizen Samuel Guzman, who says he was racially profiled outside an Annapolis convenience store, showed their arrests were likely illegal and reflected a broader pattern; the administration argued ICE does not make a warrantless arrest every time it encounters someone believed to be in the country unlawfully.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thebanner.com/politics-power/state-government/ice-arrests-warrants-maryland-immigration-CBXOCOBXKVA3RJUNKPGSLLBHJA/",
+          "outlet": "The Baltimore Banner"
+        },
+        {
+          "url": "https://www.cbsnews.com/baltimore/news/maryland-ice-lawsuit-warrantless-arrests/",
+          "outlet": "CBS Baltimore"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-06",
+      "date": "2026-12-02",
+      "text": "The Senate passed the Epstein Files Transparency Act II by voice vote on Dec. 2, a day after the House approved it 419-4, sending President Trump a bill that would let Epstein's victims, state attorneys general and members of Congress sue the Justice Department for failing to comply with the 2025 law requiring release of the Epstein files. The Justice Department has called the bill \"deeply flawed,\" Attorney General Todd Blanche has said withheld records are protected by legal privilege, and the White House did not say whether Trump will sign it.",
+      "heading": "Epstein Files and Sexual Predators",
+      "tags": [
+        "Epstein files"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/congress/senate-passes-bill-epstein-files-trump-rcna612390",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.ksn.com/news/politics/ap-politics/ap-senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump/",
+          "outlet": "Associated Press (via KSN)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-05",
       "date": "2026-12-02",
       "text": "Noel Garcia, a Durham, North Carolina, contractor and father, was detained by ICE on Nov. 17 during a traffic stop in Sampson County while driving to a work site and is being held at an immigration detention facility in Georgia, CBS 17 reported. His children say he arrived in the United States in 2004, has a pending green card application, has worked and paid taxes, and has raised more than $15,000 for legal fees; the News & Observer reported that a DHS spokesperson said Garcia entered illegally from Honduras in 2004 and was ordered to leave by April 13, 2006, and that a pending application does not confer legal status, and that court records show a 2012 misdemeanor conviction for driving without a license. CBS 17 said DHS did not respond to its questions.",
@@ -528,6 +566,21 @@
         {
           "url": "https://www.theverge.com/tech/1045795/musk-refused-results-usaid-wood-chipper",
           "outlet": "The Verge"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-17",
+      "date": "2026-11-30",
+      "text": "U.S. District Judge Jorge Alonso entered a final judgment barring the Justice Department from conditioning community policing grants to Chicago, St. Paul and Santa Monica on immigration information-sharing, certifications about DEI programs and compliance with presidential executive orders, Chicago officials announced Nov. 30. The ruling covered a $6.25 million grant for Chicago to hire 50 police officers, with Alonso writing that the president is \"without authority to thwart congressional will by canceling appropriations passed by Congress.\"",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Impoundment violations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.foxnews.com/politics/obama-appointed-judge-hands-chicago-victory-against-trump-multimillion-dollar-fight-over-dei-immigration",
+          "outlet": "Fox News"
         }
       ]
     },
