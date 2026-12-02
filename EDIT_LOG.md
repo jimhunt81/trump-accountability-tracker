@@ -18708,3 +18708,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 10:45 PM ET)
 
 - Added `2026-11-29-10`: 60 Minutes report on Russia's taking of Ukrainian children; Nathaniel Raymond of Yale's Humanitarian Research Lab said planes from Putin's presidential air wing helped move children, called Putin "the head of the program," and estimated at least 35,000 children have been in Russian custody at more than 210 sites. The lab's State Department-backed tracking work was defunded in March 2025 (sources: CBS News, Reuters, NPR). Related prior entry `2025-03-19-04` (schema has no related/link field).
+
+## 2026-12-01 (about 10:50 PM ET)
+
+- Added `2026-11-30-11`: Wired report on Trump Media's financial condition: stock under $4, about 260,000 Truth Social daily users, $3 million in revenue last quarter, $234 million in losses so far this year, a $3.89 billion accumulated deficit, and repayment of almost $900 million in convertible notes with approximately $450 million in new loans plus proceeds from selling bitcoin-related securities (source: WIRED).
