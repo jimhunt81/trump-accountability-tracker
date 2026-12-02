@@ -18704,3 +18704,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (autopilot, 9:54 PM ET run)
 
 - Added `2026-12-01-09`: Judge April Perry rejects DOJ privilege bid to block prosecutors' testimony in the collapsed "Broadview Six" case and warns of sanctions; Boutros hearing set for Dec. 2 (sources: WTTW News, Chicago Sun-Times).
+
+## 2026-12-01 (about 10:45 PM ET)
+
+- Added `2026-11-29-10`: 60 Minutes report on Russia's taking of Ukrainian children; Nathaniel Raymond of Yale's Humanitarian Research Lab said planes from Putin's presidential air wing helped move children, called Putin "the head of the program," and estimated at least 35,000 children have been in Russian custody at more than 210 sites. The lab's State Department-backed tracking work was defunded in March 2025 (sources: CBS News, Reuters, NPR). Related prior entry `2025-03-19-04` (schema has no related/link field).
