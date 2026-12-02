@@ -18770,3 +18770,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-02-06`: Senate passes Epstein Files Transparency Act II, sending it to Trump; DOJ calls it "deeply flawed" (sources: NBC News, AP via KSN).
 - Added `2026-12-02-07`: Judge Hurson bars ICE warrantless arrests in Maryland without probable cause, certifies class (sources: Baltimore Banner, CBS Baltimore).
 - Added `2026-11-30-17`: Judge Alonso's final judgment barring immigration/DEI conditions on DOJ community policing grants to Chicago, St. Paul, Santa Monica (source: Fox News).
+
+## 2026-12-02 (about 3:25 PM ET)
+
+- Added `2026-12-02-08`: On the morning of Dec. 2, President Trump posted on Truth Social about Orange County's 3-2 vote to restore John Wayne Airport's original name, Orange County Airport, saying the federal government is "100% against this move, and will act accordingly" (sources: Trump's Truth/Truth Social archive, BBC, USA TODAY). Added at James's request noting the use of presidential attention on an airport-name dispute; the entry text sticks to verified facts about the post and the vote.
