@@ -18747,3 +18747,10 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-02-01`: New York Times report on DOJ emails (obtained by Democracy Defenders Fund) showing the Tom Homan corruption inquiry was closed partly citing Public Integrity Section "resource limitations," with a December 2024 agenda that appears to contradict the 2025 Patel/Blanche "no credible evidence" statement (source: New York Times). Related earlier entries: `2025-09-20-04`, `2025-09-22-01`, `2025-12-30-02`.
 - Added `2026-12-02-02`: Guardian analysis of ICE records showing more than 800 pregnant women and teens detained in the first 15 months of the administration for an average of at least 43 days, in apparent conflict with ICE's 2021 directive (source: The Guardian).
 - Added `2026-12-02-03`: OPB report on a Hood River, Oregon, couple's habeas petition alleging ICE used their detained children as a pretext to lure and arrest them at the Portland ICE office on Oct. 9 (source: OPB).
+
+## 2026-12-02 9:52 AM ET (autopilot)
+- Added `2026-12-01-14`: Judge Sooknanan denies DOJ motion to dismiss fired immigration judge Tania Nemer's discrimination suit (sources: Bloomberg Law, court opinion).
+- Added `2026-12-01-15`: Lutnick backs out of Dec. 10 Senate Banking hearing on Nvidia, then agrees to rescheduled hearing after GOP subpoena threat (sources: CNBC, Washington Post).
+- Added `2026-12-01-16`: Trump's Dec. 1 Truth Social video calling USAID a "money laundering scam"; Samantha Power says released files don't support fraud claims (sources: Trump's Truth archive, Newsweek).
+- Added `2026-11-30-15`: Death of ICE detainee Luis Sandoval at Folkston ICE Processing Center (sources: The Current GA, ICE).
+
