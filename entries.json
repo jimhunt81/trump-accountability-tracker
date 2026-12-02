@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-01-10",
+      "date": "2026-12-01",
+      "text": "A ProPublica investigation found that Umar Kremlev, the Russian oligarch who paid for much of Donald Trump Jr.'s May wedding in the Bahamas and attended it, received a Russian Defense Ministry medal inscribed \"For the Return of Crimea\" for his role in the 2014 takeover of Crimea, which he entered as a member of the Night Wolves motorcycle group. ProPublica reported that Kremlev was photographed in Crimea in 2014 wearing the medal beside then-Defense Minister Sergei Shoigu. Kremlev did not respond to questions about his role in Crimea, and Kremlev, Trump Jr., and Putin's office did not respond to requests for comment about Kremlev's relationship with the Russian government.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
+          "outlet": "ProPublica"
+        },
+        {
+          "url": "https://www.propublica.org/article/donald-trump-jr-wedding-bankrolled-russian-oligarch-umar-kremlev-putin",
+          "outlet": "ProPublica"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-09",
       "date": "2026-12-01",
       "text": "U.S. District Judge April Perry on Dec. 1 rejected the Justice Department's bid to keep three federal prosecutors from testifying about the collapsed 'Broadview Six' prosecution of protesters against immigration enforcement, calling its privilege claims so overbroad as to raise doubts about its good faith and warning that bad-faith assertions are sanctionable. The ruling clears the way for U.S. Attorney Andrew Boutros and the prosecutors to testify Dec. 2 at a hearing on whether they misled the court.",
