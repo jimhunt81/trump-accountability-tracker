@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-01-12",
+      "date": "2026-12-01",
+      "text": "The Christian Science Monitor, with the University of California, Berkeley's Investigations Lab, reported that ICE documents call for monitoring \"all social media activities\" in \"real-time\" on platforms including Facebook, X, Instagram, Flickr, Snapchat, Bluesky, LinkedIn, Reddit, and Pinterest, and sought contractors for daily reports on \"negative references to ICE.\" An August 2025 Privacy Impact Assessment authorized Homeland Security Investigations and the Office of Professional Responsibility to monitor public posts, take screenshots, and produce daily intelligence reports; a May 2025 performance work statement also sought a vendor to track the emotion, topics, and frequency of posts and to rate sentiment as positive, neutral, or negative. A DHS spokesperson said any allegation that the agencies are trying to \"squash\" free speech is \"categorically FALSE\" and that ICE uses technology to investigate criminal activity while respecting civil liberties.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Orwellian actions"
+      ],
+      "sources": [
+        {
+          "url": "https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration",
+          "outlet": "Christian Science Monitor"
+        },
+        {
+          "url": "https://newrepublic.com/post/218487/ice-monitor-social-media-activities-real-time",
+          "outlet": "The New Republic"
+        },
+        {
+          "url": "https://www.dhs.gov/sites/default/files/2025-09/25_0820_priv_pia-ice-066-protectivemission.pdf",
+          "outlet": "Department of Homeland Security"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-11",
       "date": "2026-12-01",
       "text": "Azerbaijani President Ilham Aliyev gave President Trump a Persian-style rug woven with Trump's face during a Dec. 1 White House visit. The rug was displayed in the Cabinet Room as the two leaders signed a strategic partnership charter, and Trump called it a \"magnificent masterpiece\" that would be hung on a wall. The agreement ended restrictions on U.S. assistance to Azerbaijan that had been in place since 1992.",

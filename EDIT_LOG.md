@@ -18728,3 +18728,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 11:00 PM ET)
 
 - Added `2026-12-01-11`: Azerbaijani President Ilham Aliyev gave President Trump a Persian-style rug woven with Trump's face during a White House visit as they signed a strategic partnership charter ending restrictions on U.S. assistance to Azerbaijan that had been in place since 1992 (sources: The Washington Post, BBC). Related same-day visit entry: `2026-12-01-04` (stolen-election remark), not a duplicate of the gift.
+
+## 2026-12-01 (about 11:10 PM ET)
+
+- Added `2026-12-01-12`: Christian Science Monitor investigation (with UC Berkeley Investigations Lab) found ICE documents call for real-time monitoring of "all social media activities" and daily contractor reports on "negative references to ICE"; an August 2025 Privacy Impact Assessment authorized HSI and OPR to monitor public posts, and DHS denied trying to "squash" free speech (sources: Christian Science Monitor, The New Republic, Department of Homeland Security PIA-066). Related but distinct earlier entries on a different WIRED-reported ERO 24/7 enforcement-lead contract: `2025-10-03-10`, `2025-10-28-01`, `2025-11-02-04`.
