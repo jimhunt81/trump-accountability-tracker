@@ -18736,3 +18736,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 11:15 PM ET)
 
 - Added `2026-11-19-06`: ProPublica reported that DOJ political appointees offered $500,000 each ($2.5 million total) to the five named plaintiffs in a class-action over the Charles Littlejohn IRS tax-data leak, including a golf pro at Trump National Hudson Valley; the statutory amount for the alleged disclosures would be $2,000 each, IRS counsel was not consulted, and DOJ and IRS declined to comment on the pending case (source: ProPublica, Nov. 19, 2026, 6:00 a.m. ET). Related but distinct earlier entries on Trump's own IRS-leak lawsuit and the later-dropped $1.776 billion anti-weaponization fund include `2026-01-29-08`, `2026-05-14-05`, `2026-05-19-04`, `2026-06-01-05`, and `2026-06-02-04`. Liz Oyer commentary on this story was not added (Substack/X-only rule).
+
+## 2026-12-01 (about 11:30 PM ET)
+
+- Added `2026-11-30-14`: New York Times reported President Trump nominated OMB deputy director of management Eric M. Ueland to a 15-year term as comptroller general of the GAO, a congressional watchdog that has found illegal impoundments; Ueland denied being a stooge for the administration, and critics said the White House skipped the statutory bipartisan recommendation process. On Dec. 1 the Senate Homeland Security committee advanced the nomination 8-7 (sources: New York Times, Roll Call).
