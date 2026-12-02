@@ -18712,3 +18712,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 10:50 PM ET)
 
 - Added `2026-11-30-11`: Wired report on Trump Media's financial condition: stock under $4, about 260,000 Truth Social daily users, $3 million in revenue last quarter, $234 million in losses so far this year, a $3.89 billion accumulated deficit, and repayment of almost $900 million in convertible notes with approximately $450 million in new loans plus proceeds from selling bitcoin-related securities (source: WIRED).
+
+## 2026-12-01 (about 10:55 PM ET)
+
+- Added `2026-11-30-12`: Iranian Supreme National Security Council secretary Mohsen Rezaei told CNN that if President Trump restarts a war with Iran, Tehran will target U.S. companies' regional data centers and warned of the "greatest economic crisis of the century" in the United States (sources: CNN, The Hill).
