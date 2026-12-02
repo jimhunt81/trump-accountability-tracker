@@ -18700,3 +18700,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-11-30-09`: U.S. Magistrate Judge Henry Bemporad stayed San Antonio's NEPA lawsuit over a planned East Side ICE detention facility for up to 1,500 people while federal officials prepare an environmental assessment; a status report is due Jan. 15, 2027 (source: Texas Public Radio).
 - Added `2026-11-30-10`: ICE detained Finnish citizen Sanna Maarit Ordonez, 33, at John Wayne Airport on Oct. 11; DHS said it was a targeted operation and that she overstayed after Dec. 4, 2025, while her husband says she has no criminal record and a pending marriage-based green card application. A habeas petition filed Oct. 16 remains pending (sources: New York Post, Univision).
+
+## 2026-12-01 (autopilot, 9:54 PM ET run)
+
+- Added `2026-12-01-09`: Judge April Perry rejects DOJ privilege bid to block prosecutors' testimony in the collapsed "Broadview Six" case and warns of sanctions; Boutros hearing set for Dec. 2 (sources: WTTW News, Chicago Sun-Times).
