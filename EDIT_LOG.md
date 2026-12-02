@@ -18691,3 +18691,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (autopilot, 5:45 PM ET run)
 
 - Added `2026-12-01-07`: GSA confirms Trump library foundation's unsolicited offer to buy the federally owned Red Cross Square complex next to the White House; Red Cross says it knows of no lawful mechanism for a sale (sources: Washington Post, American Red Cross).
+
+## 2026-12-01 (autopilot, 7:49 PM ET run)
+
+- Added `2026-12-01-08`: Military judge orders Air Force Maj. Jason Watson, who called for Trump's impeachment, released from pretrial confinement; court-martial still set for February 2027 (sources: Stars and Stripes, NPR).
