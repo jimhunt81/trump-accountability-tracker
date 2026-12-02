@@ -18732,3 +18732,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 11:10 PM ET)
 
 - Added `2026-12-01-12`: Christian Science Monitor investigation (with UC Berkeley Investigations Lab) found ICE documents call for real-time monitoring of "all social media activities" and daily contractor reports on "negative references to ICE"; an August 2025 Privacy Impact Assessment authorized HSI and OPR to monitor public posts, and DHS denied trying to "squash" free speech (sources: Christian Science Monitor, The New Republic, Department of Homeland Security PIA-066). Related but distinct earlier entries on a different WIRED-reported ERO 24/7 enforcement-lead contract: `2025-10-03-10`, `2025-10-28-01`, `2025-11-02-04`.
+
+## 2026-12-01 (about 11:15 PM ET)
+
+- Added `2026-11-19-06`: ProPublica reported that DOJ political appointees offered $500,000 each ($2.5 million total) to the five named plaintiffs in a class-action over the Charles Littlejohn IRS tax-data leak, including a golf pro at Trump National Hudson Valley; the statutory amount for the alleged disclosures would be $2,000 each, IRS counsel was not consulted, and DOJ and IRS declined to comment on the pending case (source: ProPublica, Nov. 19, 2026, 6:00 a.m. ET). Related but distinct earlier entries on Trump's own IRS-leak lawsuit and the later-dropped $1.776 billion anti-weaponization fund include `2026-01-29-08`, `2026-05-14-05`, `2026-05-19-04`, `2026-06-01-05`, and `2026-06-02-04`. Liz Oyer commentary on this story was not added (Substack/X-only rule).
