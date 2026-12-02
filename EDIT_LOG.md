@@ -18716,3 +18716,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 10:55 PM ET)
 
 - Added `2026-11-30-12`: Iranian Supreme National Security Council secretary Mohsen Rezaei told CNN that if President Trump restarts a war with Iran, Tehran will target U.S. companies' regional data centers and warned of the "greatest economic crisis of the century" in the United States (sources: CNN, The Hill).
+
+## 2026-12-01 (about 10:55 PM ET)
+
+- Added `2026-11-30-13`: Spanish newspaper ABC reported that U.S. planners have examined a 101st Airborne air assault on Cuba involving thousands of soldiers; officials said that does not mean Trump or the Pentagon has authorized an intervention. The paper also cited a September Army inquiry about reservists, medical teams, and military police that two U.S. officials linked to Cuba planning (sources: ABC Spain, CBS News July corroboration of the 101st option). Not a U.S. ABC News report. Distinct from earlier entry `2026-07-15-04`.
