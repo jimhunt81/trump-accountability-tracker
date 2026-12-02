@@ -18724,3 +18724,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 10:55 PM ET)
 
 - Added `2026-12-01-10`: ProPublica reported that Umar Kremlev, who paid for much of Donald Trump Jr.'s Bahamas wedding and attended it, received a Russian Defense Ministry medal inscribed "For the Return of Crimea" for his role in the 2014 takeover, and was photographed wearing it in Crimea beside then-Defense Minister Sergei Shoigu. Kremlev did not answer questions about his Crimea role; Kremlev, Trump Jr., and Putin's office did not comment on his relationship with the Russian government (source: ProPublica). Related earlier entries: `2026-09-14-03`, `2026-09-14-04`, `2026-10-27-01`.
+
+## 2026-12-01 (about 11:00 PM ET)
+
+- Added `2026-12-01-11`: Azerbaijani President Ilham Aliyev gave President Trump a Persian-style rug woven with Trump's face during a White House visit as they signed a strategic partnership charter ending restrictions on U.S. assistance to Azerbaijan that had been in place since 1992 (sources: The Washington Post, BBC). Related same-day visit entry: `2026-12-01-04` (stolen-election remark), not a duplicate of the gift.
