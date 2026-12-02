@@ -18740,3 +18740,10 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-01 (about 11:30 PM ET)
 
 - Added `2026-11-30-14`: New York Times reported President Trump nominated OMB deputy director of management Eric M. Ueland to a 15-year term as comptroller general of the GAO, a congressional watchdog that has found illegal impoundments; Ueland denied being a stooge for the administration, and critics said the White House skipped the statutory bipartisan recommendation process. On Dec. 1 the Senate Homeland Security committee advanced the nomination 8-7 (sources: New York Times, Roll Call).
+
+## 2026-12-02 (about 8:00 AM ET, autopilot)
+
+- Added `2026-12-01-13`: Trump's 11:51 PM ET Dec. 1 Truth Social post claiming tariffs brought "TRILLIONS OF DOLLARS," that jobs and financial numbers are "THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME," that he "settled 8 Wars, 5 of which were due to the mere mention of Tariffs," and calling tariff critics "dummies" (sources: Trump's Truth archive, The Independent).
+- Added `2026-12-02-01`: New York Times report on DOJ emails (obtained by Democracy Defenders Fund) showing the Tom Homan corruption inquiry was closed partly citing Public Integrity Section "resource limitations," with a December 2024 agenda that appears to contradict the 2025 Patel/Blanche "no credible evidence" statement (source: New York Times). Related earlier entries: `2025-09-20-04`, `2025-09-22-01`, `2025-12-30-02`.
+- Added `2026-12-02-02`: Guardian analysis of ICE records showing more than 800 pregnant women and teens detained in the first 15 months of the administration for an average of at least 43 days, in apparent conflict with ICE's 2021 directive (source: The Guardian).
+- Added `2026-12-02-03`: OPB report on a Hood River, Oregon, couple's habeas petition alleging ICE used their detained children as a pretext to lure and arrest them at the Portland ICE office on Oct. 9 (source: OPB).
