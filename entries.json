@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-02-05",
+      "date": "2026-12-02",
+      "text": "Noel Garcia, a Durham, North Carolina, contractor and father, was detained by ICE on Nov. 17 during a traffic stop in Sampson County while driving to a work site and is being held at an immigration detention facility in Georgia, CBS 17 reported. His children say he arrived in the United States in 2004, has a pending green card application, has worked and paid taxes, and has raised more than $15,000 for legal fees; the News & Observer reported that a DHS spokesperson said Garcia entered illegally from Honduras in 2004 and was ordered to leave by April 13, 2006, and that a pending application does not confer legal status, and that court records show a 2012 misdemeanor conviction for driving without a license. CBS 17 said DHS did not respond to its questions.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbs17.com/news/local-news/durham-county-news/durham-family-raises-15k-after-father-detained-by-immigration-officers-during-commute/",
+          "outlet": "CBS 17"
+        },
+        {
+          "url": "https://www.newsobserver.com/news/local/counties/durham-county/article318323496.html",
+          "outlet": "The News & Observer"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-04",
       "date": "2026-12-02",
       "text": "A Washington Sun review of IRS records found that the MAGA Political Fund, a tax-exempt political group tied to President Trump, has paid the White House $830,000 since December 2025 for facility rental and catering at \"Rose Garden Club\" events, funded in part by $1 million gifts from companies including GEO Reentry Services, a subsidiary of ICE detention contractor The GEO Group. GEO's $1 million check arrived Sept. 1, the day after ICE obligated about $16 million for two GEO contracts; a White House official said such reimbursable agreements are standard practice so costs are not borne by taxpayers.",
@@ -155,6 +174,59 @@
         {
           "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
           "outlet": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-19",
+      "date": "2026-12-01",
+      "text": "Lawyers for Mario Morales, an ICE agent indicted in Harris County for aggravated assault with a deadly weapon in the Oct. 10 striking of Miguel Parra-Hernandez, filed a notice of removal seeking to move the case to federal court under the federal officer removal statute. ICE has said Parra-Hernandez ran in front of the vehicle while fleeing an attempted traffic stop; Harris County prosecutors and surveillance and body-camera video released by the district attorney show Morales's vehicle hitting Parra-Hernandez from behind after jumping a median, and District Attorney Sean Teare said he will object, arguing Morales was no longer acting in his official capacity. Morales is free on a $30,000 bond and remains on paid administrative leave; a state judge set the next hearing for early January while the federal request is pending.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Acts of cruelty"
+      ],
+      "sources": [
+        {
+          "url": "https://www.houstonpublicmedia.org/articles/court/2026/12/01/568158/indicted-ice-agent-files-official-notice-of-removal-to-push-case-to-federal-court/",
+          "outlet": "Houston Public Media"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-18",
+      "date": "2026-12-01",
+      "text": "ICE arrested Henrique Rodrigues Vasconcelos Costa, 55, on Nov. 10 in a jet bridge at Seattle-Tacoma International Airport after he arrived on Delta Flight 394 from Maui. Costa's partner, a Delta employee who asked not to be named, told FOX 13 that two agents identified themselves, that Costa complied, and that agents took him through a side door to the tarmac and away in a van; ICE said the arrest was a targeted operation, that Costa was admitted on March 2, 2020, did not depart as required, has no lawful status or approved application to remain, and later accepted voluntary departure. In the coverage reviewed, ICE did not address whether Costa resisted or complied; Delta said it received no advance notice of the arrest.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.fox13seattle.com/news/ice-arrest-delta-flight-seattle",
+          "outlet": "FOX 13 Seattle"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-17",
+      "date": "2026-12-01",
+      "text": "Victoria Levin, an immigration judge at the Florence, Arizona, court, filed a federal lawsuit on Dec. 1 saying she was fired after posing for a photograph with singer Joan Baez following an Oct. 28 bond hearing. Levin, a former ICE attorney who became a judge in 2021, said she granted bond consistent with the law and her prior rulings and did not know Baez was in the courtroom until after the hearing; she was placed on leave the next day and terminated Nov. 19 in a letter that, according to the complaint, relied solely on Article II. An Executive Office for Immigration Review spokesman said photography is prohibited in court, immigration judges may be fired at will, and ethics rules bar judges from basing decisions on \"influence by celebrities,\" and an anonymous U.S. official told The New York Times that Levin lacked authority to grant the bond and did so because Baez was present.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://news.bloomberglaw.com/us-law-week/immigration-judge-fired-over-meeting-singer-joan-baez-suit-says",
+          "outlet": "Bloomberg Law"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/immigration-judge-claims-fired-joan-baez-photo-1235667259/",
+          "outlet": "Rolling Stone"
+        },
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.299325/gov.uscourts.dcd.299325.1.0.pdf",
+          "outlet": "U.S. District Court for D.C. (complaint via CourtListener)"
         }
       ]
     },
@@ -456,6 +528,33 @@
         {
           "url": "https://www.theverge.com/tech/1045795/musk-refused-results-usaid-wood-chipper",
           "outlet": "The Verge"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-16",
+      "date": "2026-11-30",
+      "text": "U.S. District Judge Anthony W. Mattivi on Nov. 30 stayed the Dec. 3 firing-squad execution of Nidal Hasan, the former Army major sentenced to death for killing 13 people and wounding 31 in the 2009 Fort Hood attack, finding a significant possibility of success on Hasan's claim that President Trump and Defense Secretary Pete Hegseth exercised unlawful command influence over the approval and scheduling of the execution and that the approval was driven by \"bigoted animus.\" The government did not deny that the public statements were made, and Hasan must file a habeas petition by June 1, 2027, or the stay will dissolve automatically; Justice Department lawyers said they would appeal, and a White House spokesperson told the Associated Press, \"There is no reason for delay.\"",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.ksd.167836/gov.uscourts.ksd.167836.23.0.pdf",
+          "outlet": "U.S. District Court for Kansas (order via CourtListener)"
+        },
+        {
+          "url": "https://www.kansascity.com/news/politics-government/article318324386.html",
+          "outlet": "The Kansas City Star"
+        },
+        {
+          "url": "https://www.military.com/trump-and-hegseth-remarks-gave-fort-hood-shooter-grounds-to-challenge-his-firing-squad-execution-judge",
+          "outlet": "Military.com"
+        },
+        {
+          "url": "https://apnews.com/article/fort-hood-shooter-execution-pause-6d7d60f9671cffad785ea3ec508887ef",
+          "outlet": "AP"
         }
       ]
     },

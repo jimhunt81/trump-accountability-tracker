@@ -18757,3 +18757,11 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 ## 2026-12-02 11:50 AM ET (autopilot)
 - Added `2026-12-02-04`: Washington Sun review of IRS records on MAGA Political Fund paying for White House "Rose Garden Club" events, funded partly by a $1 million gift from GEO Group subsidiary GEO Reentry Services (source: The Washington Sun).
+
+## 2026-12-02 (about 1:20 PM ET)
+
+- Added `2026-12-01-17`: Victoria Levin, a Florence, Arizona, immigration judge, filed a Dec. 1 lawsuit saying she was fired after a photograph with Joan Baez following an Oct. 28 bond hearing; EOIR said judges may be fired at will and ethics rules bar celebrity influence (sources: Bloomberg Law, Rolling Stone, court complaint). Related follow-on to the Tania Nemer ruling in `2026-12-01-14`. The New York Times interviewed Levin and an anonymous official; the exact nytimes.com URL could not be retrieved here because of a bot block, so the entry cites corroborating outlets and the complaint.
+- Added `2026-11-30-16`: U.S. District Judge Anthony W. Mattivi stayed Nidal Hasan's Dec. 3 firing-squad execution, finding a significant possibility of success on a claim of unlawful command influence and animus by President Trump and Defense Secretary Pete Hegseth (sources: court order, The Kansas City Star, Military.com, AP). Related earlier entries on the livestream plan include `2026-10-08-04` and `2026-10-15-03`.
+- Added `2026-12-01-18`: ICE arrested Henrique Rodrigues Vasconcelos Costa, 55, in a Sea-Tac jet bridge on Nov. 10; his partner told FOX 13 he complied, and ICE said he overstayed and accepted voluntary departure. Available coverage does not include an ICE claim that he resisted, so no resistance conflict was added (source: FOX 13 Seattle).
+- Added `2026-12-01-19`: Lawyers for indicted ICE agent Mario Morales filed to move his Harris County aggravated-assault case to federal court (source: Houston Public Media).
+- Added `2026-12-02-05`: Durham father Noel Garcia was detained by ICE at a Nov. 17 Sampson County traffic stop (sources: CBS 17, The News & Observer).
