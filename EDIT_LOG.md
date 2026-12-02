@@ -18774,3 +18774,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-02 (about 3:25 PM ET)
 
 - Added `2026-12-02-08`: On the morning of Dec. 2, President Trump posted on Truth Social about Orange County's 3-2 vote to restore John Wayne Airport's original name, Orange County Airport, saying the federal government is "100% against this move, and will act accordingly" (sources: Trump's Truth/Truth Social archive, BBC, USA TODAY). Added at James's request noting the use of presidential attention on an airport-name dispute; the entry text sticks to verified facts about the post and the vote.
+
+## 2026-12-02 3:55 PM ET (autopilot)
+- Added `2026-12-02-09`: Judge Neumann dismisses DOJ's Title IX lawsuit against Maine over transgender athletes (sources: Reuters via Investing.com, Bangor Daily News, court order via Maine Morning Star).
+- Added `2026-12-02-10`: Trump claims on Truth Social that China spends "over 4 Trillion Dollars" on its military; official/independent estimates are ~$277B–$341B (sources: Trump's Truth archive, CSIS ChinaPower, CBS News).
+- Added `2026-12-02-11`: Lawyer says ICE tackled Mass. lottery winner Ariel Velasquez-Morales, likely breaking his collarbone; Judge Casper blocks his removal/transfer (sources: The Guardian, ICE).
