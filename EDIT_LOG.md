@@ -18754,3 +18754,6 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-01-16`: Trump's Dec. 1 Truth Social video calling USAID a "money laundering scam"; Samantha Power says released files don't support fraud claims (sources: Trump's Truth archive, Newsweek).
 - Added `2026-11-30-15`: Death of ICE detainee Luis Sandoval at Folkston ICE Processing Center (sources: The Current GA, ICE).
 
+
+## 2026-12-02 11:50 AM ET (autopilot)
+- Added `2026-12-02-04`: Washington Sun review of IRS records on MAGA Political Fund paying for White House "Rose Garden Club" events, funded partly by a $1 million gift from GEO Group subsidiary GEO Reentry Services (source: The Washington Sun).
