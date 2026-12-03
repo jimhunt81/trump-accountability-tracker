@@ -18804,3 +18804,14 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-02-18`: DOJ withholding in full the May 2025 memo approving acceptance of Qatar's 747-8 jet, citing presidential communications privilege in a FOIA suit (source: CBS News).
 - Added `2026-12-02-19`: Hunger and "silence" strike by an estimated 80-100 Delaney Hall detainees; ICE/DHS deny a strike is happening (sources: Gothamist, Jersey Vindicator). Logged in ice-seen.txt.
 
+## 2026-12-02 (about 11:05 PM ET)
+
+- Added `2026-12-01-22`: Joe Rogan, after falling to No. 3 on Apple's 2026 Top Shows chart, said he does not want politicians on his podcast (sources: The Independent, CBC, Apple).
+- Added `2026-12-01-23`: Jared Kushner and Steve Witkoff faced bipartisan pushback in a Dec. 1 closed-door Senate Foreign Relations Committee briefing, per Punchbowl News reporting (sources: The Daily Beast, The Kyiv Independent).
+- Added `2026-12-02-20`: Lawmakers said Jensen Huang acknowledged chip diversion to China in a closed-door interview; Rep. Ro Khanna said Huang told them VP Vance called Nvidia's board about his reinstatement; lawmakers said general counsel Tim Teter contradicted Huang (sources: CNBC, House Foreign Affairs GOP, Axios, AP). Existing `2026-11-23-01` and `2026-11-23-03` cover Trump's earlier pressure to reinstate Huang and were not duplicated.
+- Added `2026-12-02-21`: Commerce Secretary Howard Lutnick agreed to a public Senate Banking hearing on Dec. 17 after a subpoena threat (source: Axios). This is a follow-up to `2026-12-01-15`, not a duplicate of Lutnick backing out of the Dec. 10 date.
+- Did not add a duplicate of the Senate's passage of the Epstein Files Transparency Act II, already `2026-12-02-06`.
+- Added `2026-12-02-22`: Semafor reported the White House surveyed Republican senators about objecting to unanimous consent on that bill; none did (sources: Semafor, New York Post).
+- Added `2026-12-02-23`: Sen. Thom Tillis blocked Kari Lake and Doug Mastriano from an en bloc nominations package over Jan. 6 equivocation; Tillis and McConnell also blocked Nate Morris (sources: The Hill, Semafor).
+- Added `2026-12-02-24`: November 2026 was the first calendar month more than 2C above pre-industrial levels in preliminary Copernicus data, with a note that the U.S. Paris Agreement withdrawal took effect Jan. 27, 2026 (sources: The Guardian, CNN via KESQ, The New York Times).
+- Added `2026-12-02-25`: A Russian drone strike damaged the Ukrainian National Opera and the German embassy in Kyiv (sources: Reuters, BBC). No direct White House or State Department reaction to this strike was found in the coverage reviewed.

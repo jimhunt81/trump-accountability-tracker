@@ -96,6 +96,132 @@
   },
   "entries": [
     {
+      "id": "2026-12-02-25",
+      "date": "2026-12-02",
+      "text": "A Russian drone strike in central Kyiv on Dec. 2 damaged the Ukrainian National Opera, killing 80-year-old orchestra double bassist Oleksandr Melnyk and injuring other staff; the troupe suspended performances. The German embassy's facade and windows were also damaged; no embassy staff were hurt.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+          "outlet": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-24",
+      "date": "2026-12-02",
+      "text": "November 2026 was the first calendar month in recorded history with a global average temperature more than 2 degrees Celsius above pre-industrial levels, at about 2.05C, according to preliminary data from the European Union's Copernicus Climate Change Service. Scientists and coverage of the data noted that a single month does not mean the Paris Agreement's long-term 2C goal has been breached. The United States' withdrawal from the Paris Agreement, initiated by President Trump, took effect on Jan. 27, 2026.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Health and science"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://kesq.com/cnn-other/2026/12/02/the-planet-just-exceeded-an-alarming-milestone-for-the-first-time-new-data-shows/",
+          "outlet": "CNN (via KESQ)"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/01/27/climate/paris-climate-agreement-withdrawal.html",
+          "outlet": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-23",
+      "date": "2026-12-02",
+      "text": "Sen. Thom Tillis, R-N.C., blocked Kari Lake, the nominee for ambassador to Jamaica, and Doug Mastriano, the nominee for Slovakia, from the Senate's en bloc nominations package, telling Semafor, \"J6, J6, J6. These are all people that equivocated on January 6.\" Tillis and Sen. Mitch McConnell, R-Ky., also blocked Nate Morris, the nominee for ambassador to Colombia. Tillis told The Hill that Lake and Mastriano \"broke my circuit breaker on saying things about Jan. 6 that I don't like.\"",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://thehill.com/homenews/senate/6255382-kari-lake-ambassador-nomination-jeopardy-senate/",
+          "outlet": "The Hill"
+        },
+        {
+          "url": "https://www.semafor.com/article/12/02/2026/malpractice-republicans-brawl-over-trumps-diplomatic-nominees",
+          "outlet": "Semafor"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-22",
+      "date": "2026-12-02",
+      "text": "Semafor, citing two people familiar with the matter, reported that the White House surveyed Republican senators to see if any would object to unanimous passage of the Epstein Files Transparency Act II; none did, and the Senate passed the bill by unanimous consent on Dec. 2, sending it to President Trump. White House spokesperson Lauren Bis did not say whether Trump would sign it, saying Trump \"has done more for Epstein's victims than anyone before him.\"",
+      "heading": "Epstein Files and Sexual Predators",
+      "tags": [
+        "Epstein files"
+      ],
+      "sources": [
+        {
+          "url": "https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks",
+          "outlet": "Semafor"
+        },
+        {
+          "url": "https://nypost.com/2026/12/02/us-news/congress-sends-trump-second-jeffrey-epstein-transparency-bill-to-compel-further-disclosures/",
+          "outlet": "New York Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-21",
+      "date": "2026-12-02",
+      "text": "Commerce Secretary Howard Lutnick, who had backed out of a Dec. 10 public Senate Banking Committee hearing on Nvidia, agreed on Dec. 2 to appear at a public hearing on Dec. 17 after Chairman Tim Scott raised the prospect of a subpoena, posting on X, \"You guys want a public hearing? I have nothing to hide. See you on the 17th! LFG!!!\" Axios reported that Scott had multiple calls with Lutnick and also called the White House legislative affairs director before Lutnick's post.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
+          "outlet": "Axios"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-20",
+      "date": "2026-12-02",
+      "text": "Lawmakers said Nvidia CEO Jensen Huang acknowledged in a Dec. 1 closed-door transcribed interview that some Nvidia chips had been diverted to China, a shift from earlier denials. House Foreign Affairs ranking member Rep. Gregory Meeks, D-N.Y., said Huang \"admitted under oath that he now agrees that some NVIDIA chips had been diverted to China,\" and a House Foreign Affairs GOP release said Huang \"stated that he had seen reports that chip smuggling had occurred, and that he did not deny it.\" In prepared remarks, Huang said he did not believe Megaspeed was diverting chips and that Nvidia had not sold restricted chips to any customer it believed was diverting them. Rep. Ro Khanna said Huang told lawmakers Vice President JD Vance called Nvidia's board to convince them to reinstate him; the White House and Vance's office did not respond to Axios. House Foreign Affairs Chairman Brian Mast said Nvidia general counsel Tim Teter, interviewed Dec. 2, \"absolutely\" contradicted Huang's testimony, including on who was responsible for compliance.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+          "outlet": "House Foreign Affairs Committee (GOP)"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
+          "outlet": "Associated Press"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-19",
       "date": "2026-12-02",
       "text": "Advocates said 80 to 100 detainees at ICE's Delaney Hall detention center in Newark, New Jersey, began a hunger and \"silence\" strike on Dec. 2 over alleged poor food, inadequate medical care, unsanitary conditions and untreated flu and COVID-19 cases, a day after an ACLU class-action lawsuit over conditions there. ICE and DHS denied that any strike was taking place, and facility operator GEO Group denied the claims of harsh conditions.",
@@ -452,6 +578,48 @@
         {
           "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
           "outlet": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-23",
+      "date": "2026-12-01",
+      "text": "In a Dec. 1 closed-door classified briefing before the Senate Foreign Relations Committee, special envoys Jared Kushner and Steve Witkoff faced bipartisan pushback over their Ukraine negotiations, Punchbowl News reporter Andrew Desiderio reported, citing people familiar with the session. Desiderio said the pair \"kept insisting over and over again that they weren't parroting Russian talking points\"; that when Kushner said Putin believes NATO is aimed at him, senators from both parties responded, \"It is!\"; that Sen. Jeanne Shaheen snapped at them over their claim that U.S. intelligence-sharing with Ukraine never stopped; and that Republican Sen. Pete Ricketts was the toughest on them. Committee Chairman Jim Risch offered a more positive assessment, telling reporters that \"everyone came away with a better feeling.\"",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thedailybeast.com/kushner-called-out-to-his-face-in-tense-secret-briefing",
+          "outlet": "The Daily Beast"
+        },
+        {
+          "url": "https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing/",
+          "outlet": "The Kyiv Independent"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-22",
+      "date": "2026-12-01",
+      "text": "On his Dec. 1 podcast with comedian Bobby Lee, Joe Rogan said, \"I don't want to have politicians on... It's a dirty business,\" while adding that \"there's a few good people that I'd like to talk to.\" The comments came a day after Apple's 2026 Top Shows chart, released Nov. 30, ranked The Joe Rogan Experience third in the U.S., behind Crime Junkie and The New York Times's The Daily; the show remains No. 1 on Spotify. Rogan endorsed President Trump in 2024 and hosted him on the podcast, and has since criticized the administration, including over the war in Iran and the conduct of ICE.",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Embarrassing us"
+      ],
+      "sources": [
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/joe-rogan-political-guests-trump-podcast-b3095294.html",
+          "outlet": "The Independent"
+        },
+        {
+          "url": "https://www.cbc.ca/news/entertainment/joe-rogan-jre-podcast-politics-9.7445246",
+          "outlet": "CBC"
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+          "outlet": "Apple"
         }
       ]
     },
