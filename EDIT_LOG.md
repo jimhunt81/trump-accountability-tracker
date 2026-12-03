@@ -18825,3 +18825,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-03-02`: Trump's Dec. 3 Truth Social post on the ousted Nobel committee chair (sources: Trump's Truth, CNBC).
 - Added `2026-12-03-03`: Raskin/Jayapal letters seeking ICE detention mortality reports and info on deleted mortality reviews (source: NBC News). Logged in ice-seen.txt.
 - Not added: Texas Tribune's Dec. 3 South Padre investigation of the Ruben Ray Martinez shooting (already `2026-02-20-11`; logged as ICE story only).
+
+## 2026-12-03 9:55 AM ET (autopilot)
+
+- Added `2026-12-03-05`: Trump's Dec. 3 Truth Social post denying the Post's Hegseth-replacement report and claiming "We won the war in Venezuela in one day" (sources: Trump's Truth, CBS News).
+- Added `2026-12-03-06`: State Department legal adviser Brock Dahl resigning less than six months in; AP count of six senior departures since mid-October (sources: The Washington Post, AP).
