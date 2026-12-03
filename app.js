@@ -132,7 +132,18 @@
         frag.appendChild(lastDayEl);
       }
       var art = document.createElement('article'); art.className = 'entry'; art.id = e.id;
-      var h = '<p>' + highlight(e.text, words) + '</p><div class="meta">';
+      var h = '<p>' + highlight(e.text, words) + '</p>';
+      if(e.image && e.image.src){
+        var alt = e.image.alt || '';
+        h += '<figure class="entry-photo"><img src="' + esc(e.image.src) + '" alt="' + esc(alt) + '" loading="lazy">';
+        if(e.image.credit){
+          var credit = 'Photo: ' + esc(e.image.credit);
+          if(e.image.creditUrl) credit = '<a href="' + esc(e.image.creditUrl) + '" target="_blank" rel="noopener noreferrer">' + credit + '</a>';
+          h += '<figcaption>' + credit + '</figcaption>';
+        }
+        h += '</figure>';
+      }
+      h += '<div class="meta">';
       h += '<button class="chip h" data-h="' + e._hs + '">' + esc(e.heading) + '</button>';
       e.tags.forEach(function(t, k){ h += '<button class="chip" data-t="' + e._ts[k] + '">' + highlight(t, words) + '</button>'; });
       if(e.sources && e.sources.length){
