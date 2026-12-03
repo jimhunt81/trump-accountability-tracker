@@ -18837,3 +18837,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-02-30`: Judge Vince Chhabria orders ICE San Francisco field office director Sergio Albarran to face cross-examination over apparently backdated warrants (sources: N.D. Cal. order via CourtListener, The Daily Beast).
 - Added `2026-12-02-31`: Judge Jason Pulliam finds ICE violated his stay by deporting Pedro Alexander Mendez-Lainez to Honduras; no contempt (sources: W.D. Tex. order via CourtListener, The Daily Beast).
 - Added `2026-12-02-32`: Judge S. Kato Crews blocks ICE/GEO's planned Hudson, Colo., detention center pending NEPA review (sources: Colorado Newsline, D. Colo. order via CourtListener).
+
+## 2026-12-03 1:50 PM ET (autopilot)
+
+- Added `2026-12-03-11`: DOJ sends OMB a revised policy on obtaining journalists' records and questioning, arresting or charging reporters (sources: Bloomberg Law, Reginfo.gov).
+- Added `2026-12-02-33`: Venezuelan Association of Massachusetts v. DHS lawsuit over the end of automatic work-permit extensions (sources: Public Citizen, Bloomberg Law).
+

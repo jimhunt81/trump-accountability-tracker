@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-11",
+      "date": "2026-12-03",
+      "text": "The Justice Department sent the White House Office of Management and Budget a revised policy on Dec. 1 governing how prosecutors obtain journalists' records and question, arrest or charge members of the news media, according to a federal regulatory notice reported by Bloomberg Law on Dec. 3. The text has not been made public; Bloomberg Law reported that Attorney General Todd Blanche has pushed to speed up the department's process for investigating reporters to identify their sources.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://news.bloomberglaw.com/social-justice/doj-moves-to-change-policy-on-charging-reporters-taking-records",
+          "outlet": "Bloomberg Law"
+        },
+        {
+          "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1612612",
+          "outlet": "OMB (Reginfo.gov)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-10",
       "date": "2026-12-03",
       "text": "People on X, including conservative influencer Mike Benz, are criticizing the Biden administration for trying to combat misinformation, pointing to internal USAID documents the Trump administration posted on USAID.gov in late November. On Dec. 3, Benz wrote that \"USAID told media outlets to all band together and 'Agree policies on strategic silence.'\" That phrase appears in a 2021 USAID \"Disinformation Primer,\" in a section on what media organizations could do about disinformation. CBS News reported that the released files show USAID staff met with tech executives to encourage them to flag and take down disinformation in foreign countries, and that the agency's own lawyers warned the work had to be viewpoint-neutral. Misinformation gets people killed.",
@@ -275,6 +294,25 @@
         {
           "url": "https://qz.com/trump-media-450-million-loans-coinbase-blockchain-120226",
           "outlet": "Quartz (citing The New York Times)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-33",
+      "date": "2026-12-02",
+      "text": "Two asylum seekers and the Venezuelan Association of Massachusetts, the Asylum Seeker Advocacy Project and LULAC sued the Department of Homeland Security on Dec. 2 in federal court in Massachusetts over its rules ending automatic extensions of work permits for immigrants whose renewal applications are stuck in processing backlogs. The suit argues the rules, imposed in October 2025 and finalized in October 2026, violate the Administrative Procedure Act and will cause tens of thousands of workers to lose work authorization.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.citizen.org/news/new-lawsuit-challenges-dhs-rule-ending-work-permit-extensions-for-immigrant-workers/",
+          "outlet": "Public Citizen"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/social-justice/asylum-seekers-challenge-end-to-automatic-work-permit-renewals",
+          "outlet": "Bloomberg Law"
         }
       ]
     },
