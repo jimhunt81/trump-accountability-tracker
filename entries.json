@@ -96,6 +96,40 @@
   },
   "entries": [
     {
+      "id": "2026-12-02-19",
+      "date": "2026-12-02",
+      "text": "Advocates said 80 to 100 detainees at ICE's Delaney Hall detention center in Newark, New Jersey, began a hunger and \"silence\" strike on Dec. 2 over alleged poor food, inadequate medical care, unsanitary conditions and untreated flu and COVID-19 cases, a day after an ACLU class-action lawsuit over conditions there. ICE and DHS denied that any strike was taking place, and facility operator GEO Group denied the claims of harsh conditions.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Acts of cruelty"
+      ],
+      "sources": [
+        {
+          "url": "https://gothamist.com/news/immigrant-detainees-in-nj-launch-hunger-silence-strike-over-delaney-hall-conditions",
+          "outlet": "Gothamist"
+        },
+        {
+          "url": "https://jerseyvindicator.org/2026/12/02/delaney-hall-detainees-launch-new-hunger-strike-over-conditions-at-newark-ice-facility/",
+          "outlet": "Jersey Vindicator"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-18",
+      "date": "2026-12-02",
+      "text": "CBS News reported Dec. 2 that the Justice Department is withholding in full the May 2025 legal memo that concluded President Trump could accept a Boeing 747-8 jet from Qatar's government for use as Air Force One, invoking presidential communications, attorney-client and deliberative-process privileges in a Freedom of the Press Foundation FOIA lawsuit. A White House official called the move \"standard procedure.\"",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/",
+          "outlet": "CBS News"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-17",
       "date": "2026-12-02",
       "text": "On Dec. 2, President Trump announced on Truth Social that he was granting a \"full and complete\" posthumous pardon to boxer Joe Louis, and a proclamation granted Joseph Louis Barrow a \"full, complete, and unconditional pardon\" for \"all tax offenses against the United States.\" Louis, who died in 1981, was never criminally convicted of a tax crime; ANSA reported that his IRS dispute was a civil tax debt, which grew with interest to more than $1 million after the agency treated proceeds from World War II charity fights as taxable income.",
@@ -418,6 +452,25 @@
         {
           "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
           "outlet": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-21",
+      "date": "2026-12-01",
+      "text": "During a Dec. 1 Oval Office appearance, President Trump said federal authorities would \"clean up\" Fairfax County, Virginia, adding \"we'll do it, and we'll do it quickly,\" after a reporter claimed half of the county's 2026 murders were committed by people in the U.S. illegally. County data cited by FOX 5 DC showed 13 homicides as of Dec. 1, with four undocumented suspects identified in earlier cases, none yet convicted; county officials and Rep. James Walkinshaw pushed back, citing falling crime.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://wtop.com/virginia/2026/12/president-trump-vows-to-clean-up-fairfax-co-in-response-to-question-about-crime-there/",
+          "outlet": "WTOP"
+        },
+        {
+          "url": "https://www.fox5dc.com/news/fairfax-county-officials-push-back-trump-threat-clean-up-county",
+          "outlet": "FOX 5 DC"
         }
       ]
     },

@@ -18798,3 +18798,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-02-16`: Rep. Veronica Escobar asked FBI Director Kash Patel and DHS Secretary Markwayne Mullin for a briefing on the Jan. 3 death of Geraldo Lunas-Campos at Camp East Montana, ruled a homicide by asphyxia during restraint (source: KVIA). This is a Dec. 2 follow-up, not a duplicate of the earlier death/autopsy entries `2026-01-15-10`, `2026-01-20-08`, and `2026-01-21-09`, which were left unchanged. Logged in ice-seen.txt.
 - Added `2026-12-02-17`: President Trump announced a posthumous pardon of boxer Joe Louis for tax offenses; Louis was never criminally convicted, and ANSA reported the matter was a civil tax debt (sources: Trump's Truth, Reuters via StreetInsider, ANSA).
+
+## 2026-12-02 9:50 PM ET (autopilot)
+- Added `2026-12-01-21`: Trump's Dec. 1 Oval Office vow that federal authorities would "clean up" Fairfax County, Va., and local pushback citing county homicide data (sources: WTOP, FOX 5 DC).
+- Added `2026-12-02-18`: DOJ withholding in full the May 2025 memo approving acceptance of Qatar's 747-8 jet, citing presidential communications privilege in a FOIA suit (source: CBS News).
+- Added `2026-12-02-19`: Hunger and "silence" strike by an estimated 80-100 Delaney Hall detainees; ICE/DHS deny a strike is happening (sources: Gothamist, Jersey Vindicator). Logged in ice-seen.txt.
+
