@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-09",
+      "date": "2026-12-03",
+      "text": "Challenger, Gray & Christmas reported on Dec. 3 that U.S.-based employers announced 75,321 job cuts in November, up 71% from the 43,994 announced in October and 6% from November 2025. It was the highest November total since 2022. Employers cited market and economic conditions for 25,107 of the cuts and artificial intelligence for 20,992. Through November, announced job cuts totaled 692,510, down 41% from the first 11 months of 2025.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "sources": [
+        {
+          "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+          "outlet": "Challenger, Gray & Christmas"
+        },
+        {
+          "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+          "outlet": "Challenger, Gray & Christmas (report)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-08",
       "date": "2026-12-03",
       "text": "In a Dec. 3 Truth Social post during Nvidia CEO Jensen Huang's Senate Banking Committee testimony, President Trump called Sen. Elizabeth Warren \"Pocahontas\" and Sen. Richard Blumenthal \"Da Nang Dick,\" and wrote that Congress's investigation of Nvidia \"should be ended\" if \"nothing is found\" so that Huang can \"focus on growing NVIDIA.\" In the same post, Trump wrote, \"I refuse to be the Late, Great, President Herbert Hoover!\"",
