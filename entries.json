@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-10",
+      "date": "2026-12-03",
+      "text": "People on X, including conservative influencer Mike Benz, are criticizing the Biden administration for trying to combat misinformation, pointing to internal USAID documents the Trump administration posted on USAID.gov in late November. On Dec. 3, Benz wrote that \"USAID told media outlets to all band together and 'Agree policies on strategic silence.'\" That phrase appears in a 2021 USAID \"Disinformation Primer,\" in a section on what media organizations could do about disinformation. CBS News reported that the released files show USAID staff met with tech executives to encourage them to flag and take down disinformation in foreign countries, and that the agency's own lawyers warned the work had to be viewpoint-neutral. Misinformation gets people killed.",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Blatant lies"
+      ],
+      "sources": [
+        {
+          "url": "https://x.com/MikeBenzCyber/status/2128326102146027759",
+          "outlet": "Mike Benz on X"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/usaid-documents-tech-companies-disinformation/",
+          "outlet": "CBS News"
+        },
+        {
+          "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+          "outlet": "WIRED"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-09",
       "date": "2026-12-03",
       "text": "Challenger, Gray & Christmas reported on Dec. 3 that U.S.-based employers announced 75,321 job cuts in November, up 71% from the 43,994 announced in October and 6% from November 2025. It was the highest November total since 2022. Employers cited market and economic conditions for 25,107 of the cuts and artificial intelligence for 20,992. Through November, announced job cuts totaled 692,510, down 41% from the first 11 months of 2025.",
