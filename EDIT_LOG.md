@@ -18793,3 +18793,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-02-14`: Unconfirmed/speculative Washington Post report, citing unnamed sources, that President Trump asked allies who could replace Defense Secretary Pete Hegseth; the White House did not comment, and spokesman Sean Parnell said Hegseth intends to remain through the end of the term. No independent confirmation found (source: The Washington Post).
 - Added `2026-12-02-15`: Attorney General Todd Blanche said Nvidia "is not the target" of DOJ illegal-chip-sale investigations (sources: CNBC, Washington Examiner).
 - Added `2026-12-01-20`: Trump's Dec. 1 claim that D.C. crime is down 88% since he took office, versus a FOX 5 DC review of MPD data showing roughly a 31% decline even on the most generous comparison (sources: FOX 5 DC, WTOP, DC MPD).
+
+## 2026-12-02 (about 8:05 PM ET)
+
+- Added `2026-12-02-16`: Rep. Veronica Escobar asked FBI Director Kash Patel and DHS Secretary Markwayne Mullin for a briefing on the Jan. 3 death of Geraldo Lunas-Campos at Camp East Montana, ruled a homicide by asphyxia during restraint (source: KVIA). This is a Dec. 2 follow-up, not a duplicate of the earlier death/autopsy entries `2026-01-15-10`, `2026-01-20-08`, and `2026-01-21-09`, which were left unchanged. Logged in ice-seen.txt.
+- Added `2026-12-02-17`: President Trump announced a posthumous pardon of boxer Joe Louis for tax offenses; Louis was never criminally convicted, and ANSA reported the matter was a civil tax debt (sources: Trump's Truth, Reuters via StreetInsider, ANSA).
