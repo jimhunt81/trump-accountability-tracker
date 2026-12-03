@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-08",
+      "date": "2026-12-03",
+      "text": "In a Dec. 3 Truth Social post during Nvidia CEO Jensen Huang's Senate Banking Committee testimony, President Trump called Sen. Elizabeth Warren \"Pocahontas\" and Sen. Richard Blumenthal \"Da Nang Dick,\" and wrote that Congress's investigation of Nvidia \"should be ended\" if \"nothing is found\" so that Huang can \"focus on growing NVIDIA.\" In the same post, Trump wrote, \"I refuse to be the Late, Great, President Herbert Hoover!\"",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts"
+      ],
+      "sources": [
+        {
+          "url": "https://www.trumpstruth.org/statuses/43799",
+          "outlet": "Trump's Truth"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
+          "outlet": "NBC News"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-07",
       "date": "2026-12-03",
       "text": "On the morning of Dec. 1, witness video showed masked ICE agents break the window of a truck outside Troy Plaza in the Lake Hiawatha section of Parsippany, N.J., and pull out Leonardo Alberto Nieto Maceda. Lake Hiawatha resident Cory Herbig, who posted the video, told the Parsippany council that night that she watched seven armed masked agents push him from every direction and scream that he was resisting when he could barely move. She said she learned his full name from his wallet, which she found at the scene. Earlier that morning on Midvale Road, she said agents detained two men from a work crew and released one after they were told he was a citizen. Mayor Pulkit Desai said the town later learned from the Department of Homeland Security that three people were taken, but DHS did not give their names. Desai called the video \"disturbing\" and said, \"That is not how any law enforcement should act.\" ICE did not respond to a request for comment. We are still waiting for further information.",
@@ -214,6 +233,63 @@
         {
           "url": "https://qz.com/trump-media-450-million-loans-coinbase-blockchain-120226",
           "outlet": "Quartz (citing The New York Times)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-32",
+      "date": "2026-12-02",
+      "text": "U.S. District Judge S. Kato Crews on Dec. 2 granted Colorado a preliminary injunction barring ICE and the GEO Group from renovating, constructing or operating a planned immigration detention center at the former Hudson Correctional Facility until an environmental review is completed, calling ICE's after-the-fact invocation of environmental exemptions \"an unequivocal violation of NEPA.\" ICE signed a five-year contract worth more than $500 million with GEO for the facility in July.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://coloradonewsline.com/2026/12/03/judge-halts-colorado-ice-detention-center/",
+          "outlet": "Colorado Newsline"
+        },
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf",
+          "outlet": "U.S. District Court (D. Colo.)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-31",
+      "date": "2026-12-02",
+      "text": "U.S. District Judge Jason Pulliam, a Trump appointee in San Antonio, ruled Dec. 2 that the government \"unquestionably\" violated his stay order when ICE deported Pedro Alexander Mendez-Lainez to Honduras in April, writing that violations of court orders in immigration cases have \"reached a nearly unimaginable level.\" He declined to hold officials in contempt, finding they did not intend to violate the order, but warned that repeated violations could lead to a different finding.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172888214/gov.uscourts.txwd.1172888214.16.0.pdf",
+          "outlet": "U.S. District Court (W.D. Tex.)"
+        },
+        {
+          "url": "https://www.thedailybeast.com/trump-judge-condemns-ice-over-unimaginable-failures",
+          "outlet": "The Daily Beast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-30",
+      "date": "2026-12-02",
+      "text": "U.S. District Judge Vince Chhabria on Dec. 2 ordered Sergio Albarran, director of ICE's San Francisco field office, to appear for cross-examination at a Dec. 14 hearing, writing that warrant timestamps in two habeas cases suggest \"ICE may have backdated the warrants.\" The judge wrote that the evidence \"raises a concern that ICE may have a policy or practice of initiating encounters with brown people, arresting them upon learning of their immigration status, creating arrest warrants after the fact, and attempting to use those warrants to mislead courts.\"",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.485224/gov.uscourts.cand.485224.16.0.pdf",
+          "outlet": "U.S. District Court (N.D. Cal.)"
+        },
+        {
+          "url": "https://www.thedailybeast.com/trump-judge-condemns-ice-over-unimaginable-failures",
+          "outlet": "The Daily Beast"
         }
       ]
     },

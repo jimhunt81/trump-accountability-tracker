@@ -18830,3 +18830,10 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-03-05`: Trump's Dec. 3 Truth Social post denying the Post's Hegseth-replacement report and claiming "We won the war in Venezuela in one day" (sources: Trump's Truth, CBS News).
 - Added `2026-12-03-06`: State Department legal adviser Brock Dahl resigning less than six months in; AP count of six senior departures since mid-October (sources: The Washington Post, AP).
+
+## 2026-12-03 11:55 AM ET (autopilot)
+
+- Added `2026-12-03-08`: Trump's Dec. 3 Truth Social post during Jensen Huang's Senate Banking testimony attacking Sens. Warren and Blumenthal and saying the Nvidia probe "should be ended" if nothing is found (sources: Trump's Truth, NBC News).
+- Added `2026-12-02-30`: Judge Vince Chhabria orders ICE San Francisco field office director Sergio Albarran to face cross-examination over apparently backdated warrants (sources: N.D. Cal. order via CourtListener, The Daily Beast).
+- Added `2026-12-02-31`: Judge Jason Pulliam finds ICE violated his stay by deporting Pedro Alexander Mendez-Lainez to Honduras; no contempt (sources: W.D. Tex. order via CourtListener, The Daily Beast).
+- Added `2026-12-02-32`: Judge S. Kato Crews blocks ICE/GEO's planned Hudson, Colo., detention center pending NEPA review (sources: Colorado Newsline, D. Colo. order via CourtListener).
