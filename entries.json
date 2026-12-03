@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,124 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-03-03",
+      "date": "2026-12-03",
+      "text": "House Judiciary Committee Democrats Jamie Raskin and Pramila Jayapal sent letters Dec. 3 asking DHS for unredacted mortality reports on every death in immigration detention since President Trump took office, at least 62 by NBC News' count, and for communications about ICE's Sept. 25 posting and deletion of eight mortality reviews from its website. A separate letter to HHS sought information on a $224 million contract to a company the lawmakers say is connected to Ivanka Trump; DHS and HHS did not respond to NBC News.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Acts of cruelty"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/immigration/democrats-seek-details-deaths-immigration-detention-trump-rcna612445",
+          "outlet": "NBC News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-02",
+      "date": "2026-12-03",
+      "text": "In a Dec. 3 Truth Social post, President Trump said Norway's decision not to renominate Nobel Peace Prize committee chair Jørgen Watne Frydnes proved the committee is \"highly political,\" asserted that \"sources say\" this was why he did not receive the prize, and repeated his claim of \"ending and/or stopping the start of 8 WARS.\" Norway's Labour Party nominated theologian Sturla Stålsett instead; Frydnes had faced scrutiny over his past management of the Utøya organization.",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts"
+      ],
+      "sources": [
+        {
+          "url": "https://www.trumpstruth.org/statuses/43797",
+          "outlet": "Trump's Truth"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+          "outlet": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-01",
+      "date": "2026-12-03",
+      "text": "Trump Media & Technology Group, the Truth Social parent company in which President Trump is the largest shareholder, disclosed in a regulatory filing that it borrowed $450 million from crypto firms Coinbase ($250 million) and Blockchain.com ($200 million), secured by its bitcoin, to help repay about $883.5 million in convertible notes. Coinbase and Blockchain.com said the loans were part of their normal lending business.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest",
+        "Trump crypto"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+          "outlet": "The Block"
+        },
+        {
+          "url": "https://qz.com/trump-media-450-million-loans-coinbase-blockchain-120226",
+          "outlet": "Quartz (citing The New York Times)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-29",
+      "date": "2026-12-02",
+      "text": "Three San Diego residents filed a federal lawsuit on Dec. 2 against Secretary of State Marco Rubio, arguing that his failure to open registration for the 2027 diversity visa (green card) lottery, about 14 months past the usual timeframe, violates the Immigration and Nationality Act and the Administrative Procedure Act. In a separate case the same day, U.S. District Judge Jinsook Ohta said her tentative view favored the plaintiffs but that she likely lacked jurisdiction to order the lottery reopened while the government appeals her October order.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.courthousenews.com/san-diego-plaintiffs-bring-another-lawsuit-to-open-green-card-lottery/",
+          "outlet": "Courthouse News Service"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-28",
+      "date": "2026-12-02",
+      "text": "The Justice Department on Dec. 2 filed a statement of interest in New York State Supreme Court backing lawsuits by nonresident homeowners, including former Commerce Secretary Wilbur Ross and casino owner Steve Wynn, against New York City's tax on high-end second homes, arguing it violates the Commerce Clause. A spokesperson for Gov. Kathy Hochul said the administration had decided \"the tax bill on Wilbur Ross' luxury second home in Manhattan requires federal intervention,\" and Mayor Zohran Mamdani's office said the city would defend the law.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Weaponizing the DOJ"
+      ],
+      "sources": [
+        {
+          "url": "https://www.inquirer.com/politics/nation/justice-department-ny-second-home-tax-20261203.html",
+          "outlet": "The New York Times (via The Philadelphia Inquirer)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-27",
+      "date": "2026-12-02",
+      "text": "An Army investigation obtained by CBS News concluded that \"every effort was made to prevent injury and loss of life\" in the March 1 Iranian drone strike that killed six Army Reserve soldiers at Port Shuaiba, Kuwait, the deadliest strike on U.S. troops of the Iran war, and recommended no disciplinary action. The report said the drone went undetected by radar, while sworn statements from at least two witnesses contradicted its finding that units had prepared for mass casualties; some Gold Star families said they were frustrated by a lack of accountability.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
+          "outlet": "CBS News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-26",
+      "date": "2026-12-02",
+      "text": "Two senior immigration court officials, including Chief Immigration Judge Teresa L. Riley, left their positions after The Washington Post reported the account of former immigration judge Karen Donoso Stevens, who alleges she was directed to reverse rulings and urged to conduct sham bond hearings; Donoso Stevens said Riley ordered her in a November 2025 email to justify legal decisions Riley did not approve of. A Justice Department page says Attorney General Todd Blanche appointed Riley a temporary appellate immigration judge on the Board of Immigration Appeals in November 2026.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/immigration/2026/12/02/key-doj-officials-exit-roles-after-judge-says-she-was-ordered-reverse-rulings/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.justice.gov/eoir/board-of-immigration-appeals",
+          "outlet": "U.S. Department of Justice (EOIR)"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-25",
       "date": "2026-12-02",

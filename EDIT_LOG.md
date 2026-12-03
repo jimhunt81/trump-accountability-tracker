@@ -18815,3 +18815,13 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-02-23`: Sen. Thom Tillis blocked Kari Lake and Doug Mastriano from an en bloc nominations package over Jan. 6 equivocation; Tillis and McConnell also blocked Nate Morris (sources: The Hill, Semafor).
 - Added `2026-12-02-24`: November 2026 was the first calendar month more than 2C above pre-industrial levels in preliminary Copernicus data, with a note that the U.S. Paris Agreement withdrawal took effect Jan. 27, 2026 (sources: The Guardian, CNN via KESQ, The New York Times).
 - Added `2026-12-02-25`: A Russian drone strike damaged the Ukrainian National Opera and the German embassy in Kyiv (sources: Reuters, BBC). No direct White House or State Department reaction to this strike was found in the coverage reviewed.
+
+## 2026-12-03 7:50 AM ET (autopilot)
+- Added `2026-12-02-26`: Chief Immigration Judge Teresa Riley and another senior immigration court official left their posts after the Post's Karen Donoso Stevens story (sources: The Washington Post, DOJ EOIR).
+- Added `2026-12-02-27`: Army report on the March 1 Port Shuaiba, Kuwait, drone strike says "every effort was made" and recommends no discipline (source: CBS News).
+- Added `2026-12-02-28`: DOJ statement of interest backing Wilbur Ross/Steve Wynn challenges to NYC's second-home tax (source: NYT via Inquirer).
+- Added `2026-12-02-29`: New San Diego lawsuit against Rubio over the unopened 2027 diversity visa lottery (source: Courthouse News).
+- Added `2026-12-03-01`: Trump Media's $450 million loans from Coinbase and Blockchain.com (sources: The Block, Quartz).
+- Added `2026-12-03-02`: Trump's Dec. 3 Truth Social post on the ousted Nobel committee chair (sources: Trump's Truth, CNBC).
+- Added `2026-12-03-03`: Raskin/Jayapal letters seeking ICE detention mortality reports and info on deleted mortality reviews (source: NBC News). Logged in ice-seen.txt.
+- Not added: Texas Tribune's Dec. 3 South Padre investigation of the Ruben Ray Martinez shooting (already `2026-02-20-11`; logged as ICE story only).
