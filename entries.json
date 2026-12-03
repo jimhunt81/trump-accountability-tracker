@@ -96,6 +96,40 @@
   },
   "entries": [
     {
+      "id": "2026-12-02-15",
+      "date": "2026-12-02",
+      "text": "Attorney General Todd Blanche said in a Dec. 2 Fox News interview that Nvidia \"is not the target\" of the Justice Department's investigations into illegal chip sales, telling the network, \"We have multiple investigations into the illegal sale of chips. These do not include investigations into Nvidia,\" and calling the company a \"good corporate citizen\" that has been cooperative. Blanche added, \"I'm not predicting the future. Who knows what we'll learn in the future?\" and said a subpoena, if one was issued, would not by itself mean Nvidia was a target.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/justice/4820792/todd-blanche-doj-illegal-microchip-sales-investigations-not-include-nvidia/",
+          "outlet": "Washington Examiner"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-14",
+      "date": "2026-12-02",
+      "text": "The Washington Post, citing four unnamed people familiar with the matter, reported that President Trump asked aides and allies during the Thanksgiving break at Mar-a-Lago about who could replace Defense Secretary Pete Hegseth; names that have surfaced include CIA Director John Ratcliffe, Florida Gov. Ron DeSantis and Sen. Dan Sullivan of Alaska. The report is unconfirmed and speculative: the Post said it is not clear whether Trump intends to make a change, the White House did not comment to the Post, and Hegseth spokesman Sean Parnell said the defense secretary intends to remain in office through the end of Trump's term. Independent confirmation from other major outlets was not found.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-13",
       "date": "2026-12-02",
       "text": "A fire broke out the night of Dec. 1 at a building in Bangui, Central African Republic, housing about 30 migrants the U.S. had deported there under a third-country agreement; at least seven were hospitalized after escaping by climbing walls and jumping from windows, and witnesses and a lawyer said emergency help took about an hour to arrive. DHS did not respond to Reuters' request for comment, and the advocacy group #AfghanEvac said another deportation flight to Bangui was scheduled for Thursday.",
@@ -144,7 +178,7 @@
     {
       "id": "2026-12-02-11",
       "date": "2026-12-02",
-      "text": "The lawyer for Ariel Velasquez-Morales, a Salvadoran man ICE arrested in Massachusetts on Nov. 24 days after he won a $1 million state lottery prize, said agents tackled him while he was picking up his daughter at school and that he likely has a broken collarbone, and U.S. District Judge Denise Casper temporarily blocked his deportation or transfer out of state while his habeas petition is pending. ICE, which said he was ordered removed in 2014, said the lottery ticket \"ultimately led to his arrest\" and its Boston office posted, \"Welcome to the ERO Boston lottery!\"; ICE and DHS did not immediately respond to the lawyer's account of his injuries.",
+      "text": "The lawyer for Ariel Velasquez-Morales, a Salvadoran man ICE arrested in Massachusetts on Nov. 24 days after he won a $1 million state lottery prize, said agents chased and tackled him while he was picking up his daughter at school and that his collarbone is likely broken. Matt Cameron filed a habeas petition on Nov. 26, and U.S. District Judge Denise Casper temporarily blocked his deportation or transfer out of state, with the government's reply due Dec. 14. ICE, which said he entered in 2013 and was ordered removed in 2014, said the lottery ticket \"ultimately led to his arrest\" and its Boston office posted, \"Welcome to the ERO Boston lottery!\"; DHS said he \"attempted to evade arrest by fleeing from officers\" and was taken to a hospital after reporting shoulder pain.",
       "heading": "Immigration and ICE",
       "tags": [
         "ICE: Acts of cruelty"
@@ -346,6 +380,29 @@
         {
           "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
           "outlet": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-20",
+      "date": "2026-12-01",
+      "text": "During a Dec. 1 Oval Office appearance, President Trump said, \"Washington, D.C., crime is down 88% since I took over.\" A FOX 5 DC review of Metropolitan Police Department data found that overall crime in the District fell 18% in 2025 from 2024, was down 10% year-to-date as of Dec. 1, 2026, compared with the same point in 2025, and was down roughly 31% even when comparing 2026 year-to-date figures with full-year 2024 totals, far short of 88%; violent crime was up 10% year-to-date in 2026, driven by a 36% rise in assaults with a dangerous weapon.",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Blatant lies"
+      ],
+      "sources": [
+        {
+          "url": "https://www.fox5dc.com/news/fairfax-county-officials-push-back-trump-threat-clean-up-county",
+          "outlet": "FOX 5 DC"
+        },
+        {
+          "url": "https://wtop.com/virginia/2026/12/president-trump-vows-to-clean-up-fairfax-co-in-response-to-question-about-crime-there/",
+          "outlet": "WTOP"
+        },
+        {
+          "url": "https://mpdc.dc.gov/dailycrime",
+          "outlet": "DC Metropolitan Police Department"
         }
       ]
     },

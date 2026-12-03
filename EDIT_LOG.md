@@ -18786,3 +18786,10 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-02 7:46 PM ET (autopilot)
 - Added `2026-12-02-12`: DHS inspector general report (OIG-27-04) finds ICE cut in-person basic training up to 45% for 2,200+ surge-hired deportation officers, weakening readiness; ICE concurred with all four recommendations (sources: DHS OIG report, Bloomberg Law, Newsweek).
 - Added `2026-12-02-13`: Fire at a Bangui, Central African Republic, building housing about 30 U.S. third-country deportees; at least seven hospitalized after jumping/climbing to escape (sources: Reuters via The Straits Times, BBC, EFE via Infobae).
+
+## 2026-12-02 (about 8:00 PM ET)
+
+- Completed `2026-12-02-11` (no new lottery entry; earlier short version remains `2026-11-30-05`): added that the arrest occurred while Ariel Velasquez-Morales was picking up his daughter at school, the Nov. 26 habeas filing, the Dec. 14 government reply deadline, and DHS's statement that he fled and was taken to a hospital for shoulder pain (sources already The Guardian and ICE). Logged ICE.gov release in ice-seen.txt.
+- Added `2026-12-02-14`: Unconfirmed/speculative Washington Post report, citing unnamed sources, that President Trump asked allies who could replace Defense Secretary Pete Hegseth; the White House did not comment, and spokesman Sean Parnell said Hegseth intends to remain through the end of the term. No independent confirmation found (source: The Washington Post).
+- Added `2026-12-02-15`: Attorney General Todd Blanche said Nvidia "is not the target" of DOJ illegal-chip-sale investigations (sources: CNBC, Washington Examiner).
+- Added `2026-12-01-20`: Trump's Dec. 1 claim that D.C. crime is down 88% since he took office, versus a FOX 5 DC review of MPD data showing roughly a 31% decline even on the most generous comparison (sources: FOX 5 DC, WTOP, DC MPD).
