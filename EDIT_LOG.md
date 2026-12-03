@@ -18843,3 +18843,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-03-11`: DOJ sends OMB a revised policy on obtaining journalists' records and questioning, arresting or charging reporters (sources: Bloomberg Law, Reginfo.gov).
 - Added `2026-12-02-33`: Venezuelan Association of Massachusetts v. DHS lawsuit over the end of automatic work-permit extensions (sources: Public Citizen, Bloomberg Law).
 
+
+## 2026-12-03 3:50 PM ET (autopilot)
+
+- Added `2026-12-03-14`: Trump's Dec. 3 1:34 PM Truth Social post attacking Sen. Raphael Warnock over a 2020 dispute with his then-wife (sources: Trump's Truth, PolitiFact).
