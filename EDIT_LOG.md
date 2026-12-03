@@ -18847,3 +18847,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-03 3:50 PM ET (autopilot)
 
 - Added `2026-12-03-14`: Trump's Dec. 3 1:34 PM Truth Social post attacking Sen. Raphael Warnock over a 2020 dispute with his then-wife (sources: Trump's Truth, PolitiFact).
+
+## 2026-12-03 5:50 PM ET (autopilot)
+
+- Added `2026-12-03-15`: Trump signs 63 pardons and commutations, including drug and Clean Air Act cases (sources: AP, The Guardian).
