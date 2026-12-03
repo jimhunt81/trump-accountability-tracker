@@ -96,6 +96,40 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-13",
+      "date": "2026-12-03",
+      "text": "The Washington Post reported on Dec. 3 that advocacy groups, including the National Parks Conservation Association, say two gazebos that Uzbekistan gave President Trump, unveiled in November in West Potomac Park, are part of a stealth effort to begin his proposed National Garden of American Heroes without required approvals. Administration officials have told a federal judge the gazebos are a temporary exhibition. In a Nov. 24 Truth Social post, Trump wrote, \"A year from now, when the National Garden of Heroes opens, these Gazebos will be one of the 'hottest' places in town.\" The groups cited that post in court filings arguing the structures are not temporary.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/03/trump-foes-question-administration-honesty-over-plan-dc-park/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-12",
+      "date": "2026-12-03",
+      "text": "House Foreign Affairs Committee Chairman Brian Mast told Axios on Dec. 3 that Commerce Under Secretary Jeffrey Kessler \"did everything that he could to help [Nvidia] evade export controls.\" A Dec. 2 Republican committee release said Nvidia general counsel Tim Teter testified that, around early 2026, Kessler sent him proposed national-security conditions for sales of H200 AI chips to China. Teter said he shared those conditions with Chinese companies, including Alibaba and ByteDance and perhaps Tencent and Baidu, which provided edits, and that at Kessler's request he joined a U.S. interagency call to communicate the companies' position. The release does not say whether the government adopted any of those edits. The Commerce Department disputed Mast's accusations, saying Kessler \"has made export controls stronger than ever before\" and that Secretary Howard Lutnick \"has full confidence\" in him.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+          "outlet": "House Foreign Affairs Committee"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-11",
       "date": "2026-12-03",
       "text": "The Justice Department sent the White House Office of Management and Budget a revised policy on Dec. 1 governing how prosecutors obtain journalists' records and question, arrest or charge members of the news media, according to a federal regulatory notice reported by Bloomberg Law on Dec. 3. The text has not been made public; Bloomberg Law reported that Attorney General Todd Blanche has pushed to speed up the department's process for investigating reporters to identify their sources.",
@@ -294,6 +328,21 @@
         {
           "url": "https://qz.com/trump-media-450-million-loans-coinbase-blockchain-120226",
           "outlet": "Quartz (citing The New York Times)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-34",
+      "date": "2026-12-02",
+      "text": "Sen. Thom Tillis, R-N.C., confirmed on Dec. 2 that he is holding President Trump's nominee to the Federal Communications Commission, Danielle Thumann Severs, because she was not paired with a Democratic nominee. She was left off an en bloc resolution listing more than 100 nominees that Senate leaders hope to confirm before the end of the Congress on Jan. 3. Democrats have said her confirmation would put three Republicans on the five-member commission, enough to form a quorum, and could lead to Trump firing the remaining Democrat, Anna M. Gomez. Tillis also held Eric Ueland, the nominee to head the Government Accountability Office, who was also omitted from the package.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rollcall.com/2026/12/02/fcc-nominee-prospects-clouded-by-tillis-hold",
+          "outlet": "Roll Call"
         }
       ]
     },
