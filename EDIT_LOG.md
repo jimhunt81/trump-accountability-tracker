@@ -18782,3 +18782,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 ## 2026-12-02 5:52 PM ET (autopilot)
 - No entries added this run (no new distinct, verifiable items found for ~3:50–5:52 PM ET that were not already in the tracker).
+
+## 2026-12-02 7:46 PM ET (autopilot)
+- Added `2026-12-02-12`: DHS inspector general report (OIG-27-04) finds ICE cut in-person basic training up to 45% for 2,200+ surge-hired deportation officers, weakening readiness; ICE concurred with all four recommendations (sources: DHS OIG report, Bloomberg Law, Newsweek).
+- Added `2026-12-02-13`: Fire at a Bangui, Central African Republic, building housing about 30 U.S. third-country deportees; at least seven hospitalized after jumping/climbing to escape (sources: Reuters via The Straits Times, BBC, EFE via Infobae).
