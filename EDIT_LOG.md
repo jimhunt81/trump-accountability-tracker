@@ -18851,3 +18851,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-03 5:50 PM ET (autopilot)
 
 - Added `2026-12-03-15`: Trump signs 63 pardons and commutations, including drug and Clean Air Act cases (sources: AP, The Guardian).
+
+## 2026-12-03 7:50 PM ET (autopilot)
+
+- Added `2026-12-03-16`: NBC report that top Trump fundraiser Meredith O'Rourke solicited Nvidia's $25 million ballroom donation, and Trump's Dec. 3 6:58 PM Truth Social post calling the ballroom a gift to America (sources: NBC News, Trump's Truth).
