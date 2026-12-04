@@ -18855,4 +18855,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-03 7:50 PM ET (autopilot)
 
 - Added `2026-12-03-16`: NBC report that top Trump fundraiser Meredith O'Rourke solicited Nvidia's $25 million ballroom donation, and Trump's Dec. 3 6:58 PM Truth Social post calling the ballroom a gift to America (sources: NBC News, Trump's Truth).
-\n## 2026-12-03 9:55 PM ET (autopilot)\n\n- Added : Trump's Dec. 3 7:54 PM Truth Social repost saying Gov. Gavin Newsom should be arrested, indicted and jailed for life, plus his video attacking Newsom (sources: Trump's Truth x2).\n- Added : Jared Kushner's Dec. 3 defamation suit against author Matthew Cole and Simon & Schuster over "Princes and Thieves" (sources: The Guardian, The Washington Post).\n
+\n## 2026-12-03 9:55 PM ET (autopilot)
+
+- Added `2026-12-03-17`: Trump's Dec. 3 7:54 PM Truth Social repost saying Gov. Gavin Newsom should be arrested, indicted and jailed for life, plus his video attacking Newsom (sources: Trump's Truth x2).
+- Added `2026-12-03-18`: Jared Kushner's Dec. 3 defamation suit against author Matthew Cole and Simon & Schuster over "Princes and Thieves" (sources: The Guardian, The Washington Post).
