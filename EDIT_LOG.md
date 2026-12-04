@@ -18872,3 +18872,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-03 11:01 PM ET
 
 - Added `2026-12-03-21`: CNN report that the Department of Energy granted Jensen Huang a Q-level clearance in 2019 allowing need-to-know access to nuclear secrets, and that the clearance was later revoked (source: CNN).
+
+## 2026-12-03 11:04 PM ET
+
+- Added `2026-12-03-22`: Last Russian diesel tanker under the Trump-Putin deal sailed away from the U.S. coast; Bloomberg reported no Russian diesel had arrived in the U.S. White House said the agreement remained in effect.
+- Added `2026-12-03-23`: Trump reposted an AI “It’s a Wonderful Life” video on Truth Social in which an AI Reagan shows him an alternate America, and the AI Trump says supporters turned their backs on him.

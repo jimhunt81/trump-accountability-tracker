@@ -96,6 +96,52 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-23",
+      "date": "2026-12-03",
+      "text": "On Dec. 3 at 7:06 p.m. ET, President Trump reposted on Truth Social an AI-generated video that parodies “It’s a Wonderful Life,” with the comment “Wow!” In the video, an AI depiction of Trump says, “I fought for people who turned their backs on me,” and “The people I thought I could trust abandoned me,” and wonders whether America would have been better off if he had never come down the escalator. An AI version of Ronald Reagan then appears and shows him an alternate America in which Joe Biden is still president. The video ends with a voiceover: “Sometimes we don’t recognize the difference one person can make until we imagine a world without them.”",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts"
+      ],
+      "sources": [
+        {
+          "url": "https://www.trumpstruth.org/statuses/43804",
+          "outlet": "Trump’s Truth"
+        },
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117725122468763981",
+          "outlet": "Truth Social"
+        },
+        {
+          "url": "https://malaysia.news.yahoo.com/trump-posts-bizarre-ai-slop-013457998.html",
+          "outlet": "HuffPost (via Yahoo)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-22",
+      "date": "2026-12-03",
+      "text": "Reuters reported on Dec. 1 that the last tanker carrying Russian diesel under President Trump’s October agreement with Russian President Vladimir Putin, the Agioi Fanendes, had sailed away from the U.S. East Coast after drifting offshore since Nov. 9. The vessel’s Greece-based manager, Eastmed, told Reuters it had been given a destination outside the United States. Other tankers that had signaled the Atlantic coast had already altered course. Bloomberg reported the next day that, almost two months after the deal, not a barrel of Russian diesel had arrived in the United States, as potential U.S. buyers shunned the cargoes amid questions over whether a sanctions waiver could override a 2022 law banning Russian energy imports. A White House official said the agreement remained in effect and that Russian diesel “is on the water and heading to the market, which will ease prices for Americans.”",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
+          "outlet": "Reuters (via gCaptain)"
+        },
+        {
+          "url": "https://www.ttnews.com/articles/russian-tanker-diesel-abort",
+          "outlet": "Bloomberg (via Transport Topics)"
+        },
+        {
+          "url": "https://www.irishtimes.com/world/us/2026/12/02/trumps-diesel-deal-with-putin-collapses-as-last-tanker-turns-away-from-us-coast/",
+          "outlet": "The Irish Times"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-21",
       "date": "2026-12-03",
       "text": "CNN reported on Dec. 3 that the Department of Energy granted Nvidia CEO Jensen Huang a highly restricted Q-level security clearance in 2019 through Los Alamos National Laboratory, giving him access to highly classified information about the U.S. nuclear program on a need-to-know basis. Multiple sources told CNN he maintained a top-level clearance as recently as March 2026, when he was named to President Trump's Council of Advisors on Science and Technology. One source and another person familiar with the matter said the clearance is no longer active, and the second person said it was recently revoked; it remains unclear why. Huang told lawmakers Thursday that he had received a clearance \"in the past\" so he could access certain national labs, but he was \"not sure\" whether it remained active.",
