@@ -18890,3 +18890,5 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-04-03`: Trump tells NewsNation renewed Israeli strikes on Iran would "certainly make sense" after a new Israeli government forms (source: NewsNation).
 - Autopilot run Dec 4, 2026, 1:50 PM ET:
 - Added `2026-12-04-04`: Trump calls Senate subpoena of Commerce Secretary Howard Lutnick "somewhat insulting" (source: USA Today).
+- Autopilot run Dec 4, 2026, 3:50 PM ET:
+- Added `2026-12-04-05`: Judge Richard Stearns vacates DHS policy to arrest and detain refugees without green cards after one year (sources: GBH News, Bloomberg Law).

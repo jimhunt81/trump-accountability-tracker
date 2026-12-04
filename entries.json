@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-04-05",
+      "date": "2026-12-04",
+      "text": "U.S. District Judge Richard Stearns in Massachusetts on Dec. 4 vacated a Department of Homeland Security policy issued in February that called for arresting and detaining lawfully admitted refugees who had been in the U.S. for at least a year without obtaining green cards, ruling it contrary to the Refugee Act of 1980. He wrote that the government's reading would leave it \"free to indefinitely detain any and every refugee that has been in the country for more than one year.\"",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wgbh.org/news/local/2026-12-04/mass-judge-strikes-down-trump-administrations-refugee-detention-policy",
+          "outlet": "GBH News"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/litigation/dhs-policy-on-arrest-and-detention-of-refugees-vacated-by-court",
+          "outlet": "Bloomberg Law"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-04",
       "date": "2026-12-04",
       "text": "President Trump told reporters on Dec. 4 that it was \"somewhat insulting\" that Senate Republicans moved to subpoena Commerce Secretary Howard Lutnick to ensure he appears at a Dec. 17 Banking Committee hearing on how Nvidia chips reached China. \"I don't know why they had to issue a subpoena,\" Trump said, adding that Lutnick \"has nothing to hide.\"",
