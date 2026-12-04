@@ -18888,3 +18888,5 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-04-01`: Trump declines to commit to signing the Epstein Files Transparency Act II, says "nobody cared about him" (sources: Politico, Al Jazeera).
 - Added `2026-12-04-02`: Trump says he "saw nothing criminal" in Jensen Huang's Senate testimony and wants hearings to end (sources: CNBC, The Washington Post).
 - Added `2026-12-04-03`: Trump tells NewsNation renewed Israeli strikes on Iran would "certainly make sense" after a new Israeli government forms (source: NewsNation).
+- Autopilot run Dec 4, 2026, 1:50 PM ET:
+- Added `2026-12-04-04`: Trump calls Senate subpoena of Commerce Secretary Howard Lutnick "somewhat insulting" (source: USA Today).
