@@ -96,6 +96,59 @@
   },
   "entries": [
     {
+      "id": "2026-12-04-03",
+      "date": "2026-12-04",
+      "text": "In an interview with NewsNation published Dec. 4, President Trump said renewed Israeli strikes on Iran would \"certainly make sense\" once Israel forms a new government, saying, \"Both Netanyahu and Eisenkot are good men.\" He had earlier told Axios he had not given Prime Minister Benjamin Netanyahu a green light for new strikes.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.newsnationnow.com/politics/trump-israel-strikes-iran-make-sense/",
+          "outlet": "NewsNation"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-02",
+      "date": "2026-12-04",
+      "text": "A day after Nvidia CEO Jensen Huang's Senate Banking Committee testimony, President Trump told reporters on Dec. 4 that he \"saw nothing criminal\" in it and said, \"I'd like to see the hearings end so he can get back to work,\" while also saying Huang's future should be determined \"largely\" by lawmakers. House and Senate members said this week that their investigations into Nvidia and its ties to the administration are expanding.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-says-jensen-huangs-future-should-largely-be-determined-by-lawmakers/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-01",
+      "date": "2026-12-04",
+      "text": "Speaking to reporters at the White House on Dec. 4, President Trump declined to commit to signing the Epstein Files Transparency Act II, which Congress passed this week to let survivors, state officials and lawmakers sue the Justice Department to force release of withheld Epstein records. \"We'll take a look at it. It has not been sent to me yet,\" he said, adding, \"When he was alive, nobody cared about him ... It was only when I got elected that they bring it up. So, it's a disgrace.\"",
+      "heading": "Epstein Files and Sexual Predators",
+      "tags": [
+        "Epstein files"
+      ],
+      "sources": [
+        {
+          "url": "https://www.politico.com/live-updates/2026/12/04/congress/trump-says-he-will-look-at-new-epstein-bill-01193234",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
+          "outlet": "Al Jazeera"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-27",
       "date": "2026-12-03",
       "text": "NBC News reported Dec. 3 that the federal criminal cases against all 16 Minnesota protesters whom then-Attorney General Pam Bondi named in January social media posts, with mug shot-like photos of them in handcuffs, are now on track to be dismissed. In June, a federal magistrate judge had said dismissal was \"the only adequate remedy\" to protect a defendant from prosecutorial harassment after the government was \"unable to answer\" whether Bondi's posts violated Justice Department policy.",

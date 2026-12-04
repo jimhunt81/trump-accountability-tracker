@@ -18884,3 +18884,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-03-25`: National Capital Planning Commission's 8-4 Dec. 3 vote advancing Trump's East Potomac Park golf course plan despite near-unanimous public opposition (sources: AP, The Washington Post).
 - Added `2026-12-03-26`: Judge Anthony Trenga's Dec. 3 order releasing Princeton Ph.D. student Eva Yi Xie from ICE custody and barring re-detention while her asylum claim is pending (sources: The Daily Princetonian, UPI).
 - Added `2026-12-03-27`: NBC News report that all 16 Minnesota protester cases publicized by then-AG Pam Bondi on social media are on track to be dismissed (source: NBC News).
+- Autopilot run Dec 4, 2026, 11:50 AM ET:
+- Added `2026-12-04-01`: Trump declines to commit to signing the Epstein Files Transparency Act II, says "nobody cared about him" (sources: Politico, Al Jazeera).
+- Added `2026-12-04-02`: Trump says he "saw nothing criminal" in Jensen Huang's Senate testimony and wants hearings to end (sources: CNBC, The Washington Post).
+- Added `2026-12-04-03`: Trump tells NewsNation renewed Israeli strikes on Iran would "certainly make sense" after a new Israeli government forms (source: NewsNation).
