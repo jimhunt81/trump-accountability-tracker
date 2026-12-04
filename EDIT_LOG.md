@@ -18868,3 +18868,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-03 10:55 PM ET
 
 - Added `2026-12-03-20`: Jensen Huang's Dec. 3 Senate Banking testimony that Vice President JD Vance called him and offered Nvidia's board assurances, and that he did not know Trump or Lutnick and their families were Nvidia investors (sources: Sen. Mark Warner, The Guardian).
+
+## 2026-12-03 11:01 PM ET
+
+- Added `2026-12-03-21`: CNN report that the Department of Energy granted Jensen Huang a Q-level clearance in 2019 allowing need-to-know access to nuclear secrets, and that the clearance was later revoked (source: CNN).

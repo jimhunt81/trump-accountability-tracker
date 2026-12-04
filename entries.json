@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-21",
+      "date": "2026-12-03",
+      "text": "CNN reported on Dec. 3 that the Department of Energy granted Nvidia CEO Jensen Huang a highly restricted Q-level security clearance in 2019 through Los Alamos National Laboratory, giving him access to highly classified information about the U.S. nuclear program on a need-to-know basis. Multiple sources told CNN he maintained a top-level clearance as recently as March 2026, when he was named to President Trump's Council of Advisors on Science and Technology. One source and another person familiar with the matter said the clearance is no longer active, and the second person said it was recently revoked; it remains unclear why. Huang told lawmakers Thursday that he had received a clearance \"in the past\" so he could access certain national labs, but he was \"not sure\" whether it remained active.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
+          "outlet": "CNN"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-20",
       "date": "2026-12-03",
       "text": "Testifying before the Senate Banking Committee on Dec. 3, Nvidia CEO Jensen Huang told Sen. Mark Warner, D-Va., that during the 11 days he was out as CEO he spoke with Vice President JD Vance once and with President Trump twice. Huang said Vance called him and offered that, if it would be helpful to Nvidia's board, the board could have access to the administration, and that the administration would be willing to provide assurances that his return as CEO would not pose a national security risk and that the Justice Department felt there was no evidence of him doing anything unlawful. Warner then asked whether Huang knew that Trump and his family, and Commerce Secretary Howard Lutnick and his family, were investors in Nvidia. Huang said, \"I did not, sir.\" Asked whether Trump ever mentioned investing, Huang said, \"Not one time, sir.\" Asked whether Lutnick or any of his family mentioned being investors, he said, \"Never, sir.\"",
