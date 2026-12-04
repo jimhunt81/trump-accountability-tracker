@@ -18860,3 +18860,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-03-17`: Trump's Dec. 3 7:54 PM Truth Social repost saying Gov. Gavin Newsom should be arrested, indicted and jailed for life, plus his video attacking Newsom (sources: Trump's Truth x2).
 - Added `2026-12-03-18`: Jared Kushner's Dec. 3 defamation suit against author Matthew Cole and Simon & Schuster over "Princes and Thieves" (sources: The Guardian, The Washington Post).
+
+## 2026-12-03 10:52 PM ET
+
+- Added `2026-12-03-19`: Fox Business correspondent Charles Gasparino wrote on X that the Nvidia scandal "will be like Watergate" unless the administration examines what he called a significant national security mistake (source: Charles Gasparino on X).
