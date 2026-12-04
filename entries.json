@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-04-06",
+      "date": "2026-12-04",
+      "text": "Former national security adviser John Bolton, a Trump critic who pleaded guilty in June to illegally retaining national defense information, was sentenced on Dec. 4 by U.S. District Judge Theodore Chuang to six months in prison and a $2.25 million fine; prosecutors had sought five years. That afternoon, President Trump wrote on Truth Social that Bolton was \"a total sleazebag\" who \"did not serve our Country well.\"",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Malicious prosecutions"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641",
+          "outlet": "DW"
+        },
+        {
+          "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+          "outlet": "U.S. Department of Justice"
+        },
+        {
+          "url": "https://www.trumpstruth.org/statuses/43820",
+          "outlet": "Truth Social (archive)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-05",
       "date": "2026-12-04",
       "text": "U.S. District Judge Richard Stearns in Massachusetts on Dec. 4 vacated a Department of Homeland Security policy issued in February that called for arresting and detaining lawfully admitted refugees who had been in the U.S. for at least a year without obtaining green cards, ruling it contrary to the Refugee Act of 1980. He wrote that the government's reading would leave it \"free to indefinitely detain any and every refugee that has been in the country for more than one year.\"",
@@ -179,6 +202,21 @@
         {
           "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
           "outlet": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-28",
+      "date": "2026-12-03",
+      "text": "U.S. District Judge William J. Martinez in Colorado on Dec. 3 ordered the Trump administration to return a Guinean mother of three whom ICE deported to Ghana on Oct. 12, ruling that ICE detained her without serving a warrant and violated her due process rights. He called the agency \"a rogue unit of the federal government\" and urged Congress to intervene.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/judge-orders-return-guinean-woman",
+          "outlet": "The Guardian"
         }
       ]
     },
