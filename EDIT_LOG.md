@@ -18877,3 +18877,10 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-03-22`: Last Russian diesel tanker under the Trump-Putin deal sailed away from the U.S. coast; Bloomberg reported no Russian diesel had arrived in the U.S. White House said the agreement remained in effect.
 - Added `2026-12-03-23`: Trump reposted an AI “It’s a Wonderful Life” video on Truth Social in which an AI Reagan shows him an alternate America, and the AI Trump says supporters turned their backs on him.
+
+## 2026-12-04 7:55 AM ET
+
+- Added `2026-12-03-24`: Judge Tanya Chutkan's Dec. 3 preliminary injunctions blocking Trump's proposed arch at Memorial Circle, the second federal judge to block it (sources: AP, court order).
+- Added `2026-12-03-25`: National Capital Planning Commission's 8-4 Dec. 3 vote advancing Trump's East Potomac Park golf course plan despite near-unanimous public opposition (sources: AP, The Washington Post).
+- Added `2026-12-03-26`: Judge Anthony Trenga's Dec. 3 order releasing Princeton Ph.D. student Eva Yi Xie from ICE custody and barring re-detention while her asylum claim is pending (sources: The Daily Princetonian, UPI).
+- Added `2026-12-03-27`: NBC News report that all 16 Minnesota protester cases publicized by then-AG Pam Bondi on social media are on track to be dismissed (source: NBC News).

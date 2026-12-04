@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-04",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,78 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-03-27",
+      "date": "2026-12-03",
+      "text": "NBC News reported Dec. 3 that the federal criminal cases against all 16 Minnesota protesters whom then-Attorney General Pam Bondi named in January social media posts, with mug shot-like photos of them in handcuffs, are now on track to be dismissed. In June, a federal magistrate judge had said dismissal was \"the only adequate remedy\" to protect a defendant from prosecutorial harassment after the government was \"unable to answer\" whether Bondi's posts violated Justice Department policy.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Malicious prosecutions"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652",
+          "outlet": "NBC News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-26",
+      "date": "2026-12-03",
+      "text": "U.S. District Judge Anthony Trenga on Dec. 3 ordered ICE to immediately release Eva Yi Xie, a 24-year-old Princeton University Ph.D. student arrested Nov. 19 at Reagan National Airport, ruling that ICE failed to make an individualized custody determination and that there were no facts showing she was a flight risk or danger. He barred ICE from re-detaining her while her asylum claim, pending since 2016, is unresolved, absent notice and a bond hearing.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dailyprincetonian.com/article/2026/12/princeton-news-eva-yi-xie-judge-orders-immediate-release-ice-detention",
+          "outlet": "The Daily Princetonian"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/US/2026/12/04/federal-court-orders-Chinese-student-release-from-ICE-custody/6501796382062/",
+          "outlet": "UPI"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-25",
+      "date": "2026-12-03",
+      "text": "The National Capital Planning Commission, which The Washington Post described as dominated by Trump administration officials, voted 8-4 on Dec. 3 to approve its staff's comments on the National Park Service's concept plan to turn Washington's public East Potomac Park golf courses into a championship course pushed by President Trump. More than 100 people spoke at the hearing and none supported the plan; of more than 3,800 written comments, the Post reported, only one favored it.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-east-potomac-park-golf-course-637b29bde998d9012e923427bd6f807a",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.washingtonpost.com/sports/2026/12/03/opponents-plead-save-east-potomac-trumps-golf-plan-enters-perilous-phase/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-24",
+      "date": "2026-12-03",
+      "text": "U.S. District Judge Tanya Chutkan late on Dec. 3 granted preliminary injunctions blocking construction of President Trump's proposed 250-foot arch at Memorial Circle in Washington and stayed the National Park Service's decision approving it, finding the project likely violates federal laws requiring congressional authorization. \"Defendants' showing on the merits is weak and the Arch is likely unlawful,\" she wrote; she is the second federal judge to block the project, after U.S. District Judge Leonie Brinkema in Virginia.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Obstruction of Congress/Judiciary"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289572/gov.uscourts.dcd.289572.139.0.pdf",
+          "outlet": "Court order (CourtListener)"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-23",
       "date": "2026-12-03",
