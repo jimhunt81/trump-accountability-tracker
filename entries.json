@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-03-20",
+      "date": "2026-12-03",
+      "text": "Testifying before the Senate Banking Committee on Dec. 3, Nvidia CEO Jensen Huang told Sen. Mark Warner, D-Va., that during the 11 days he was out as CEO he spoke with Vice President JD Vance once and with President Trump twice. Huang said Vance called him and offered that, if it would be helpful to Nvidia's board, the board could have access to the administration, and that the administration would be willing to provide assurances that his return as CEO would not pose a national security risk and that the Justice Department felt there was no evidence of him doing anything unlawful. Warner then asked whether Huang knew that Trump and his family, and Commerce Secretary Howard Lutnick and his family, were investors in Nvidia. Huang said, \"I did not, sir.\" Asked whether Trump ever mentioned investing, Huang said, \"Not one time, sir.\" Asked whether Lutnick or any of his family mentioned being investors, he said, \"Never, sir.\"",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/",
+          "outlet": "Sen. Mark Warner"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "outlet": "The Guardian"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-19",
       "date": "2026-12-03",
       "text": "Fox Business correspondent Charles Gasparino wrote on X on the morning of Dec. 3, quoting a post that said Nvidia A800 chips were used to train AI for a Chinese satellite network linked to Iranian attacks on U.S. military bases: \"Surprised? Again this will be like Watergate, unless the Trump Admin reverses course and begins a self examination about what we know is a significant National Security mistake. It's staring us in the face no matter what you read on social media.\"",

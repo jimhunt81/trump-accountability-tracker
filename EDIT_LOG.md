@@ -18864,3 +18864,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-03 10:52 PM ET
 
 - Added `2026-12-03-19`: Fox Business correspondent Charles Gasparino wrote on X that the Nvidia scandal "will be like Watergate" unless the administration examines what he called a significant national security mistake (source: Charles Gasparino on X).
+
+## 2026-12-03 10:55 PM ET
+
+- Added `2026-12-03-20`: Jensen Huang's Dec. 3 Senate Banking testimony that Vice President JD Vance called him and offered Nvidia's board assurances, and that he did not know Trump or Lutnick and their families were Nvidia investors (sources: Sen. Mark Warner, The Guardian).
