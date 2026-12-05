@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-04-12",
+      "date": "2026-12-04",
+      "text": "The Labor Department reported Dec. 4 that total nonfarm payroll employment was essentially unchanged in November, falling by 6,000 jobs, and that the unemployment rate was 4.0 percent, down from 4.1 percent in October and the lowest since January 2025. Revisions lowered September's gain from 60,000 jobs to 3,000 and October's from 165,000 to 144,000, leaving employment in those two months 78,000 lower than previously reported. Health care added 17,000 jobs and manufacturing added 13,000, while transportation and warehousing was little changed, down 13,000. The unemployment rate declined even as about 178,000 people left the labor force; the participation rate was 61.8 percent. Average hourly earnings rose 0.2 percent over the month, or 3.0 percent over the year. Economists had expected a gain of about 90,000 jobs, according to AP and Axios.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Economy"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "outlet": "U.S. Bureau of Labor Statistics"
+        },
+        {
+          "url": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration",
+          "outlet": "Axios"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-11",
       "date": "2026-12-04",
       "text": "In a keynote speech Friday at the Reagan National Defense Forum at the Ronald Reagan Presidential Library in Simi Valley, Calif., President Trump defended the war with Iran as \"overwhelmingly successful,\" saying, \"We can finish them off anytime we want, but we're waiting for them. We're trying to be nice.\" He later said the war was the right thing to do regardless of its impact on the 2026 midterm elections. He called on Congress to \"pass the most sweeping investment in America's military ever,\" saying he would \"like to get ideally $1.5 trillion\" because \"China and other countries are building like wildfire.\" Addressing U.N. Ambassador Mike Waltz, Trump said, \"We may be making a change, however, may be moving him to a new position. A very good position,\" adding that Waltz had \"done a great job\" but not naming the new role.",
