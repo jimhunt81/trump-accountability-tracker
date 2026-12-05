@@ -18899,3 +18899,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-04 10:44 PM ET
 
 - Added `2026-12-04-07`: Judge Christopher Cooper partially lifts the May injunction, allowing a two-year Kennedy Center main-building closure but leaving the renaming ban in place (sources: Axios, AP, court opinion).
+
+## 2026-12-04 10:52 PM ET
+
+- Added `2026-12-04-08`: ICE detained British foosball champion Callum Oakes at the New Orleans airport on Dec. 2; pending green card and work/travel permits; ICE cites Oct. 2024 overstay (sources: The Guardian, BBC, The Advocate).
