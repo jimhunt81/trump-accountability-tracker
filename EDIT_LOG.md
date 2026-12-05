@@ -18903,3 +18903,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-04 10:52 PM ET
 
 - Added `2026-12-04-08`: ICE detained British foosball champion Callum Oakes at the New Orleans airport on Dec. 2; pending green card and work/travel permits; ICE cites Oct. 2024 overstay (sources: The Guardian, BBC, The Advocate).
+
+## 2026-12-04 11:01 PM ET
+
+- Added `2026-12-04-09`: ICE officer shot José Marcos Izaguirre in San Antonio after a traffic stop and foot chase; conflicting ICE, police, Castro and witness accounts (sources: Texas Public Radio, The Texas Tribune, ABC News).
+- Added `2026-12-04-10`: Sofia Larrondo Hernandez Mejia's Dec. 3 petition for release after the Nov. 21 Sea-Tac jet bridge arrests with her father (sources: CBS News, AP).
+- Added `2026-12-04-11`: Trump's Reagan National Defense Forum keynote defending the Iran war, calling for a $1.5 trillion defense budget, and saying Mike Waltz may move to a new post (sources: Breaking Defense, AP).
