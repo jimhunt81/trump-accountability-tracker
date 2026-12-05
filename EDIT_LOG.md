@@ -18895,3 +18895,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Autopilot run Dec 4, 2026, 5:50 PM ET:
 - Added `2026-12-04-06`: John Bolton sentenced to six months; Trump calls him "a total sleazebag" on Truth Social (sources: DW, DOJ, Truth Social archive).
 - Added `2026-12-03-28`: Judge William J. Martinez orders return of Guinean woman ICE deported to Ghana, calls ICE "a rogue unit" (source: The Guardian).
+
+## 2026-12-04 10:44 PM ET
+
+- Added `2026-12-04-07`: Judge Christopher Cooper partially lifts the May injunction, allowing a two-year Kennedy Center main-building closure but leaving the renaming ban in place (sources: Axios, AP, court opinion).
