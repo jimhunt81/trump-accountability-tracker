@@ -18918,3 +18918,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-05-01`: Saturday update on the San Antonio ICE shooting of José Marcos Izaguirre (sources: Texas Public Radio, AP, ABC News). Corrected the witness name in `2026-12-04-09` from Chris McHatton to Christina McHatton.
 - Added `2026-12-04-13`: U.S. F-16 down near the Strait of Hormuz; pilot rescued; cause under investigation, including possible friendly fire (sources: CBS News, Reuters, AP).
+
+## 2026-12-05 9:50 PM ET (autopilot)
+
+- Added `2026-12-02-35`: Solicitor General Sauer's Dec. 2 Supreme Court amicus brief in RNC v. Eakin arguing "the right to vote, per se, is not a constitutionally protected right" (sources: Supreme Court docket brief, The Independent).

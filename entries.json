@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "headings": [
       {
         "name": "Corruption",
@@ -893,6 +893,25 @@
         {
           "url": "https://qz.com/trump-media-450-million-loans-coinbase-blockchain-120226",
           "outlet": "Quartz (citing The New York Times)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-35",
+      "date": "2026-12-02",
+      "text": "In a Dec. 2 amicus brief to the Supreme Court in Republican National Committee v. Eakin, Solicitor General D. John Sauer urged the justices to review a Third Circuit ruling that struck down Pennsylvania's requirement that mail voters handwrite a date on their ballot return envelopes, arguing that \"the right to vote, per se, is not a constitutionally protected right,\" a line the brief quoted from the Court's 1973 Rodriguez decision. The brief argued that nondiscriminatory rules on the time, place or manner of voting should not face heightened constitutional scrutiny.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf",
+          "outlet": "U.S. Supreme Court docket (DOJ brief)"
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-team-tells-supreme-court-there-is-no-constitutionally-protected-right-to-vote-b3096961.html",
+          "outlet": "The Independent"
         }
       ]
     },
