@@ -18913,3 +18913,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-04 11:13 PM ET
 
 - Added `2026-12-04-12`: BLS November Employment Situation: payrolls down 6,000, unemployment 4.0%, September and October revised down by a combined 78,000 (sources: BLS, AP, Axios).
+
+## 2026-12-05 8:55 PM ET
+
+- Added `2026-12-05-01`: Saturday update on the San Antonio ICE shooting of José Marcos Izaguirre (sources: Texas Public Radio, AP, ABC News). Corrected the witness name in `2026-12-04-09` from Chris McHatton to Christina McHatton.
+- Added `2026-12-04-13`: U.S. F-16 down near the Strait of Hormuz; pilot rescued; cause under investigation, including possible friendly fire (sources: CBS News, Reuters, AP).
