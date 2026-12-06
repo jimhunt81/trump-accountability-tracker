@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-06",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,33 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-05-03",
+      "date": "2026-12-05",
+      "text": "Former Army Maj. Nidal Hasan was executed by firing squad at Fort Hood, Texas, on Dec. 5, the first U.S. military execution since 1961, after the 10th Circuit on Dec. 2 vacated a district judge's stay that had cited possible unlawful command influence by President Trump and Defense Secretary Pete Hegseth. CBS News, citing three military officials, reported that soldiers were told to film the execution from multiple angles so Hegseth and others could post it on social media if they chose; an Army official said the video was for archival purposes only, and NBC News reported that Pentagon officials had discussed a livestream for Hegseth, which a Pentagon official said was not provided.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/",
+          "outlet": "CBS News"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.stripes.com/theaters/us/2026-12-02/court-rejects-stay-execution-hasan-23645839.html",
+          "outlet": "Stars and Stripes"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/05/military-firing-squad-will-execute-nidal-malik-hasan-fort-hood/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-02",
       "date": "2026-12-05",

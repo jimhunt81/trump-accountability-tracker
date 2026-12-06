@@ -18928,3 +18928,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-04-15`: Trump names U.N. Ambassador Mike Waltz White House press secretary, starting Jan. 1, 2027; Waltz's third administration job and the third press secretary of the term (sources: Axios, The Washington Post, AP).
 - Added `2026-12-04-14`: Executive order renaming San Bernardino National Forest “John Wayne National Forest” and directing Interior to rename Santiago Peak “John Wayne Peak”; Duffy tells FAA to “LOCK IN” the airport name (sources: The White House, NBC News, AP).
 - Added `2026-12-05-02`: OpenAI and Anthropic say unreleased models found weaknesses in some existing encryption and coordinated with the government; White House and DNI Jay Clayton amplify the statements (sources: Axios, BBC).
+
+## 2026-12-06 7:55 AM ET (autopilot)
+
+- Added `2026-12-05-03`: Nidal Hasan executed by firing squad at Fort Hood on Dec. 5 (first U.S. military execution since 1961) after the 10th Circuit vacated the stay; CBS/NBC report soldiers were told to film it from multiple angles for possible Pentagon social media use, Army says archival only (sources: CBS News, NBC News, Stars and Stripes, The Washington Post).
