@@ -18922,3 +18922,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-05 9:50 PM ET (autopilot)
 
 - Added `2026-12-02-35`: Solicitor General Sauer's Dec. 2 Supreme Court amicus brief in RNC v. Eakin arguing "the right to vote, per se, is not a constitutionally protected right" (sources: Supreme Court docket brief, The Independent).
+
+## 2026-12-05 10:20 PM ET
+
+- Added `2026-12-04-15`: Trump names U.N. Ambassador Mike Waltz White House press secretary, starting Jan. 1, 2027; Waltz's third administration job and the third press secretary of the term (sources: Axios, The Washington Post, AP).
+- Added `2026-12-04-14`: Executive order renaming San Bernardino National Forest “John Wayne National Forest” and directing Interior to rename Santiago Peak “John Wayne Peak”; Duffy tells FAA to “LOCK IN” the airport name (sources: The White House, NBC News, AP).
+- Added `2026-12-05-02`: OpenAI and Anthropic say unreleased models found weaknesses in some existing encryption and coordinated with the government; White House and DNI Jay Clayton amplify the statements (sources: Axios, BBC).

@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-05-02",
+      "date": "2026-12-05",
+      "text": "OpenAI and Anthropic said Saturday that researchers testing their unreleased models independently found mathematical weaknesses in some existing internet encryption, that the findings do not affect post-quantum standards and do not pose an immediate public threat, and that they had consulted the U.S. government on “what to disclose and when.” They said they support an accelerated shift to post-quantum cryptography. The White House amplified the companies’ joint statement on X alongside a written statement from Director of National Intelligence Jay Clayton, who said “Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.” Axios reported the coordinated statements followed a week of mixed government and industry warnings; the NSA, CISA and the White House cyber office said Wednesday there is no “immediate and widespread threat.”",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
+          "outlet": "BBC"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-01",
       "date": "2026-12-05",
       "text": "A University Health spokesperson told Texas Public Radio at 2 p.m. Saturday that José Marcos Izaguirre, the 48-year-old man from Honduras who was shot by an ICE officer in San Antonio on Friday, remained in critical condition at University Hospital; the hospital's guidelines say \"stable\" is not a condition it uses to describe a patient's status to the public. Rep. Joaquin Castro said that, to his knowledge, Izaguirre had not regained consciousness since surgery. Witness Christina McHatton, the CKO Kickboxing owner identified as Chris McHatton in Friday's coverage, said she \"directly dispute[s] everything that ICE is saying,\" including that the encounter began with a traffic stop; she said officers followed the men into a parking lot, did not identify themselves, and that he was shot in the back with empty hands visible, within about 15 seconds. Attorney Raed Gonzalez said his team has been unable to verify ICE's claims that Izaguirre had been deported and had a final removal order, saying a 2008 government encounter \"does not appear that resulted in a deportation order.\" Castro said two relatives working with Izaguirre were taken into immigration custody and \"should not be deported\" because they are witnesses. ICE and the Department of Homeland Security had not responded to TPR's questions about the conflicting accounts.",
@@ -115,6 +134,53 @@
         {
           "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
           "outlet": "ABC News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-15",
+      "date": "2026-12-04",
+      "text": "Late on Dec. 4, President Trump announced that U.N. Ambassador Mike Waltz “will become White House Press Secretary,” starting Jan. 1, 2027. Axios reported that this is the third appointment to the post in Trump’s second term, after Katie Zacharia lasted five days in October. The move would also be Waltz’s third job in the administration: he was national security adviser until Trump ousted him in May 2025 after Waltz added The Atlantic’s editor-in-chief, Jeffrey Goldberg, to a Signal group chat in which officials discussed impending U.S. military strikes in Yemen, and was then named U.N. ambassador.",
+      "heading": "Government Dysfunction",
+      "tags": [
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/04/trump-announces-mike-waltz-new-press-secretary/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c",
+          "outlet": "AP"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-14",
+      "date": "2026-12-04",
+      "text": "President Trump on Dec. 4 signed an executive order renaming San Bernardino National Forest “John Wayne National Forest” and directing the Secretary of the Interior to rename Santiago Peak “John Wayne Peak.” He signed the order at the Reagan National Defense Forum after Orange County’s Board of Supervisors voted 3-2 on Dec. 1 to restore the airport’s earlier name, Orange County Airport. Trump also said the Federal Aviation Administration “will not be changing the name of any of its maps” and would keep navigation codes known as “John W. and John Wayne.” Transportation Secretary Sean Duffy said he had directed the FAA “to officially LOCK IN John Wayne Airport’s name on federal aviation charts.”",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Orwellian actions",
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/",
+          "outlet": "The White House"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://apnews.com/article/california-national-forest-john-wayne-trump-8c4479c95543b32f3268c86968526cca",
+          "outlet": "AP"
         }
       ]
     },
