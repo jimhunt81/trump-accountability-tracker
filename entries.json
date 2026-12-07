@@ -411,6 +411,33 @@
       ]
     },
     {
+      "id": "2026-12-05-05",
+      "date": "2026-12-05",
+      "text": "CIA Director John Ratcliffe, interviewed by Fox News anchor Bret Baier at the Reagan National Defense Forum in Simi Valley, Calif., on Saturday, Dec. 5, made public remarks that differed from President Trump's stance on Alice Huang and on Ukraine. Asked about Alice Huang, a Chinese national whom U.S. intelligence has linked to China's top spy agency, Ratcliffe said, \"I don't want to give a classified answer in an unclassified setting,\" and added that \"the CIA did exactly what you'd want, which is identify national security concerns and make sure policymakers are aware of them.\" He said, \"Any Chinese national is subject to Chinese law, like the military civilian fusion law, where they are required to share information with Chinese intelligence services and the Chinese government,\" and that \"multiple agencies\" in the intelligence community tracked the issue and briefed policymakers. In November, asked whether he had read a classified memo overseen by Secretary of State Marco Rubio about Jensen Huang's relationship with Alice Huang, Trump said, \"It could have been mentioned. Certainly, it didn't make much of an impact on me.\" On Ukraine, Ratcliffe said, \"There's virtually a strategic stalemate going on right now in Ukraine,\" and that Putin \"wants to go through the winter and to see if the Ukrainians can sustain another winter.\" Reuters reported that Trump and his Ukraine peace negotiators, Jared Kushner and Steve Witkoff, have repeatedly said Moscow wants a deal to end the war.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/russia-unlikely-weigh-deal-end-020715624.html",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://dnyuz.com/2026/12/06/c-i-a-chief-broadly-confirms-alice-huangs-ties-to-chinese-intelligence/",
+          "outlet": "The New York Times (via DNYUZ)"
+        },
+        {
+          "url": "https://www.theepochtimes.com/us/cia-chief-on-nvidia-scandal-any-chinese-national-must-share-intel-with-ccp-6133493",
+          "outlet": "The Epoch Times"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-04",
       "date": "2026-12-05",
       "text": "Reuters reported on Dec. 5 that the Trump administration deported a 27-year-old Ghanaian nurse, identified as J.A., to Sierra Leone three months after an immigration judge granted her protection from being returned to Ghana, and that Sierra Leone sent her on to Ghana nine days later. The case illustrates the third-country deportation policy before the Supreme Court; the Justice Department has called such deportations \"an essential tool to remove certain aliens, including some of the worst criminal aliens,\" and J.A. said she has no criminal record.",
@@ -491,6 +518,34 @@
         {
           "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
           "outlet": "ABC News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-17",
+      "date": "2026-12-04",
+      "text": "In his keynote speech Friday, Dec. 4, at the Reagan National Defense Forum at the Ronald Reagan Presidential Library in Simi Valley, Calif., President Trump said, \"I'll tell you what, we don't win that election November 3rd, we don't have a country any longer.\" He added, \"We would not have a country left by this time.\" Moments earlier, he had credited \"our great election on November 3rd\" for the country's financial and jobs numbers. The Nov. 3, 2026, midterm elections had already taken place, and Democrats won control of both chambers of Congress. Newsweek reported that Trump did not specify which year he meant, and that a review of his past speeches suggests he may have intended to refer to his Nov. 5, 2024, presidential victory, which he has repeatedly described in similar language. Rep. Ted Lieu, D-Calif., wrote on X: \"Dear @WhiteHouse: Please let trump know that it is December, and that the election happened and he and the GOP got crushed.\"",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Cognitive and health decline",
+        "Incoherent remarks"
+      ],
+      "sources": [
+        {
+          "url": "https://www.newsweek.com/trump-election-dates-mix-up-reagan-library-past-speeches-12797445",
+          "outlet": "Newsweek"
+        },
+        {
+          "url": "https://www.thewrap.com/media-platforms/politics/rump-midterms-election-remarks-regan-defense-forum/",
+          "outlet": "TheWrap"
+        },
+        {
+          "url": "https://newrepublic.com/post/218698/donald-trump-forgets-election-already-happened",
+          "outlet": "The New Republic"
+        },
+        {
+          "url": "https://singjupost.com/transcript-president-trump-remarks-at-the-reagan-national-defense-forum/",
+          "outlet": "Speech transcript (Singju Post)"
         }
       ]
     },
