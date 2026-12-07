@@ -18954,3 +18954,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-07 7:04 AM ET
 
 - Added `2026-12-06-09`: Los Angeles Times review of 129 911 calls from the CoreCivic-run California City ICE detention facility (July 2025–August 2026); in about a third, callers could not answer dispatcher questions; ICE and CoreCivic responses included (source: Los Angeles Times).
+
+## 2026-12-07 7:50 AM ET (autopilot)
+
+- Added `2026-12-07-01`: ProPublica: under Hegseth, the Pentagon has scaled back military sexual assault prevention reforms (stalled hiring of 2,500 specialists, 40%+ cut to headquarters staff); Pentagon statement included (source: ProPublica).
+- Added `2026-12-07-02`: Colorado Sun: ICE agents rammed and briefly handcuffed José Gutiérrez, a Denver-born U.S. citizen and homeless outreach worker, on Dec. 3; ICE did not comment (source: The Colorado Sun).
+
