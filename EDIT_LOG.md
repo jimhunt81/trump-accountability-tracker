@@ -18982,3 +18982,4 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-07-04`: Trump's Dec. 7 Truth Social threat to pull troops abroad and cut foreign aid in a shutdown, and his false claim that "100% of the Somalian population" entered illegally (source: Axios).
 - Added `2026-12-06-13`: Judge Amit Mehta's Dec. 6 TRO blocking further publication of nonpublic USAID records; follows `2026-12-06-04` (sources: court order, Democracy Defenders Fund).
+- Added `2026-12-03-29`: ACLU of Washington class action (filed Dec. 3) over warrantless immigration arrests in Washington; plaintiffs include Sofia Larrondo Hernandez Mejia, see `2026-12-04-10` (source: KING 5).
