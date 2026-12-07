@@ -18964,3 +18964,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-07 9:50 AM ET (autopilot)
 
 - Added `2026-12-06-10`: Trump's Dec. 6 Truth Social attack on James Carville ("everyone knows what I mean"), after a similar Dec. 4 attack, plus a shared false claim that Carville was fired from CNN (sources: Truth Social via Trump's Truth archive, The Daily Beast, Mediaite).
+
+## 2026-12-07 11:50 AM ET (autopilot)
+
+- Added `2026-12-07-03`: WIRED: ICE told the DHS inspector general its on-the-job training program for new officers was "paused," contradicting February statements to Congress, including Todd Lyons's sworn testimony; follows the IG report entry `2026-12-02-12` (source: WIRED).
