@@ -18944,3 +18944,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-04-16`: Commerce waived a spending milestone and paid Vulcan Elements, a firm linked to Don Jr.'s 1789 Capital, $35 million in September; distinct from the May Pentagon loan entry `2026-05-28-02` (source: ProPublica).
 - Added `2026-12-06-04`: Administration posted unredacted USAID files naming staff, contractors, and overseas partners; former workers say people named are getting threats; FBI visited at least four former officials (source: NPR).
 - Added `2026-12-06-05`: Sunday pressure on Commerce Secretary Lutnick from Sens. Kennedy and Van Hollen over Nvidia chips; AG Blanche said DOJ has no evidence Nvidia or Jensen Huang committed a crime and would not investigate Lutnick over the Megaspeed blacklist timing (sources: NBC News, The Washington Post).
+
+## 2026-12-07 12:57 AM ET
+
+- Added `2026-12-06-06`: Trump's Sunday post demanding a "giant" Fed rate cut and claiming "there is no real inflation, there is deflation," as the Fed is widely expected to raise rates Wednesday (sources: NBC News, AP, The Washington Post).
+- Added `2026-12-06-07`: CENTCOM said a U.S. aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman after the crew tried to break the Iran blockade; no reported crew injuries (sources: Stars and Stripes, BBC, CENTCOM via DVIDS).
+- Added `2026-12-06-08`: Guardian: families say ICE and staff at River Correctional Center in Ferriday, Louisiana, retaliated against hunger strikers with pepper spray, threats of solitary, and transfers; ICE said the strike ended Dec. 1 and did not address the retaliation claims (source: The Guardian).
