@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,71 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-06-03",
+      "date": "2026-12-06",
+      "text": "The Washington Post reported on Dec. 6 that Trump administration officials plan to use $300 million that TikTok paid the government after allegedly violating children's privacy to help pay for President Trump's planned triumphal arch and other Washington construction projects. The plan comes as Trump pushes to remake Washington, including the White House and its grounds, without seeking approval or funding from the current Congress, an approach the president has touted as a boon to taxpayers. The Justice Department, in response to a question from the Post, said the maneuver was legal. Federal judges have already blocked construction of the arch, including a Dec. 3 preliminary injunction by U.S. District Judge Tanya Chutkan.",
+      "heading": "Corruption",
+      "tags": [
+        "Obstruction of Congress/Judiciary"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-02",
+      "date": "2026-12-06",
+      "text": "Federal funding is set to expire on Dec. 11, and Democrats are using that deadline to press for restrictions on funding for offensive U.S. military operations in Iran as part of any agreement to keep the government open. Sen. Tim Kaine, D-Va., said, \"To use the power of the purse to stop a war is unusual. Congress doesn't do it.\" Sen. Tammy Duckworth, D-Ill., and other Democrats have pushed an amendment to cut off funding for offensive operations in Iran. NBC News reported that Republicans want additional military funding and that both sides are negotiating to see if both are possible, with a short-term stopgap appearing likely if a broader package fails. The Hill reported that lawmakers are hoping to extend funding at current levels into March, and that Kaine said negotiators were discussing a larger package that could include the Duckworth-Kaine amendment, or \"a super narrow CR.\"",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/",
+          "outlet": "The Hill"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-01",
+      "date": "2026-12-06",
+      "text": "U.S. Central Command said on Dec. 6 that a preliminary assessment found the U.S. Air Force F-16 that went down near the Strait of Hormuz on Dec. 4 was due to \"incorrect targeting\" by another U.S. aircraft. CENTCOM said the incident \"occurred in a highly dynamic operating environment\" and followed Iranian aerial drone and missile threats toward commercial shipping and American forces in and near the strait, that the pilot had conducted an emergency ejection and remains in good condition, and that a full investigation is ongoing. Pentagon spokesman Sean Parnell said Sunday that, after consultation with President Trump, the Defense Department will stop using the term \"friendly fire\" and will instead use \"incorrect targeting\" to describe the engagement of U.S. or allied forces by friendly units. \"There is nothing 'friendly' about so-called friendly fire,\" Parnell wrote.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+          "outlet": "AP"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cje39dnq1lplo",
+          "outlet": "BBC"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+          "outlet": "CBS News"
+        },
+        {
+          "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/f16-pilot-ejection-incorrect-targeting-23682370.html",
+          "outlet": "Stars and Stripes"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-03",
       "date": "2026-12-05",

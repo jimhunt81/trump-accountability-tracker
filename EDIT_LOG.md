@@ -18932,3 +18932,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-06 7:55 AM ET (autopilot)
 
 - Added `2026-12-05-03`: Nidal Hasan executed by firing squad at Fort Hood on Dec. 5 (first U.S. military execution since 1961) after the 10th Circuit vacated the stay; CBS/NBC report soldiers were told to film it from multiple angles for possible Pentagon social media use, Army says archival only (sources: CBS News, NBC News, Stars and Stripes, The Washington Post).
+
+## 2026-12-07 12:45 AM ET
+
+- Added `2026-12-06-01`: CENTCOM preliminary assessment that the Dec. 4 F-16 downing near Hormuz was "incorrect targeting" by another U.S. aircraft; Pentagon, after consulting Trump, will drop the term "friendly fire" (sources: AP, BBC, CBS News, Stars and Stripes).
+- Added `2026-12-06-02`: Democrats using the Dec. 11 government funding deadline to press for limits on offensive Iran war funding; negotiators also discussing a broader package or a short-term stopgap (sources: AP, NBC News, The Hill).
+- Added `2026-12-06-03`: Washington Post: administration officials plan to use $300 million from a TikTok child-privacy settlement to help pay for Trump's planned arch and other D.C. construction; DOJ told the Post the maneuver is legal (source: The Washington Post).
