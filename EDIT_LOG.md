@@ -18972,3 +18972,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-07 1:50 PM ET (autopilot)
 
 - Added `2026-12-05-04`: Reuters: Ghanaian nurse J.A. deported to Sierra Leone despite an immigration judge's protection order against return to Ghana, then sent on to Ghana nine days later; ties to the Supreme Court third-country deportation case (source: Reuters via Investing.com).
+
+## 2026-12-07 2:50 PM ET
+
+- Added `2026-12-06-11`: Masked ICE agents outside San Mateo County's Maguire Correctional Facility in Redwood City on Sunday, Dec. 6, questioned a just-released man advocates say is a U.S. citizen, and later pulled another just-released man from a white sedan before releasing him (source: NBC Bay Area).
+- Added `2026-12-06-12`: Katy firefighter and paramedic Mayura Dissanayaka detained by ICE and held in Adelanto; friend says he has a work permit valid through 2030; DHS told the Houston Chronicle he overstayed a 2012 temporary admission and is in removal proceedings (sources: KPRC 2, Houston Chronicle).
