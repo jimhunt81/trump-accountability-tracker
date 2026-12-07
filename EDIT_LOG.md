@@ -18938,3 +18938,9 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-06-01`: CENTCOM preliminary assessment that the Dec. 4 F-16 downing near Hormuz was "incorrect targeting" by another U.S. aircraft; Pentagon, after consulting Trump, will drop the term "friendly fire" (sources: AP, BBC, CBS News, Stars and Stripes).
 - Added `2026-12-06-02`: Democrats using the Dec. 11 government funding deadline to press for limits on offensive Iran war funding; negotiators also discussing a broader package or a short-term stopgap (sources: AP, NBC News, The Hill).
 - Added `2026-12-06-03`: Washington Post: administration officials plan to use $300 million from a TikTok child-privacy settlement to help pay for Trump's planned arch and other D.C. construction; DOJ told the Post the maneuver is legal (source: The Washington Post).
+
+## 2026-12-07 12:52 AM ET
+
+- Added `2026-12-04-16`: Commerce waived a spending milestone and paid Vulcan Elements, a firm linked to Don Jr.'s 1789 Capital, $35 million in September; distinct from the May Pentagon loan entry `2026-05-28-02` (source: ProPublica).
+- Added `2026-12-06-04`: Administration posted unredacted USAID files naming staff, contractors, and overseas partners; former workers say people named are getting threats; FBI visited at least four former officials (source: NPR).
+- Added `2026-12-06-05`: Sunday pressure on Commerce Secretary Lutnick from Sens. Kennedy and Van Hollen over Nvidia chips; AG Blanche said DOJ has no evidence Nvidia or Jensen Huang committed a crime and would not investigate Lutnick over the Megaspeed blacklist timing (sources: NBC News, The Washington Post).

@@ -96,6 +96,41 @@
   },
   "entries": [
     {
+      "id": "2026-12-06-05",
+      "date": "2026-12-06",
+      "text": "On Sunday news shows, Republican Sen. John Kennedy and Democratic Sen. Chris Van Hollen pressed Commerce Secretary Howard Lutnick over Nvidia chips reaching China and the Commerce Department's handling of Megaspeed. Van Hollen, speaking on NBC's Meet the Press, said he is \"absolutely\" prepared to withhold Commerce Department funding and that Lutnick \"knew about all of these warning signals\" about Megaspeed's alleged diversion of U.S. technology \"and did nothing.\" Kennedy, appearing on CNN, said, \"If the Department of Commerce had done its job, we wouldn't be here,\" and that it appeared Commerce was \"leaking like a sieve\" given \"the number of Nvidia chips that got into China.\" Lutnick is scheduled to testify before the Senate Banking Committee later this month. Attorney General Todd Blanche said Sunday that the Justice Department has no evidence that Nvidia or CEO Jensen Huang committed a crime. On Meet the Press, Blanche also said he would not investigate Lutnick over the timing of Megaspeed's placement on a trade blacklist, saying that Commerce taking \"days, weeks, months to agree or disagree\" with Treasury \"is how good government works. That's not a crime. That's not something that I would ever investigate.\"",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/",
+          "outlet": "The Washington Post"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-04",
+      "date": "2026-12-06",
+      "text": "NPR reported on Dec. 6 that the Trump administration has released hundreds of unredacted USAID documents, including names of former staff, contractors, and local partner organizations in foreign countries, a step NPR said could violate the Privacy Act and poses a security risk abroad. Former workers told NPR they are already hearing from people named in the files who are getting threats. A first batch was posted on USAID's website just before Thanksgiving and a second on Thursday; the site describes the files as showing how the agency was \"weaponized to advance a radical agenda fundamentally at odds with American values.\" NPR, citing four people familiar with the matter, also reported that FBI agents have gone to the homes of at least four former USAID officials named in the files; in some cases the visits began as conversations about whether they had received threats, then agents read from a printed list of questions about USAID's work to combat disinformation. The former officials were told they were not the subjects of the investigation.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach",
+        "Weaponizing the DOJ"
+      ],
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents",
+          "outlet": "NPR"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-03",
       "date": "2026-12-06",
       "text": "The Washington Post reported on Dec. 6 that Trump administration officials plan to use $300 million that TikTok paid the government after allegedly violating children's privacy to help pay for President Trump's planned triumphal arch and other Washington construction projects. The plan comes as Trump pushes to remake Washington, including the White House and its grounds, without seeking approval or funding from the current Congress, an approach the president has touted as a boon to taxpayers. The Justice Department, in response to a question from the Post, said the maneuver was legal. Federal judges have already blocked construction of the arch, including a Dec. 3 preliminary injunction by U.S. District Judge Tanya Chutkan.",
@@ -226,6 +261,21 @@
         {
           "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
           "outlet": "ABC News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-16",
+      "date": "2026-12-04",
+      "text": "The Commerce Department paid Vulcan Elements, a rare-earth magnet company linked to Donald Trump Jr.'s venture firm 1789 Capital, $35 million in September even though the company did not meet a spending requirement tied to the money, ProPublica reported on Dec. 4. The payment was the first tranche of a $50 million CHIPS and Science Act award; to unlock it, Vulcan needed to spend $50 million on specified equipment, but it spent about $42 million and received a waiver. An official involved in the deal, granted anonymity, told ProPublica they had never seen a company paid in full after missing a spending requirement and called the waiver \"one of a kind.\" Documents reviewed by ProPublica did not cite an urgent need, only that Vulcan bought more efficient equipment at a lower price. A lawyer for 1789 Capital said the firm is a \"passive, minority investor,\" had no role in the award or waiver, and that the same is true of Trump Jr. Vulcan denied any impropriety and said it delivered \"under budget while securing twice the production capacity originally contemplated.\" A Commerce Department spokesperson said funds are distributed \"upon proof of eligible expenses per the contract\" and did not elaborate when asked. This Commerce payment is separate from the $620 million Pentagon loan to Vulcan that ProPublica reported in May.",
+      "heading": "Corruption",
+      "tags": [
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+          "outlet": "ProPublica"
         }
       ]
     },
