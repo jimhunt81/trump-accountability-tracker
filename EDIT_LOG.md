@@ -18950,3 +18950,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-06-06`: Trump's Sunday post demanding a "giant" Fed rate cut and claiming "there is no real inflation, there is deflation," as the Fed is widely expected to raise rates Wednesday (sources: NBC News, AP, The Washington Post).
 - Added `2026-12-06-07`: CENTCOM said a U.S. aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman after the crew tried to break the Iran blockade; no reported crew injuries (sources: Stars and Stripes, BBC, CENTCOM via DVIDS).
 - Added `2026-12-06-08`: Guardian: families say ICE and staff at River Correctional Center in Ferriday, Louisiana, retaliated against hunger strikers with pepper spray, threats of solitary, and transfers; ICE said the strike ended Dec. 1 and did not address the retaliation claims (source: The Guardian).
+
+## 2026-12-07 7:04 AM ET
+
+- Added `2026-12-06-09`: Los Angeles Times review of 129 911 calls from the CoreCivic-run California City ICE detention facility (July 2025–August 2026); in about a third, callers could not answer dispatcher questions; ICE and CoreCivic responses included (source: Los Angeles Times).
