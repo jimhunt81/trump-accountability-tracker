@@ -18968,3 +18968,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-07 11:50 AM ET (autopilot)
 
 - Added `2026-12-07-03`: WIRED: ICE told the DHS inspector general its on-the-job training program for new officers was "paused," contradicting February statements to Congress, including Todd Lyons's sworn testimony; follows the IG report entry `2026-12-02-12` (source: WIRED).
+
+## 2026-12-07 1:50 PM ET (autopilot)
+
+- Added `2026-12-05-04`: Reuters: Ghanaian nurse J.A. deported to Sierra Leone despite an immigration judge's protection order against return to Ghana, then sent on to Ghana nine days later; ties to the Supreme Court third-country deportation case (source: Reuters via Investing.com).
