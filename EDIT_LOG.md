@@ -19001,3 +19001,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-08-02`: White House social posts celebrating projected U.S. population decline as a "major win" (source: NPR).
 - Added `2026-12-07-06`: Hegseth draft memo to halt Ukraine support and redeploy forces from Europe if the government shuts down (sources: Reuters, Politico).
+
+## 2026-12-08 11:45 AM ET (autopilot)
+
+- Added `2026-12-08-03`: Pentagon plan to remove Canadian forces from some U.S.-hosted exercises, per NYT reporting (sources: The Globe and Mail, Washington Examiner).
