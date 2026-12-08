@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-08",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,41 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-08-01",
+      "date": "2026-12-08",
+      "text": "Suicide rates among American Indian and Alaska Native people, including on the Navajo Nation, remain the highest of any demographic group in the United States—roughly 64–91% higher than the general population according to CDC data—with youth and young adults disproportionately affected. In Arizona, the rate has been reported around 32 per 100,000 versus about 20 statewide. Contributing factors include historical trauma, poverty, limited access to culturally appropriate care, and chronic underfunding of the Indian Health Service. In January 2026, the Trump administration briefly terminated roughly $2 billion in SAMHSA mental health and addiction grants, including a Johns Hopkins Center for Indigenous Health program specifically supporting Navajo Nation youth suicide prevention (Honoring Life, expected to serve over 200 youth annually via case management and outreach). The cuts were reversed the next day after backlash. Separate proposals have sought significant reductions to IHS funding. Navajo Nation leaders continue to prioritize suicide prevention through the Diné Action Plan.",
+      "heading": "Policy and Governance",
+      "tags": [
+        "Indigenous issues",
+        "Mental health",
+        "Indian Health Service",
+        "Budget cuts",
+        "Navajo Nation"
+      ],
+      "sources": [
+        {
+          "url": "https://nativenewsonline.net/health/trump-administration-cuts-end-five-indigenous-health-programs-at-johns-hopkins/",
+          "outlet": "Native News Online"
+        },
+        {
+          "url": "https://nativenewsonline.net/health/despite-national-decline-native-people-continue-to-lead-deaths-in-overdoses-suicide-and-alcohol/",
+          "outlet": "Native News Online"
+        },
+        {
+          "url": "https://www.npr.org/2026/01/14/nx-s1-5677104/trump-administration-letter-terminating-addiction-mental-health-grants",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://phoenixnewtimes.com/news/arizona-has-a-native-american-suicide-crisis-heres-why-21408149",
+          "outlet": "Phoenix New Times"
+        },
+        {
+          "url": "https://centerforhealthjournalism.org/our-work/reporting/our-culture-prevention",
+          "outlet": "USC Center for Health Journalism / Native News Online"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-05",
       "date": "2026-12-07",
