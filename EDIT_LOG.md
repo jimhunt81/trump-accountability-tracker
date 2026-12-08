@@ -19010,3 +19010,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-08-04`: EEOC voted 2-1 on Dec. 8 to end the EEO-1 requirement (since 1966) that large employers report workforce race, ethnicity and sex data (source: NPR).
 - Added `2026-12-08-05`: At the Dec. 8 East Potomac hearing, NPS acting Director Jessica Bowron testified the planned closure is 51 months, versus Trump's 15-month estimate; Judge Reyes questioned her testimony and announced plans to appoint Jessie Liu to examine whether officials misled the court (source: AP via ARLnow).
+
+## 2026-12-08 3:46 PM ET (autopilot)
+
+- Added `2026-12-08-06`: 9th Circuit ruled Dec. 8 that then-DHS Secretary Noem unlawfully vacated the extension of Venezuela's TPS and that the subsequent termination was also unlawful (sources: 9th Circuit opinion, Bloomberg Law).

@@ -96,6 +96,26 @@
   },
   "entries": [
     {
+      "id": "2026-12-08-06",
+      "date": "2026-12-08",
+      "text": "On Tuesday, Dec. 8, a three-judge panel of the 9th U.S. Circuit Court of Appeals ruled that then-Homeland Security Secretary Kristi Noem unlawfully vacated the Biden administration's extension of Temporary Protected Status for Venezuela, and that her subsequent termination of the designation was also unlawful because it depended on that vacatur. Writing for the panel, Judge Kim McLane Wardlaw said the Supreme Court's June ruling limiting judicial review of TPS decisions did not bar courts from finding that Congress never gave the secretary authority to vacate an extension, and wrote that \"600,000 Venezuelan refugees remain afraid of family separation, detention, and deportation.\" Reuters reported that the decision will not take effect for seven days and that the administration is likely to ask the Supreme Court to intervene again.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration",
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/25-5724.pdf",
+          "outlet": "9th Circuit opinion"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/social-justice/ninth-circuit-rules-dhs-cant-nix-migrant-tps-protections-early",
+          "outlet": "Bloomberg Law"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-05",
       "date": "2026-12-08",
       "text": "At a hearing on Tuesday, Dec. 8, National Park Service acting Director Jessica Bowron told U.S. District Judge Ana Reyes that the administration plans to close Washington's East Potomac Park golf course for 51 months, more than three times the roughly 15-month closure President Trump described in October. When Bowron said the closure was not controversial enough to require public notice, Reyes asked, \"You're under oath and you're telling me this?\"; the judge, who refused a Justice Department request that she step aside, also announced plans to appoint former U.S. Attorney Jessie Liu to examine whether Interior, Park Service and Justice Department officials or lawyers violated ethics rules or misled her.",
