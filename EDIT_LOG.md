@@ -18996,3 +18996,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added `2026-12-04-19`: New York's Dec. 4 lawsuit to block ICE from operating a new tent-like women's detention facility in Batavia (source: The Guardian).
 - Added `2026-12-03-30`: Judge Ana Reyes certified Talbott v. Trump (transgender military ban) as a class action on Dec. 3 and denied a stay (source: Navy Times).
 
+
+## 2026-12-08 7:55 AM ET (autopilot)
+
+- Added `2026-12-08-02`: White House social posts celebrating projected U.S. population decline as a "major win" (source: NPR).
+- Added `2026-12-07-06`: Hegseth draft memo to halt Ukraine support and redeploy forces from Europe if the government shuts down (sources: Reuters, Politico).

@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-12-08-02",
+      "date": "2026-12-08",
+      "text": "NPR reported on Dec. 8 that White House officials, in social media posts, celebrated the U.S. population being \"on the brink of historic population decline for the first time since census records began,\" calling it a \"major win\" tied to the administration's crackdown on foreign residents. A Brookings Institution analysis released the prior week found the crackdown, along with falling birthrates, could mean a loss of roughly 1.7 million people by 2029, and economists warned it could slow GDP growth and strain Social Security and Medicare.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+          "outlet": "NPR"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-01",
       "date": "2026-12-08",
       "text": "Suicide rates among American Indian and Alaska Native people, including on the Navajo Nation, remain the highest of any demographic group in the United States—roughly 64–91% higher than the general population according to CDC data—with youth and young adults disproportionately affected. In Arizona, the rate has been reported around 32 per 100,000 versus about 20 statewide. Contributing factors include historical trauma, poverty, limited access to culturally appropriate care, and chronic underfunding of the Indian Health Service. In January 2026, the Trump administration briefly terminated roughly $2 billion in SAMHSA mental health and addiction grants, including a Johns Hopkins Center for Indigenous Health program specifically supporting Navajo Nation youth suicide prevention (Honoring Life, expected to serve over 200 youth annually via case management and outreach). The cuts were reversed the next day after backlash. Separate proposals have sought significant reductions to IHS funding. Navajo Nation leaders continue to prioritize suicide prevention through the Diné Action Plan.",
@@ -127,6 +142,25 @@
         {
           "url": "https://centerforhealthjournalism.org/our-work/reporting/our-culture-prevention",
           "outlet": "USC Center for Health Journalism / Native News Online"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-06",
+      "date": "2026-12-07",
+      "text": "Defense Secretary Pete Hegseth prepared a draft memo, seen by Reuters and Politico on Dec. 7, that would suspend all U.S. European Command activities in support of Ukraine and begin redeploying U.S. forces from Europe if the government shuts down after funding runs out Friday. Politico reported that the memo would also stop all intelligence sharing with Ukraine, and called it the administration's most explicit attempt yet to pressure lawmakers in budget talks.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336",
+          "outlet": "Politico"
         }
       ]
     },
