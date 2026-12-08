@@ -18988,3 +18988,11 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-04-17`: Trump at the Dec. 4 Reagan National Defense Forum said, "I'll tell you what, we don't win that election November 3rd, we don't have a country any longer," a month after the midterms; Newsweek noted he may have meant his 2024 victory (sources: Newsweek, TheWrap, The New Republic, speech transcript).
 - Added `2026-12-05-05`: CIA Director John Ratcliffe, in a Dec. 5 Bret Baier interview at the Reagan forum, said any Chinese national is required to share information with Chinese intelligence and that the CIA briefed policymakers, and described a "strategic stalemate" in Ukraine, differing from Trump's public stance (sources: AP, Reuters, The New York Times via DNYUZ, The Epoch Times). Dated Dec. 5 because AP, Reuters, and the Times say the interview was Saturday.
+
+## 2026-12-07 7:50 PM ET (autopilot)
+
+- Added `2026-12-07-05`: Tennessee Immigrant and Refugee Rights Coalition lawsuit over ICE treatment of pregnant, postpartum and nursing immigrants (source: WSMV).
+- Added `2026-12-06-14`: DOJ's Dec. 6 filing arguing the new permitting law bars Judge Ana Reyes from enjoining the East Potomac golf course project; hearing Dec. 8 (source: NBC News).
+- Added `2026-12-04-19`: New York's Dec. 4 lawsuit to block ICE from operating a new tent-like women's detention facility in Batavia (source: The Guardian).
+- Added `2026-12-03-30`: Judge Ana Reyes certified Talbott v. Trump (transgender military ban) as a class action on Dec. 3 and denied a stay (source: Navy Times).
+

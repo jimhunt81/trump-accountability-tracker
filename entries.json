@@ -96,6 +96,21 @@
   },
   "entries": [
     {
+      "id": "2026-12-07-05",
+      "date": "2026-12-07",
+      "text": "WSMV reported on Dec. 7 that the Tennessee Immigrant and Refugee Rights Coalition has sued the Trump administration, accusing it of unlawfully abandoning longstanding ICE protections for pregnant, postpartum and nursing immigrants, including transferring mothers away from their young children and across state lines.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "ICE: Unlawful detentions and deportations"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wsmv.com/2026/12/07/tennessee-immigrant-rights-group-sues-trump-administration-over-treatment-pregnant-postpartum-people/",
+          "outlet": "WSMV"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-04",
       "date": "2026-12-07",
       "text": "President Trump posted on Truth Social on Dec. 7 that if Democrats force a government shutdown, the U.S. will be \"forced to move our Troops\" from Asia, Europe, Africa and elsewhere and stop foreign aid, including to Ukraine, although Axios noted that the Pentagon's own shutdown guidance says necessary military operations continue during a funding lapse. In the same post he said \"100% of the Somalian population\" entered the country illegally; Axios reported that about 91% of the roughly 275,000 people of Somali descent in the U.S. are American citizens, citing Census data.",
@@ -153,6 +168,21 @@
         {
           "url": "https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth",
           "outlet": "ProPublica"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-14",
+      "date": "2026-12-06",
+      "text": "In a filing on Sunday, Dec. 6, the Justice Department argued that the newly enacted Bipartisan American Affordability and Jobs Act of 2026 bars U.S. District Judge Ana Reyes from issuing a preliminary injunction halting President Trump's planned championship golf course at Washington's East Potomac Park, which she has temporarily blocked the administration from closing. Reyes is set to hear arguments on a longer-term injunction on Tuesday, Dec. 8.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Obstruction of Congress/Judiciary"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
+          "outlet": "NBC News"
         }
       ]
     },
@@ -518,6 +548,21 @@
         {
           "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
           "outlet": "ABC News"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-19",
+      "date": "2026-12-04",
+      "text": "New York Gov. Kathy Hochul and Attorney General Letitia James filed a federal lawsuit on Dec. 4 seeking to block ICE from operating a new 100-bed, tent-like detention facility for women in Batavia until it shows how it will provide heat, drinking water, electricity, medical care and safe waste disposal. DHS said it would vigorously defend itself, and ICE said the facility will provide a safe and humane environment.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
+          "outlet": "The Guardian"
         }
       ]
     },
@@ -905,6 +950,21 @@
         {
           "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
           "outlet": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-30",
+      "date": "2026-12-03",
+      "text": "U.S. District Judge Ana Reyes on Dec. 3 certified Talbott v. Trump, the lawsuit challenging the administration's ban on transgender military service, as a class action covering transgender service members and applicants affected since Trump announced the policy, and denied the government's request to pause an appeals court order that the Pentagon stop separating the plaintiffs.",
+      "heading": "Cruelty and Bigotry",
+      "tags": [
+        "Dehumanization of vulnerable people"
+      ],
+      "sources": [
+        {
+          "url": "https://www.navytimes.com/news/pentagon-congress/2026/12/07/judge-rules-lawsuit-should-include-all-transgender-personnel/",
+          "outlet": "Navy Times"
         }
       ]
     },
