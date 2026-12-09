@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-09",
     "headings": [
       {
         "name": "Corruption",
@@ -95,6 +95,41 @@
     ]
   },
   "entries": [
+    {
+      "id": "2026-12-09-01",
+      "date": "2026-12-09",
+      "text": "White House aide Natalie Harp, President Trump’s executive assistant, emailed members of the Federal Reserve Board of Governors over the weekend of December 6–7 urging them to lower interest rates, according to reports from CNBC, The New York Times, and others. The message, sent days before the Fed’s December 8–9 policy meeting, conveyed Trump’s demand for rate cuts and included a chart comparing U.S. rates to those of other countries. It matched a subsequent Truth Social post from Trump addressed to Fed board members claiming U.S. rates (then 3.75–4.0%) were “ridiculous and very unfair,” that “there is no inflation,” and that lower rates could drive growth to 20–25%. Markets widely expected a 25-basis-point rate hike on December 9 amid inflation still well above the Fed’s 2% target. A White House official responded that the Fed is “totally political” and “should know the facts.” The outreach is the latest in Trump’s ongoing pressure campaign on the independent central bank.",
+      "heading": "Policy and Governance",
+      "tags": [
+        "Federal Reserve",
+        "Interest rates",
+        "Central bank independence",
+        "Economy",
+        "Pressure campaign"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+          "outlet": "CNBC"
+        },
+        {
+          "url": "https://www.reuters.com/business/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-2026-12-09/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b",
+          "outlet": "Associated Press"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+          "outlet": "The Guardian"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-11",
       "date": "2026-12-08",
