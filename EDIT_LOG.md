@@ -19032,3 +19032,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-09 6:45 AM ET
 
 - Added `2026-12-03-31` at James's request ("add to the tracker that the Trump admin plans to drop race as a question in the 2030 census"). Sources: Federal Register proposed rule (Sept. 10), NPR (Sept. 9), Talking Points Memo (Dec. 3, internal documents showing the bureau planning to move forward), and OIRA's EO 12866 review record showing the draft final rule "Regulations for Demographic Questions" (RIN 0607-AA75) received Dec. 3. It is a proposal and a draft final rule under White House review, not a final rule; the entry says so. Dated Dec. 3, the date of the TPM report and the OIRA receipt. Heading Cruelty and Bigotry; tag Scapegoating DEI.
+
+
+## 2026-12-09 7:47 AM ET (autopilot)
+
+- Added 2026-12-08-13: On Dec. 8, the Justice Department dropped grand jury subpoenas issued to former FBI employees who worked on the 2022 Mar-a-Lago search, saying in a court filing it has "no current plans" to seek their testimony. The subpoenas were part of a "grand conspiracy" investigation; DOJ said the investigation remains active (sources: NBC News, Politico). Heading Abuse of Power; tag Weaponizing the DOJ.
