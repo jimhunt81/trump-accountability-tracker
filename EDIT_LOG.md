@@ -19042,3 +19042,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-09 9:49 AM ET (autopilot)
 
 - Added 2026-12-09-02: The New York Times reported on Dec. 9 that its analysis found dozens of records missing from the Justice Department's public release of the Epstein files, including FBI interview summaries, hours of Steve Bannon's interviews with Epstein, and records tied to an undated, unverified tip about a sexual assault allegation involving President Trump. DOJ said it followed the law and called claims about Trump "unfounded and false." (sources: NYT, Raw Story). Heading Epstein Files and Sexual Predators; tag Epstein files. nytimes.com returns 403 to automated fetches, not 404, so the NYT link is kept.
+
+
+## 2026-12-09 11:49 AM ET (autopilot)
+
+- Added 2026-12-09-03: On Dec. 9, The Washington Post reported that 17 former immigration judges and five former court supervisors described pressure from Justice Department officials to align immigration cases with the administration's deportation drive, including threats and instructions to mislead migrants or their lawyers; one former California judge said a supervisor told her to "make something up." EOIR denied pressuring judges. Related to earlier immigration-judge entries 2026-12-02-26 and 2026-12-01-17, but a distinct new Post investigation. The Post story is timestamped 6:30 a.m. ET, before the 9:49 a.m. run, and had not been added. Sources: Washington Post, Raw Story, Daily Beast. Heading Abuse of Power; tag Authoritarian overreach.

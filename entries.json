@@ -96,6 +96,29 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-03",
+      "date": "2026-12-09",
+      "text": "On Wednesday, Dec. 9, The Washington Post reported that 17 former immigration judges and five former court supervisors described pressure from Justice Department officials to align immigration cases with the Trump administration’s deportation drive, including threats and instructions to mislead migrants or their lawyers. One former judge in California said a supervisor told her to “make something up” rather than explain a sudden hearing, and the Executive Office for Immigration Review denied pressuring judges to reach certain outcomes.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/",
+          "outlet": "The Washington Post"
+        },
+        {
+          "url": "https://www.rawstory.com/doj-threatening-judges-new-report/",
+          "outlet": "Raw Story"
+        },
+        {
+          "url": "https://www.thedailybeast.com/judges-expose-shocking-secret-orders-in-trumps-doj-amid-white-house-immigration-crackdown",
+          "outlet": "The Daily Beast"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-02",
       "date": "2026-12-09",
       "text": "On Wednesday, Dec. 9, The New York Times reported that its analysis found dozens of records missing from the Justice Department's public release of the Epstein files. The gaps included FBI summaries of interviews with Jeffrey Epstein's longtime assistant and his personal banker, hours of video of former Trump adviser Steve Bannon interviewing Epstein, and records tied to an undated, unverified tip about a sexual assault allegation involving President Trump. The Times said it was still not clear why the files were held back. The Justice Department said it followed the law and called claims about Trump \"unfounded and false.\"",
