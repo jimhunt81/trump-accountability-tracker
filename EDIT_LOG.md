@@ -19052,3 +19052,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added 2026-12-09-04: Axios reported on Dec. 9, citing four sources, that FBI Director Kash Patel traveled to Moscow on Dec. 6 and met Russian officials, reportedly including FSB director Alexander Bortnikov; the FBI did not announce the trip and gave no further comment (sources: Axios, Reuters via Yahoo). Heading War, National Security, and Foreign Policy; tag Trump as a national security threat. axios.com returns 403 to automated curl but the page was opened and read in full.
 - Added 2026-12-08-14: On Dec. 8, the Justice Department sued Washington state over its law-enforcement mask ban, Keep Washington Working Act and license plate reader limits (sources: Justice Department press release, Washington State Standard). Heading Immigration and ICE; tag Immigration.
+
+
+## 2026-12-09 5:45 PM ET (autopilot)
+
+- Added 2026-12-09-05: CBS News reported on Dec. 9 that FBI Director Kash Patel bought between $100,001 and $250,000 of a triple-leveraged semiconductor fund on April 9, 2025, the same day President Trump announced a 90-day tariff pause. The filing lists the date but not the time, so it is unclear whether the purchase came before or after the announcement. An FBI spokesperson said Patel is fully compliant with Justice Department rules. Source: CBS News. Heading Corruption; tag Conflict of interest.
