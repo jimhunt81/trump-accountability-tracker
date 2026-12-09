@@ -19014,3 +19014,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-08 3:46 PM ET (autopilot)
 
 - Added `2026-12-08-06`: 9th Circuit ruled Dec. 8 that then-DHS Secretary Noem unlawfully vacated the extension of Venezuela's TPS and that the subsequent termination was also unlawful (sources: 9th Circuit opinion, Bloomberg Law).
+
+## 2026-12-08 7:40 PM ET (evening batch)
+
+- Updated `2026-12-08-03` (Pentagon plans to remove Canadian forces from some U.S.-hosted exercises): added the original New York Times article as a source, https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html ("U.S. Plans to Oust Canadian Military From Key American-Led Exercises," by Matina Stevis-Gridneff and Jane Bradley; listed in the NYT World/Canada RSS feed). nytimes.com returns 403 to automated fetches, not 404, so the link is kept.
+- Three ICE entries (Paulino Alfredo Alvarez Ordonez / WPTV; Santos Banegas Reyes estate legal papers / Newsday; Gerardo Hernandez / AP, THV11, KATV) were checked for duplicates (none found) and fact-checked, but NOT added, pending confirmation of which ICE stories James approved. His message said, for the ICE stories: "no to 1 ... yes to 2 ... no to 3 ... definitely yes to 7 ... definitely yes to 9 ... no to 10."
