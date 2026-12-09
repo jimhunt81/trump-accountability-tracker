@@ -19037,3 +19037,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-09 7:47 AM ET (autopilot)
 
 - Added 2026-12-08-13: On Dec. 8, the Justice Department dropped grand jury subpoenas issued to former FBI employees who worked on the 2022 Mar-a-Lago search, saying in a court filing it has "no current plans" to seek their testimony. The subpoenas were part of a "grand conspiracy" investigation; DOJ said the investigation remains active (sources: NBC News, Politico). Heading Abuse of Power; tag Weaponizing the DOJ.
+
+
+## 2026-12-09 9:49 AM ET (autopilot)
+
+- Added 2026-12-09-02: The New York Times reported on Dec. 9 that its analysis found dozens of records missing from the Justice Department's public release of the Epstein files, including FBI interview summaries, hours of Steve Bannon's interviews with Epstein, and records tied to an undated, unverified tip about a sexual assault allegation involving President Trump. DOJ said it followed the law and called claims about Trump "unfounded and false." (sources: NYT, Raw Story). Heading Epstein Files and Sexual Predators; tag Epstein files. nytimes.com returns 403 to automated fetches, not 404, so the NYT link is kept.
