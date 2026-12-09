@@ -1334,6 +1334,33 @@
       ]
     },
     {
+      "id": "2026-12-03-31",
+      "date": "2026-12-03",
+      "text": "Talking Points Memo reported on Dec. 3 that internal Census Bureau documents showed the bureau planning to move forward with its proposal to stop collecting race and ethnicity data in the 2030 census, the first time the decennial count would omit that data since the census began in 1790. The Commerce Department's Census Bureau proposed the change in a proposed rule published in the Federal Register on Sept. 10, which says: \"No question about race, ethnicity, or sexual orientation shall appear on the short form decennial census questionnaire or any questionnaire used for the enumeration of the population.\" The proposal would not restrict the bureau from asking demographic questions on the American Community Survey or receiving demographic data from administrative records. White House regulatory review records show the Office of Information and Regulatory Affairs received the draft final rule, \"Regulations for Demographic Questions,\" on Dec. 3, and it had not been published as a final rule. NPR reported in September that civil rights advocates warned dropping the questions puts at risk federal data used for redistricting, enforcing the Voting Rights Act and other antidiscrimination protections.",
+      "heading": "Cruelty and Bigotry",
+      "tags": [
+        "Scapegoating DEI"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/documents/2026/09/10/2026-18481/decennial-census-of-the-population-of-americans-proposed-residence-criteria-and-proposed-regulations",
+          "outlet": "Federal Register"
+        },
+        {
+          "url": "https://www.npr.org/2026/09/09/nx-s1-5845147/trump-us-census-citizenship-question-race-categories",
+          "outlet": "NPR"
+        },
+        {
+          "url": "https://talkingpointsmemo.com/news/census-2030-changes-justification",
+          "outlet": "Talking Points Memo"
+        },
+        {
+          "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1615515",
+          "outlet": "OIRA (Reginfo.gov)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-30",
       "date": "2026-12-03",
       "text": "U.S. District Judge Ana Reyes on Dec. 3 certified Talbott v. Trump, the lawsuit challenging the administration's ban on transgender military service, as a class action covering transgender service members and applicants affected since Trump announced the policy, and denied the government's request to pause an appeals court order that the Pentagon stop separating the plaintiffs.",

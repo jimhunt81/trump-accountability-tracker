@@ -19028,3 +19028,7 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 
 - Added `2026-12-08-10`: On Dec. 8, U.S. Attorney Jeanine Pirro asked a federal judge in Washington to vacate Peter Navarro's 2023 contempt-of-Congress conviction and dismiss the indictment with prejudice; Navarro opposes the motion (sources: court filing, Bloomberg Law, Washington Post).
 - Added `2026-12-08-11`: Magistrate Judge Kate Vaughn ordered the release, within 24 hours, of the Hood River, Ore., Guatemalan couple ICE arrested Oct. 9 after allegedly using their detained children as bait; the judge noted the government did not dispute that allegation (source: OPB). Follow-up to `2026-12-02-03`.
+
+## 2026-12-09 6:45 AM ET
+
+- Added `2026-12-03-31` at James's request ("add to the tracker that the Trump admin plans to drop race as a question in the 2030 census"). Sources: Federal Register proposed rule (Sept. 10), NPR (Sept. 9), Talking Points Memo (Dec. 3, internal documents showing the bureau planning to move forward), and OIRA's EO 12866 review record showing the draft final rule "Regulations for Demographic Questions" (RIN 0607-AA75) received Dec. 3. It is a proposal and a draft final rule under White House review, not a final rule; the entry says so. Dated Dec. 3, the date of the TPM report and the OIRA receipt. Heading Cruelty and Bigotry; tag Scapegoating DEI.
