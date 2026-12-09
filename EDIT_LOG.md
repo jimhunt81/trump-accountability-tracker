@@ -19047,3 +19047,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 ## 2026-12-09 11:49 AM ET (autopilot)
 
 - Added 2026-12-09-03: On Dec. 9, The Washington Post reported that 17 former immigration judges and five former court supervisors described pressure from Justice Department officials to align immigration cases with the administration's deportation drive, including threats and instructions to mislead migrants or their lawyers; one former California judge said a supervisor told her to "make something up." EOIR denied pressuring judges. Related to earlier immigration-judge entries 2026-12-02-26 and 2026-12-01-17, but a distinct new Post investigation. The Post story is timestamped 6:30 a.m. ET, before the 9:49 a.m. run, and had not been added. Sources: Washington Post, Raw Story, Daily Beast. Heading Abuse of Power; tag Authoritarian overreach.
+
+## 2026-12-09 1:50 PM ET (autopilot)
+
+- Added 2026-12-09-04: Axios reported on Dec. 9, citing four sources, that FBI Director Kash Patel traveled to Moscow on Dec. 6 and met Russian officials, reportedly including FSB director Alexander Bortnikov; the FBI did not announce the trip and gave no further comment (sources: Axios, Reuters via Yahoo). Heading War, National Security, and Foreign Policy; tag Trump as a national security threat. axios.com returns 403 to automated curl but the page was opened and read in full.
+- Added 2026-12-08-14: On Dec. 8, the Justice Department sued Washington state over its law-enforcement mask ban, Keep Washington Working Act and license plate reader limits (sources: Justice Department press release, Washington State Standard). Heading Immigration and ICE; tag Immigration.

@@ -96,6 +96,25 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-04",
+      "date": "2026-12-09",
+      "text": "Axios reported on Dec. 9, citing four sources, that FBI Director Kash Patel traveled to Moscow on Sunday, Dec. 6, on a U.S. government plane and met Russian officials, including, according to two of the sources, Federal Security Service director Alexander Bortnikov. The FBI and Justice Department did not announce the trip; an FBI spokesperson said Patel had returned from “counterpart engagements to advance the mission of U.S. national security” and gave no further comment, and Axios said the trip's purpose is not known. It is the first Moscow visit by an FBI director since Robert Mueller's in 2013, and the FBI itself describes the Russian government as a significant counterintelligence threat; two House Democrats had urged Patel to cancel the visit over intelligence-sharing concerns.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+          "outlet": "Axios"
+        },
+        {
+          "url": "https://uk.news.yahoo.com/us-fbi-director-patel-traveled-173914681.html",
+          "outlet": "Reuters (via Yahoo)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-03",
       "date": "2026-12-09",
       "text": "On Wednesday, Dec. 9, The Washington Post reported that 17 former immigration judges and five former court supervisors described pressure from Justice Department officials to align immigration cases with the Trump administration’s deportation drive, including threats and instructions to mislead migrants or their lawyers. One former judge in California said a supervisor told her to “make something up” rather than explain a sudden hearing, and the Executive Office for Immigration Review denied pressuring judges to reach certain outcomes.",
@@ -169,6 +188,25 @@
         {
           "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
           "outlet": "The Guardian"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-14",
+      "date": "2026-12-08",
+      "text": "On Tuesday, Dec. 8, the Justice Department sued the State of Washington, Gov. Bob Ferguson and Attorney General Nick Brown, arguing that the state's ban on masks for law enforcement officers, which lets people sue violators, and its sanctuary-style Keep Washington Working Act and license plate reader limits unconstitutionally regulate federal officers. Gov. Ferguson said the state looks forward to seeing the administration in court.",
+      "heading": "Immigration and ICE",
+      "tags": [
+        "Immigration"
+      ],
+      "sources": [
+        {
+          "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
+          "outlet": "Justice Department"
+        },
+        {
+          "url": "https://washingtonstatestandard.com/2026/12/08/trump-administration-challenges-washington-mask-ban-license-plate-reader-rules/",
+          "outlet": "Washington State Standard"
         }
       ]
     },
