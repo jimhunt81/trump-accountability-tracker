@@ -19023,3 +19023,8 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
   - `2026-12-08-07`: Paulino Alfredo Alvarez Ordonez, 18, Tradition Preparatory HS senior, detained by ICE Dec. 1 and moved to Louisiana; stepmother says family wasn't told of the transfer (sources: WPTV, WFLX). Heading Immigration and ICE; tag ICE: Acts of cruelty.
   - `2026-12-08-08`: Estate of Santos Banegas Reyes, who died Sept. 18, 2025, at the Nassau jail, filed legal papers Dec. 4, 2026, saying ICE and Nassau "intentionally withheld critical information" (source: Newsday). Heading Immigration and ICE; tag ICE: Acts of cruelty.
   - `2026-12-08-09`: Former DACA recipient Gerardo Hernandez, 31, detained Nov. 30 at a Fort Smith immigration appointment; Yell County Republicans match a Democratic donation (sources: AP, THV11, KATV). Heading Immigration and ICE; tag ICE: Unlawful detentions and deportations. One small change from the draft: "Montgomery said" now reads "Republican state Rep.-elect Brent Montgomery said," so readers can tell who he is.
+
+## 2026-12-08 9:54 PM ET (autopilot)
+
+- Added `2026-12-08-10`: On Dec. 8, U.S. Attorney Jeanine Pirro asked a federal judge in Washington to vacate Peter Navarro's 2023 contempt-of-Congress conviction and dismiss the indictment with prejudice; Navarro opposes the motion (sources: court filing, Bloomberg Law, Washington Post).
+- Added `2026-12-08-11`: Magistrate Judge Kate Vaughn ordered the release, within 24 hours, of the Hood River, Ore., Guatemalan couple ICE arrested Oct. 9 after allegedly using their detained children as bait; the judge noted the government did not dispute that allegation (source: OPB). Follow-up to `2026-12-02-03`.
