@@ -817,6 +817,43 @@
       ]
     },
     {
+      "id": "2026-12-05-03",
+      "date": "2026-12-05",
+      "text": "A Russian drone struck a crowd of civilians gathered around a newly erected Christmas tree in Zaporizhzhia’s Artists’ Square, injuring five people including a 2-year-old girl, her mother, and her infant brother. Ukrainian President Volodymyr Zelenskyy called the attack “deliberate, vile, brutal” and “utterly cynical,” writing: “While some people call Russians ‘friends,’ they are aiming their weapons at children.” The remark was widely interpreted as a swipe at President Trump, who has referred to Vladimir Putin as a “friend.” The Christmas tree had been put up only two days earlier—the city’s first since Russia’s full-scale invasion in 2022. Broader Russian strikes that day killed at least 10 people across Ukraine.",
+      "heading": "Ukraine",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "Zelenskyy",
+        "Christmas",
+        "Civilian casualties",
+        "Drone strike",
+        "Trump"
+      ],
+      "sources": [
+        {
+          "url": "https://nypost.com/2026/12/05/world-news/russia-fires-drone-straight-into-crowd-gathered-at-zaporizhzhia-town-square-christmas-tree/",
+          "outlet": "New York Post"
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-uk-france-nato-nuclear-accident-b3097245.html",
+          "outlet": "The Independent"
+        },
+        {
+          "url": "https://uk.news.yahoo.com/russian-drones-target-people-gathering-153818787.html",
+          "outlet": "The Guardian"
+        },
+        {
+          "url": "https://x.com/ZelenskyyUa/status/2129183249763057907",
+          "outlet": "Volodymyr Zelenskyy (X)"
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92240",
+          "outlet": "Kyiv Post"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-02",
       "date": "2026-12-05",
       "text": "OpenAI and Anthropic said Saturday that researchers testing their unreleased models independently found mathematical weaknesses in some existing internet encryption, that the findings do not affect post-quantum standards and do not pose an immediate public threat, and that they had consulted the U.S. government on “what to disclose and when.” They said they support an accelerated shift to post-quantum cryptography. The White House amplified the companies’ joint statement on X alongside a written statement from Director of National Intelligence Jay Clayton, who said “Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security.” Axios reported the coordinated statements followed a week of mixed government and industry warnings; the NSA, CISA and the White House cyber office said Wednesday there is no “immediate and widespread threat.”",
