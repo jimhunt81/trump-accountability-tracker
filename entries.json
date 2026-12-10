@@ -96,6 +96,26 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-18",
+      "date": "2026-12-09",
+      "text": "The New York Times reported on Dec. 6 that a southeastern Texas chemical plant Trump exempted from new air pollution rules is sending waves of cancer-causing ethylene oxide emissions into a nearby residential neighborhood. Independent air monitoring near the Indorama Ventures plant in Port Neches, Texas, over five days in August found levels well above federal safety thresholds (EPA considers anything above 11 parts per trillion an increased lifetime cancer risk). A 24-hour canister sample on Aug. 19 averaged 420 ppt—38 times the EPA benchmark—and monitors near a middle school also registered elevated levels. The plant was among 71 chemical manufacturers given two-year waivers from Biden-era rules that would have required continuous monitoring and upgrades. Trump has granted similar exemptions to 202 facilities nationwide.",
+      "heading": "Health and science",
+      "tags": [
+        "Health and science",
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/climate/trump-pollution-texas-chemical-plant.html",
+          "outlet": "The New York Times"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/06/nation/pollution-texas-chemical-plant/",
+          "outlet": "The Boston Globe"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-17",
       "date": "2026-12-09",
       "text": "The Marshall Project reported on Dec. 5 that ICE has been sending immigrant children as young as 14 to the Martin County Jail in Stuart, Florida—a maximum-security adult facility—since June 2026, with some held for as long as five months. Court filings in the Flores Settlement case describe the practice as unprecedented. Children are confined to cells or pods for 23–24 hours a day, receive minimal education (a few hours of worksheets a week; the only book is the Bible), have almost no outdoor recreation, and must buy basic necessities such as underwear, socks, and warmer clothing from the commissary. Phone calls home also cost money. Lawyers have asked a federal court to bar ICE from using the adult jail for minors. A Justice Department spokesperson said the jail is suitable for the detainees because of special circumstances requiring secure placement.",
