@@ -96,6 +96,82 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-09",
+      "date": "2026-12-09",
+      "text": "The New York Times reported on Dec. 9 that Adm. Brad Cooper, the head of U.S. Central Command, warned President Trump's senior advisers in a Feb. 15 email, 13 days before the United States went to war with Iran, that \"we need a more rigorous planning effort\" for what would follow military strikes, writing, \"Otherwise, we risk being left in a position that could be ugly,\" with either a \"new really bad Iran\" or a \"long-simmering conflict and failed state.\" It is not clear whether the email reached the president; a Central Command spokesman said planning dialogue among military leaders is routine and that the command has been \"in full lock step with the chain of command.\"",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+          "outlet": "NYT"
+        },
+        {
+          "url": "https://dnyuz.com/2026/12/09/top-commander-pushed-for-more-planning-in-secret-message-before-war/",
+          "outlet": "DNYUZ (NYT syndicated)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-08",
+      "date": "2026-12-09",
+      "text": "On Wednesday, Dec. 9, the Department of Education terminated the federal recognition of the American Bar Association's Council of the Section of Legal Education and Admissions to the Bar, which accredits law schools. The ABA said it was \"deeply disappointed\" and that the council will appeal the determination and can pursue judicial review.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.abajournal.com/syndicated/article/statement-of-aba-president-barbara-j-howard-re-dept-of-education-revoking-aba-councils-accreditation-authority",
+          "outlet": "ABA Journal"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+          "outlet": "NYT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-07",
+      "date": "2026-12-09",
+      "text": "On Wednesday, Dec. 9, U.S. District Judge Julia E. Kobick ruled that Charles C. Calenda, who has been running the U.S. attorney's office in Rhode Island, is serving unlawfully as the district's \"de facto\" U.S. attorney, finding that the Trump administration violated the Federal Vacancies Reform Act by giving him nearly all of a U.S. attorney's powers without Senate confirmation. The indictment in the food-stamp fraud case in which the challenge arose was allowed to stand because it was signed by a lower-level prosecutor.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://news.bloomberglaw.com/us-law-week/rhode-island-federal-prosecutor-serving-unlawfully-judge-says",
+          "outlet": "Bloomberg Law"
+        },
+        {
+          "url": "https://www.rawstory.com/trump-prosecutor-2678677662/",
+          "outlet": "Raw Story"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-06",
+      "date": "2026-12-09",
+      "text": "On Wednesday, Dec. 9, letters from the Office of Special Counsel dated Nov. 24 and published by the watchdog group Citizens for Responsibility and Ethics in Washington showed that the office found Treasury Secretary Scott Bessent, Commerce Secretary Howard Lutnick and former Homeland Security Secretary Kristi Noem violated the Hatch Act, which limits federal employees' political activity, largely over comments opposing Zohran Mamdani's 2025 campaign for New York City mayor. Lawyers for the Treasury Department and for Lutnick argued the comments were not illegal, and the president decides whether any discipline is imposed.",
+      "heading": "Abuse of Power",
+      "tags": [
+        "Authoritarian overreach"
+      ],
+      "sources": [
+        {
+          "url": "https://www.govexec.com/oversight/2026/12/3-cabinet-secretaries-violated-hatch-act-osc-finds/417688/",
+          "outlet": "Government Executive"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/09/nation/trump-cabinet-hatch-act-mamdani/",
+          "outlet": "Boston Globe"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-05",
       "date": "2026-12-09",
       "text": "CBS News reported on Dec. 9 that FBI Director Kash Patel's annual financial disclosure covering 2025, released to CBS by the Office of Government Ethics, shows he bought between $100,001 and $250,000 of the Direxion Daily Semiconductor Bull 3X Shares fund, a triple-leveraged fund that includes Nvidia, on April 9, 2025, the same day President Trump announced a 90-day pause on most tariffs. The filing lists only the date of the purchase, not the time, so it is unclear whether Patel bought before or after the announcement. An FBI spokesperson said Patel is fully compliant with Justice Department rules, and an FBI official said ethics officials were consulted before the purchase and that no conflict existed.",
