@@ -96,6 +96,26 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-20",
+      "date": "2026-12-09",
+      "text": "Acting Navy Secretary Hung Cao confirmed to Sen. Tammy Duckworth that the Navy’s nine aircraft carrier strike groups recorded 14 sailor suicides and 124 suicide attempts in 2026. The figures, disclosed after Cao’s confirmation hearing and first reported by Meidas News and Military Times, include both deployed and non-deployed groups amid extended deployments supporting the Iran war. Five groups supporting the war accounted for eight deaths and 59 attempts; the remaining four accounted for six deaths and 65 attempts. The USS Theodore Roosevelt reported the most attempts (31) and the USS George H.W. Bush the most deaths (4). The data challenges earlier administration claims that reports of poor conditions and sailor distress on ships like the USS Abraham Lincoln were misrepresented.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Warmongering",
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.navytimes.com/news/your-navy/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war/",
+          "outlet": "Navy Times"
+        },
+        {
+          "url": "https://www.ms.now/news/navy-suicide-deaths-aircraft-carriers-2026",
+          "outlet": "MS NOW"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-19",
       "date": "2026-12-09",
       "text": "CBS News reported on Dec. 7 that Nvidia entered a confidential 2020 agreement with Chinese regulators to secure approval for its $6.9 billion acquisition of Israeli networking firm Mellanox. Two of the seven conditions imposed by China's State Administration for Market Regulation were kept confidential. Nvidia's general counsel Tim Teter acknowledged in closed-door congressional testimony that one secret clause promised not to \"onshore critical technology to the United States\" from Mellanox—keeping key engineering and production in Israel rather than the U.S. Public conditions included continued supply of Nvidia GPU accelerators and Mellanox products to the Chinese market. The agreement, which helped Chinese state-linked companies access chips and high-speed networking technology, was not fully disclosed to investors for more than three years. The deal occurred during Trump's first term.",
