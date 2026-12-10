@@ -96,6 +96,22 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-19",
+      "date": "2026-12-09",
+      "text": "CBS News reported on Dec. 7 that Nvidia entered a confidential 2020 agreement with Chinese regulators to secure approval for its $6.9 billion acquisition of Israeli networking firm Mellanox. Two of the seven conditions imposed by China's State Administration for Market Regulation were kept confidential. Nvidia's general counsel Tim Teter acknowledged in closed-door congressional testimony that one secret clause promised not to \"onshore critical technology to the United States\" from Mellanox—keeping key engineering and production in Israel rather than the U.S. Public conditions included continued supply of Nvidia GPU accelerators and Mellanox products to the Chinese market. The agreement, which helped Chinese state-linked companies access chips and high-speed networking technology, was not fully disclosed to investors for more than three years. The deal occurred during Trump's first term.",
+      "heading": "War, National Security, and Foreign Policy",
+      "tags": [
+        "Trump as a national security threat",
+        "Conflict of interest"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+          "outlet": "CBS News"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-18",
       "date": "2026-12-09",
       "text": "The New York Times reported on Dec. 6 that a southeastern Texas chemical plant Trump exempted from new air pollution rules is sending waves of cancer-causing ethylene oxide emissions into a nearby residential neighborhood. Independent air monitoring near the Indorama Ventures plant in Port Neches, Texas, over five days in August found levels well above federal safety thresholds (EPA considers anything above 11 parts per trillion an increased lifetime cancer risk). A 24-hour canister sample on Aug. 19 averaged 420 ppt—38 times the EPA benchmark—and monitors near a middle school also registered elevated levels. The plant was among 71 chemical manufacturers given two-year waivers from Biden-era rules that would have required continuous monitoring and upgrades. Trump has granted similar exemptions to 202 facilities nationwide.",
