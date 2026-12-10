@@ -96,6 +96,30 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-21",
+      "date": "2026-12-07",
+      "text": "The State Department confirmed a cyber breach of its unclassified Secure HTTP Internet File Transfer System (SHIFTS), a global payment tool used by U.S. embassies to process housing, transportation, school fees, and payroll for diplomats and other overseas staff (including on behalf of CIA, FBI, and Defense Department personnel). NBC News first reported the breach, which occurred roughly two weeks earlier; the system was taken offline while the vulnerability was patched. Officials said they identified the incident quickly, protected sensitive information, and implemented a workaround so payments could continue. No attacker has been publicly identified. The breach is the latest in a series of cyber incidents targeting federal agencies in recent weeks.",
+      "heading": "National Security and Cybersecurity",
+      "tags": [
+        "Administration drama and dysfunction",
+        "National security"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
+          "outlet": "NBC News"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/07/state-investigating-unclassified-system-breach-01197325",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/",
+          "outlet": "Reuters"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-20",
       "date": "2026-12-09",
       "text": "Acting Navy Secretary Hung Cao confirmed to Sen. Tammy Duckworth that the Navy’s nine aircraft carrier strike groups recorded 14 sailor suicides and 124 suicide attempts in 2026. The figures, disclosed after Cao’s confirmation hearing and first reported by Meidas News and Military Times, include both deployed and non-deployed groups amid extended deployments supporting the Iran war. Five groups supporting the war accounted for eight deaths and 59 attempts; the remaining four accounted for six deaths and 65 attempts. The USS Theodore Roosevelt reported the most attempts (31) and the USS George H.W. Bush the most deaths (4). The data challenges earlier administration claims that reports of poor conditions and sailor distress on ships like the USS Abraham Lincoln were misrepresented.",
