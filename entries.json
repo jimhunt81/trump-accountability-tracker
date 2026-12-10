@@ -96,6 +96,30 @@
   },
   "entries": [
     {
+      "id": "2026-12-09-22",
+      "date": "2026-12-07",
+      "text": "President Trump defended the administration’s plan to use $300 million from a TikTok children’s privacy settlement to fund his proposed 250-foot triumphal arch and other Washington projects. Speaking at the Kennedy Center, he said, “I made $10 billion for the United States, and we’re allowed to use that money to fix up the infrastructure,” and that he was “entitled to use it for the enhancement of Washington.” The $10 billion figure appears to refer to a separate reported transaction fee from the TikTok sale rather than the $400 million DOJ settlement (of which $300 million was paid upfront). Vice President JD Vance and Attorney General Todd Blanche also defended the use of the funds as legal. The Washington Post and others had previously reported the funding plan; federal judges have blocked construction of the arch.",
+      "heading": "Corruption",
+      "tags": [
+        "Obstruction of Congress/Judiciary",
+        "Emoluments and self-dealing"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/trump-administration-use-millions-from-tiktok-settlement-triumphal-arch-2026-12-07/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
+          "outlet": "NBC News"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-21",
       "date": "2026-12-07",
       "text": "The State Department confirmed a cyber breach of its unclassified Secure HTTP Internet File Transfer System (SHIFTS), a global payment tool used by U.S. embassies to process housing, transportation, school fees, and payroll for diplomats and other overseas staff (including on behalf of CIA, FBI, and Defense Department personnel). NBC News first reported the breach, which occurred roughly two weeks earlier; the system was taken offline while the vulnerability was patched. Officials said they identified the incident quickly, protected sensitive information, and implemented a workaround so payments could continue. No attacker has been publicly identified. The breach is the latest in a series of cyber incidents targeting federal agencies in recent weeks.",
