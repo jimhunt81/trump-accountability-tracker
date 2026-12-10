@@ -19064,3 +19064,15 @@ Same rules as batches 1 to 14 (reputable, established outlets, court documents a
 - Added 2026-12-09-08: On Dec. 9, the Department of Education terminated the federal recognition of the ABA's Council of the Section of Legal Education and Admissions to the Bar, which accredits law schools; the ABA said the council will appeal (sources: ABA Journal statement by ABA President Barbara J. Howard, NYT). Heading Abuse of Power; tag Authoritarian overreach.
 - Added 2026-12-09-07: On Dec. 9, U.S. District Judge Julia E. Kobick ruled that Charles C. Calenda is serving unlawfully as Rhode Island's "de facto" U.S. attorney, in violation of the Federal Vacancies Reform Act; the indictment in the underlying case stands (sources: Bloomberg Law, Raw Story). Heading Abuse of Power; tag Authoritarian overreach.
 - Added 2026-12-09-06: OSC letters dated Nov. 24, published Dec. 9 by CREW, found Treasury Secretary Scott Bessent, Commerce Secretary Howard Lutnick and former Homeland Security Secretary Kristi Noem violated the Hatch Act, largely over comments against Zohran Mamdani's 2025 New York City mayoral campaign (sources: Government Executive, Boston Globe). Heading Abuse of Power; tag Authoritarian overreach.
+
+## 2026-12-09 9:50 PM ET
+
+James approved (t231u/pt231u). Added:
+- `2026-12-08-15`: Atlantic (Dec. 8) follow-up on the San Antonio ICE shooting: two ICE officials said the officer told others he meant to reach for his Taser; body cameras off until afterward; Bexar County DA to open an inquiry (source: The Atlantic). Follow-up to `2026-12-04-09`, `2026-12-05-01`. No age stated (earlier entries say 48, Atlantic says 44).
+- `2026-12-09-10`: NOAA final review suspends future federal funding for California's coastal management program unless corrective actions are met (sources: NYT, LA Times, Reuters).
+- `2026-12-09-11`: Rubio calls Zelenskyy's statement "ungrateful" (sources: BBC, Reuters).
+- `2026-12-09-12`: Oregon judge orders Madras man V.S.A. released after ICE moved him to Washington despite a status quo order (source: The Bulletin).
+- `2026-12-09-13`: Judge orders Belal Aly of Nedrow, N.Y., not moved outside the Western District of New York; ICE agreed to return him (source: Central Current).
+- `2026-12-09-14`: Judge Rubin appoints special master Paul W. Grimm in Baltimore ICE hold room overcrowding case (source: Maryland Daily Record).
+- `2026-12-09-15`: Oregon AG weighing lawsuit to identify federal agent in Hillsboro tire-slashing (source: Oregon Capital Chronicle).
+Not added: Patel Moscow trip (already `2026-12-09-04`); Yosmar Galavis Altuve detainer (James: no for now).
