@@ -140,27 +140,6 @@
       ]
     },
     {
-      "id": "2026-12-10-01",
-      "date": "2026-12-10",
-      "text": "At a White House Hanukkah reception on the night of December 9, President Trump praised New York radio host Sid Rosenberg, saying, “I’m attracted to him. I’m very deeply attracted to him. Sid Rosenberg. Thank you, Sid. He’s a sweetheart. He’s great. We’ve loved each other for 40 years. Let’s make it 20. You know, I don’t want to say 40. It’ll say we’re a little older than people think.” The remarks, first reported by Mediaite and widely circulated, fit a pattern of Trump publicly commenting on the physical appearance of other men. Rosenberg has been a longtime supporter, spoke at a 2024 Madison Square Garden rally, and was appointed by Trump to the U.S. Holocaust Memorial Council.",
-      "heading": "Truth and Fitness",
-      "tags": [
-        "Unhinged and odd social media posts",
-        "Incoherent remarks",
-        "Embarrassing us"
-      ],
-      "sources": [
-        {
-          "url": "https://www.mediaite.com/media/tv/trump-gushes-over-maga-radio-host-im-very-deeply-attracted-to-him/",
-          "outlet": "Mediaite"
-        },
-        {
-          "url": "https://wisevoter.com/world/us/2026/12/10/trump-deeply-attracted-sid-rosenberg",
-          "outlet": "Wisevoter"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-06",
       "date": "2026-12-10",
       "text": "The fiscal 2027 National Defense Authorization Act includes a provision barring the Export-Import Bank from providing large loans or financing to private developments in which the president, top agency officials, their spouses, children, or children-in-law hold significant stakes. The language is widely understood to target a Kazakhstan tungsten mining project linked to Donald Trump Jr., Eric Trump, and sons of Commerce Secretary Howard Lutnick. Sources indicated Republican lawmakers agreed to the Democratic-proposed measure amid frustration over the family's overseas business dealings. The NDAA is a must-pass bipartisan defense bill.",
@@ -257,6 +236,27 @@
         {
           "url": "https://newrepublic.com/post/218807/america-first-trump-clubs-hire-foreign-workers",
           "outlet": "The New Republic"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-01",
+      "date": "2026-12-10",
+      "text": "At a White House Hanukkah reception on the night of December 9, President Trump praised New York radio host Sid Rosenberg, saying, “I’m attracted to him. I’m very deeply attracted to him. Sid Rosenberg. Thank you, Sid. He’s a sweetheart. He’s great. We’ve loved each other for 40 years. Let’s make it 20. You know, I don’t want to say 40. It’ll say we’re a little older than people think.” The remarks, first reported by Mediaite and widely circulated, fit a pattern of Trump publicly commenting on the physical appearance of other men. Rosenberg has been a longtime supporter, spoke at a 2024 Madison Square Garden rally, and was appointed by Trump to the U.S. Holocaust Memorial Council.",
+      "heading": "Truth and Fitness",
+      "tags": [
+        "Unhinged and odd social media posts",
+        "Incoherent remarks",
+        "Embarrassing us"
+      ],
+      "sources": [
+        {
+          "url": "https://www.mediaite.com/media/tv/trump-gushes-over-maga-radio-host-im-very-deeply-attracted-to-him/",
+          "outlet": "Mediaite"
+        },
+        {
+          "url": "https://wisevoter.com/world/us/2026/12/10/trump-deeply-attracted-sid-rosenberg",
+          "outlet": "Wisevoter"
         }
       ]
     },
@@ -573,19 +573,30 @@
     {
       "id": "2026-12-09-08",
       "date": "2026-12-09",
-      "text": "On Wednesday, Dec. 9, the Department of Education terminated the federal recognition of the American Bar Association's Council of the Section of Legal Education and Admissions to the Bar, which accredits law schools. The ABA said it was \"deeply disappointed\" and that the council will appeal the determination and can pursue judicial review.",
+      "text": "On December 9, the U.S. Department of Education terminated the federal recognition of the American Bar Association’s Council of the Section of Legal Education and Admissions to the Bar as the primary accreditor of U.S. law schools, ending a role the ABA had held for 74 years. Under Secretary of Education Nicholas Kent said the council lacked sufficient independence from the broader ABA and had been too slow to repeal diversity, equity, and inclusion standards; he cited at least 26 instances of noncompliance. The decision is effective immediately, though the ABA is appealing. Most law schools also hold university or regional accreditation, but a handful that rely solely on ABA accreditation for federal student aid have 18 months to secure another federally recognized accreditor.\n\nThe move escalates a long-running feud. In Trump’s first term the ABA rated 10 of his judicial nominees “not qualified” (more than any previous president); in his second term it has rated at least two more (Katie Lane for Montana and James Sullivan for Texas) as not qualified, citing insufficient experience or concerns about temperament. In May 2025 Attorney General Pam Bondi ended the administration’s long-standing practice of letting the ABA review nominees pre-nomination, accusing the group of bias.",
       "heading": "Abuse of Power",
       "tags": [
-        "Authoritarian overreach"
+        "Authoritarian overreach",
+        "Weaponizing the DOJ",
+        "ABA",
+        "Judicial nominees"
       ],
       "sources": [
         {
-          "url": "https://www.abajournal.com/syndicated/article/statement-of-aba-president-barbara-j-howard-re-dept-of-education-revoking-aba-councils-accreditation-authority",
-          "outlet": "ABA Journal"
+          "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
+          "outlet": "Reuters"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
-          "outlet": "NYT"
+          "url": "https://www.cnn.com/2026/12/10/politics/trump-american-bar-association",
+          "outlet": "CNN"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/09/trump-education-department-aba-accredidation-01203175",
+          "outlet": "Politico"
+        },
+        {
+          "url": "https://www.abajournal.com/web/article/department-of-education-strips-aba-council-of-accreditation-powers",
+          "outlet": "ABA Journal"
         }
       ]
     },
