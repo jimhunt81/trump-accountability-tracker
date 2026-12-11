@@ -96,6 +96,31 @@
   },
   "entries": [
     {
+      "id": "2026-12-10-09",
+      "date": "2026-12-10",
+      "text": "On December 10, major U.S. stock indexes tumbled amid sticky inflation and hawkish Fed signals. The Dow Jones Industrial Average fell about 1,587 points (3.13%) to 49,148.59, the S&P 500 dropped 2.91% to 7,046.57, and the Nasdaq Composite sank 3.03% to 23,334.34. November CPI showed annual inflation at 3.7%, well above the Fed’s 2% target, a day after the central bank raised rates and projected more hikes. AI financing worries, including Nscale pausing a major data-center project, added to the sell-off. President Trump blamed the Fed, posting that its “Interest Rate Policy is INSANE!” and that the Board “just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars.”",
+      "heading": "Economy and Trade",
+      "tags": [
+        "Economy",
+        "Trump as a national security threat",
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
+          "outlet": "Washington Post"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+          "outlet": "Yahoo Finance"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-08",
       "date": "2026-12-10",
       "text": "On December 10, Israel's Knesset voted 58-50 (with 11 abstentions) to approve a new government led by former military chief Gadi Eisenkot, ousting Benjamin Netanyahu as prime minister after nearly four years. Eisenkot was immediately sworn in as Israel's 15th prime minister, ending the most right-wing government in the country's history. Netanyahu, Israel's longest-serving prime minister, becomes leader of the opposition and has vowed to work to topple the new minority government. President Trump, a longtime Netanyahu ally, commented positively on Eisenkot, saying he thinks \"he'll do a great job.\"",
