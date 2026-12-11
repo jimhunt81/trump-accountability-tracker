@@ -1,1 +1,1 @@
-$(cat /tmp/entries.json)
+$(cat /tmp/entries_updated.json)
