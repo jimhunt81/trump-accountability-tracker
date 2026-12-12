@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Trump Accountability Tracker",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "headings": [
       {
         "name": "Corruption",
@@ -17840,6 +17840,31 @@
         "Trump as a national security threat"
       ],
       "sources": []
+    },
+    {
+      "id": "2026-05-14-06",
+      "date": "2026-05-14",
+      "text": "On May 14, 2026, the Office of Government Ethics released President Trump’s OGE Form 278-T periodic transaction report signed May 8. The 113-page filing disclosed 3,642 individual securities transactions (roughly 2,345 purchases and 1,296 sales) covering January–March 2026, with a cumulative reported value range of approximately $220 million to $750 million. The volume of individual stock trades contrasted with White House statements that the portfolio is managed independently by third parties in a manner similar to a blind trust. Critics noted the scale raised conflict-of-interest questions, particularly around technology and other stocks.",
+      "heading": "Corruption",
+      "tags": [
+        "Corruption",
+        "Financial conflicts of interest",
+        "Administration drama and dysfunction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/trump-ethics-filing-reveals-thousands-trades-tied-us-corporate-securities-2026-05-14/",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://omb.report/downloads/usoge",
+          "outlet": "OGE / OMB Report"
+        },
+        {
+          "url": "https://moneywise.com/news/top-stories/trump-eric-trump-nvidia-palantir-stock-trades-insider-trading-accusations",
+          "outlet": "Moneywise"
+        }
+      ]
     },
     {
       "id": "2026-05-13-08",
