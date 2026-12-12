@@ -19083,3 +19083,10 @@ Not added: Patel Moscow trip (already `2026-12-09-04`); Yosmar Galavis Altuve de
 - Fix: converted the sources of `2026-12-10-05` and `2026-12-10-06` to `{url, outlet}` objects (same URLs; outlets CNN, The Washington Post, Reuters, The Washington Sun, The National Memo). No entries deleted or reworded.
 - Hardening: `app.js` now accepts sources stored as plain URL strings (labeling them with the site's domain) and tolerates missing tags or null fields, so a similar data mistake won't blank the site again. Look unchanged.
 - Left as is: known duplicate ids (2026-12-03-05, 2026-12-04-19, 2026-12-05-03) and entries with headings/tags outside meta.headings. These don't stop the page from rendering.
+
+## 2026-12-11 8:12 PM ET
+
+James approved both (pt237u). Added:
+- `2026-12-11-01`: Senate Appropriations Democrats (Murray, Reed, Merkley, Van Hollen) open an investigation into the use of at least $300 million from TikTok's children's privacy settlement for Trump's D.C. projects; White House says DOJ vetted and found it legal. Follow-up to `2026-12-06-03` and `2026-12-09-22`. Sources: NYT, Reuters, AP. Heading Corruption; tag Conflict of interest.
+- `2026-12-11-02`: AP: Trump hosting the G20 at Trump National Doral next week; White House says the club is hosting at cost and the event doesn't violate the emoluments clauses; Tillis calls it "bad optics." Source: AP. Heading Corruption; tag Conflict of interest.
+Sources stored as {url, outlet} objects. No photos.
