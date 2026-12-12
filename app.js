@@ -10,7 +10,7 @@
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 
   function slug(s){ return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
-  function esc(s){ return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
   function fmtDay(iso){
     var p = iso.split('-'), d = new Date(Date.UTC(+p[0], +p[1]-1, +p[2]));
     return d.toLocaleDateString('en-US',{weekday:'long', month:'long', day:'numeric', year:'numeric', timeZone:'UTC'});
@@ -162,6 +162,23 @@
 
   function init(json){
     meta = json.meta; data = json.entries;
+    // tolerate sources stored as plain URL strings, missing tags, and null fields
+    data.forEach(function(e){
+      if(!Array.isArray(e.tags)) e.tags = [];
+      e.tags = e.tags.filter(function(t){ return typeof t === 'string'; });
+      if(typeof e.heading !== 'string') e.heading = e.heading == null ? '' : String(e.heading);
+      if(typeof e.text !== 'string') e.text = e.text == null ? '' : String(e.text);
+      if(typeof e.date !== 'string') e.date = '';
+      if(!Array.isArray(e.sources)) e.sources = [];
+      e.sources = e.sources.map(function(s){
+        if(typeof s === 'string'){
+          var host = s; try { host = new URL(s).hostname.replace(/^www\./,''); } catch(err) {}
+          return {url: s, outlet: host};
+        }
+        if(s && typeof s === 'object') return {url: typeof s.url === 'string' ? s.url : '', outlet: typeof s.outlet === 'string' ? s.outlet : (typeof s.url === 'string' ? s.url : 'Source')};
+        return null;
+      }).filter(function(s){ return s && s.url; });
+    });
     data.forEach(function(e){
       e._hs = slug(e.heading);
       e._ts = e.tags.map(slug);

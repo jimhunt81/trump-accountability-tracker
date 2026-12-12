@@ -19076,3 +19076,10 @@ James approved (t231u/pt231u). Added:
 - `2026-12-09-14`: Judge Rubin appoints special master Paul W. Grimm in Baltimore ICE hold room overcrowding case (source: Maryland Daily Record).
 - `2026-12-09-15`: Oregon AG weighing lawsuit to identify federal agent in Hillsboro tire-slashing (source: Oregon Capital Chronicle).
 Not added: Patel Moscow trip (already `2026-12-09-04`); Yosmar Galavis Altuve detainer (James: no for now).
+
+## 2026-12-11 7:27 PM ET (site fix)
+
+- James reported the site showed nothing on load or refresh. Cause: entries `2026-12-10-05` and `2026-12-10-06` (added in commit e8dc12d, Dec. 10, 10:41 PM ET) stored their sources as plain URL strings instead of `{url, outlet}` objects. `app.js` calls `esc(s.url)`, which threw "Cannot read properties of undefined (reading 'replace')", so the page showed "Sorry, the entries could not be loaded."
+- Fix: converted the sources of `2026-12-10-05` and `2026-12-10-06` to `{url, outlet}` objects (same URLs; outlets CNN, The Washington Post, Reuters, The Washington Sun, The National Memo). No entries deleted or reworded.
+- Hardening: `app.js` now accepts sources stored as plain URL strings (labeling them with the site's domain) and tolerates missing tags or null fields, so a similar data mistake won't blank the site again. Look unchanged.
+- Left as is: known duplicate ids (2026-12-03-05, 2026-12-04-19, 2026-12-05-03) and entries with headings/tags outside meta.headings. These don't stop the page from rendering.
